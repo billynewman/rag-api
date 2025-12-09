@@ -1,0 +1,164 @@
+Title: WordPress Custom FieldsCreated: 2022-10-11 1:34:48 PMModified: 2022-10-11 1:36:18 PM--------------------------------------------------WordPress Custom Fields
+WP FIELDS	CSV HEADER	ACTION
+
+Terms and Taxonomies
+
+WordPress Core Fields
+
+￼
+Terms and Taxonomies
+
+￼
+WordPress Custom Fields
+
+￼
+
+￼
+audio_file
+[Name: audio_file]
+	
+block
+[Name: block]
+	
+cover_image
+[Name: cover_image]
+	
+cover_image_id
+[Name: cover_image_id]
+	
+date_recorded
+[Name: date_recorded]
+	
+duration
+[Name: duration]
+	
+eg_custom_meta_216
+[Name: eg_custom_meta_216]
+	
+eg_featured_grid
+[Name: eg_featured_grid]
+	
+eg_html5_ratio
+[Name: eg_html5_ratio]
+	
+eg_settings_custom_meta_element
+[Name: eg_settings_custom_meta_element]
+	
+eg_settings_custom_meta_setting
+[Name: eg_settings_custom_meta_setting]
+	
+eg_settings_custom_meta_skin
+[Name: eg_settings_custom_meta_skin]
+	
+eg_settings_custom_meta_style
+[Name: eg_settings_custom_meta_style]
+	
+eg_soundcloud_ratio
+[Name: eg_soundcloud_ratio]
+	
+eg_sources_essgrid
+[Name: eg_sources_essgrid]
+	
+eg_sources_html5_mp4
+[Name: eg_sources_html5_mp4]
+	
+eg_sources_html5_ogv
+[Name: eg_sources_html5_ogv]
+	
+eg_sources_html5_webm
+[Name: eg_sources_html5_webm]
+	
+eg_sources_iframe
+[Name: eg_sources_iframe]
+	
+eg_sources_image
+[Name: eg_sources_image]
+	
+eg_sources_revslider
+[Name: eg_sources_revslider]
+	
+eg_sources_soundcloud
+[Name: eg_sources_soundcloud]
+	
+eg_sources_vimeo
+[Name: eg_sources_vimeo]
+	
+eg_sources_wistia
+[Name: eg_sources_wistia]
+	
+eg_sources_youtube
+[Name: eg_sources_youtube]
+	
+eg_vimeo_ratio
+[Name: eg_vimeo_ratio]
+	
+eg_votes_count
+[Name: eg_votes_count]
+	
+eg_wistia_ratio
+[Name: eg_wistia_ratio]
+	
+eg_youtube_ratio
+[Name: eg_youtube_ratio]
+	
+enclosure
+[Name: enclosure]
+	
+episode_type
+[Name: episode_type]
+	
+explicit
+[Name: explicit]
+	
+filesize
+[Name: filesize]
+	
+filesize_raw
+[Name: filesize_raw]
+	
+itunes_episode_number
+[Name: itunes_episode_number]
+	
+itunes_episode_type
+[Name: itunes_episode_type]
+	
+itunes_season_number
+[Name: itunes_season_number]
+	
+itunes_title
+[Name: itunes_title]
+	
+rs_page_bg_color
+[Name: rs_page_bg_color]
+	
+slide_template
+[Name: slide_template]
+	
+the_grid_item_col
+[Name: the_grid_item_col]
+	
+the_grid_item_content_color
+[Name: the_grid_item_content_color]
+	
+the_grid_item_custom_link_target
+[Name: the_grid_item_custom_link_target]
+	
+the_grid_item_overlay_color
+[Name: the_grid_item_overlay_color]
+	
+the_grid_item_row
+[Name: the_grid_item_row]
+	
+the_grid_item_video_ratio
+[Name: the_grid_item_video_ratio]
+	
+the_grid_item_vimeo_ratio
+[Name: the_grid_item_vimeo_ratio]
+	
+the_grid_item_wistia_ratio
+[Name: the_grid_item_wistia_ratio]
+	
+the_grid_item_youtube_ratio
+[Name: the_grid_item_youtube_ratio]
+	
+

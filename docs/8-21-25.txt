@@ -1,0 +1,441 @@
+Title: 8-21-25Created: 2025-08-21 6:18:47 AMModified: 2025-08-22 6:39:52 AM--------------------------------------------------8-21-25
+
+
+
+Today is Thu, Aug 21
+
+🏖 The Weather Will Be
+🌤The weather is currently: 52.646°F
+🔥High: 87.062°F
+❄️Low:  55.076°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+3. 📸 Plan and Execute Wedding Shot Coverage
+Job Search Execution
+Wedding Photography Delivery
+House Organization Overhaul
+Technical Systems Development
+Vehicle Maintenance Prep
+Content Production Pipeline
+Photography Business Infrastructure
+Professional Networking Strategy
+Ffmpeg or hand break re render batch s script
+
+
+
+
+
+
+
+
+
+6:20 AM. I am at home. I had just poured coffee. I am looking at the window. John. Casad is coming up later now in late August. It’ll yeah. What a time. My dad‘s birthday is tomorrow. I am up early. I bike to work on some photos. I’m going to take a cool walk in the morning. I am going to enjoy the day. I want to go on a drive and go out to the mountains and enjoy the day. I also have many photos to edit and return. And it is my last day to lose LumenAd. Maybe Good may be bad may be a waste of Render time. 
+Noise reduction on the photos looks good. Some color correction adjustments needed. Better organization and to highlight moments of sections. Remove final bad images. Replace other fun moments considered black-and-white or color conversion and creative crops to your store. Other images that were taken, but are out.
+
+
+
+
+11:48 AM. I have started the render on Eliminar for 144 photos. This is a good batch. I want to install next cloud on the blue host server, and I am also interested in installing a photo gallery site. This might be WordPress and then invite to gallery or it might be an open source tool.  I need more albums 
+
+Limits on 500px or flickr now ? Others? 
+
+I am looking at the Piwigo install and overall it seems to be too much. It is installed. But it is data and clunky. hmm. 
+Better to org the data in Wordpress and keep it under a domain. To much software to manage. 
+
+Images.wnp.app is up. The config of the theme is still behind and the data base seems silly. Looking around at how to best config. And how to set up with photo back ups of Lightroom viewable catalog. 
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos.  
+
+
+
+
+
+Piwigo
+
+Images. wnp.app
+
+Photo.wnp.app
+
+
+
+-
+
+
+
+
+
+🎯 PRIMARY GOAL: Launch images.wmp.app platform
+⭐ SUPPORTING GOALS (in priority order):
+📸 Complete 144 wedding photos 🖥️ Clean up system setups 
+🏙️ Shoot Portland street photography 
+💰 Create $350 licensing framework 
+🔧 Automate Lightroom workflow 
+📊 Scale to thousands images
+
+
+-
+
+Photography Business Development - Structured Outline
+I. Current Work Session Documentation
+Key Idea: Recording productive afternoon at Prince Coffee
+a. Date/time: August 21st, 2025 afternoon
+b. Location: Prince Coffee shop
+c. Activity: MacBook work session
+d. Productivity level: Moderate success
+II. Wedding Photo Processing Bottleneck
+Key Idea: Time-intensive Luminar workflow creating inefficiency
+a. Project scope: 144 wedding photos
+b. Current tool: Luminar noise reduction
+c. Problem: Low time-to-quality ratio
+d. Alternative: Direct Lightroom processing
+e. Steps needed: Sharpening, noise reduction, cropping, color
+f. Reality: Excessive time investment, minimal results
+III. Hardware Strategy Assessment
+Key Idea: Current equipment adequate, avoiding unnecessary upgrades
+a. Device: MacBook Pro 16-inch
+b. Performance: Runs fine currently
+c. Upgrade cost: $500 unnecessary
+d. Lifespan: Few more years available
+e. Future plan: Better display, larger SSD
+f. OS preference: Mac OS over alternatives
+IV. Multi-System Organization Plan
+Key Idea: Streamlining scattered computer setups
+a. Mac Pro: Remove unused Plasma desktop
+b. Goal: Leaner operating system
+c. Bedroom PC: Dual monitor configuration
+d. Current OS: Windows 10 replacement
+e. Linux option: Cosmic Desktop evaluation
+f. Challenge: Account/software integration
+V. Cloud Storage Cost-Benefit Analysis
+Key Idea: Evaluating iCloud integration versus monthly cost
+a. Integration need: Multi-device workflow
+b. Monthly cost: $10 iCloud subscription
+c. Primary use: Image storage/sync
+d. Assessment: Expensive for current needs
+e. Alternative: Local storage limitations
+VI. Stock Photo Platform Development
+Key Idea: Building images.wmp.app as personal Getty Images
+a. Domain: images.wmp.app setup
+b. Function: Comprehensive image catalog
+c. Model: Getty Images inspiration
+d. Scale: Hundreds to thousands photos
+e. Upload system: Direct catalog integration
+f. Vision: Professional stock library
+VII. Photography Archive Organization
+Key Idea: Categorizing diverse photo collection by genre/era
+a. Historical: Newspaper archive photos
+b. Nature: Wilderness/road/river shots
+c. Portraits: Hawaii session work
+d. Automotive: Car photography collection
+e. Outdoor: Desert/camping imagery
+f. Presentation: Gallery-style stock format
+VIII. Portland Street Photography Initiative
+Key Idea: Local photojournalism practice development
+a. Location: Downtown Portland focus
+b. Schedule: Evenings/afternoons
+c. Subject: People photography
+d. Approach: High-volume shooting
+e. Business tool: Wphoto.co cards
+f. Platform: WMP.app integration
+IX. Revenue and Licensing Framework
+Key Idea: Professional image licensing system at $350 price point
+a. Process: Email inquiry workflow
+b. Documentation: Small business invoices
+c. Price point: $350 per license
+d. Expectation: Low actual sales
+e. Purpose: Professional framework establishment
+f. Interface: Generic form system
+g. Branding: William C Newman licensing
+X. Technical Infrastructure Balance
+Key Idea: Server capacity planning with automation integration
+a. Current inventory: 100 images live
+b. Automation: Lightroom plugin system
+c. Target scale: Several thousand images
+d. Optimization: 72 DPI web versions
+e. Server constraints: Space/performance limits
+f. Platform choice: WordPress vs custom
+g. Professional tier: Separate portfolio tool
+h. Reference model: ShootProof gallery system
+
+
+-
+
+Summary:
+📝 I'm documenting this afternoon session at Prince Coffee on August 21st, 2025, after being kind of productive with my MacBook work.
+💻 I have 144 wedding photos running through Luminar for noise reduction, but it's probably not worth the time versus just doing the work directly in Lightroom.
+🖥️ My old MacBook Pro runs fine and I shouldn't do expensive upgrades - even the $500 one seems unnecessary since I can get a few more years from this setup.
+🔧 I need to clean up my systems and do a separation of concerns, including getting rid of the Plasma desktop version on my Mac Pro that I never use.
+☁️ I'm considering paying the ten bucks for iCloud but think it's too much, especially if my other systems aren't connected to the iCloud ecosystem.
+🌐 I'm building images.wmp.app as a new domain that will be an image library like Getty Images where I can upload and catalog hundreds to thousands of photos.
+📸 I want to set up catalogs spanning from old newspaper photos to wilderness shots, Hawaii portraits, car photos, and desert camping images in a stock gallery format.
+🏙️ I'm planning to go downtown Portland in evenings and afternoons to shoot people photography and build a photojournalism portfolio.
+💰 I'm setting up a licensing system where people can email me for photos at $350 per image, even though I don't expect anyone to actually do this.
+🔧 I need to balance server space limitations with automation from Lightroom while building a professional gallery system like ShootProof.
+Action Items:
+1 📸 Complete Luminar render of 144 wedding photos for noise reduction edit
+2 ⚡ Switch wedding photo processing from Luminar to direct Lightroom workflow
+3 🔍 Do sharpening work on wedding photo batch
+4 🎨 Complete noise reduction on all wedding images
+5 📐 Handle centering and creative cropping for wedding collection
+6 🌈 Add creative color adjustments to wedding photos
+7 💻 Continue using current MacBook Pro 16-inch instead of upgrading
+8 💸 Avoid the $500 MacBook upgrade expenditure
+9 🔮 Plan for future MacBook Pro with nice display and big SSD
+10 🖥️ Remove unused Plasma desktop version from Mac Pro
+11 🧹 Strip down Mac Pro to create leaner operating system
+12 🏠 Set up PC in bedroom with two additional monitors
+13 🪟 Replace Windows 10 on bedroom PC setup
+14 🐧 Install Cosmic Desktop or new Linux version on bedroom PC
+15 ⚙️ Configure bedroom PC with desired software
+16 👤 Set up user accounts on bedroom PC system
+17 ☁️ Decide whether to pay $10 monthly for iCloud subscription
+18 🌐 Launch images.wmp.app domain as image library platform
+19 📁 Upload images to new site for catalog browsing
+20 📊 Set up web view for hundreds of photos initially
+21 📈 Scale web view to accommodate thousands of photos over time
+22 📰 Add old newspaper photos to catalog
+23 🌲 Include wilderness road and river photos in collection
+24 🌺 Upload Hawaii portrait session images
+25 🚗 Add car photography collection to gallery
+26 🏕️ Include desert and camping photos in catalog
+27 🎭 Present images in stock image gallery format
+28 📰 Create photojournalism gallery section
+29 🏙️ Plan downtown Portland photography sessions
+30 🌅 Schedule evening photography shoots in Portland
+31 🌞 Schedule afternoon photography shoots in Portland
+32 👥 Focus on people photography during Portland sessions
+33 📷 Take high volume of images during street sessions
+34 💼 Print Wphoto.co business cards for distribution
+35 📧 Set up email system for photo licensing inquiries
+36 💰 Create $350 pricing structure for individual photo licenses
+37 📋 Prepare small business invoice forms for photo sales
+38 🔗 Create generic form for photo licensing requests
+39 📝 Set up "Thanks for thinking about licensing photos from William C Newman" message system
+40 🔌 Install plugin for easy Lightroom automation
+41 📤 Export few thousand pictures from Lightroom
+42 📐 Render web-sized versions at 72 DPI for stock site use
+43 💾 Assess current server space availability
+44 📊 Research server space upgrade options
+45 🎯 Plan image library expansion within server constraints
+46 📋 Improve cataloging system functionality
+47 🎮 Enhance menu systems for better image viewing
+48 ⚡ Make menu systems more dynamic
+49 🔧 Compare WordPress customization options to current system
+50 🔗 Fix PHP database link functionality
+51 🎨 Modernize site appearance beyond 2009 internet page look
+52 🏆 Identify separate tool for professional portfolio demonstration
+53 📁 Set up big work gallery similar to ShootProof system
+54 📈 Maintain current 100 image inventory while expanding
+55 🔄 Establish ongoing upload workflow for future images
+
+
+
+
+-
+🎙️ This afternoon's work session at Prince Coffee represents a pivotal moment in documenting my evolving photography business strategy. Recording 83 captures me on August 21st, 2025, walking back to my truck after a productive session where I've been laying groundwork for several interconnected projects. The coffee shop environment has become my mobile office, a place where I can spread out my old MacBook and think through the technical and creative challenges that lie ahead.
+⚡ The current wedding photo processing workflow reveals fundamental inefficiencies that demand immediate attention. I've got 144 wedding photos running through Luminar for noise reduction, but honestly, it's probably not worth the time investment versus the quality improvement I'm getting. The math just doesn't add up when I consider that I could achieve better results more flexibly by spending that same time directly in Lightroom, handling sharpening, noise reduction, centering, creative cropping, and color work in a more integrated workflow.
+💻 My hardware strategy prioritizes longevity and practicality over expensive upgrades that don't deliver proportional value. This old MacBook Pro 16-inch runs perfectly fine, and I really shouldn't chase that $500 upgrade when I can squeeze a few more years out of this setup. Mac OS remains significantly more usable to me than the alternatives, and while I know someday code signing might become an issue, that's probably just an afternoon's worth of troubleshooting when it happens.
+🔧 System organization across multiple devices requires a focused cleanup initiative to eliminate redundancy and maximize efficiency. I need to strip down that Mac Pro by removing the Plasma desktop version I never actually boot into, creating a leaner operating system. The scattered PCs floating around my house need consolidation too – that bedroom setup with dual monitors could become a proper workstation if I replace Windows 10 with Cosmic Desktop or a newer Linux version, though the iCloud integration challenges make that $10 monthly subscription feel excessive for image storage.
+🌐 The images.wmp.app platform represents my vision for creating a personal stock photography ecosystem comparable to Getty Images. This new domain will serve as a comprehensive image library where I can upload and catalog hundreds, eventually thousands, of photos spanning my entire career. From old newspaper archives to wilderness road shots, Hawaii portraits, car photography, and desert camping images, everything will be presented in a professional stock gallery format that showcases the breadth of my photojournalism work.
+📸 Downtown Portland offers untapped potential for building a substantial street photography portfolio through consistent, high-volume shooting. My plan involves regular evening and afternoon sessions focusing on people photography, capturing the urban energy and human stories that define the city. This isn't just creative exercise – it's strategic business development that feeds directly into my stock platform, with each session potentially generating dozens of licensable images.
+💰 The licensing framework I'm developing balances professional presentation with realistic expectations about actual revenue generation. People can email me for specific photos, and I'll send them proper small business invoices at $350 per image – even though I honestly don't expect many takers. The real value lies in having legitimate licensing infrastructure in place, complete with generic forms and professional messaging that says "Thanks for thinking about licensing one of these photos from William C Newman."
+🔗 Technical infrastructure planning must balance ambitious scalability goals with current server limitations and automation possibilities. I've got about 100 images live now, but the vision extends to thousands through Lightroom plugin automation that can export and optimize web-sized versions at 72 DPI. The challenge is managing server space constraints while building something more dynamic than the current system, which honestly looks like it belongs in 2009 rather than representing a modern professional portfolio.
+⚙️ The platform architecture requires strategic decisions between WordPress flexibility and custom solutions for different professional needs. While the current system handles cataloging and basic menu functionality, it lacks the seamless customization and modern aesthetic that WordPress offers. PHP database limitations and link functionality issues suggest I might need separate tools – one for this large work gallery similar to ShootProof, and another for serious professional portfolio presentation.
+🚀 This entire project ecosystem reflects my commitment to building sustainable creative infrastructure that can grow and evolve over time. From wedding photo processing efficiency to street photography business cards, from server space planning to licensing frameworks, every element connects to a larger vision of professional photography practice. The goal isn't just having these tools available, but creating systems that support both creative exploration and business development as my work continues expanding across genres and markets.
+
+
+
+
+-
+
+This is recording 83, and it's the afternoon of August 21st, 2025. I'm walking up to my truck after spending some time at Prince Coffee, where I've been kind of productive today. There's something about working in coffee shops that gets my creative wheels turning, especially when I'm trying to sort through the various projects that seem to multiply faster than I can complete them.
+At home, I have my MacBook Pro 16-inch running a Luminar render of 144 wedding photos, working through a noise reduction edit that's honestly probably not worth the time I'm investing in it. When I really think about the quality output versus the improvement I'm getting, I could probably do better ultimately, or at least work more flexibly, by spending that time directly in Lightroom instead. You know, if I was just handling the sharpening, noise reduction, centering, creative cropping, and all the color work I need to do next, I'd have better control over the whole process. I keep seeing these additional layers of adjustments that need attention, so I'm trying to work through that workflow, but honestly, it's just a lot of time spent dilly-dallying around waiting for things to come together, and they rarely actually do. Sometimes I feel like I should just jump on a different approach entirely.
+When I got to Prince Coffee today, I laid out my old MacBook and was reminded again that it just runs fine. I really shouldn't be tempted by any expensive upgrades right now. Even that $500 upgrade option seems unnecessary when this machine performs well enough to give me a few more years of solid use, and the cost has become much more reasonable over time. Maybe someday I'll get a MacBook Pro with a really nice display and a big SSD, complete with the full software suite I want, but that's a someday kind of purchase. Mac OS is still significantly more usable to me than most of the other tools available, so I'm committed to keeping this setup together as long as possible. I'm sure eventually it'll become more difficult when I can't sign code properly or run into compatibility issues, but I've never actually encountered that problem before. When it happens, it's probably just an afternoon's worth of troubleshooting to figure out whatever workaround I need.
+What I really need to focus on is cleaning up my systems and creating better separation of concerns across all my devices. I've got this Mac Pro that I've never actually booted into the Plasma desktop version of MX, so I should really just get rid of that installation and strip the whole thing down to create a much leaner operating system. The same approach needs to happen with the other PCs I have floating around the house. I should probably consolidate one of them and set it up properly in my bedroom along with those two additional monitors, creating a legitimate workstation. I'm pretty sure that machine has Windows 10 on it right now, but I could install Cosmic Desktop or try the newest version of Linux and configure it with the software I actually want to use. The challenge is getting it properly set up with all my accounts and making sure everything integrates smoothly.
+The thing that complicates this whole multi-device setup is that if it's not really connected to the iCloud ecosystem, then I'm going to have integration problems that make the workflow more frustrating than helpful. I've been thinking about finally paying that ten dollars monthly for proper iCloud service, but honestly, that feels like too much money just for image syncing and storage. The value proposition doesn't quite work for me at this stage.
+Speaking of images, I'm really excited about this new project I'm developing around images.wmp.app. It's going to be a comprehensive image library, and what I'm hoping to create is something comparable to Getty Images but entirely my own. The concept is that any images I upload will automatically be available on the site for people to view and browse through a proper catalog system. I want to build this web interface that can handle hundreds initially, then scale up to thousands of photos representing my work across different time periods. This would include everything from old newspaper photos I've shot over the years to newer wilderness and road photography, river landscapes, Hawaii portrait sessions, car photography, desert camping trips, and all the other diverse subjects I've documented. The whole collection could work really well as a stock image gallery with a photojournalism focus.
+This catalog concept ties directly into my plans for expanding my street photography practice. I'm thinking about making regular trips downtown to Portland during evenings and afternoons, just walking around and shooting people photography with a high volume approach. I really enjoy that kind of documentary work, and it would be perfect for building up the photojournalism section of my catalog. If I can get the WMP.app platform properly established, I could start handing out my Wphoto.co business cards and directing people to browse the images and potentially purchase stock licenses. It's essentially my own version of a stock photo system, which feels like a natural evolution of my photography business.
+The licensing workflow I'm envisioning is straightforward but professional. Someone would email me expressing interest in a particular photo, and I'd send them a proper invoice using the small business forms I already have set up. I'm thinking about pricing individual licenses at $350, which feels appropriate for the kind of event and documentary work I do. Realistically, I don't expect a huge volume of people to actually go through this process, but having legitimate licensing infrastructure in place is important for establishing credibility and professionalism. When someone clicks on a licensing link, it would take them to a generic form that says something like "Thanks for thinking about licensing one of these photos from William C Newman," and they could specify exactly which image they want to license.
+The technical side of scaling this up is where things get interesting and complicated. I currently have about 100 images available, but if I can maintain momentum with future shoots and establish some automation, this could grow substantially. I'm hoping to set up a plugin that handles easy automation directly from Lightroom, or at least some version of Lightroom that can efficiently export large batches of images. The goal would be to process several thousand pictures and generate web-optimized versions at 72 DPI, creating something that functions like a proper stock photo site without overwhelming my server capacity.
+Server space management is definitely going to be a limiting factor that I need to research more thoroughly. I don't want to upload terabytes of full-resolution photos and bring my hosting to its knees, so I need to look carefully at my current server space allocation and explore upgrade options that make sense both financially and technically. The plan is to gradually build up this image library over time, finding the right balance between comprehensive coverage and practical limitations.
+From a platform perspective, I'm trying to decide between different approaches for the catalog and menu systems. What I'm building now focuses on better cataloging functionality and more dynamic menu systems optimized for image viewing, but it's not as modern, seamless, or customizable as what I could achieve with WordPress. The current system has limitations in how links function and how the PHP database handles requests. Honestly, it looks like something that would have been impressive in 2009 but feels dated now for professional presentation. If I really want to showcase my work with a serious, clean portfolio demonstration, I'll probably need to use a different tool entirely. But for this kind of large working gallery, something comparable to ShootProof, the current approach might be sufficient.
+What excites me most about this whole project is how all these different elements connect. The wedding photo processing efficiency, the hardware optimization, the system cleanup, the Portland street photography, the licensing framework, the server planning, and the platform development all feed into this larger vision of sustainable creative infrastructure. I'm not just trying to solve individual problems but building an integrated system that can support both my creative exploration and business development as my photography practice continues growing across different genres and markets. It's ambitious, sure, but it feels like the right kind of ambitious for where I want to take my work.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+An Afternoon of Creative Planning
+This is recording 83. It's the afternoon of August 21st, 2025. I'm walking up to my truck after spending some time at Prince Coffee, where I've been kind of productive.
+The Wedding Photo Project
+At home, I have a MacBook Pro 16-inch running a Luminar render of 144 wedding photos to do a noise reduction edit. It's okay, but probably not worth the time. If I was looking at the quality output versus the improvement, I could probably do better ultimately—or at least more flexibly—by spending more time in Lightroom instead.
+You know, if I was just doing sharpening, noise reduction, centering, creative cropping, and the creative color work I need to do next, I saw a couple other layers of adjustments. So I'm trying to go through that, but man, a lot of that is just a lot of time. It's like a lot of dilly-dallying around for stuff to kind of come together, but it rarely ever actually does. So I kind of feel like I should jump on it.
+Coffee Shop Productivity
+I got to Prince Coffee and laid out my old MacBook. It just seems to run fine. I really shouldn't do any expensive upgrades—even the $500 one seems to run very well. So I got a few more years from it, and it's become a lot cheaper. Maybe someday I can get a MacBook Pro with a nice display and a big SSD with a degree suite. Someday!
+Mac OS is still a lot more usable to me than a lot of the other tools that are available, so I'm trying to keep this together. I'm sure someday it'll be more difficult when I can't really sign the code or whatever. I've never had that problem—it's probably only an afternoon's worth of trouble to correct whatever comes up.
+System Cleanup Plans
+I need to try and clean up my systems a little bit and do a separation of concerns. I've never actually booted into the Plasma desktop version of MX on that Mac Pro, so I should really get rid of it and strip that down. I need a more lean operating system.
+I also want to do the same thing with the other PCs that I have floating around the house. I should probably put one together and set it up in my bedroom with the other two monitors so I can have a proper setup. I bet that one's got Windows 10 on it right now. I could put Cosmic Desktop or the new version of Linux on there and try to configure it with some software that I want. I could try to get it set up with some accounts.
+The thing is, if it's not really connected with the iCloud system, then I might have a hard time with it. But I'd like to try and start paying the ten bucks for the iCloud thing. Actually, I think it's a little bit too much for the images.
+The Images.wmp.app Project
+I'm working on images.wmp.app—it's a new domain that's going to be an image library. What I was hoping to do was create something like Getty Images. Any images that I upload will go to that site and be available to view and browse in a catalog.
+I'd like to try and set up a web view for hundreds and then thousands of photos from catalogs across time—including old newspaper photos, newer stuff like wilderness road and river photos, Hawaii portraits, car photos, desert and camping photos, and so on. These things might be cool. I could probably put them all in there like a gallery, kind of like a stock image gallery or photojournalism gallery.
+Future Photography Plans
+That's another catalog I'd like to put together. I might just go down to downtown Portland in the evenings or afternoons and shoot around, do people photography and just take a lot of images. I like that kind of thing. We'll see if I can get into it.
+I really think I can do photojournalism now if I had the WMP.app setup. I could hand out my Wphoto.co card, and people could go to the images and purchase stock licenses. It's kind of like rolling my own system for stock photos. That's the idea.
+Someone would have to email me when they want to get a photo, and then I'll send them an invoice with a document form that I have for my small business. I don't really expect anybody to actually do this, but I really should get this set up so that I have proper image licensing. I can say, "Oh hey, you want this? It's $350 for this picture of some event." And you can buy it for $350—it's available online.
+The Licensing System
+No one's going to do that, but if you click on the link, it'll take you to a generic form. That's kind of what I was thinking. Maybe there's a better plugin for this system, but something like that will take you to another page or download link that says, "Thanks for thinking about licensing one of these photos from William C Newman," and you can do that by writing in the title.
+Anyway, I've got about 100 images out there. If I can keep that going with some future images, maybe I can have a plugin to do easy automation from my computer, from Lightroom or at least some version of Lightroom. Maybe I can get a few thousand other pictures together and get web-sized versions rendered out—like 72 DPI or something—so it's like a stock site.
+Technical Considerations
+I don't want to have a terabyte of photos bringing the server to its knees. I probably only have so much space available, so I'll look at my server space and the options I have, then see what I can do to put up a lot of my images over time in a library.
+I hope I can do this. It would be cool. I'm kind of building this for myself—the cataloging, menu systems that are better and more dynamic for image viewing. But it's also not as modern, seamless, or customizable as the WordPress stuff. Just in the way that the links work or how PHP databases function—it looks like an internet page that would have been very nice in 2009.
+For a professional thing, if I really want to have a serious and clean demonstration of my photo portfolio, I'll use a different tool. But this is like a big work gallery, maybe like ShootProof.
+
+-
+
+
+
+
+
+
+Wedding Photo Processing Time Investment Analysis
+The Luminar render of 144 wedding photos for noise reduction represents a questionable time-to-quality ratio compared to direct Lightroom workflow. The current approach involves excessive "dilly-dallying around for stuff to come together" when sharpening, noise reduction, centering, creative cropping, and color work could be handled more flexibly in a single integrated system. This workflow rarely produces the expected results despite significant time investment. #Date: 2025-08-21 #Priority: High #photography #workflow #timemanagement #efficiency
+Coffee Shop Productivity Environment
+Prince Coffee serves as a mobile office setup where laying out an old MacBook creates a productive workspace for planning and project development. The coffee shop environment facilitates creative thinking and project organization, particularly for sorting through multiple interconnected photography business initiatives. This location becomes a strategic retreat for addressing technical challenges and business development. #Date: 2025-08-21 #Priority: Medium #workspace #productivity #environment #planning
+Hardware Upgrade Cost-Benefit Analysis
+The current MacBook Pro 16-inch runs fine and makes expensive upgrades like the $500 option unnecessary when several more years of use remain available. Mac OS maintains superior usability compared to alternative tools, justifying continued use of existing hardware rather than pursuing costly improvements. Future upgrades should target meaningful improvements like better displays and larger SSDs with complete software suites. #Date: 2025-08-21 #Priority: Medium #hardware #budgeting #technology #efficiency
+Code Signing Future Compatibility Concerns
+Eventual difficulties with code signing represent a predictable but manageable obstacle that has never been encountered in practice. When compatibility issues arise, they likely require only "an afternoon's worth of trouble" to resolve through workarounds or system adjustments. This technical challenge should not drive premature hardware upgrade decisions. #Date: 2025-08-21 #Priority: Low #technology #compatibility #problemsolving #planning
+System Cleanup and Separation of Concerns
+Multiple computer systems require focused cleanup to eliminate unused installations like the Plasma desktop version on Mac Pro that has never been booted. Creating leaner operating systems through strategic removal of redundant software improves overall system performance and organization. This cleanup extends to scattered PCs throughout the house that need consolidation and purposeful configuration. #Date: 2025-08-21 #Priority: High #systemadministration #organization #efficiency #technology
+Bedroom Workstation Consolidation Plan
+Converting bedroom PC setup with dual monitors into a proper workstation requires replacing Windows 10 with Cosmic Desktop or newer Linux versions. The challenge involves configuring desired software and establishing proper account integration across the multi-device ecosystem. This consolidation addresses the current scattered approach to computing resources throughout the house. #Date: 2025-08-21 #Priority: Medium #workstation #setup #linux #organization
+iCloud Integration Cost-Value Assessment
+The $10 monthly iCloud subscription presents integration benefits against cost concerns, particularly for image storage and cross-device synchronization. Non-iCloud systems create workflow difficulties that complicate multi-device productivity, but the monthly fee feels excessive for current needs. This decision impacts the overall ecosystem connectivity and workflow efficiency. #Date: 2025-08-21 #Priority: Medium #cloudservices #integration #budgeting #workflow
+Images.wmp.app Stock Photography Platform Vision
+The new domain images.wmp.app represents a comprehensive image library concept modeled after Getty Images where uploaded photos become available through catalog browsing systems. This platform aims to scale from hundreds to thousands of photos spanning different time periods, from old newspaper work to contemporary wilderness, portrait, automotive, and outdoor photography. The vision encompasses both stock gallery functionality and photojournalism presentation. #Date: 2025-08-21 #Priority: High #photography #business #platform #stockphotography
+Historical Photo Archive Integration Strategy
+The image catalog will incorporate diverse content spanning old newspaper photos, wilderness road and river shots, Hawaii portraits, car photography, and desert camping images into a unified stock gallery format. This comprehensive approach creates a photojournalism gallery that demonstrates range and professional capability across multiple genres and time periods. The historical depth adds credibility and volume to the stock offering. #Date: 2025-08-21 #Priority: Medium #photography #archive #catalog #portfolio
+Portland Street Photography Business Development
+Downtown Portland offers opportunities for evening and afternoon people photography sessions focused on high-volume image capture for business development. This street photography approach feeds directly into the stock platform while building photojournalism credentials through consistent urban documentation. The strategy combines creative practice with business asset creation. #Date: 2025-08-21 #Priority: High #streetphotography #business #photojournalism #portland
+Business Card Integration with Digital Platform
+Wphoto.co business cards will direct prospects to browse images and purchase stock licenses through the WMP.app platform, creating a "roll my own system for stock photos." This physical-to-digital connection bridges traditional networking with modern e-commerce functionality. The business cards serve as marketing tools that drive traffic to the licensing platform. #Date: 2025-08-21 #Priority: Medium #marketing #businesscards #integration #stockphotography
+Email-Based Licensing Workflow System
+The licensing process requires email inquiries followed by small business invoice forms for individual photo purchases. This system establishes professional transaction procedures even with low expected volume, creating legitimate business infrastructure for image licensing. The workflow maintains personal contact while providing formal documentation. #Date: 2025-08-21 #Priority: Medium #licensing #workflow #business #invoicing
+$350 Price Point for Stock Photo Licensing
+Individual photo licenses are priced at $350 per image, establishing premium positioning for event and documentary work despite realistic expectations of low sales volume. This pricing strategy balances professional credibility with market positioning, even acknowledging that "no one's going to do that" while maintaining the framework for serious buyers. The price point reflects the professional quality and exclusivity of the content. #Date: 2025-08-21 #Priority: Medium #pricing #licensing #business #stockphotography
+Generic Licensing Form User Experience
+The licensing link directs users to a generic form with messaging like "Thanks for thinking about licensing one of these photos from William C Newman" where customers specify desired images. This automated system maintains personal branding while streamlining the inquiry process. The form balances professionalism with accessibility for potential licensees. #Date: 2025-08-21 #Priority: Low #userexperience #forms #licensing #automation
+Current Image Inventory Baseline
+The platform currently maintains approximately 100 images as a starting inventory, providing a foundation for expansion through future photography sessions and automated uploading systems. This baseline demonstrates existing content volume while establishing the scale for growth planning. The current inventory serves as proof of concept for larger catalog development. #Date: 2025-08-21 #Priority: Medium #inventory #catalog #baseline #photography
+Lightroom Plugin Automation Strategy
+Future expansion depends on plugin systems that enable easy automation from Lightroom for batch processing and uploading thousands of images. This automation would handle web-sized rendering at 72 DPI to create stock-appropriate file sizes without overwhelming server capacity. The plugin approach scales content creation while maintaining quality standards. #Date: 2025-08-21 #Priority: High #automation #lightroom #workflow #scalability
+Server Capacity Planning and Constraints
+Avoiding terabyte-scale photo uploads that could overwhelm hosting requires careful server space assessment and optimization strategies. Current server space limitations necessitate research into upgrade options while balancing expansion needs against technical and financial constraints. This planning ensures sustainable growth without performance degradation. #Date: 2025-08-21 #Priority: High #servers #capacity #planning #infrastructure
+72 DPI Web Optimization Standard
+Web-sized image versions rendered at 72 DPI create stock site functionality without excessive bandwidth or storage demands. This optimization standard balances image quality for web viewing with practical server limitations and loading performance. The DPI choice reflects industry standards for web-based stock photography platforms. #Date: 2025-08-21 #Priority: Medium #optimization #webdevelopment #technical #standards
+Dynamic Cataloging and Menu System Requirements
+The platform requires better cataloging functionality and more dynamic menu systems optimized for image viewing and browsing experiences. These improvements focus on user interface enhancement and content organization rather than basic functionality. The cataloging system must support scaling from hundreds to thousands of images efficiently. #Date: 2025-08-21 #Priority: Medium #userinterface #cataloging #navigation #platform
+WordPress Customization Comparison Analysis
+Current platform limitations contrast with WordPress's superior customization options, seamless integration capabilities, and modern aesthetic possibilities. The existing system's PHP database functionality and link behavior reflect outdated web design approaches reminiscent of 2009 rather than contemporary professional standards. This comparison highlights upgrade considerations for professional presentation. #Date: 2025-08-21 #Priority: Medium #wordpress #platform #comparison #modernization
+Professional Portfolio Tool Separation Strategy
+Serious professional portfolio demonstration requires separate tools from the large working gallery, distinguishing between comprehensive stock collections and curated professional presentation. This two-tier approach acknowledges different audience needs and presentation requirements. The separation allows optimization for distinct purposes rather than compromise solutions. #Date: 2025-08-21 #Priority: Medium #portfolio #strategy #presentation #professionalism
+ShootProof Gallery Model Reference
+The envisioned platform resembles ShootProof's gallery system for managing large working collections of professional photography. This reference model provides specific functionality benchmarks and user experience standards for the development process. ShootProof represents the target level of professional gallery management capability. #Date: 2025-08-21 #Priority: Low #reference #gallery #model #shootproof
+2009 Web Design Aesthetic Limitations
+Current platform appearance reflects outdated internet design standards from 2009, lacking the modern, seamless, and customizable features expected in contemporary professional websites. This aesthetic limitation impacts credibility and user engagement compared to current web design standards. The dated appearance undermines professional positioning despite functional capabilities. #Date: 2025-08-21 #Priority: Medium #webdesign #aesthetics #modernization #professionalism
+Batch Image Processing Workflow Efficiency
+Processing "few thousand other pictures" requires efficient batch workflows that can generate web-sized versions while maintaining quality standards and manageable file sizes. This scale of processing demands systematic approaches to handling large volumes of diverse photographic content. The workflow must balance efficiency with individual image optimization needs. #Date: 2025-08-21 #Priority: High #batchprocessing #workflow #efficiency #scalability
+Stock Site Infrastructure Development
+Creating "like a stock site" requires infrastructure that supports browsing, searching, licensing, and downloading functionality comparable to established stock photography platforms. This development encompasses both technical architecture and user experience design appropriate for commercial image licensing. The infrastructure must support professional transactions and content management. #Date: 2025-08-21 #Priority: High #infrastructure #stockphotography #platform #development
+Time Investment Versus Quality Output Analysis
+The fundamental question of "quality output fix versus the improvement" drives workflow decisions across multiple photography processing approaches. Time allocation must consider actual results achieved rather than perceived effort invested, particularly in software tool selection and processing methodology. This analysis applies to both individual projects and systematic workflow design. #Date: 2025-08-21 #Priority: High #timemanagement #quality #analysis #workflow
+Creative Cropping and Color Addition Workflow
+Post-processing requirements include "creative cropping stuff" and "creative color addition stuff" as distinct phases in the comprehensive image development process. These creative elements distinguish professional finishing from basic technical corrections, adding artistic value and commercial appeal to processed images. The creative phase requires different tools and approaches than technical processing. #Date: 2025-08-21 #Priority: Medium #postprocessing #creativity #workflow #imageenhancement
+Multi-Layer Processing Complexity Management
+Image processing involves "couple other layers" of adjustments that create complexity in workflow management and time estimation. These additional processing layers often extend project timelines beyond initial estimates, requiring better planning and systematic approaches to comprehensive image development. Complex processing requires structured approaches to maintain efficiency. #Date: 2025-08-21 #Priority: Medium #complexity #processing #layers #workflow
+Documentation Through Voice Recording Practice
+Recording 83 represents an ongoing practice of documenting planning sessions, creative processes, and business development through voice recordings. This documentation method captures stream-of-consciousness planning while creating reference materials for future review and action. The recording practice supports both accountability and creative development. #Date: 2025-08-21 #Priority: Low #documentation #recording #planning #practice
+Mobile Office Setup Adaptability
+The ability to "laid out my old MacBook" at Prince Coffee demonstrates adaptable mobile office capability that supports productivity across different environments. This flexibility allows work continuation regardless of location while maintaining access to necessary tools and resources. Mobile setup capability extends productive work time beyond traditional office constraints. #Date: 2025-08-21 #Priority: Medium #mobility #flexibility #workspace #productivity
+Future-Proofing Technology Investment Decisions
+Hardware and software decisions must consider longevity and future compatibility while avoiding premature upgrades driven by minor improvements. The approach of "get a few more years from it" balances cost management with functional requirements. Future-proofing involves realistic assessment of actual needs versus perceived improvements. #Date: 2025-08-21 #Priority: Medium #technology #investment #planning #futureproofing
+Cross-Platform Integration Challenge Assessment
+Multi-device workflows require careful consideration of integration capabilities, particularly regarding cloud services and account synchronization across different operating systems. The challenge of "if it's not really connected up with the iCloud system" illustrates integration complexity in mixed-platform environments. Integration planning must precede system deployment decisions. #Date: 2025-08-21 #Priority: Medium #integration #crossplatform #synchronization #workflow
+Professional Credibility Through Proper Infrastructure
+Establishing "proper image licensing" infrastructure creates professional credibility even when transaction volume remains low, supporting long-term business development goals. The infrastructure investment serves positioning purposes beyond immediate revenue generation. Professional systems enable scaling when opportunity demands increased capacity. #Date: 2025-08-21 #Priority: High #credibility #infrastructure #professionalism #business
+Realistic Expectation Management in Business Planning
+Acknowledging "I don't really expect anybody to actually do this" while maintaining professional systems demonstrates realistic business planning that prepares for opportunity without unrealistic revenue projections. This approach balances optimism with practical assessment of market conditions and customer behavior. Realistic planning enables sustainable business development. #Date: 2025-08-21 #Priority: Medium #expectations #planning #realism #business
+Content Scaling Strategy Through Automation
+Moving from current "100 images out there" to "few thousand other pictures" requires systematic automation and processing capabilities that maintain quality while increasing volume. This scaling strategy must address technical, creative, and business infrastructure simultaneously. Successful scaling depends on systematic approaches rather than manual processing expansion. #Date: 2025-08-21 #Priority: High #scaling #automation #content #strategy
+Photography Genre Diversification Portfolio
+The comprehensive catalog spanning "newspaper photos to newer stuff like wilderness road river photos to Hawaii portraits to car photos to desert and camping photos" demonstrates intentional genre diversification that creates multiple market opportunities and showcases professional range. This diversification strategy reduces dependence on single photography markets while demonstrating versatility. Genre variety supports both creative development and business resilience. #Date: 2025-08-21 #Priority: High #diversification #portfolio #genres #strategy
+
+
+
+
+
+
+/////////////
+
+
+
+
+
+
+
+
+
+
+
+-
+
+This is recording 83. It's the afternoon of August 21st, 2025. I'm walking up to my truck. I've been at Prince Coffee. I've been kind of productive. At home I have a MacBook Pro 16 inch run-in, a Luminar render of 144 of the wedding photos to do like a noiseless edit. It's okay. It's probably not worth the time. If I was kind of looking at the quality output fix versus the improvement, I could probably just do better ultimately or more flexible. You know, by spending more of the alteration time in Lightroom. You know, if I was just doing sharpening, noise reduction, center or you know whatever like crop, creative cropping stuff I need to do next and then like creative color addition stuff I need to do. I saw like a couple other layers of jive and so I'm trying to go through that but man a lot of that is like a lot of time you know so it's like a lot of like just sort of dilly-dallying around for stuff to kind of come together but it rarely ever actually does and so I kind of feel like a jump for it but hey I got home or sorry I got to... what should I call it here? I got to... Prince coffee. I laid out my old MacBook. It just seems to run fine. I really shouldn't do any expensive uptrends. Even the $500 one seems to run very fine so you know I got away a few years from it and it became a lot cheaper. Maybe like a MacBook Pro and... I can get it with a nice display and a big SSD with a degree suite. Someday! And man really like Mac OS is still a lot more usable to me than a lot of the other tools that are maybe there so I'm trying to keep this together but yeah so I'm trying to do that. I'm sure someday it'll be more difficult when I can't really sign the code or whatever it is. I've never had that problem you know it's probably only an afternoon's worth of trouble to try and correct whatever so I need to try and clean up my systems a little bit and then maybe do a separation of concerns. I've never really actually booted into the Plasma desktop version of MX on that Mac Pro so I should really get rid of it and just kind of strip that down. I need a more lean operating Pro system. I also want to do the same thing with the other PCs that I have. I kind of float around the house. I should probably put it together and put it in my bedroom I guess. You know the other two monitors so I can have a... You know I bet that's got Windows 10 on it right now. I could put Cosmic Desktop. I could put the new version of Linux on there and try and configure it up with some software that I want. I could try and get it set with some accounts. Man if it's not really connected up with the iCloud system then I might have a hard time with it. But I'd like to try and start paying for the 10 bucks so much for the iCloud thing. I think it's a little bit too much. I'm up for the images.wmp.app. It's a new domain. It's going to be an image library. What I was hoping to do was sort of pretend like I got accepted into any images. And then now any images that I upload will go to that site and be available to view and open in a catalog. So I'd like to try and set up a web view for hundreds and then thousands of photos from catalogs across time. Including old stuff from newspaper photos to newer stuff like the road wilderness road river photos stuff to Hawaii portraits to car photos to desert and camping photos. To so on and so on. These things might be cool. I could probably put them all in there like a gallery kind of like a stock image gallery or like a photojournalism gallery. That's also like another catalog I'd like to put together. I might now just go down to like downtown Portland in the evenings or in the afternoons and just kind of shoot around, do people photography stuff and just take a lot of images and stuff. I like that kind of thing. We'll kind of see if I can get into it. I really don't like it that much. I can do like a photojournalism thingy now if I had like a WMP.app. Or you know I hand out my Wphoto.co card and then go to their images and purchase stock licenses for images. I guess you know if it's kind of like a roll my own invoice for stock photos. That's kind of the idea. You know like that's really where like someone's going to have to like email me when they want to get a photo I guess and then I'll send them an invoice with a document form that I have for my small business. I don't really expect anybody to actually do this. But I really should get on this so that I have proper image licensing. So I can say like oh hey yeah you want this. It's $350 for just some picture of some event that was somewhere. And you can buy it. $350. It's available online. No one's going to do that. And then if you click on the link it'll take you to a kind of generic form. I guess. That's kind of what I was thinking. Maybe there's a better plugin for this system you know. But something like that it'll take you to like another page form. Or it'll take you to kind of like download a link that'll say like hey like thanks for thinking about licensing one of these photos from William C Newman. And you can do that. I'm writing in the title of it and I guess that was kind of the idea. But anyway you know I got like 100 images out there if I can kind of keep that going with some stuff. Maybe like some future images. Maybe you can have a plugin to do a bunch of kind of easy automation up of stuff from my computer from Lightroom or at least from some version of Lightroom. Maybe I can get like a chunk of a few thousand other pictures together. Get a web size version of them rendered out. Like a 72 pixel on or something like that. So it's like a stock site. So it's not. I try to have like a terabyte of photos. I don't want to bring them to the knees. I probably only have so much space available. So I'll try and look at my server space. Look at the options I have for that and then kind of see like what I can do to put up a lot of my images over time in a library. So I hope I can do this. You know how cool. I'm kind of waiting for myself. The cataloging and stuff and the menu systems are better and more dynamic and it's more for like image viewing. But it also is not as modern or seamless or customizable as the stuff in WordPress it seems. I guess just in the way that like the links at the end of the thing go or the way that like PHP databases work or it just kind of looks like an internet page. That would have been very nice in 2009. But for like a professional thing like if I really want to have like here's a really serious and clean demonstration of my photo portfolio then I'll use a different tool for that one. But this is like a big work gallery like shoot proof maybe. [BLANK_AUDIO] 
+
+
+
+
+
+
+
+
+￼
+￼
+￼

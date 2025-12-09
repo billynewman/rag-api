@@ -1,0 +1,2 @@
+Title: Using GPT to Draft Clear, Didactic Cover LettersCreated: 2025-04-19 3:57:08 PMModified: 2025-04-19 3:57:08 PM--------------------------------------------------Using GPT to Draft Clear, Didactic Cover Letters  
+A GPT-powered workflow where a resume and job description generate clear, tailored cover letters would reduce friction. This tool could help focus on the most relevant skills, especially when facing dozens of applications. #Date: 2025-04-19 #Priority: High #GPT #jobsearch #automation 

@@ -1,0 +1,133 @@
+Title: 9-17-2024Created: 2024-09-17 6:17:46 AMModified: 2024-09-18 6:07:15 AM--------------------------------------------------9-17-2024
+
+Today is Tue, Sep 17
+
+🏖 The Weather Will Be
+🌤The weather is currently: 51.638°F
+🔥High: 65.21°F
+❄️Low:  51.224°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Change car insurance
+Envoy SSD enclosure
+Buy Camera clock battery
+
+
+
+I am awake at 6:17 AM. It is dark out right now. I am charging my phone. I am setting up a transcript to render on the ThinkPad. I am working on Proton VPN. I am time blocking my day. I am starting to apply for jobs on LinkedIn. I am reviewing Portland jobs on craigslist. I am reviewing my résumé and considering updates.
+
+
+I need to make a purchase of LinkedIn premium, and begin training on Jeera, and agile and confluence and others probably. 
+
+
+
+
+
+￼
+￼
+
+
+
+Email sig
+
+William Newman
+Phone: (541) 441-4272
+Email: w@wnp.app
+Site: https://wnp.app 
+
+￼
+Guide] NextDNS + Proton VPN (WireGuard) + DOH3 on iOS / iPadOS / macOS
+
+Discussion
+Disclaimer:
+
+This is not officially endorsed by Proton VPN.
+Use at your own risk (like with any custom DNS)
+This will leak DNS requests on purpose outside of the Proton VPN Tunnel to NextDNS, with DoH enabled, for the purpose of a better customization of DNS blocking.
+Credits to u/DN9TP3 who wrote this guide originally for Mullvad. Thank you for your excellent work.
+
+I took the liberty to take the original guide and adapt the procedure for Proton VPN. This is mainly directed to users, who were making use of the "Personal VPN" and "Device VPN" Configuration slots on iOS / iPadOS, to have more blocking customization options with 3rd party apps (Lockdown, Ad Guard etc.) as Proton VPN does not have Netshield customizations or Custom DNS support (on iOS, iPadOS and macOS) so far. I believe there will be some more customizations possible in the future (Sam pointed at that in a comment once here), for now though there's this guide here:
+
+Requirements:
+
+Have a NextDNS account (https://nextdns.io)
+Have the WireGuard app installed:
+
+iOS / iPadOS: https://apps.apple.com/app/wireguard/id1441195209
+macOS: https://apps.apple.com/app/wireguard/id1451685025
+NextDNS steps:
+
+Visit: https://apple.nextdns.io (while logged in NextDNS)
+Enter your "Configuration ID."
+Enter your "Device Name."
+Enter your "Device Model."
+Do not "Trust NextDNS Root CA."
+Do not enable "Bootstrap IPs."
+Do not enable "Sign Configuration Profile."
+"Download" your new Configuration Profile, which will be in your Downloads folder, as a file ending with .mobileconfig.
+Inside that file, there will be one occurrence of the string apple.dns.nextdns.io. Replace that string with doh3.dns.nextdns.io.
+
+If one is comfortable with macOS's Terminal app, one option for effecting the above string replacement would be to execute: sed -i.bak 's#apple.dns.nextdns.io#doh3.dns.nextdns.io#' ~/Downloads/NextDNS\ \([::alnum::]*\).mobileconfig
+Install the edited Configuration Profile. Simply open the file with iOS / iPadOS through Files or on macOS and a Configuration Profile will have to be approved in the Settings.
+Proton VPN (WireGuard) steps:
+
+Visit: https://account.protonvpn.com/downloads
+Select a Server, generate and download a WireGuard Configuration File.
+
+Note: Netshield can be off, as NextDNS is used instead of Proton DNS.
+
+Note: It is one configuration file per server. If you want multiple servers, you'll need to download and prepare multiple files.
+
+Note: WireGuard configuration files have an expiration date, visible in the dashboard. After that, this step will have to be repeated.
+Edit the WireGuard Configuration File.
+
+For "DNS" specify: 0.0.0.0/32
+For "Allowed IPs," specify: 0.0.0.1/32, 0.0.0.2/31, 0.0.0.4/30, 0.0.0.8/29, 0.0.0.16/28, 0.0.0.32/27, 0.0.0.64/26, 0.0.0.128/25, 0.0.1.0/24, 0.0.2.0/23, 0.0.4.0/22, 0.0.8.0/21, 0.0.16.0/20, 0.0.32.0/19, 0.0.64.0/18, 0.0.128.0/17, 0.1.0.0/16, 0.2.0.0/15, 0.4.0.0/14, 0.8.0.0/13, 0.16.0.0/12, 0.32.0.0/11, 0.64.0.0/10, 0.128.0.0/9, 1.0.0.0/8, 2.0.0.0/7, 4.0.0.0/6, 8.0.0.0/5, 16.0.0.0/4, 32.0.0.0/3, 64.0.0.0/2, 128.0.0.0/1 Note: The above CIDR ranges were derived by visiting the WireGuard AllowedIPs Calculator and—on that page—setting Allowed IPs to 0.0.0.0/0 and setting Disallowed IPs to 0.0.0.0/32.
+In the WireGuard app, create a new WireGuard tunnel from your WireGuard Configuration File.
+
+Note: Due to a bug in the macOS WireGuard app's UI, you will not be able to "Add Empty Tunnel", nor will you be able to "Edit" an existing tunnel; You must instead have edited your WireGuard Configuration File first, and then "Import Tunnel(s) from File." This bug is not present in the WireGuard app on iOS/iPadOS.
+Enable On-Demand--> Wi-Fi or cellular; Any SSID and activate your new WireGuard tunnel.
+Restart your device.
+Visit https://ip.me and confirm you're connected to a Proton VPN server
+Visit: https://test.nextdns.io
+status should be: ok
+protocol should be: DOH3 or DOH
+
+IMPORTANT NOTE: NextDNS features foundational support for DOH3. Currently, DOH is the default; DOH3 is not. When explicitly using the doh3.dns.nextdns.io endpoint, DOH3 will be leveraged when available; otherwise, DOH will be leveraged. This means that—at this time—when visiting test.nextdns.io, you should expect to see either DOH3 or DOH; instead of only DOH3. Similarly, when visiting the my.nextdns.io Logs tab and hovering over a row's lock symbol, you should expect to see either DNS-over-HTTP/3 or DNS-over-HTTPS; instead of only DNS-over-HTTP/3. [1][2]
+The above steps will make it such that your new WireGuard tunnel uses the NextDNS Configuration Profile you installed. It achieves this by explicitly setting the DNS servers to 0.0.0.0/32 (which is not the same as 127.0.0.1/32) for IPv4. Then, we allow the entire IPv4 address spaces to transit the tunnel, except for the aforementioned device-local IP.
+You can verify the DNS blocking with these tools:
+
+https://d3ward.github.io/toolz/adblock
+
+https://test.adminforge.de/adblock.html
+
+edit:
+
+Here is another user contributed guide working with the Passepartout app with OpenVPN:
+
+https://www.reddit.com/r/ProtonVPN/comments/19et38g/howto_guide_use_protonvpn_nextdns_via_openvpn/
+
+edit: This one above also works with WG profiles without any adaptations.
+
+Windows Guide:
+
+https://www.reddit.com/r/ProtonVPN/comments/1dt5q1h/guide_unofficial_guide_for_setting_up_protonvpn/
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

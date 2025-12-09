@@ -1,0 +1,2 @@
+Title: LinkedIn Network AnalysisCreated: 2025-04-18 9:34:03 PMModified: 2025-04-18 9:34:03 PM--------------------------------------------------LinkedIn Network Analysis
+Found database of LinkedIn connections containing emails, companies, sectors. Planning to use AI tools for segmented outreach via mail merge. **Date:** 2025-01-27 **Priority:** High #networking #automation #outreach #databases 

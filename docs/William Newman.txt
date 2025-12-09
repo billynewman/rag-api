@@ -1,0 +1,66 @@
+Title: William NewmanCreated: 2024-06-05 10:10:15 AMModified: 2024-06-07 1:52:16 PM--------------------------------------------------William Newman 
+￼
+  Portland Or                  
+￼
+  w@wnp.app       
+￼
+  (541) 441-4272.                   
+￼
+ linkedin.com/in/williamnewmanphoto                 wnp.app
+As a Technical Project Manager experienced in managing high-profile projects for clients like Bose, Samsung, Intel, Google, and Rare Beauty at Outform. Skills include leading technical updates, managing cross-functional teams. As a Data Imagery Analyst for Apple, optimized 3D annotation processes. At Nike, managed digital assets for Digital Product Creation. As a Web Content Manager at 15Five, ensured brand consistency. At Health & Human Services, Marion County Oregon, developed ADA-compliant web content. Expertise spans project management tools, digital asset, and web content creation, with a background in photography and multimedia content production.
+
+Core Competencies
+Technical Project management | Web Development | Content Management Systems (CMS) | Front End Digital Publishing | Creative Director |
+Art Direction and Visual Design | Photography | Multimedia Production | Graphic Design | Network System Administrator | Asset Management 
+
+Professional Experience
+WEB CONTENT DESIGNER, Health & Human Services, Oregon Contract Via ProKatchers |	Jul 2023 - Feb 2024
+• Led the 2024 site rebuild, incorporating modern UI and graphic design elements with tools like Figma, and Adobe InDesign.
+• Launched new Sharepoint HHS program websites with mobile responsiveness migrating website content and database.
+• Spearheaded integrating advanced UI redesign to enhance user experience and public program communications.
+• Coordinated with the Communications Director to streamline written content production and content management.
+• Ensured ADA-compliant design for all web pages, adhering to strict state accessibility standards and guidelines. 
+• Implemented digital asset management system, safeguarding multimedia assets and establishing backup processes.
+TECHNICAL PROJECT MANAGER, Outform Contract Via LHH |	Nov 2022 - Jun 2023
+• Led technical hardware direction for Bose Quiet Comfort product marketing launch. 
+• Directed technology design for Rare Beauty's Times Square store location launch.
+• Administrated software project development and hardware shipments for Intel Gaming Cube technology display.
+• Created project for Samsung LED surface product display technology, building QA process for 3D SolidWorks schematics.
+• Directed technology administration for ASUS ROG Ally devices for product launch at Best Buy.
+• Administered BrightSign scripting and program automation for media playback, and channel scheduling.
+• Managed Meta Oculus product display media player technology implementation, fostering solid business partnerships.
+DATA IMAGERY ANALYST, Apple Contract Via Apex |	Sep 2022 - Dec 2022
+• Managed 3D data projects for Apple Maps, ensuring data accuracy and correcting deficiencies.
+• Optimized 3D annotation processes for improved product integration.
+• Utilized GIS software to query and QA internal, municipal, and national datasets.
+• Efficiently identified and corrected issues through meticulous annotation of 2D imagery.
+• Conducted comprehensive analysis and remediation of deficiencies in 3D generated data.
+• Leveraged advanced techniques to enhance the overall quality and accuracy of spatial information.
+DIGITAL CREATION LEAD, Nike Contract Via Mindlance |	Mar 2022 - Aug 2022
+• Project manage digital product assets with Nike Kids apparel design team in Adobe Illustrator.
+• Assign, track and manage daily content management tasks with Wrike, Excel, Smartsheets, and Miro.
+• Troubleshoot clarifying questions with cross-functional design team members in Slack and Zoom.
+• Coordinating updates between product partners and studio image artists.
+• Manage analytical data to studio leads, managed deadlines for design team, and negotiated timelines with ops.
+• Directed database visibility project handoff and management tasks using Wrike, Excel, Smartsheets, workflows.
+• Advocate for team workflow needs when negotiating calendar gates with studio partners.
+WEB CONTENT MANAGER, 15 FIVE Contract Via Planet Technology |	Oct 2021 – Apr 2022
+• Maintained digital assets in Wordpress managing front end web content projects.
+• Aligned website brand strategy and standards, worked with cross-functional remote teams.
+• Asana, WordPress, website localization, and web content creation.
+• Managed web content projects and proactively maintained the main brand site and subdomains.
+• Collaborating with internal content contributors and back-end development teams.
+• ADA compliant website content by supervising project management processes for new page creation using Asana.
+Digital Content Producer, Guaranty |	Sep 2013 - Mar 2020
+• Led commercial image production for display marketing of recreational vehicles, ensuring high-quality visuals.
+• Managed digital assets and coordinated on-location production with precise digital asset management.
+• Oversaw visual marketing content, including web videos, retail billboards, social ads, and direct mail campaigns.
+• Implemented 360 VR and AR product walkthroughs and virtual tour workflows, with Theta 360, meta real experience.
+• Created and managed WordPress with HTML, CSS, and and Amazon AWS Alexa Skill Development, and Courseware.
+• Wrote and designed detailed seasonal onboarding print materials, optimizing customer engagement.
+Education & Professional Development
+New Media, Digital Communication Bachelors Degree College of Liberal Arts, Oregon State University, Corvallis, OR | June 2011
+
+Technical Skills 
+
+Web Development: WordPress, SharePoint, HTML, CSS, Large Language Model RAG | Technical Project Management: Asana, Wrike, Excel, Smartsheets, Linux System Administration | UI/UX Design: Figma, Adobe Illustrator, AEM | Digital Publishing: Apple Books, Amazon | Multimedia Production: Final Cut Pro, Adobe Premiere, Lightroom, Photoshop | Graphic Design: InDesign, Canva | Tools: GitHub, Visual Studio, Microsoft Office, BrightSign scripting, SolidWorks 3D schematics, GIS.

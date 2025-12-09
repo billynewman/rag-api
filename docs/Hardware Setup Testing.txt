@@ -1,0 +1,2 @@
+Title: Hardware Setup TestingCreated: 2025-04-18 9:33:39 PMModified: 2025-04-18 9:33:39 PM--------------------------------------------------Hardware Setup Testing
+Testing Razer Huntsman Mini keyboard with MacBook Pro, dealing with coffee supply issues while setting up morning workspace configuration. **Date:** 2025-03-19 **Priority:** Low #hardware #workspace #coffee #setup 

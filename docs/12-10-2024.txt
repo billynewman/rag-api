@@ -1,0 +1,367 @@
+Title: 12-10-2024Created: 2024-12-10 2:23:44 AMModified: 2024-12-11 1:42:29 PM--------------------------------------------------12-10-2024
+
+
+Cut Mx plasma down 
+Start laundry washer
+Move to dryer
+Fold clothes
+Nix os set up on hdd 
+Learn about nix Darwin package manager and nix config.
+
+LinkedIn creative director fire apply 
+Recruiter select and message. 
+Outbound messages on ln
+Direct site application target Nike , state
+Learn figma 
+learn nix 
+Video recording 5 min bits 
+Photo timers intervals self portrait 
+Bn podcast Sox work fast 
+Bills money plans 
+Cc pay
+Verizon pay
+Gas pay
+Electric pay
+Nixy os hyperland configuration 
+Learn about virtual machines / and software/ open source free options. 
+Consider linux only laptop?? 
+Is anything more productive than a Mac setup correctly. Can I learn to set up a better Mac? Monterey? 
+
+Christmas budget 
+Christmas decorations lights and setup 
+Audio player? Computer connect bt speaker multi player . Add audio playlist and video slideshow playback. Always on? 
+Clean house / things to basements 
+Clean truck
+Low idle? Google it’s running bad. 
+Dentist call
+Medical application 
+Zero water filter options? Amazon order? 
+Thaw meat 
+Nix on new partition
+Fireplace local video 
+
+
+
+
+
+
+I'll create a detailed outline with specific quotes, sub-points, and a clear structure that captures the essence of the text.
+
+# Personal Work and Technology Log Outline
+
+## 1. Current Status and Time Context
+- Date and Time: December 10th, 2024, 10:08 a.m.
+- Location: Living Room
+- Current State: "I am doing some bit of scattered work"
+- Mindset: Feeling somewhat unfocused
+  a. Work feels "not exceptionally direct or useful"
+  b. Recognizes having "plenty to do"
+
+## 2. Technology Configuration Challenges
+- Primary Focus: Command Line and App Store Setup
+  a. Reluctant to deeply configure command-line tools
+  b. Quote: "I don't really want to learn about it in that way"
+- Transition Goal: "shift away from Nix-o stuff and go back to website WordPress development"
+
+## 3. Professional Development Objectives
+- Job Search Priorities
+  a. Seeking employers who appreciate:
+     - Content approach
+     - Project management
+     - UI and web design
+  b. Quote: "I need to be very focused on job types that I'm looking for"
+  c. Feeling behind, committed to immediate action
+
+## 4. Software and Technology Exploration
+- Current Project: Computer Building Software
+  a. "I have a computer building software"
+  b. Exploring Nix-related technologies
+  c. Investigating "a more stable install of black"
+
+## 5. Personal Website Renovation Strategy
+- Website Simplification Goals
+  a. Remove unnecessary linked items
+  b. Reduce graphics
+  c. Streamline call-to-action points
+  d. Quote: "The big goal is to simplify the website overall"
+  e. Planned improvements:
+     - Update bio page
+     - Update website blogs
+     - Refine LinkedIn page
+
+## 6. Content and Archive Management
+- Photo and Document Organization
+  a. Verified 4.8 gigabytes of family photos
+  b. Planning to reorganize photo catalogs
+  c. Quote: "They should just do a lot of small catalogs per project"
+
+## 7. Professional Content Reflection
+- Recent Professional Gaps
+  a. "Been a long time since I've had a job"
+  b. "Been a long time since I've had a really good interview"
+  c. Comparing productivity to other content creators
+
+## 8. Data Storage and Backup Strategy
+- Hard Drive Management
+  a. Plan to boot 4 terabyte drive
+  b. Designate as "experimental drive"
+  c. Intentions to:
+     - Back up existing data
+     - Review and clean old documents
+     - Remove duplicate or unnecessary files
+
+## 9. Software Installation Attempts
+- Nix Software Center
+  a. Exploring installation process
+  b. Experiencing connectivity issues
+  c. Quote: "It's probably going to be... not going to work until I get a real store in place"
+
+## 10. Overall Attitude and Approach
+- Exploratory Mindset
+  a. Open to learning new technologies
+  b. Pragmatic about limitations
+  c. Focused on personal and professional improvement
+  d. Quote: "I think to practice with a little bit how I'd like to approach it"
+
+
+
+
+
+
+
+
+Today is Tue, Dec 10
+
+🏖 The Weather Will Be
+🌤The weather is currently: 32.522°F
+🔥High: 46.652°F
+❄️Low:  30.92°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+protien
+record video bio
+record podcast video clips set
+import to final cut
+complete showcase page
+linkedin jira / figma asana trainaing.
+4tb hdd back up
+pay bill cc/ cell/ gas/ power
+email follow up
+recruiter email reach out with messages
+video #1 bio video/ script from site/
+consider ns and get out there pod clips for batch render.
+batch render and upload media to bnp site.
+edit down links and choices /./ better smaller
+edit standard text write up for fu1
+
+
+
+-
+
+Summary:
+📝 I'm currently working on scattered tasks in my living room at 10:08 a.m. on December 10th, feeling somewhat unfocused and behind on my professional goals.
+
+💻 I'm exploring Nix software and technology configurations, struggling with command-line setups and seeking to transition back to WordPress development.
+
+🔍 My primary professional objective is to refine my job search, focusing on employers who appreciate my content approach, project management, and web design skills.
+
+🌐 I'm planning a major website renovation, aiming to simplify my online presence by reducing graphics, streamlining call-to-action points, and updating my professional profiles.
+
+📸 I've verified and organized 4.8 gigabytes of family photos, and I'm developing a strategy for better catalog and archive management.
+
+💼 I recognize I've been disconnected from consistent professional work, noting it's been a long time since my last job and meaningful interview.
+
+💾 I'm developing a comprehensive data storage and backup strategy, with plans to use a new 4-terabyte drive for experimental files and archiving.
+
+🖥️ I'm attempting to install and configure Nix Software Center, though experiencing some connectivity and installation challenges.
+
+📝 My content management involves reviewing and potentially removing old documents, updating website blogs, and preparing for future content projects.
+
+🚀 Overall, I'm in an exploratory phase, committed to personal and professional improvement through careful technology and career strategy.
+
+Action Items:
+1 🖥️ Complete Nix Software Center installation and configuration
+2 💻 Resolve command-line and software setup challenges
+3 🌐 Rebuild WordPress development environment
+4 📋 Update LinkedIn profile with current professional information
+5 🔍 Refine job search strategy targeting specific employer types
+6 🖼️ Simplify website front page by removing unnecessary graphics
+7 📸 Organize and verify photo archives (currently 4.8 GB)
+8 💾 Boot and test 4-terabyte experimental drive
+9 📂 Review and clean old document archives
+10 🗑️ Remove duplicate and unnecessary digital files
+11 🎥 Restart professional content creation workflow
+12 🔗 Remove unnecessary linked items from personal website
+13 📊 Develop spreadsheet for content management
+14 🏗️ Restructure website call-to-action sections
+15 📝 Update personal bio page
+16 🗂️ Create smaller, project-specific photo catalogs
+17 💡 Develop strategy for more focused work approach
+18 🔬 Research stable software installation methods
+19 🖋️ Prepare blog update content
+20 📸 Download and organize additional photo sets
+21 🖥️ Configure clipboard management tools
+22 📅 Plan content creation schedule
+23 💾 Backup existing drive contents to new 4TB drive
+24 🌐 Optimize website for wedding and stock photo bookings
+25 🔍 Review current professional skill set
+26 📊 Develop project tracking spreadsheet
+27 🗄️ Organize digital archives by project
+28 🖼️ Reduce central website graphics
+29 💻 Learn Nix software configuration basics
+30 🔗 Update website navigation and link structure
+31 📝 Prepare portfolio showcasing current skills
+32 🌐 Streamline online professional presence
+33 💾 Create backup strategy for experimental files
+34 🖥️ Test and verify new software installations
+35 📸 Catalog and tag existing photo collections
+36 🔍 Identify and remove outdated website content
+37 💼 Develop targeted job application strategy
+38 🗂️ Create project-specific digital folders
+39 📅 Set timeline for website and portfolio updates
+40 🌐 Optimize website loading and performance
+41 💻 Explore alternative software configuration methods
+42 📝 Draft updated professional narrative
+43 🖼️ Design minimalist website layout
+44 💾 Implement comprehensive digital archiving system
+45 🔗 Audit and update professional network connections
+46 📊 Create content productivity tracking method
+47 🖥️ Research improved technology workflow
+48 💡 Develop personal brand refinement strategy
+49 🌐 Prepare for future content and professional projects
+50 📸 Implement photo management best practices
+
+
+
+
+
+-
+
+🕰️ Morning Reflection and Temporal Awareness At precisely 10:08 a.m. on December 10th, 2024, I find myself in a state of scattered productivity within my living room. The current moment feels suspended between intentionality and uncertain progress, with multiple professional and technological objectives hovering just beyond immediate resolution.
+💻 Technology Configuration Challenges My current technological landscape is complex and fragmented, particularly around command-line interfaces and software configuration. I'm actively resisting deep technical configuration, preferring instead to focus on practical outcomes. The Nix software ecosystem represents both an opportunity and a challenge, with installation and setup proving more intricate than anticipated.
+🔍 Professional Reinvention Strategy I'm acutely aware of significant professional gaps - it's been an extended period since my last meaningful job and substantive interview. My strategic focus now centers on targeted job searching, emphasizing employers who value my specific skills in content approach, project management, and web design. The goal is laser-focused professional repositioning.
+🌐 Digital Presence Transformation My website requires comprehensive redesign, with a primary objective of radical simplification. This involves systematically removing unnecessary graphics, reducing complex navigation, and streamlining call-to-action points. The overarching vision is to create a clean, purpose-driven digital representation of my professional identity.
+📸 Content and Archive Management Digital asset management has become a critical priority. I've already verified and organized 4.8 gigabytes of family photos, and I'm developing a nuanced approach to catalog management. The strategy involves creating smaller, project-specific catalogs that enhance accessibility and functionality.
+💾 Data Storage and Backup Infrastructure A key technological initiative involves implementing a robust data storage solution. The new 4-terabyte drive will serve as an experimental platform, dedicated to new renders and archival content. This requires meticulously reviewing existing documents, eliminating redundancies, and establishing a clean, organized digital ecosystem.
+🚀 Software Exploration and Installation I'm actively exploring software installation processes, with a particular focus on the Nix Software Center. Despite encountering connectivity challenges, my approach remains exploratory and patient. Each installation attempt represents a learning opportunity, gradually expanding my technological understanding.
+📝 Content Creation and Professional Repositioning Recognizing a period of professional disconnection, I'm committed to revitalizing my content creation workflow. This involves updating my bio, refreshing website blogs, and preparing strategic content that showcases my evolving professional capabilities.
+🔗 Digital Workflow Optimization My current efforts are directed toward creating a more streamlined, efficient digital workflow. This encompasses website optimization, professional network refinement, and developing systems that support more focused, productive work methodologies.
+🌟 Holistic Personal and Professional Growth Underlying all these efforts is a profound commitment to continuous improvement. Each technological configuration, each website update, and each professional strategy represents a deliberate step toward a more integrated, purposeful professional existence. The journey is as significant as the destination.
+d
+
+
+-
+
+A Day of Digital Reflection and Professional Recalibration
+
+It's 10:08 a.m. on December 10th, and I find myself in my living room, surrounded by the scattered landscape of my ongoing work. The morning feels suspended between intention and uncertainty - a moment of professional contemplation.
+
+My current technological journey is complex and somewhat fragmented. I'm navigating the intricate world of command-line configurations and software installations, particularly exploring the Nix ecosystem. There's a subtle resistance within me to delve too deeply into technical complexities. My primary goal is practical: transitioning back to WordPress development while maintaining a pragmatic approach to software exploration.
+
+The professional horizon demands immediate attention. I'm acutely aware that it's been an extended period since my last meaningful job and substantive interview. My focus is razor-sharp - targeting employers who appreciate my unique blend of content strategy, project management skills, and web design capabilities. The urgency is palpable; I need to be extraordinarily focused on the specific job types that align with my professional vision.
+
+My digital presence requires comprehensive reconstruction. The website needs radical simplification - removing unnecessary graphics, streamlining navigation, and refining call-to-action points. I envision a clean, purpose-driven platform that efficiently showcases my professional identity. This means updating my bio page, refreshing website blogs, and creating a more intuitive user experience.
+
+Digital asset management has become a critical priority. I've already organized 4.8 gigabytes of family photos and am developing a nuanced approach to catalog management. The strategy involves creating smaller, project-specific catalogs that enhance accessibility and functionality. Each catalog becomes a focused archive, more manageable and meaningful than massive, unwieldy collections.
+
+The data storage infrastructure demands careful attention. I'm implementing a new 4-terabyte drive dedicated to experimental content and archival projects. This requires a meticulous review of existing documents - eliminating redundancies, identifying valuable resources, and creating a clean digital ecosystem. It's an opportunity to declutter both my digital and professional landscape.
+
+Software exploration continues, with the Nix Software Center presenting both challenges and opportunities. Despite connectivity issues, my approach remains patient and exploratory. Each installation attempt represents a learning opportunity, gradually expanding my technological understanding and professional toolkit.
+
+There's a deeper reflection happening beneath these technical efforts. I recognize the need to reinvigorate my content creation workflow, to bridge the gap of recent professional disconnection. It's about more than just technical configurations - it's about creating a more integrated, purposeful professional existence.
+
+The computer building software I'm developing adds an element of creative exploration to this journey. It's not just about technology, but about understanding systems, creating something functional, and continuously improving my approach to work and creativity.
+
+Ultimately, this moment is about transformation. Each technological configuration, each website update, each strategic decision represents a deliberate step toward a more focused, intentional professional path. The journey is intricate, challenging, and filled with potential - a continuous process of learning, adapting, and growing.
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+Right now it is recording 3.52. The time is 10.08 a.m. on December 10th, 20. 24. I am in my living room. I am doing some bit of scattered work. I was up very early and I've been sitting around doing some kind of work for a while. Some of it is not exceptionally direct or useful for me. I have plenty to do.
+Run things from the command line which is really not set up enough for me to want to configure in that way And I don't really want to learn about it in that way and it's exceptionally not useful to me directly outside of it kind of making sense, so I'm trying to get this App Store piece set up and then that'll be there, but then I really need to shift away from Nix-o stuff and go back to website WordPress development.
+Employers with work samples that are competent in my content approach and project management UI and web design and I need to be very focused on the job types that I'm looking for and I need to work hard on that right away I am feeling a little behind with those things and I'm going to work hard on that. I have a computer building a computer building a computer building software center, which is fun, because I have a computer building software.
+Yeah.
+And so that's kind of like one part of it. The other part of it is probably sticking with an easier for Mobile Enix.
+And maybe a more stable install of black. So we'll kind of see how that sort of builds up over time, but this might be like interesting. I think to practice with a little bit how I'd like to approach it. If that's possible.
+Yes.
+That doesn't even have the cabinet command of this one.
+Maybe there's a button that will help me.
+A clipboard manager, yeah, I was hoping I said, just help me keep the screen on.
+Let me call it here.
+Presentation though, so they say.
+I don't know what maybe is. But anyway, yeah, it's trying to build some software there. So that's cool. I'm checking this guy over here to see that my main photos have landed correctly.
+4.8 gigabytes of photos for the Bing family are there, along with that. Cowog bit. That is good. Very good.
+Let's get this pretty previous, huh? And then we'll try to jump over here to the next page, you know, so we've got Ming and Shabbis. So I'm going to try and get another set of photos downloaded here for myself.
+And we'll get this a little bit here, Smart Preview is that Shatis.
+Dooling.
+Okay, this guy here, I was noticing like these smaller catalogs, they work better. You know, they're kind of smaller. They could be held sort of discreetly. I mean, they should just do a lot of small catalogs per project, so the photo is actually open when I want them to, because it's like the single large.
+Piece is just not really working at all to be functional to hold the photos. Maybe that's because it's on the smart pre-use, maybe because it's optimized, maybe because it's all over the place. But it's been kind of strange as it goes. It's just like I kind of did work with. So I shot this, photos.
+And down.
+We'll see if this one works. So I have, it's been like many days since my birthday. It's been a long time since.
+I've had a job, it's been a long time since I've had a really good interview. It's been a long time since I did my proper work like I was doing before Thanksgiving to sit on camera and record video.
+Like everybody else it's been able to do whatever for the last few weeks or months. You know how many hours of content does a radio person have to do in that same amount of time how productive to someone you have to be to do something in this. So you know I need to go back to my bio page and my website and my website blogs and I need to be very productive in removing information and then restoring.
+So take those probably.
+Post them out into the future. I will try and use this content into the spreadsheet project that I have, but that is another thing that is a little too difficult for me to approach right now. I need to reduce that, I need to focus on work stuff, I need to focus on stripping my main website.
+Finish updates on the LinkedIn page that reflect the information on the showcase page and probably have links to such a thing. I need to make updates to the.
+Front page of the website to remove many unnecessary linked items and graphics and simplify the process. The big goal is to simplify the website overall. I hope I can do this through pretty simple means. I think that there's a...
+I think there's going to be a good way that I can simplify the website, reduce some of the top graphics, reduce some of the center graphics, and some of the call to action points to be what it is that my I have or look at podcasts I have or send you to my site to book a wedding or pay for something like stock or something like that. So that's what the hope is. But I want to try and reduce overall what's on the site.
+And if it is clean it, then that will be a lot better for me.
+I can get those wedding photos down and added correctly into my.
+My photo archive there and I'm also I really need to boot the 4 terabyte drive and make sure that that is functioning and.
+Working well.
+So that I can back up a lot of what's on that a terabyte drive to it. The four terabyte will be my more experimental drive.
+Where.
+I will keep.
+New renders of things and not copy over from the old drive. I would also like to go through those documents a little more one by one to see even what documents are useful or weird duplicates or just weird document trash from way back in the past that I would never even want to try and observe again.
+That could be part of it.
+Okay.
+The Nix Software Center installed, you. Okay, configuration got Nix. Flake file. If you are using flakes, you can specify path to your flake here. Wow.
+That's super. I hope that this is enough software to work.
+Yeah, it looks like it's coming up. So that's better than I thought we were going to be. I got like a whole list of software and stuff here. So I got this, I have projects to our install and updates. No internet connection.
+Fresh outlet, disconnect, install, explore.
+Let's see if we get a flame shot. Yeah, so I am offline.
+I think that's what I'm going to see.
+A lot of this is.
+Is that?
+It's probably going to be.
+It doesn't really quite work yet until I get like a real store in place until like I figure I use the deeper parts of this.
+Hmm.
+Well, yeah, it might be something that is just not going to work.
+Because it's not going to be able to download those things.
+So maybe it's possible that I'll end up getting to learn like what it is still.
+Next dash, dash help.
+Nick's help of Canadian.
+Yeah, it just seems like going to be way too all over the place when you try to figure it out.
+Thank you.
+Thank you.
+￼
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

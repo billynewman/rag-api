@@ -1,0 +1,2 @@
+Title: Negative Prompt StrategyCreated: 2025-04-18 9:34:00 PMModified: 2025-04-18 9:34:00 PM--------------------------------------------------Negative Prompt Strategy
+Creating "negative prompts" to identify uncovered topics in content, helping surface missing context and counterpoints. **Date:** 2025-02-04 **Priority:** Medium #prompts #content #methodology 

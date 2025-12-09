@@ -1,0 +1,2 @@
+Title: Desktop Linux ConsiderationCreated: 2025-04-18 9:34:02 PMModified: 2025-04-18 9:34:02 PM--------------------------------------------------Desktop Linux Consideration
+Evaluating Pop OS installation for main PC to optimize workflow and system resources. **Date:** 2025-01-28 **Priority:** Low #linux #tech #optimization 

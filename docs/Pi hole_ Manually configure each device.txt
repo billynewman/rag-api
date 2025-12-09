@@ -1,0 +1,16 @@
+Title: Pi hole. Manually configure each deviceCreated: 2024-01-17 7:42:45 PMModified: 2024-01-17 7:43:07 PM--------------------------------------------------Pi hole. Manually configure each device
+This option works well in two use cases:
+You only want certain devices to use Pi-hole
+You only want certain devices to not use Pi-hole
+Rationale
+This method allows for hand-picking which device on the LAN is protected by Pi-hole. Think of it is an opt-in strategy allowing clients/devices the choice to be protected by Pi-hole or not.
+Likewise, you can use this method to opt-out of Pi-hole. This assumes you have configured your network to use Pi-hole as their DNS server using one of the two previous methods. By manually setting the DNS server to something other than Pi-hole, you override the DHCP options, and thus what DNS server to use, provided by your router.
+Setup
+macOS
+Click Apple > System Preferences > Network
+Highlight the connection for which you want to configure DNS
+Click Advanced
+Select the DNS tab
+Click + to replace any listed addresses with, or add, your Pi's IP addresses at the top of the list:
+Click Apply > OK
+Repeat the procedure for additional network connections you want to change

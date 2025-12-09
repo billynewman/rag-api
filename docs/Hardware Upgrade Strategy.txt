@@ -1,0 +1,2 @@
+Title: Hardware Upgrade StrategyCreated: 2025-04-18 9:34:08 PMModified: 2025-04-18 9:34:08 PM--------------------------------------------------Hardware Upgrade Strategy
+Planning replacement of 8-year and 4-year-old computers while maintaining WordPerfect compatibility and managing LEAP requirements. **Date:** 2025-01-22 **Priority:** High #hardware #upgrades #planning 

@@ -1,0 +1,30 @@
+Title: 15five - Key docs and linksCreated: 2022-11-06 8:40:39 PMModified: 2022-11-06 8:40:53 PM--------------------------------------------------15five - Key docs and links
+Asana 
+Website roadmap 
+Request form 
+Website development tasks (Dengun) 
+Slack 
+Website-squad slack channel 
+Marketing slack channel 
+Website release documentation (or keep in Asana?) 
+Dengun contacts
+Taras (project manager) 
+Habib (developer) 
+15Five.com Website Squad
+Greg 
+Ivan (growth marketer) 
+Mike P (Sr Director of Corp Marketing) 
+Lindsay (leads Inbound) 
+Mike G (marketing ops) 
+James Sanders (Director Dev Ops) 
+
+
+https://stgwebsite.15five.com/wp-admin
+
+Website Staging: stgwebsite.15five.com
+u: www15fivev2stg
+p: b093a13ee7c6
+
+Blog Staging: stagingblog.15five.com/blog
+u: www15fivev2stg
+p: b093a13ee7c6 (edited) 

@@ -1,0 +1,7 @@
+Title: I am working with vnc solutions a bit this week.  I am trying to figure…Created: 2018-07-24 5:59:39 AMModified: 2018-07-24 6:08:59 AM--------------------------------------------------I am working with vnc solutions a bit this week.  I am trying to figure out how to use the back to my mac system to gain control of other mac computers that are associated with my iCloud account. Currently I am using back to my mac that is built in to macOS .  I have had a number of hiccups with it but now it seems to be working better and more consistently since i have verified the additional mac computer i am connecting to.  I have also learned that I can ssh into that computer remotely from terminal using the vnc tunnel with back to my mac. Sudo ing into a remote computer over terminal is a certain type of fun. I remember one of my first computers was terminal with 5 1/2 in floppy drives. ha. I wish I knew commands then. I was lost when I was a kid.
+
+I am connecting to my mac pro at work so that I can control Lightroom and video exports and uploads of large files. This works well because the upload speeds with the connection at work are much faster than my connection at home. 
+I am currently trying to export rendered videos as MP4s. 
+
+—
+

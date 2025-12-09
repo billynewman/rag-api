@@ -1,0 +1,358 @@
+Title: 4-27-25Created: 2025-04-27 9:01:07 AMModified: 2025-04-28 11:20:44 AM--------------------------------------------------4-27-25
+
+Today is Sun, Apr 27
+
+🏖 The Weather Will Be
+🌤The weather is currently: 46.112°F
+🔥High: 61.844°F
+❄️Low:  42.188°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+40. 🚗 Check car tire pressure before next week’s rainstorms.
+
+
+
+
+
+
+
+
+
+At home 9:04
+
+
+
+1:21 at prince coffee/ at table/ notes writing. Daniel ch 12/ leaving now/ toward home. 
+
+The day, Sunday, it was a good day. I fell asleep early in the evening. I got back from a walk when I was at new seasons and I got chocolate milk. When I got back, I sat on the couch and I fell asleep. I slept until it was dark and Tyler Rode pad. Did not eat a full dinner. I was out at PETER V for Arabelle and the bother slice. Before that I had done a walk and I was around the park and I was around 24th and 23rd. Before that I was doing some computer things and some electric configuration. I have the X patch Barringer working with Lightroom now. I can do some edits and some Lightroom Roth photo editing. I think this will be interesting. I hope to pursue this. I am also doing some things at Prince coffee. I was working on my settle cast of notes for a while. I was going through my old podcast transcripts and having 35 or more saddle castanets extracted from those podcasts’s and then I am having an added to my notes so they can be search sometime in the future for when I need more contact or context or notation for things. 
+
+11:19 AM. I am still at home. I am behind schedule. I have gotten dressed. I have iron my shirt. I am looking sharp. I am getting dressed. I am back in my pack. I am leaving the house for coffee. That I am going to check up on the computer I Chihuahua repair with a call. I will follow up with some emails to Joanna. I hope to accomplish these things at The coffee shop. I will follow up with a short list of to do items that I will complete through Asana on my days list of things today. Then I will work on some other things here at home and to get some certificates of wipe. I should try and accomplish this today. I will try to do some research for this while I am at Prince.
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+-
+
+Digital Life and Creative Projects: Structured Outline
+1. Current Workspace Reorganization
+Setting: Home living room, 5:51 PM, April 27, 2024
+Primary tasks: a. Reorganize studio desk area b. Balance speaker unit on white bins c. Set up audio player system
+Maintenance needs: a. Unplug equipment b. Shut down unused devices c. Clean out storage bins d. Improve organization system
+2. Technical Equipment Setup Challenges
+X-Touch integration issues: a. Lack proper training for control configurations b. Need to focus on Lightroom functionality c. Concerns about outdated technology compatibility
+Potential solutions: a. Test LR control option b. Explore newer alternative tools c. Evaluate cost-benefit of time investment
+3. Equipment Maintenance Plan
+Computer cleaning priorities: a. Obtain compressed air or use vacuum b. Shut down Mac Pro for internal cleaning c. Clear dust-filled vents at bottom
+Airflow improvement: a. Elevate machine slightly (~1cm gap) b. Create simple stand from modified paper cup c. Improve thermal management
+4. Gaming Desktop Repurposing Options
+Technical specifications: a. GFX 1080 Nvidia graphics card (11GB) b. 2TB storage capacity c. Server-like build quality
+AI implementation goal: a. Install Linux with Nvidia drivers b. Run Ollama or LLM Studio c. Process Claude 3.7 Sonnet model locally d. Create dedicated LLM generation station
+5. Cost-Benefit Analysis of Hardware
+Current options: a. Sell system (~$400 value) b. Repurpose as home theater PC c. Use for media rendering (Handbrake) d. Keep as AI/server system
+Considerations: a. Loud fan noise (dust-related) b. Blu-ray drive functionality c. 4K/60fps capability for next decade d. Energy usage vs. utility
+6. Server Configuration Ideas
+Connection options: a. Long HDMI cable to secondary monitor b. Network configuration for remote access
+Implementation goals: a. RAG model for personal data b. Vault information integration c. LLM processing (~10 tokens/second) d. Potential Umbrel node functionality e. Driver support limitations
+7. Resume Development Strategy
+Resource utilization: a. Template from Thomas b. Past agile project manager content
+Technical approach: a. Break resume into distinct sections b. Create RAG model for formatting c. Match timeline to template style d. Maintain personal data accuracy
+8. Space Repurposing Ideas
+Basement transformation: a. Convert to workshop/studio b. Set up Logic for audio recording c. Create podcasting environment
+Current tasks: a. Clean equipment thoroughly b. Reorganize workspace layout c. Configure iPod with diverse audio (rain, classical, jazz)
+9. Photo/Video Display Project
+Collection management: a. Select 200 images from 5,000 photo archive b. Export from Lightroom properly sized
+Implementation options: a. 5-second slideshow format b. Final Cut 10-second clips c. Render with optimal export settings d. Loop playback on main display
+10. Content Creation and Career Direction
+Professional priorities: a. Pursue high-paying technical position b. Develop independent business c. Explore content marketing opportunities
+Project development: a. Daily 15-minute video content creation b. "Freeform" book concept development c. Portfolio layout with reference materials d. Resource management (Costco shopping, budgeting) e. Active job search imperative
+
+-
+Summary:
+📊 "I want to reorganize my studio space, moving bins around to balance out the speaker unit on it and set it up with an audio player."
+🔧 "I want to get this X-Touch working and make sure that the LR control system is installed right and that the Bandra X-Touch is connected to it in the right way."
+💨 "I need to go get a thing of compressed air or use the vacuum to try and vacuum out some of the dust that's here in this computer."
+💻 "I would love to run Linux and the proprietary Nvidia driver for the GFX 1080 graphics card so I can have Ollama or the LLM Studio software run the Claude 3.7 Sennet model."
+🤔 "I figured that it just won't be as complete or effective as maybe the online version, maybe that's worth the 20 bucks, maybe it's worth it for me to sell this one for maybe something like 400 bucks."
+🧠 "I would really like it to have some cool options to do like some rag model stuff where I can put a lot of my personal data into it or put a lot of my personal vault information into it."
+📝 "I need to work on my resume; I have that template resume from Thomas that I need to go through."
+🎛️ "I'd like to make the basement a little shop, an audio studio where I can do some podcasting stuff, make some little recordings."
+🖼️ "I want to try and put let's say 200 or so images from the select set where it's a lot of images that I would probably want to be looking at."
+💼 "I need to get a job that's a high paying technical job, and I need to like either I need to do business on my own that's like getting good work and good material."
+Action Items:
+🧹 "Unplug some things, shut some things down, move some of these little white bins around."
+🔄 "Clean out the bins, re-sort them so that they're in better spots."
+🎚️ "Get this X-Touch working."
+🖥️ "Make sure that the LR control system is installed right up and running."
+🔌 "Ensure the Bandra X-Touch is connected to it in the right way."
+🧰 "Focus on the Lightroom right now."
+💨 "Go get a thing of compressed air."
+🧹 "Use the vacuum for a little while to try and vacuum out some of the dust that's here in this computer."
+🔌 "Shut down the Mac Pro."
+🧰 "Pull the lid off and then suck the vents that are at the bottom."
+📏 "Elevate it by just a little bit by putting something there."
+🧠 "Run Linux and then the proprietary Nvidia driver for the GFX 1080 Nvidia graphics card."
+💻 "Get proper graphics support for the graphics card."
+🤖 "Have Olama or the LLM Studio software run."
+🧠 "Run the Claude 3.7 Sennet model on the 11GB 1080p or 1080GFX graphics card."
+💾 "Make it a home theater PC."
+🎬 "Use it and deliver it to be something useful as a media creator."
+🎞️ "Have it render videos or some set of projects."
+🔄 "Put a handbrake on it and like 12 360 projects and just have it render them."
+🖥️ "See if it can run the LLM Studio or some AI tools or maybe some home server tools."
+🧹 "Blow out the dust in it."
+🔌 "Run a long HDMI cable over to another monitor."
+💾 "Set it up as a network connection."
+🧠 "Use it for rag model stuff where I can put a lot of my personal data into it."
+🗂️ "Put a lot of my personal vault information into it."
+🧐 "Look into Umbral as an option."
+💻 "Clean it out, put some audio software on there, and then give it to my dad."
+📝 "Work on my resume."
+🧠 "Break down my resume into a few different sections, a few different types of thinking."
+📄 "Pull up the material from the past resume that had been written about me for an agile project manager."
+🤖 "Make a rag model, maybe even a notebook lm assistant."
+🔄 "Go question by question to build a paragraph modeling my resume timeline to the format of the words in Tom's resume."
+🧹 "Work on the basement."
+🔊 "Make the basement a little shop, an audio studio."
+🎙️ "Do some podcasting stuff, make some little recordings."
+🧹 "Go through the process of shutting everything down, blowing out the dust."
+🧹 "Use the vacuum."
+🪑 "Scoot the desks over."
+🧺 "Move those bins."
+🔊 "Set up the speaker system."
+🎵 "Set it up with one of the iPods with all of the music files."
+💾 "Drop in a huge amount of that music library."
+🌧️ "Set it up to play rain or classical music or jazz or something else throughout the day."
+🖼️ "Put photos up on the monitor or up on the big TV."
+🔄 "Put let's say 200 or so images from the select set there."
+📸 "Drop those over to a G thumbs video file."
+🖼️ "Put the photos in a collection in Lightroom."
+🎬 "Run it over to Final Cut and then just call everything a 10 second clip."
+🎞️ "Render that video and then drop the video to the export settings."
+💼 "Get a job that's a high paying technical job."
+💻 "Do business on my own that's like getting good work and good material."
+📱 "Do 15 minutes a day of some higher energy audio first on iPhone video."
+📊 "Follow through with the book freeform idea."
+🧠 "Draw a freeform in freeform and then build a graphic model of that freeform with tools on top of it."
+📗 "Take one of the reference books and put it in there on like a proper background."
+📊 "Add a column for my image templates, my image vision board freeform stuff, and then like graphics and then text."
+🧰 "Build it out to something that's almost like a spreadsheet."
+🏪 "Go to Costco for water, cheese, and meat."
+💰 "Be thoughtful on managing money."
+💼 "Be very swift and full of active with the search for work."
+
+
+-
+
+
+Digital Life and Creative Projects: A Structured Narrative
+
+🔧 My home studio needs a complete reorganization to improve its functionality and workflow. Currently sitting in my living room at 5:51 PM on April 27th, 2024, I'm overwhelmed by the disorganization of my workspace. The speaker unit needs balancing on properly arranged white bins, equipment needs unplugging, and systems need shutting down. My storage situation is chaotic—bins need cleaning, sorting, and strategically repositioning to create a more efficient studio environment that supports my creative workflow rather than hindering it.
+💻 My technical equipment requires significant updates and maintenance to function optimally. The X-Touch system isn't properly connected to the LR control system, and I lack the training to make the necessary configurations. I need to prioritize Lightroom functionality despite concerns about compatibility with older technology. My computers desperately need cleaning—the Mac Pro's vents are clogged with dust, reducing performance and potentially causing damage. I should get compressed air or use a vacuum to clean it, then elevate it slightly with a makeshift stand to improve airflow and thermal management.
+🧠 My gaming desktop has untapped potential as a dedicated AI processing station. This powerful Bolt system with its GFX 1080 Nvidia graphics card (11GB) and 2TB storage could run Linux with the proprietary Nvidia drivers to support Ollama or LLM Studio. With proper configuration, I could run the Claude 3.7 Sonnet model locally for generating images and text, creating a dedicated machine for AI experimentation that doesn't rely on costly cloud services.
+⚖️ I need to make practical decisions about repurposing or selling my underutilized equipment. The gaming PC might not be as effective as the $20/month online version, but selling it for $400 seems wasteful given its capabilities. I could repurpose it as a home theater PC, media renderer for Handbrake projects, or AI/server system. Despite the loud fans (likely due to dust) and power consumption concerns, its Blu-ray drive and 4K/60fps capability for the next decade make it valuable to keep rather than discard.
+🌐 Setting up a personal AI server would dramatically enhance my digital workflow. By configuring the gaming PC for network access, I could create a powerful research tool that integrates my personal data using RAG models. My vault information could be securely processed locally at roughly 10 tokens per second, potentially transforming how I interact with my own information. Though Umbrel might offer similar functionality, its driver support for complex hardware configurations might be limited, requiring careful research before implementation.
+📝 My professional advancement requires focused work on resume development and job search strategies. Using Thomas's template as a foundation, I need to restructure my resume into distinct sections that highlight my experience as an agile project manager. Creating a RAG model or notebook LLM assistant could help me efficiently format my experience timeline while maintaining data accuracy. This structured approach to job hunting is essential for securing the high-paying technical position I need for financial stability.
+🎵 Transforming my basement into a creative studio would provide space for audio projects and podcasting. Rather than just hosting a bar, the basement could become a productive workshop with Logic set up for recording and podcast production. This requires thorough cleaning, strategic reorganization, and proper equipment configuration including an iPod system loaded with diverse audio options—from ambient rain sounds to classical and jazz—to create an inspiring creative environment.
+📸 Creating a visual display system for my photography would showcase years of creative work. From my archive of 5,000 photos, I could select about 200 key images and export them properly sized from Lightroom. By setting up a slideshow with 5-second transitions or creating 10-second clips in Final Cut with optimal export settings, I could create a looping display for my main screen or TV. This would not only showcase my work but keep my visual creativity visible and present in my daily environment.
+📚 Developing my "freeform" book concept requires structured organization and visual planning. I should create a board-like layout with reference materials, image templates, vision board elements, graphics, and text components arranged in columns. By organizing page by page in an expandable, spreadsheet-like format, I can maintain an overview of the entire project while zooming in to work on specific elements. This systematic approach would transform my scattered ideas into a cohesive, developable creative project.
+💼 Financial stability and professional growth must become my immediate priorities. I need to focus on securing a high-paying technical position or developing an independent business that generates consistent income. Creating 15-minute daily video content could support content marketing efforts, but I must be mindful of resource management—including grocery planning, budgeting constraints, and prioritizing essential purchases. Active, persistent job searching is imperative for improving my financial situation and creating the stability needed to pursue my creative projects effectively.
+
+
+
+
+
+-
+
+
+
+ Recording 25: Thoughts on Technology, Projects, and Personal Growth
+It's 5:51 p.m. on Sunday, April 27th, 2024. I'm at home in my living room, next to the couch and my little studio desk. I'm trying to reorganize some things, balance out the speaker unit on these white bins, and set up an audio player. I really should unplug some equipment, shut things down, and move these bins around. The storage needs cleaning out and re-sorting so everything has a better place.
+I want to get this X-Touch working properly with the LR control system. The challenge is that I don't have the right training to know how to make the necessary changes. I should focus on Lightroom right now, though I'm not sure how useful this setup will be for me. It might be a good control mechanism, and it would be cool if it worked, but it's older technology now and might not be that usable anymore. Maybe I'll try the LR control option or one of the newer tools that have come out.
+I need to do some maintenance on my equipment. I should get some compressed air, or maybe just use the vacuum to clean out the dust from this computer. I want to shut down the Mac Pro, unplug everything, pull the lid off, and clean the vents at the bottom—they're really quite full of dust. I'd like to elevate it slightly, maybe with something like a paper cup cut down to create just a small gap of about a centimeter to improve airflow.
+This Bolt gaming desktop has potential. I'd love to run Linux with the proprietary Nvidia driver for the GFX 1080 graphics card. If I can get proper graphics support, I want to run Ollama or LLM Studio so I can use the Claude 3.7 Sonnet model on the 11GB graphics card. It would be a dedicated machine for LLM processing that I could queue from my desktop when I need to generate images or text.
+The local version probably won't be as complete or effective as the online version, which costs about $20. Maybe I should sell this machine for around $400? Or could I repurpose it? Maybe make it a home theater PC or use it for media creation? I could have it render videos using Handbrake—put 12 or so 360 projects on it and let it render for weeks. But realistically, I'd probably just do that on the Mac Pro and MacBook Pro.
+What I'd really like is to use this machine for LLM Studio, AI tools, or maybe some home server functions. It has two terabytes and is built like a rack server system. It could run 4K at 60 frames per second for the next decade, so maybe I should just keep it. The main issue is the fans—they're very loud, probably because of all the dust. It has a nice Blu-ray drive too, which could be useful.
+I was thinking of running a long HDMI cable to connect it to another monitor, or maybe just have it as a networked server that I could ask to run LLM projects. I'd love to set up some RAG model capabilities where I could input my personal data or vault information. LLM Studio might support this, but I'm not sure if this system would be optimized for it. I've heard processing speeds might be around 10 tokens per second, which isn't bad.
+Another option could be using it as an Umbrel node, which would be fun, but I don't know if Umbrel has the driver support for more complex hardware configurations. It has software for LLMs, but I'm not sure if it can properly utilize the GPU resources.
+Sometimes I think I should just sell it all, buy an iPhone Pro Max, and live in the present. Or maybe I could clean it up, put some audio software on it, and give it to my dad. It's a pretty good PC.
+It's 6:19 now and I'm continuing my thoughts while walking downstairs. I'm passing by the Windows XP Dell XPS 600, heading outside while listening to No Agenda. The sky looks nice as I move up the road.
+I need to work on my resume. I have that template from Thomas that I need to go through. I should break down my resume into different sections and incorporate material from my past resume as an agile project manager. Maybe I could create a RAG model or notebook LLM assistant to help me format my resume timeline to match Tom's style, while swapping in my own data.
+A guy just drove by in a green '87 Toyota 4Runner with a bike on the back—looks cool. I want to be doing stuff like that. I don't need to give up everything. I've got skateboards in the basement I could use. Speaking of the basement, I'd like to make that into a little shop or audio studio. Not for karaoke, but maybe for recording with Logic or doing some podcasting.
+I need to focus on cleaning everything, blowing out the dust with the vacuum, moving the desks, setting up the speaker system with one of the iPods loaded with music. I could set it up to play rain sounds, classical music, or jazz throughout the day. I could also display photos on the monitor or the big TV—maybe 200 or so images from my collection of about 5,000 selected photos.
+I could export these from Lightroom, put them in a collection, and have each display for about five seconds. I'd need to format them correctly for the screen, then put them on a thumb drive. Or maybe I could bring them into Final Cut, make each a 10-second clip, render the video with the right export settings, and have it play on a loop. It would be nice to see my photographs and videos from over the years.
+I've been thinking about creating content—show notes, topics to discuss. I don't know if that's a good idea though. Do I know enough or am I interested enough in those topics to create show material? Instead, maybe I should focus on getting a high-paying technical job or developing my own business that brings in good work and income. Content marketing and making shows could be part of that.
+I should probably spend 15 minutes a day creating higher energy audio content, probably using iPhone video. I also need to follow through with my "freeform" book idea. Maybe I should draw it in the Freeform app and build a graphic model with tools on top of it.
+I should lay out something like a board for that portfolio book I had. I could take one of the reference books and place it on a proper background, then next to it have columns for image templates, vision board materials, graphics, text, and resources. It would be almost like a spreadsheet that I can fill with information.
+On one side would be the reference book, then next to it photos that should go in my book, followed by sections for rough draft writing. It should be organized page by page but expandable in a lateral way. I should make the items themselves small so I have to zoom in to read the text, but I can see the full scope of the project at once.
+I've made it to New Seasons now. I'm thinking about having some chocolate milk. I need to go to Costco again for water, cheese, and meat, but they'll be closed for a few days and I don't have money for that right now. I need to be thoughtful about my resources and very active with searching for work opportunities.
+
+
+-
+
+# Studio Equipment Reorganization Needs "I'm trying to put a couple little things together and move some things around. I should unplug some things, shut some things down, move some of these little white bins around over here so I can balance out the speaker unit on it and set it up with an audio player and then put a couple of the things away into different storage locations." #Date: 2024-04-27 #Priority: Medium #studio #organization #audio #equipment
+
+# Storage Bin Optimization Required "I should clean out the bins, re-sort them so that they're in better spots. I want to do some other stuff." The speaker recognizes the need to not just move storage bins but to systematically clean and reorganize their contents for improved accessibility and functionality in the studio space. #Date: 2024-04-27 #Priority: Medium #organization #storage #workflow #productivity
+
+# X-Touch Integration with LR Control System "I want to get this X-Touch working. I want to make sure that the LR control system is installed right up and running and that the Bandra X-Touch is connected to it in the right way." The speaker aims to establish proper connectivity between these control systems, suggesting a desire to create an integrated workflow environment for multimedia production. #Date: 2024-04-27 #Priority: High #audio #control_systems #X-Touch #LR_control #integration
+
+# Technical Knowledge Gap in Control Systems "It's really the case that I don't have the right training to know the control parts to do the changes. I really need to focus on the Lightroom right now." The speaker acknowledges a skills deficit preventing optimal configuration of control mechanisms, indicating Lightroom as the priority application needing attention. #Date: 2024-04-27 #Priority: Medium #skills_gap #technical_training #Lightroom #control_systems
+
+# Questioning X-Touch Utility Against Modern Alternatives "I'm kind of proceeding like it's just not going to be that useful for me. It might be a good control mechanism for me to move on, but I do need to be in Lightroom and I wish that it would work. It would be cool. It should take a little bit of time to get it to do that." The speaker debates the value of investing time in older technology versus embracing newer solutions, weighing effort against potential benefits. #Date: 2024-04-27 #Priority: Low #technology_evaluation #X-Touch #Lightroom #legacy_equipment
+
+# Computer Maintenance Using Compressed Air "I need to go get a thing of compressed air. I could probably just use some capacity. I could use the vacuum. I think I'm going to try and use the vacuum for a little while to try and vacuum out some of the dust that's here in this computer." The speaker contemplates practical solutions for cleaning computer equipment, weighing different approaches to dust removal with available tools. #Date: 2024-04-27 #Priority: Medium #computer_maintenance #dust_removal #hardware_care #cleaning
+
+# Mac Pro Ventilation Improvement Plan "Then I also want to shut down the Mac Pro. Plug items and then pull the lid off and then suck the vents that are at the bottom here that seem like they're really actually quite full of air at this time." The speaker details a specific maintenance procedure for the Mac Pro, focusing on cleaning ventilation systems that appear compromised by dust accumulation. #Date: 2024-04-27 #Priority: High #Mac_Pro #maintenance #ventilation #dust_removal
+
+# Creative Computer Elevation Solution "I would like to elevate it by just a little bit. I would like to put something there. I don't know if I'll have the right material there. I was wondering maybe if something like a paper cup that's cut at a very low part so that there's just a very low, maybe an inch or so, less than an inch kind of gap or centimeter gap kind of a thing." The speaker envisions an improvised solution to improve computer airflow through minimal elevation using repurposed materials. #Date: 2024-04-27 #Priority: Low #hardware_optimization #airflow #improvised_solutions #Mac_Pro
+
+# Gaming Desktop Repurposing for AI "I really do like this bolt gaming desktop and I would love to be able to run, I suppose it's Linux and then I suppose it's a proprietary Nvidia driver for the GFX 1080 Nvidia graphics card and then if I can get proper graphics support for the graphics card I want to have Olama or the LLM Studio software run." The speaker contemplates repurposing a gaming computer for AI applications, considering the technical requirements and software configurations needed. #Date: 2024-04-27 #Priority: High #AI_computing #hardware_repurposing #Nvidia #Linux #LLM
+
+# Local LLM Implementation Goals "I want to run maybe the Claude 3.7 Sennet model on the 11GB 1080p or 1080GFX graphics card so that it's really just a total machine dedicated to LLM processing and then that would be what I queue from my desktop when I ask for a generation of an image or a generation of a thing." The speaker envisions creating a dedicated local AI system for generating content, specifically configured to process the Claude 3.7 model using existing hardware. #Date: 2024-04-27 #Priority: High #LLM #Claude #AI_infrastructure #local_computing #content_generation
+
+# Local vs. Cloud AI Processing Value Assessment "I figured that it just won't be as complete or effective as maybe the online version, maybe that's worth the 20 bucks, maybe it's worth it for me to sell this one for maybe something like 400 bucks." The speaker weighs the cost-benefit analysis between maintaining local AI processing capabilities versus subscribing to cloud services, considering both financial investments and performance differences. #Date: 2024-04-27 #Priority: Medium #AI_services #cost_analysis #local_vs_cloud #technology_investment
+
+# Computer Repurposing Considerations "Can I make it a home theater PC? Can I use it and deliver it to be something useful as a media creator? Can I have it render videos or some set of projects? Can I put a handbrake on it and like 12 360 projects and just have it render them for the next two weeks?" The speaker explores alternative use cases for repurposing a powerful computer, considering media-centered applications from home theater functionality to batch video rendering. #Date: 2024-04-27 #Priority: Medium #hardware_repurposing #media_production #rendering #home_theater #computing_resources
+
+# Hardware Resource Allocation Strategy "It might be nice but I won't do it, I'd try to do that just on the Mac Pro and the MacBook Pro and then on this one I'd really like to see it run the LLM Studio or some AI tools or maybe some home server tools, I think it's got two terabytes in it, it's built like a rack built server system." The speaker strategizes optimal resource allocation across multiple computing systems, preserving specialized hardware for AI applications while assigning rendering tasks to existing Apple equipment. #Date: 2024-04-27 #Priority: Medium #resource_allocation #computing_strategy #hardware_optimization #AI_infrastructure
+
+# Long-term Hardware Value Assessment "It could be a... I don't know. I don't know. I don't know. I don't know, I'd like to make use of it, I'd like to have it like plug in and it's gonna be like a great, you know like it could run 4K 60 frames a second all day for the next 10 years." The speaker evaluates long-term utility of hardware based on sustained performance capabilities, recognizing potential value retention through continued high-resolution video processing capacity. #Date: 2024-04-27 #Priority: Medium #hardware_longevity #value_assessment #4K_processing #technology_retention
+
+# Computer Noise and Dust Correlation "The one problem I guess is the fans, they're very loud fans, I think a big part of that is perhaps the, there's something with the way the fans are working with all the dust in it so I think that's part of it." The speaker identifies a potential relationship between accumulated dust and excessive fan noise, suggesting maintenance as a solution to noise reduction without hardware modification. #Date: 2024-04-27 #Priority: Low #computer_maintenance #noise_reduction #fan_operation #dust_accumulation
+
+# Optical Drive Value in Modern Computing "It's got that blue red drive, I was thinking maybe that would work for some stuff." The speaker considers the potential utility of having an optical drive (likely Blu-ray) in a contemporary computing setup, weighing its relevance against modern cloud-based storage and delivery methods. #Date: 2024-04-27 #Priority: Low #optical_media #Blu-ray #legacy_technology #storage_options
+
+# Extended Display Configuration Concept "I was also thinking maybe it'd be cool to maybe run like a really long HDMI cable I don't know totally how it would work but I think the idea I guess was to have it like run a long cable over to another monitor." The speaker contemplates physical network topology for a multi-display setup, considering the practical challenges and implementation requirements of extended display configurations. #Date: 2024-04-27 #Priority: Low #display_configuration #HDMI #workspace_setup #extended_monitors
+
+# Network-Connected AI Server Configuration "I wanted to try and have a couple of the monitors plugged into the Mac book or sorry the Mac Pro perhaps but I guess that's if I wasn't gonna run any screen off of the server system maybe that would just be like a network connection over so that it'll just like say hey along the system over on that network drive." The speaker envisions a headless server configuration accessed via network connection, eliminating direct displays in favor of remote access for specialized AI processing tasks. #Date: 2024-04-27 #Priority: Medium #server_configuration #network_computing #headless_server #remote_access #AI_infrastructure
+
+# Personal Data RAG Model Implementation "I would really like it to have some cool options to do like some rag model stuff where I can put a lot of my personal data into it or put a lot of my personal vault information into it." The speaker expresses interest in implementing Retrieval Augmented Generation models with personal data stores, envisioning integration of private information repositories with local LLM capabilities. #Date: 2024-04-27 #Priority: High #RAG #personal_data #LLM_customization #information_retrieval #AI_personalization
+
+# LLM Performance Metric Uncertainty "I know like LLM studio is maybe one of the software things that I've seen that can do that but I'm not sure if this is a system that would really be optimized for it. I was hearing something like like something like 10 something like one token a second maybe 10 tokens a second maybe more than that I'm not really sure." The speaker demonstrates awareness of potential performance limitations in local LLM implementation, attempting to estimate realistic processing speeds while acknowledging knowledge gaps. #Date: 2024-04-27 #Priority: Medium #LLM_performance #token_processing #system_optimization #technical_limitations
+
+# Umbral Server Consideration "I try to think like I don't know maybe it could be a um an umbral something like that you know like a more powerful gaming system is an umbral would be kind of fun but I don't know if umbral has the driver support to really connect with more complex hardware configurations." The speaker evaluates Umbral as a potential server operating system, weighing its appeal against concerns about hardware compatibility and driver support for specialized components. #Date: 2024-04-27 #Priority: Medium #Umbral #server_OS #hardware_compatibility #driver_support #system_configuration
+
+# Equipment Liquidation vs. Retention Decision "Sometimes I think maybe I should just sell it and one of the other things and after I get some use out of it and just buy an iPhone pro max and you know just kind of live now sort of a thing I don't know." The speaker contemplates liquidating specialized equipment to fund current mobile technology, reflecting a potential shift from creator-focused hardware to consumer-oriented devices. #Date: 2024-04-27 #Priority: Medium #equipment_decisions #technology_priorities #iPhone #hardware_liquidation #consumer_vs_creator
+
+# Computer Repurposing as Gift "Maybe I could give it to my dad you know clean it out put some audio software on there or whatever and then give it to him it's a pretty good pro pc." The speaker considers repurposing a powerful computer as a gift, recognizing its continued value when configured with appropriate software for another user's needs. #Date: 2024-04-27 #Priority: Low #technology_gifting #computer_repurposing #intergenerational_tech #value_sharing
+
+# Resume Template Adaptation Strategy "I have that the template resume from Thomas that I need to go through. I've kind of forgot how to do that. I need to try and break down my resume into a few different sections a few different types of thinking." The speaker plans to restructure their professional credentials using an existing template, recognizing the need to categorize experience into distinct conceptual frameworks for effective presentation. #Date: 2024-04-27 #Priority: High #resume_development #professional_organization #career_strategy #job_seeking
+
+# Past Resume Integration Plan "I need to pull up the material from the past resume that had been written about me for an agile project manager. I need to include that." The speaker identifies specific content from previous professional documentation to incorporate into a new resume iteration, focusing on agile project management experience as valuable material to preserve. #Date: 2024-04-27 #Priority: Medium #resume_development #agile_project_management #career_documentation #professional_history
+
+# AI-Assisted Resume Formatting Concept "Then you make a rag model maybe even a notebook lm assistant perhaps and then what I would do is I would go question by question to build a paragraph modeling my what I guess like my resume timeline to the format of the words in Tom's resume." The speaker envisions using AI tools to systematically transform existing resume content to match a preferred template structure, maintaining personal data while adopting effective formatting conventions. #Date: 2024-04-27 #Priority: Medium #AI_writing_assistance #resume_development #RAG_models #document_formatting #career_tools
+
+# Basement Studio Conversion Vision "I need to work on the basement. I'd like to make that a little shop you know you can deliver something other than the bar you know like it's got to be the audio studio maybe not karaoke." The speaker contemplates repurposing basement space from entertainment to creative production, specifically focused on developing audio recording capabilities beyond casual recreational use. #Date: 2024-04-27 #Priority: Medium #space_conversion #audio_studio #basement_renovation #creative_workspace
+
+# Audio Production Goals "I want to try and do some podcasting stuff though. I make some little recordings." The speaker expresses interest in podcast creation and audio recording, indicating a desire to develop content in this medium despite apparent hesitations about implementation details or specific focus. #Date: 2024-04-27 #Priority: Medium #podcasting #audio_recording #content_creation #creative_projects
+
+# Equipment Cleaning and Reorganization Process "I need to go to the prices of shitting everything down blowing out the dust sort of using the vacuum and then scooting the desks over moving those bins setting up the speaker system." The speaker outlines a comprehensive maintenance and reorganization sequence for their workspace, prioritizing equipment cleaning before physical rearrangement and system reconfiguration. #Date: 2024-04-27 #Priority: High #workspace_maintenance #equipment_cleaning #reorganization #studio_setup
+
+# Audio System Configuration Plan "Setting it up with one of the iPods with all of the music files that are available at least right now where I need to drop in just like a huge amount of that music library that's that's available and then drop in maybe the brave browser or maybe something else so that there's like another playlist of videos that's there too." The speaker details a media management strategy involving dedicated hardware for audio playback, content organization, and integration with browser-based media sources. #Date: 2024-04-27 #Priority: Medium #audio_system #media_management #iPod #music_library #playlist_organization
+
+# Ambient Audio Selection Strategy "That iPhone will just be plugged in and playing sound either rain or classical music or jazz or something else throughout the day." The speaker plans to create an ambient audio environment using continuous playback of specific sound types, suggesting both atmosphere enhancement and potential concentration benefits. #Date: 2024-04-27 #Priority: Low #ambient_audio #workspace_environment #music_selection #concentration_aids
+
+# Digital Photo Display Project "I want to try and put photos up on the monitor or up on the big tv. I want to try and put let's say 200 or so images if I can do that faster." The speaker envisions creating a digital display of curated photographs, considering implementation factors including quantity, selection process, and display methods across different screen types. #Date: 2024-04-27 #Priority: Medium #photo_display #digital_curation #visual_environment #image_selection
+
+# Photo Selection Strategy "Let's say just some large set of images let's say I could even set like a couple thousand if I go out of some of the five thousand from the select set that's there where it's a lot of images that I would probably want to be looking at." The speaker considers selection methodology for displaying personal photography, estimating potential quantity from existing curated collections and prioritizing visual appeal as the primary criterion. #Date: 2024-04-27 #Priority: Medium #photo_curation #digital_collections #image_selection #visual_display
+
+# Photo Display Technical Implementation "Get the set of photos ready in the lightroom and just like the most simple way of like putting them in a collection of like hey here's a thousand photos that can go there there are three or something plus and I would look at them for five seconds again." The speaker outlines a technical workflow for preparing photos for display, involving Lightroom collection organization and timing parameters for slideshow presentation. #Date: 2024-04-27 #Priority: Medium #Lightroom #photo_workflow #slideshow_preparation #digital_display
+
+# Video Compilation Process for Photo Display "I was thinking about maybe running it over to final cut and then just calling everything 10 second clip and then rendering that video and then dropping the video to the export settings." The speaker considers using video editing software to create a photo slideshow, including specific timing parameters and export considerations to optimize viewing experience. #Date: 2024-04-27 #Priority: Medium #Final_Cut #video_editing #slideshow_creation #export_settings
+
+# Content Creation Ambivalence "I keep talking about how I want to try and have some of the sort of show things some of the kind of way of doing something. I wrote that prompt or I was like hey like throw out a day's worth of show notes for me to go over you know stuff I can talk about. I don't know I don't know if that's a good idea." The speaker expresses uncertainty about pursuing content creation despite previous planning, questioning both knowledge depth and genuine interest in developing show material. #Date: 2024-04-27 #Priority: Low #content_creation #creative_uncertainty #show_development #self_assessment
+
+# Career Priority Realization "I need to get a job that's a high paying technical job and I need to like either I need to do business on my own that's like getting good work and good material." The speaker acknowledges employment as a primary focus, identifying either securing high-compensation technical employment or developing independent business ventures as essential priorities for financial stability. #Date: 2024-04-27 #Priority: High #career_development #job_search #technical_employment #business_development
+
+# Content Marketing Strategy Consideration "So that might be a component of that doing content marketing like making some shows it is probably proper for me to do 15 minutes a day of some higher energy audio first but probably on iPhone video." The speaker contemplates developing a systematic content creation practice focused on concise, high-energy video content captured via iPhone as part of a broader content marketing strategy. #Date: 2024-04-27 #Priority: Medium #content_marketing #video_production #daily_practice #iPhone_video
+
+# Book Project Implementation Strategy "I need to really follow through with my whole intent here of the the book freeform you know like how can I do the freeform maybe I should draw a freeform in freeform and then build a graphic model of that freeform with tools on top of it." The speaker considers meta-implementation strategies for a book project, suggesting visual organization tools within the Freeform application to develop structured content models with integrated production tools. #Date: 2024-04-27 #Priority: High #book_development #Freeform #visual_organization #creative_workflow
+
+# Visual Book Planning Methodology "I should take like one of the douchemen books and put it in there on like a proper background and then next to it have a column that's like my image templates you know like my image vision board freeform stuff and then like graphics and then text and like maybe resources." The speaker envisions a multi-column planning approach for book development, incorporating reference materials, visual elements, text components, and resource tracking in a unified organizational system. #Date: 2024-04-27 #Priority: High #book_planning #visual_organization #content_development #workflow_design
+
+# Spreadsheet-Like Creative Organization "I want to build it out to something that's almost like a spreadsheet and then I will try to fill it in with information and so like it'll be sort of on one side it'll be like the reference book and then the next one over it'll be kind of photos that I think should like go along with mine." The speaker plans to create a structured organizational framework for creative development, using spreadsheet-inspired layouts to manage relationships between reference materials and original content components. #Date: 2024-04-27 #Priority: Medium #creative_organization #visual_planning #content_management #workflow_design
+
+# Zoom-Based Content Navigation Strategy "I should probably like make it small but I should make like the items themselves small so that I have to kind of zoom into them so that it's I have to zoom into 100% for them to be like a readable text kind of piece." The speaker considers implementing a zoom-dependent navigation approach for digital content management, using scale variations to control information density and focus attention during the creative development process. #Date: 2024-04-27 #Priority: Low #digital_workspace #zoom_navigation #information_design #visual_organization
+
+# Grocery Planning with Financial Constraints "I need to go to Costco again for water, cheese, and meat, but I guess like in just a couple days they're gonna be closed so I don't think I have any money to do that right now." The speaker acknowledges essential shopping needs while recognizing immediate financial limitations that affect timing and feasibility of planned purchases. #Date: 2024-04-27 #Priority: Medium #financial_management #grocery_planning #resource_constraints #basic_needs
+
+# Employment Search Urgency "We have to be like very swift and full of active with the search for some hot parts." The speaker emphasizes the critical importance of accelerating job search activities, using metaphorical language to indicate urgency in securing employment opportunities for financial stability. #Date: 2024-04-27 #Priority: High #job_search #career_urgency #financial_stability #employment_action
+
+-
+
+
+
+
+
+
+
+
+
+￼
+This is recording number 25. It's recorded at 5.51 p.m. on Sunday, April 27th, 2024. I am at home. I'm in my living room. I'm next to the couch. I'm next to my little studio desks. I'm trying to put a couple little things together and move some things around. I should unplug some things, shut some things down, move some of these little white bins around over here so I can balance out the speaker unit on it and set it up with an audio player and then put a couple of the things away into different storage locations. I should clean out the bins, re-sort them so that they're in better spots. I want to do some other stuff. I want to get this X-Touch working. I want to make sure that the LR control system is installed right up and running and that the Bandra X-Touch is connected to it in the right way. It's really the case that I don't have the right training to know the control parts to do the changes. I really need to focus on the Lightroom right now. Also, I'm kind of proceeding like it's just not going to be that useful for me. It might be a good control mechanism for me to move on, but I do need to be in Lightroom and I wish that it would work. It would be cool. It should take a little bit of time to get it to do that. Either the LR control one or maybe one of the other tools that have come out, but it's also older technology now so I figure it might not be that usable now. I need to go get a thing of compressed air. I could probably just use some capacity. I could use the vacuum. I think I'm going to try and use the vacuum for a little while to try and vacuum out some of the dust that's here in this computer. Then I also want to shut down the Mac Pro. Plug items and then pull the lid off and then suck the vents that are at the bottom here that seem like they're really actually quite full of air at this time. I would like to... I would like to elevate it by just a little bit. I would like to put something there. I don't know if I'll have the right material there. I was wondering maybe if something like a paper cup that's cut at a very low part so that there's just a very low, maybe an inch or so, less than an inch kind of gap or centimeter gap kind of a thing. I want to try and do that with the Mac Pro. I want to try and augment it a little bit so that it's proper. Then I really do like this bolt gaming desktop and I would love to be able to run, I suppose it's Linux and then I suppose it's a proprietary Nvidia driver for the GFX 1080 Nvidia graphics card and then if I can get proper graphics support for the graphics card I want to have Olama or the LLM Studio software run so that I can run maybe the Claude 3.7 Sennet model on the 11GB 1080p or 1080GFX graphics card so that it's really just a total machine dedicated to LLM processing and then that would be what I queue from my desktop when I ask for a generation of an image or a generation of a thing. I figured that it just won't be as complete or effective as maybe the online version, maybe that's worth the 20 bucks, maybe it's worth it for me to sell this one for maybe something like 400 bucks. Can I make it a home theater PC? Can I use it and deliver it to be something useful as a media creator? Can I have it render videos or some set of projects? Can I put a handbrake on it and like 12 360 projects and just have it render them for the next two weeks? It might be nice but I won't do it, I'd try to do that just on the Mac Pro and the MacBook Pro and then on this one I'd really like to see it run the LLM Studio or some AI tools or maybe some home server tools, I think it's got two terabytes in it, it's built like a rack built server system you know so it's like okay this could be, it could be a... I don't know. I don't know. I don't know. I don't know, I'd like to make use of it, I'd like to have it like plug in and it's gonna be like a great, you know like it could run 4K 60 frames a second all day for the next 10 years so I just need to blow out the, and that's gonna be more than what I have for the next 10 years so it's like just keep it you know. The one problem I guess is the fans, they're very loud fans, I think a big part of that is perhaps the, there's something with the way the fans are working with all the dust in it so I think that's part of it and it's got a disc drive which is cool, it's got that blue red drive, I was thinking maybe that would work for some stuff, I was also thinking maybe it'd be cool to maybe run like a really long HDMI cable I don't know totally how it would work but I think the idea I guess was to have it like run a long cable over to another monitor, I wanted to try and have a couple of the monitors plugged into the Mac book or sorry the Mac Pro perhaps but I guess that's if I wasn't gonna run any screen off of the server system maybe that would just be like a network connection over so that it'll just like say hey along the system over on that network drive like you know ask the server that should be online to run an LLM project for me and I would really like it to have some cool options to do like some rag model stuff where I can put a lot of my personal data into it or put a lot of my personal vault information into it I wonder how that would work I know like LLM studio is maybe one of the software things that I've seen that can do that but I'm not sure if this is a system that would really be optimized for it I was hearing something like like something like 10 something like one token a second maybe 10 tokens a second maybe more than that I'm not really sure but I'm not sure you know I was I try to think like I don't know maybe it could be a um an umbral something like that you know like a more powerful gaming system is an umbral would be kind of fun but I don't know if umbral has the driver support to really connect with more complex hardware configurations all right you know I just I don't know if it's like going to be I know it has software for LLMs but I don't know if it has really configurations within just running umbral to reach out and grab the system resources outside of the CPU so maybe there's configuration options for it I'm not really sure I could look into a little bit sometimes I think maybe I should just sell it and one of the other things and after I get some use out of it and just buy an iPhone pro max and you know just kind of live now sort of a thing I don't know so could be something maybe I could give it to my dad you know clean it out put some audio software on there or whatever and then give it to him it's a pretty good pro pc it's 619 I'm continuing I'm walking downstairs I'm walking over the windows xp del xps 600 I'm walking up to the door I'm walking outside I'm listening to no agenda I'm out the door I'm down the steps I'm looking at the sky moving up the road I need to work on my resume I have that the template resume from Thomas that I need to go through I've kind of forgot how to do that I need to try and break down my resume into a few different sections a few different types of thinking and then I I need to pull up the material from the past resume that had been written about me for an agile project manager I need to include that and then you make a rag model maybe even a notebook lm assistant perhaps and then what I would do is I would go question by question to build a paragraph modeling my what I guess like my resume timeline to the format of the words in Tom's resume so that it would take the long cv but swap the data with mine and then that would mean that I have the right reference material at the top the right graduation dates at times guy driving by in a green 87 Toyota 4Runner with a bike on the back it looks cool I want to be doing stuff a little tighter like that you know I need to be delivering the driveway I don't need to give up everything I got skateboards in the basement I can get going I need to work on the basement I'd like to make that a little shop you know you can deliver something other than the bar you know like it's got to be the audio studio maybe not karaoke you know it's like Matthew's got a track over something and put it through logic you know and we got to do like a little recording thing to go for because it's silly but I don't want to do that I want to try and do some podcasting stuff though I make some little recordings I keep thinking like oh yeah I should make a whatever but not really make sense you know I would really need to go to the prices of shitting everything down blowing out the dust sort of using the vacuum and then scooting the desks over moving those bins setting up the speaker system setting it up with one of the iPods with all of the music files that are available at least right now where I need to drop in just like a huge amount of that music library that's that's available and then drop in maybe the brave browser or maybe something else so that there's like another playlist of videos that's there too and then that iPhone will just be plugged in and playing sound either rain or classical music or jazz or something else throughout the day maybe there's another option of having photos up on the monitor or up on the big tv I want to try and put let's say 200 or so images uh if I can do that faster you know but like some let's say just some large set of images let's say I could even set like a couple thousand if I go out of some of the five thousand from the select set that's there where it's a lot of images that I would probably want to be looking at so I could probably like drop those over to a G thumbs video file or if I could if I was more clever with it you know like let's say get the get the set of photos ready in the lightroom and just like the most simple way of like putting them in a collection of like hey here's a thousand photos that can go there there are three or something plus and I would look at them for five seconds again and then those will route to 720 feet or you know like the right the right output for that screen and then I'll drop it with the thumb drive onto that system and then I'll actually I was thinking about maybe running it over to final cut and then just calling everything 10 second clip and then rendering that video and then dropping the video to the export settings so that it is just like purely the right export position and then I can have that play a loop to have a couple thousand of those pictures or you know like as many of those pictures as I can to try and get the right early you know some exposure of those photographs over the years or some of the videos over the years to be played I know there are a lot of those videos so I would like them to just be dropped into something you know right and like see a bunch of stuff and yeah I keep talking about how I want to try and have some of the sort of show things some of the kind of way of doing something I wrote that prompt or I was like hey like throw out a day's worth of show notes for me to go over you know stuff I can talk about I don't know I don't know if that's a good idea you know I don't know if I know enough or I'm interested enough in those topics really like to do this show material about it just give them like a little character in my trim I'd rather than like talk like this about it or write about it or maybe with like most clear headed effectiveness I need to get a job that's a high paying technical job and I need to like either I need to do business on my own that's like getting good work and good material and so that might be a component of that doing content marketing like making some shows it is probably proper for me to do 15 minutes a day of some higher energy audio first but probably on iPhone video and if I could do that as a project I would I need to I need to really follow through with my whole intent here of the the book freeform you know like how can I do the freeform maybe I should draw a freeform in freeform and then build a graphic model of that freeform with tools on top of it I guess right is that what I should do I like I can group all the text or something like that but I think what I could do is have I should be more thoughtful but the tools that I need for yeah I'm kind of just like mush stuff together to see if it'll work but it doesn't really seem as creative as I thought I think I need to like lay out something that's sort of like a a board for um let's say like that portfolio book that I had let's I should take like one of the douchemen books and put it in there on like a proper background and then next to it have a column that's like my image templates you know like my image vision board freeform stuff and then like graphics and then text and like maybe resources and I want to build it out to something that's almost like a spreadsheet and then I will try to fill it in with information and so like it'll be sort of on one side it'll be like the douchemen one and then the next one over it'll be kind of photos that I think should like go along with mine and my book over 50 pages or whatever it is and then like a section for like the rough draft writing or you know just like the different like writing sections that should be there and I guess it would be sort of page by page but that's where it should be sort of expandable and sort of like a lateral way and then it would be like a really tight column I guess because I'll probably have like a little bit of space to stretch I should probably like make it small but I should make like the items themselves small so that I have to kind of zoom into them so that it's uh I have to zoom into 100% for them to be like a readable text kind of piece or maybe past it to get to like the larger like oh hey there it is but I should I should put it the references and then I should put in some some text samples on like notes and then on comment bits there that like here's like a note and then here's like a under the comment that's like a better or second stage draft and uh and then we could kind of see a couple of those things move forward and I could kind of work on it a little bit at a time where I like put like here you got here's some here's a photo or you could work on it faster I can see like all right here's the full scope of it so I can put in the photographs and I can see the template of the back end of what I'm going to do so I can like just look at a page and then look at a couple of the uh uh notes that I have maybe some of the little casted notes or something that I searched from there that I can pull over as like a reference note and then that can be there um and the references and then when I see like the old one and the references I can just say a readout a transcript of a new draft paragraph for the material that should be on on that page and again I think a lot of these were like pages that are really just supposed to be like photo book options you know so it's kind of like just selecting out like portfolio ideas or in some ways maybe like trying to demonstrate an idea you know but beyond that it's like it's a little a little different I'm hoping I just made it over here to new seasons and walking inside all of the easy good goki I guess I'm just thinking about having some chocolate milk this doesn't really sound like a life maybe it's all right you need to go to you need to go to Costco again yeah maybe in Costco I don't even move some water some cheese and some meat but I guess like in just a couple days like three days they're gonna be set so I don't think I have any money to do that right now so maybe we can kind of be thoughtful on the rounds of that and then we have to be like very swift and full of active with the search for some hot parts 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

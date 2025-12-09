@@ -1,0 +1,16 @@
+Title: Dengun development meeting November 2, 2022Created: 2022-11-02 9:20:08 AMModified: 2022-11-02 9:36:46 AM--------------------------------------------------
+Dengun development meeting November 2, 2022
+
+I have completed a meeting with the development team. 
+
+We are moving the push of code to Monday. 
+
+We will QA Thursday and have code ready on our workday Friday. 
+
+It is suggested that because of the time zone shift and the potential issues of updating pages and then needing to roll them back to a previous state for troubleshooting. That we should not push code on Friday so that there is time for both teams to work before the weekend to review any issue. 
+
+ I have not received the final copy edit updates from Adam. When I get these final new updates, I will task those to the dev team.  
+
+
+
+

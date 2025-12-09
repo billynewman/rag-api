@@ -1,0 +1,46 @@
+Title: Here's how to use your SOX bulk file list:Created: 2025-08-03 1:53:52 PMModified: 2025-08-03 1:56:38 PM--------------------------------------------------Here's how to use your SOX bulk file list:
+￼
+1. Your File Mappings Are Now in the init_episode_mappings() function
+I've translated your entire SoX script into mapping arrays. The key section is where I defined all your specific episode combinations:
+
+
+bash
+# Episodes 65-70 show your complex reuse patterns
+PHOTOINTRO_MAP[65]="photointro_65.mp3"; OUTDOOR_MAP[65]="outdoor_11.mp3"; STUDIO_MAP[65]="studio_15.mp3"
+PHOTOINTRO_MAP[66]="photointro_66.mp3"; OUTDOOR_MAP[66]="outdoor_21.mp3"; STUDIO_MAP[66]="studio_16.mp3"
+2. New Usage Options:
+
+
+bash
+# List episode mappings to verify they're correct
+./improved_sox_script.sh list 1 10    # Show episodes 1-10
+./improved_sox_script.sh list 65 75   # Show episodes 65-75
+
+# Add new episodes easily
+./improved_sox_script.sh add 82 photointro_82.mp3 outdoor_1.mp3 studio_1.mp3 bnp263.mp3
+
+# Process your exact episodes
+./improved_sox_script.sh batch         # All episodes 1-81
+./improved_sox_script.sh custom 65 75  # Just the complex reuse episodes
+3. To Add More Episodes:
+Simply add them to the init_episode_mappings() function:
+
+
+bash
+# Add episode 82
+PHOTOINTRO_MAP[82]="photointro_82.mp3"
+OUTDOOR_MAP[82]="outdoor_1.mp3"  # Reusing outdoor_1
+STUDIO_MAP[82]="studio_35.mp3" 
+OUTPUT_MAP[82]="bnp263.mp3"
+4. The Script Now Handles Your Exact Patterns:
+Episodes 1-30: Sequential numbering (your first 30 lines)
+Episodes 31+: Your specific reuse patterns where outdoor and studio files don't match episode numbers
+Complex reuse: Like episode 65 using outdoor_11 + studio_15
+5. Verification:
+Run this to check your mappings before processing:
+
+
+bash
+./improved_sox_script.sh list 1 81
+This will show you exactly which files will be used for each episode, so you can verify it matches your original SoX script.
+The beauty of this approach is that it handles all your file reuse patterns while adding the audio normalization and error handling you need for different MP3 formats.

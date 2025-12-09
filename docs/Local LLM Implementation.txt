@@ -1,0 +1,2 @@
+Title: Local LLM ImplementationCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------Local LLM Implementation
+Running Llama model on 4GB GPU with acceptable performance, considering DeepSeek or Claude alternatives. **Date:** 2025-02-09 **Priority:** Medium #AI #LLM #technical 

@@ -1,0 +1,476 @@
+Title: 8-1-25Created: 2025-08-01 8:40:18 AMModified: 2025-08-04 8:48:40 PM--------------------------------------------------8-1-25
+
+
+
+Today is Fri, Aug 01
+
+🏖 The Weather Will Be
+🌤The weather is currently: 83.012°F
+🔥High: 83.372°F
+❄️Low:  59.306°F
+
+📅 Today's Calendar
+
+￼
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+. 🧹 "Sweep the floor"
+
+
+
+
+
+
+
+
+
+
+
+
+
+6:02 PM. I am at home. I worked at the law office. I am thinking about CRM and contact relationship management. I am looking at ways to use HubSpot free version. I am looking at ways to use direct contact on LinkedIn or email. I am trying to find ways to use AI to write more personalized notes to people in multi stage messages. I should use LinkedIn sales navigator, one month free premium. I need to use Gemini pro today to process many things. I am leaving things unfinished. The. Of course. My life is a mess. 
+I need to work on what is productive.
+Too many ambient low signal things going on too many computers too many raspberry pies too many accounts too many email addresses to my CRM‘s. I need to contact 50 people a day from my list with a message about some thing I need to set up a email marketing list. I need a newsletter.
+
+Monday.com is OK/similar project system to a sauna/looking at ways to integrate with other software as a stack. HubSpot for email project management newsletter management.
+
+608, what should I do? Should I make a book? Should I be targeting a two 150 page book about photography and travel? Should I only be focused on a project management job in California Portland or Seattle paying 90,000 or more should I only be focused on W Photo client project Work. 
+
+
+
+
+
+
+￼
+ 
+￼
+📝 Todo.  
+📅 Calendar
+📸 Photos  
+🎙️ Voice Note 
+📝 Transcript
+🏃‍♀️ Health
+🧠 AI Summary Notes
+💡State Story Strategy
+🌱 Today
+☀️Weather
+
+
+
+
+
+Voice memo TS
+
+
+/
+Outline of Business and Workflow Development
+
+1.  **Current Outlook & Immediate Priorities**
+    *   Evening, August 1st: Reflecting on current situation and immediate goals.
+    *   a. Personal objective: Increase outdoor activities before end of October.
+    *   b. Business focus: Streamline client outreach and operational management.
+
+2.  **Automating Client Outreach with AI Mail Merge**
+    *   Challenge: Efficiently contact many individuals for business.
+    *   Solution: Develop an AppleScript-based mail merge system.
+        *   a. Purpose: Pre-format contact details (first name, last name) and context-specific subject lines.
+        *   b. AI integration: Utilize AI to convert spreadsheet rows into detailed, personalized form letters.
+        *   c. Delivery: Integrate with Apple Mail for sending newsletters.
+    *   Benefit: Enables scalable, personalized communication.
+
+3.  **Strategic Communication for Wphoto.co**
+    *   Messaging: Announce `Wphoto.co` as a photo studio.
+        *   a. Core services: Wedding, portrait, commercial photography.
+        *   b. Expanded offerings: Media/content management, image editing, IT project management.
+    *   Engagement: Request service bookings (prints, tech, IT).
+    *   Contact verification: Simultaneously reach out via LinkedIn and email to confirm best contact information.
+    *   Process: Batch 50 contacts at a time, performing multiple batches daily.
+    *   Data management: Clean local, personal contacts from business outreach lists.
+
+4.  **Developing a Robust Client Relationship Management (CRM) System**
+    *   Necessity: Track ongoing client interactions and follow-ups.
+    *   Approach: Separate networking and CRM efforts into two distinct projects.
+        *   a. Networking: Initial outreach and connection building.
+        *   b. CRM: Ongoing management of relationships.
+    *   Implementation idea: Utilize a dedicated email inbox for CRM activities.
+    *   AI in letter generation: Leverage AI to craft unique networking letters using spreadsheet data and templates.
+        *   a. Manual oversight: Real-time review and layout before sending.
+        *   b. Flexibility: Hope for AI adaptability with minimal manual modifiers.
+
+5.  **Refining the Customer Journey and Pricing Strategy**
+    *   Client onboarding: Guide prospects through a structured marketing funnel.
+        *   a. Awareness: Exposure to photography services.
+        *   b. Validation: Review of portfolio.
+        *   c. Initiation: Direct contact.
+    *   First steps: Implement a new client questionnaire for interested individuals.
+    *   Service clarity: Define services as photos, digital services, and digital delivery via email.
+    *   Transparent pricing: Bill with substantial discounts from a higher base price.
+        *   a. Never bill below a set minimum threshold.
+        *   b. Example: $5,200 listed price with a "friends and family" discount resulting in a $1,400 bill.
+        *   c. Maintain product discretion.
+
+6.  **Optimizing Photography Workflow and Asset Management**
+    *   Catalog strategy: Prioritize Apple Photos for finished albums and client-ready galleries.
+        *   a. Benefits: Faster for specific needs, seamless iCloud gallery links (30-day availability), and photo book layouts.
+    *   Lightroom workflow: Consider a direct catalog workflow for raw files.
+    *   Data preservation challenge: Maintaining raw edits during transfer between Lightroom and Apple Photos.
+    *   Partial solution: Saving XMP (EXIF) data as sidecar files in Lightroom.
+    *   Deliverables: Offer digital products like PDF monographs (e.g., 40-photo viewing documents for Apple Books/iPad).
+    *   Design principle: Adopt "no fancy decisions," meaning stick to system fonts and avoid overthinking minor aesthetic choices.
+
+7.  **Establishing Business Documentation and Financial Control**
+    *   Invoicing: Utilize existing spreadsheet invoices as templates, ensuring formula preservation when transferring to Numbers or other document formats.
+    *   Digital workflow: Explore using `only doc` to convert spreadsheets/Word documents to Markdown for AI processing.
+    *   Financial goals: Systematize billing to achieve a consistent income (e.g., $2,300/month target).
+        *   a. Specifically target and bill various accounts (Moorhouse, Carolin, Matthew).
+    *   Efficiency: Develop faster methods for generating invoices and receipts.
+    *   Legal structure: Research and establish a new Employer Identification Number (EIN) for "Wphoto studio" (doing business as).
+    *   Communication: Clearly articulate business offerings and readily available paperwork templates to potential clients.
+
+8.  **Developing Educational Content and AI-Powered Metadata**
+    *   Content initiative: Create "Billy's Notes on Photography" series.
+        *   a. Formats: "Notebook" (fieldbook of photos) and "Workbook" (editing techniques).
+        *   b. Style: Journal-like musings or full-scale monographs (e.g., a photo book on the beach).
+    *   AI for image keywording: Seek AI systems that can apply keywords to photographs in a specific format (e.g., for iCloud integration).
+        *   a. Multimodal AI: Input images to derive relevant keywords.
+    *   Metadata management (IPTC): Implement processes to accurately enter IPTC file format information in Lightroom.
+        *   a. Include contact and contract details within metadata.
+        *   b. Explore instructions for modifying files during export/save with AI-derived keywords.
+        *   c. Differentiate between general search keywords and professional IPTC data.
+
+9.  **Strategic Marketing and Product Launch Plan**
+    *   Focus: Prioritize generating new leads and contacts over abstract "customer journey" concepts.
+    *   Lead conversion: Identify and nurture active leads (expecting a low initial conversion rate, e.g., 10 from 2,000).
+    *   CRM integration: Place active leads into free tiers of HubSpot or Mailchimp for newsletters or scheduled follow-up campaigns.
+    *   Product offerings:
+        *   a. Paid course: "Photo/Image Editing Workbook" with 1-on-1 coaching.
+        *   b. Educational content: Lessons from "Notebook/Workbook" on photo projects.
+    *   Sales strategy: Promote offers 4-7 times (e.g., with discounts, testimonials, closing dates).
+    *   Launch schedule: Four annual product launches (August 1st, November 1st, February 1st, May 1st), with two weeks of pre-launch marketing.
+    *   Course topics: Photo editing, gear use, on-location management (weddings), specialized setups (e.g., safari rig).
+    *   Delivery preference: Pre-recorded content is favored for its "studio effect."
+
+10. **Core Business Model and Future Outlook**
+    *   Primary objective: Deliver media under contract through streamlined, templated paperwork.
+    *   Automation: Use AppleScript to quickly generate documents with pre-defined text snippets.
+    *   Billing structure: Aim for a $490/hour rate for editing services, targeting $4,900 for a 10-hour project.
+    *   Immediate task: Create a dedicated `Wphoto documents` folder containing booking agreements, contracts, invoices, and receipts.
+    *   Current hurdle: Slow billing process; urgent need for robust document templates.
+    *   Client acquisition challenge: Actively seeking ways to attract more clients and work.
+    *   Product pricing: Implement high pricing for raw files and asset management as distinct products.
+    *   Short-term goal: Secure one additional fall wedding booking (e.g., in September) to stabilize the business.
+    *   Flexibility: Remain open to job interviews as a complementary path alongside business development.
+    *   Tool selection: Consider Asana or monday.com for project management, but prefer a custom "roll-your-own" solution for now due to the small-scale nature of the business.
+
+
+
+/
+
+Summary:
+📝 I'm currently thinking about balancing outdoor activities with business growth for Wphoto.co, especially before October's end.
+🤖 My primary goal is to automate client outreach using an AppleScript mail merge, integrating AI to personalize messages efficiently.
+📧 I plan to send tailored communications to contacts via both LinkedIn and email, introducing my photography and digital services.
+📊 I recognize the critical need for a robust Client Relationship Management (CRM) system, possibly with a dedicated inbox, to track all client interactions.
+💰 I'm refining my client onboarding process with a new questionnaire and a strategic pricing model that features significant discounts from a higher initial price.
+📸 I'm actively optimizing my photography workflow, leaning towards Apple Photos for final outputs, and exploring AI to keyword images and manage IPTC data.
+📄 I'm focused on formalizing my business documentation, creating streamlined invoice templates, and establishing a new Employer Identification Number for the studio.
+📚 I'm developing "Billy's Notes on Photography" as an educational content series, including notebooks and workbooks, to be offered as digital products.
+🚀 My marketing strategy involves nurturing new leads through CRM platforms and launching four distinct product offerings annually with scheduled campaigns.
+✅ Ultimately, my aim is to deliver media under contract, streamline financial processes, and secure more photography bookings to ensure business sustainability.
+
+Action Items:
+1 🍂 Consider how to get out and do more outside stuff before the end of October.
+2 📱 Research contact relationship management (CRM) options like Contacts app, Google Contacts, Gmail.
+3 ✍️ Write a good mail merge script using AppleScript.
+4 📝 Pre-format first name, last name, and context-based subject matter in the mail merge script.
+5 🤖 Integrate AI to convert spreadsheet rows into personalized form letters.
+6 📬 Configure Apple Mail to send newsletters via the AI mail merge system.
+7 💼 Detail specific services: wedding, portrait, commercial photography, media/content management, image editing, IT project management.
+8 📞 Create a clear call to action for booking services (prints, tech managed, IT project management).
+9 👋 Design a message to verify contact information (e.g., "Is this still your best contact information?").
+10 🔗 Reach out simultaneously via LinkedIn and email for contact verification.
+11 🗑️ Clean personal contacts (family, close friends) from business outreach lists.
+12 📊 Batch contacts (e.g., 50 at a time) for outreach.
+13 🔢 Perform multiple outreach batches per day.
+14 🗓️ Implement a system to track client follow-ups.
+15 📈 Evaluate and potentially adopt a Constituent Relationship Management (CRM) system.
+16 🤝 Segregate networking and CRM efforts into distinct projects.
+17 📧 Set up a separate inbox/email address dedicated to CRM work.
+18 🧠 Utilize AI with spreadsheet/CSV data and a template to write unique networking letters.
+19 ⌨️ Manually review and lay out messages in real-time before sending.
+20 ✨ Explore adaptable AI methods for modifiers instead of fixed options.
+21 🗺️ Re-evaluate and map out the customer journey.
+22 📸 Define how potential clients discover the photography business and portfolio.
+23 ☎️ Ensure easily accessible contact methods for clients.
+24 ❓ Create a new client questionnaire.
+25 🌐 Clearly define digital services and digital delivery methods (e.g., email).
+26 💲 Establish a minimum billing price for services.
+27 🎁 Implement a strategy to offer large discounts from a higher base price.
+28 📁 Optimize existing catalogs for archiving.
+29 🍏 Transition the archive catalog to Apple Photos.
+30 💡 Consider a direct catalog workflow in Lightroom.
+31 🔄 Research how to transfer Lightroom raw files to Apple Photos with adjustments intact.
+32 💾 Save XIF data as sidecar files in Lightroom.
+33 🖼️ Shift the overall studio approach to be more Apple Photos-centric for finished albums.
+34 ☁️ Prepare iCloud links for online galleries (30-day availability).
+35 📖 Prepare photo book layouts and monographs.
+36 📄 Deliver digital products such as PDF monographs (e.g., for Apple Books/iPad).
+37 📐 Adopt a "no fancy decisions" rule for design choices (e.g., stick to system fonts).
+38 🧾 Utilize existing spreadsheet invoices with formulas as templates.
+39 🔢 Ensure formulas are preserved when transferring spreadsheet invoices to Numbers documents.
+40 ✅ Test formula transfer when importing to `only doc` items.
+41 📑 Consider using `only doc` to convert spreadsheets/Word documents to Markdown for AI processing.
+42 📝 Explore using AI to process documents line by line in Zed.
+43 📓 Begin putting together "Billy's Notes on Photography" (workbook/notebook series).
+44 🏞️ Define "Notebook" as a fieldbook for collected photos.
+45 🎨 Define "Workbook" as studio-based editing techniques for photos.
+46 🏷️ Investigate AI systems for applying keywords to photographs in specific formats (e.g., iCloud).
+47 🖼️ Explore multimodal AI for deriving keywords from images.
+48 🖊️ Learn how to accurately enter IPTC file format information in Lightroom.
+49 ℹ️ Understand how to modify files with accurate studio contact/contract information upon export/save.
+50 🧑‍🤝‍🧑 Prioritize generating new leads and contacts over abstract customer journey concepts.
+51 📞 Develop a method to contact all new leads and update their information.
+52 🧐 Identify active contacts from the lead list (e.g., expect ~10 from 2,000).
+53 📧 Integrate active leads into a free tier of HubSpot or Mailchimp.
+54 🔄 Set up newsletters or multiple follow-up marketing systems.
+55 ⏳ Schedule marketing communications at my own pace.
+56 🎓 Create an offer for a course on photo and image editing with one-on-one coaching.
+57 🌐 Develop an offer for lessons on WMP photo projects (via Wphoto domain).
+58 🔁 Plan to provide product offers 4-7 times.
+59 🗓️ Schedule four annual product launches: August 1st, November 1st, February 1st, May 1st.
+60 📢 Plan two weeks of pre-launch marketing for each product launch.
+61 🗺️ Outline specific subject matter classes: photo editing, gear use, on-location management, and specialized setups (e.g., safari).
+62 🏢 Evaluate AirTable/AI for project management in the photo business (photo book vs. wedding clients).
+63 🎤 Consider conducting Zoom workspace calls with photography presentations.
+64 📑 Focus on delivering media under contract through standardized paperwork.
+65 ✍️ Create forms as templates and letterhead for easy document delivery.
+66 ⌨️ Explore using AppleScript to integrate text-expanding app snippets into documents.
+67 💲 Review existing documents for business fees and billing structures.
+68 📁 Set up a dedicated folder for all Wphoto documents.
+69 🤝 Prepare templates for booking agreements, contracts, and memos of understanding.
+70 🧾 Create efficient invoice and receipt templates.
+71 💸 Aim to bill for $2,300 per month.
+72 🏦 Bill specific accounts: Moorhouse (50/50 goal), Carolin (mostly contacts), Matthew (mostly contacts).
+73 🏢 Account VPN and PDF work to the office for Moorhouse to maintain billing normalcy.
+74 🆔 Look into my Employer Identification Number (EIN).
+75 🏢 Research obtaining a new EIN for "Wphoto Studio."
+76 ℹ️ Understand the rules for "doing business as" (DBA).
+77 🗣️ Actively communicate my business needs and offerings.
+78 📄 Communicate availability of business types and paperwork templates.
+79 🛠️ Evaluate project management tools like Asana or monday.com, but lean towards a custom solution for now.
+80 💰 Set a high price for raw files as products.
+81 📈 List asset management as a sellable product.
+82 👰 Aim to secure one additional wedding booking in September.
+83 🤝 Remain open to job interview opportunities.
+
+
+
+
+/
+
+🗓️ **Current Reflections and Near-Term Aspirations**
+As evening falls on August 1st, my thoughts are drawn to both personal pursuits and professional development. I'm contemplating how to maximize outdoor activities before the end of October, a personal goal. Simultaneously, my mind is heavily focused on refining my business operations, particularly in the realm of client contact and relationship management. This dual focus underscores a period of strategic planning for both personal well-being and the growth of Wphoto.co.
+
+* 📧 **Revolutionizing Client Outreach with AI-Enhanced Mail Merge**
+A core challenge I'm addressing is the need for efficient, personalized client outreach. My solution involves developing a sophisticated AppleScript-based mail merge system designed to pre-format critical information such as first names, last names, and context-specific subject lines. The innovation here lies in integrating AI to process rows of a spreadsheet, converting raw data into polished, detailed form letters. This system will then seamlessly feed into Apple Mail, enabling the automated dispatch of personalized newsletters, a significant step towards scalable and effective communication for Wphoto.co.
+
+* 📈 **Strategic Communication and Targeted Client Engagement**
+My communication strategy for Wphoto.co is centered on clearly articulating our comprehensive services and encouraging direct engagement. I'm positioning `Wphoto.co` as a versatile photo studio, offering wedding, portrait, and commercial photography, alongside specialized services like media and content management, image editing, and even IT project management. The outreach will prompt clients to book our services, whether for prints or technical assistance. Crucially, I plan to verify contact information by simultaneously reaching out via LinkedIn and their provided email addresses. This process will be highly organized, with batches of 50 contacts processed at a time, multiple times daily, ensuring a consistent and manageable outreach cadence while diligently cleaning personal contacts from the business lists.
+
+* 🤝 **Building a Robust Client Relationship Management Framework**
+Effective client relationships are paramount, necessitating a structured approach to tracking interactions and follow-ups. I envision two distinct projects: one for initial networking and another for ongoing client relationship management (CRM). A dedicated email inbox or address might be used specifically for CRM activities to streamline communication. A key element of this framework is leveraging AI to craft unique, high-quality networking letters, using spreadsheet data and a template to ensure personalization. While AI will generate the content, I will maintain real-time oversight, manually reviewing and laying out each message before sending, and I am hopeful that AI tools can adapt to various modifiers without extensive manual intervention.
+
+* 🗺️ **Streamlining the Customer Journey and Dynamic Pricing**
+My focus extends to refining the customer journey, from initial awareness to service delivery, complemented by an innovative pricing strategy. The process begins by guiding potential clients through a marketing funnel where they discover my photography services, review a compelling portfolio, and are prompted to make direct contact. Upon inquiry, a new client questionnaire will gather essential details, clearly defining services as photos, digital services, and email-based digital delivery. My pricing approach is designed to always offer substantial discounts from a higher base price, ensuring profitability while providing perceived value. For instance, a $5,200 service might be billed at $1,400 with a "friends and family" discount, always adhering to a minimum billing threshold and maintaining discretion regarding product specifics.
+
+* 🍏 **Optimizing Photography Workflow and Digital Asset Management**
+To enhance efficiency and client delivery, I am optimizing my photography workflow, primarily by shifting towards Apple Photos for managing finished albums and client-ready galleries. This transition is motivated by Apple Photos' speed for specific tasks, its seamless iCloud gallery link deployment (available for 30 days), and its utility for photo book layouts. While I recognize the benefits of Lightroom for raw file processing, I need to address the challenge of transferring raw files with intact adjustments between Lightroom and Apple Photos. A partial solution has been saving XIF data as sidecar files in Lightroom. Furthermore, I plan to deliver digital products such as PDF monographs (e.g., 40-photograph viewing documents for Apple Books or iPad), and I'm adopting a "no fancy decisions" principle for design, prioritizing simplicity and system defaults.
+
+* 💼 **Formalizing Business Operations and Financial Controls**
+A critical step in solidifying my business is to formalize documentation and strengthen financial controls. I intend to leverage existing spreadsheet invoices as templates, ensuring that formulas are preserved when transferring them to applications like Numbers. I'm also exploring the use of `only doc` to convert spreadsheets or Word documents into Markdown, allowing AI to process the content line by line, which I hope will automate certain changes. My financial goals include consistently billing $2,300 per month and efficiently managing billing for specific accounts like Moorhouse, Carolin, and Matthew. To improve speed, I need to create robust document templates for invoices and receipts. Additionally, I plan to research and establish a new Employer Identification Number (EIN) for "Wphoto Studio," understanding the nuances of "doing business as" (DBA) to legitimize the venture.
+
+* 📚 **Developing Educational Content and AI-Driven Metadata Solutions**
+I am embarking on an exciting initiative to develop educational content under the series title "Billy's Notes on Photography." This series will include "Notebooks" (fieldbooks of collected photographs) and "Workbooks" (focusing on editing techniques). Beyond content creation, I'm keen to explore AI systems capable of applying keywords to photographs in specific formats, particularly for iCloud integration. This involves investigating multimodal AI that can analyze images and derive relevant keywords. Furthermore, I need to formalize the process of accurately entering IPTC file format information in Lightroom, ensuring that critical contact and contract details are embedded within the metadata. I am looking for instructions on how to modify files with AI-derived keywords during export or saving, distinguishing between general search keywords and professional IPTC data.
+
+* 🚀 **Strategic Marketing and Phased Product Launches**
+My marketing strategy prioritizes generating and nurturing new leads, moving beyond abstract "customer journey" concepts to tangible actions. I anticipate a modest conversion rate (e.g., 10 active contacts from 2,000 leads) and plan to integrate these active leads into free tiers of CRM platforms like HubSpot or Mailchimp for newsletters and scheduled follow-up campaigns. My product offerings will include a paid "Photo/Image Editing Workbook" course with one-on-one coaching, and educational content derived from my "Notebook/Workbook" series on photo projects. I will aggressively promote these offers, with 4-7 outreach attempts, including discounts and testimonials, leading up to four annual product launches (August 1st, November 1st, February 1st, May 1st), each preceded by two weeks of focused marketing. Course topics will cover photo editing, gear use, on-location management, and specialized setups like safari rigs, with a preference for pre-recorded content to leverage a "studio effect."
+
+* 🎯 **Refining the Business Model and Future Viability**
+My ultimate objective is to establish a business model centered on delivering media under contract, facilitated by streamlined, templated paperwork. I aim to use AppleScript to automate document generation, quickly populating forms with pre-defined text snippets. My billing structure will target a $490 per hour rate for editing services, aiming for $4,900 for a 10-hour project. An immediate priority is to create a dedicated `Wphoto documents` folder containing all essential templates, including booking agreements, contracts, invoices, and receipts, as my current billing process is too slow. Despite challenges in client acquisition, I remain open to job interviews as a supplementary path. While considering project management tools like Asana or monday.com, I am currently inclined to "roll my own" solution, embracing flexibility as a small shop. My short-term goal is to secure at least one additional fall wedding booking, ideally in September, to stabilize the business and ensure its continued viability.
+
+
+/
+
+
+
+
+
+It's 7:45 in the evening, Recording 76, and August 1st today—kind of trippy how quickly time flies. I've been thinking about a few different things, even as I consider walking over toward Pizza Thief in the next hour, perhaps near Burnside. A significant personal goal on my mind is figuring out how to get out and do more outdoor activities before the end of October.
+
+On the business front, I'm deep in thought about contact relationship management. I've been pondering various tools like the native Contacts app, Google Contacts, Gmail, or even specialized mail merge solutions. Ultimately, what I'm trying to achieve is a robust mail merge script, ideally an AppleScript, that can efficiently pre-format and arrange first and last names, along with context-based subject matter, into a form-like structure. This is precisely where I'm considering using AI. My vision is to feed it a single row from a spreadsheet and have an AI agent convert that data into the specific details for a form letter, then pass it to Apple Mail for sending out a newsletter.
+
+The content of these letters would be highly personalized. For example, a letter might read: "Hi [First Name], this is William Newman. I'm setting up Wphoto.co, a photo studio. We specialize in wedding, portrait, and commercial photography, alongside media and content management, and image editing. You should call me and book my services for prints, tech management, or IT project management, depending on your needs." Beyond the initial pitch, I also want to include a quick check-in: "Hey, how's it going? Is this still your best contact information?" This outreach would simultaneously target LinkedIn and their provided email address, ensuring maximum reach. To keep my personal network separate, I'll strive to clean out my local contacts, like family and close friends, from these business lists. The plan is to process contacts in batches of around 50, doing a couple of batches a day to efficiently complete the email sends.
+
+After the initial outreach, there will undoubtedly be a lot of back-and-forth, which highlights the need for a solid constituent relationship management (CRM) system. Perhaps this means I'll have two distinct projects: one for networking and another for the CRM itself. Using a separate inbox or email address for this work could be beneficial. The mail merge idea, driven by AI, would essentially take each line from a spreadsheet or CSV and, using a specific template, craft a unique and highly effective networking letter. I would then, in real-time, lay out that letter into a message and send it. This approach, like a "white supply" template, needs to be adaptable for multiple people. An Apple Mail merge script is essential, and I'm hoping for an adaptable AI tool that can work with four different unique modifiers, or even more, to tailor the messages further.
+
+I was recently thinking about the "customer journey," and it was a good idea to consider the entire process: how someone enters my business's marketing funnel, recognizes me as a photographer, sees enough compelling material (like a portfolio), and then contacts me. Once they reach out, my plan is to send a new client questionnaire. It's like a work application but framed as: "Hey, if you're interested, here's what we do: photos and digital services, with digital delivery via email from specified locations." The questionnaire would ask for details like the desired photo hours, location, and specific needs (e.g., family photos, specific locations). The billing for these services would be clearly outlined, and I'd implement discounts on top of the stated billing amount. I prefer to always bill at or above a certain price and then provide "tremendous discounts"—for instance, a $5,200 price reduced to $1,400 with a friends and family discount. This approach helps maintain discretion about product value.
+
+Optimizing my catalogs is another critical area. My archive catalog should ideally transition to an Apple Photos catalog, as it seems faster for certain tasks. However, I'm unsure how to transfer Lightroom raw files to Apple Photos while preserving adjustments. I've had some success saving XIF data as sidecar files in Lightroom, which helps. My overall approach to the studio is shifting towards using Apple Photos more, at least for finished albums and client deliverables. This allows for quick deployment of iCloud links as online galleries (available for 30 days) and easy creation of photo book layouts and monographs. For instance, the 40 photographs from last weekend should become a monograph delivered as a digital PDF viewing document for Apple Books or an iPad. A new rule I'm embracing is "no fancy decisions"—meaning no agonizing over fonts; I should stick with my existing systems.
+
+My current business operations also involve improving my financial and administrative processes. I have several spreadsheet invoices with good formulas that I need to utilize as template forms. I must ensure these formulas are preserved when I transfer them to Apple Numbers documents or import them into `only doc` items. I'm particularly interested in how formulas transfer when embedded in HTML. I'm exploring using `only doc` as a way to convert spreadsheets or Word documents into Markdown, allowing AI to process the document line by line and make necessary changes. This could be a game-changer, especially with Gemini's capabilities. I also need to prepare a folder of Wphoto documents, including booking agreements, contracts, and memos of understanding, along with invoices and receipts that can be generated much faster. Currently, billing is too slow; I need to streamline generating bills for clients like Moorhouse, Carolin, and Matthew. My goal is to bill $2,300 a month, accounting for VPN and PDF work for the office to maintain normalcy.
+
+I'm also working on a larger project: "Billy's Notes on Photography," which will be a "Billy's Workbook" or "Billy's Notebook." This could evolve into a series, with "Notebook" being a fieldbook of photos from various locations and "Workbook" focusing on how those photos were edited—more studio-based content. The idea is for these to be more journal-like, short musings, though I'm still evaluating their utility as full books. A key aspiration is to leverage AI to keyword images effectively, integrating this with iCloud. Many AI tools do this, but I need to understand the most effective format, especially for IPTC file format information for photographers, which includes contact and contract details. I'm looking for instructions on how AI can derive keywords from an image and how to embed this information accurately during export or saving from Lightroom.
+
+My focus has shifted from overthinking the "customer journey" to concentrating on new leads and contacts. My immediate goal is to find ways to contact all these people, get their updated information, and identify who is active. From a list of 2,000 people, I realistically expect no more than 10 to provide a first-level response. These active leads will then be moved into a HubSpot or Mailchimp free tier for newsletters or a more structured, scheduled follow-up marketing system. While personal interactions are best when clients contact me directly, for broader outreach, I plan structured campaigns. For example, I'm launching a course on photo and image editing workbooks with one-on-one coaching for a set fee. And just then, I spotted a little bunny near the creek—good job getting drinks! I like little bunny routes. I also plan to offer access to my "notebook" or "workbook" lessons on WMP photo projects through short domain setups. I'll present these offers multiple times (four to seven times), perhaps with discounts, testimonials, or urgency ("offer closing soon"). I envision four such product launches annually: August 1st, November 1st, February 1st, and May 1st, with two weeks of marketing leading up to the deadline. Course topics could include photo editing, gear use (cameras), on-location equipment management (like for a wedding), and specialized setups (e.g., a "war rig" for safari photography). These are broad ideas: composing, editing, gear, production, and content management.
+
+Ultimately, I want to be a professional delivering media under contract, which means having streamlined forms and letterhead templates ready to go. I'm wondering if AppleScript can pull snippets from my text-expanding app. If I were billing at $490 an hour for 10 hours, that would be $4,900 for editing, as outlined in my documents. I need to review those documents and get them set up, including a dedicated folder for Wphoto documents like booking agreements, contracts, and invoices. My current productivity for these tasks is low, and I need faster ways to generate these documents. I'm exploring if a dynamic spreadsheet could allow me to change a few values and have a document ready quickly. I've also been looking into my Employer Identification Number (EIN) and the process for "doing business as" (DBA) for the studio. It's crucial that I communicate my needs and put myself out there, letting people know I have these business types and paperwork templates ready. While I'm exploring tools like Asana or monday.com, I'm currently leaning towards "rolling my own" solution given my small shop size and desire for flexibility. Despite struggles in finding clients, especially for photo work, my goal is clear: provide documents of photographs and charge high prices for them, including raw files and asset management. For now, I should focus on relaxing a bit, but it would be really nice to secure just one more fall booking, like a wedding in September, to stay afloat. And, of course, if a job interview comes up, I'll take it.
+
+
+
+
+
+
+
+
+
+
+/
+
+
+
+
+
+
+
+
+# Goal: Maximize Outdoor Activities Before October's End I am actively trying to figure out how to "get out and do more outside stuff, more outdoor stuff before the end of October." This personal objective highlights a desire to engage with the physical environment and take advantage of the remaining good weather, reflecting a conscious effort to balance professional pursuits with personal well-being. #Date: 2024-08-01 #Priority: Medium #personalgoals #wellbeing #outdooractivities
+
+# Streamlining Client Outreach with AI-Powered Mail Merge My primary business focus is to "write a good mail merge script that can be a type of Apple script that can pre-format and arrange first name and last name and a context-based subject matter in something kind of like a form." This ambitious project aims to automate and personalize client communication, hinting at a scalable solution for business growth. #Date: 2024-08-01 #Priority: High #mailmerge #automation #clients #AI
+
+# AI Agent for Spreadsheet-to-Letter Conversion I am considering "using AI to do this," specifically saying, "here's a row of a spreadsheet. Take that, convert it to the details in this form letter as an AI agent and then send it over to mail for sending a newsletter." This outlines a concrete application of AI for efficient, personalized content generation from structured data. #Date: 2024-08-01 #Priority: High #AI #dataconversion #newsletter #workflow
+
+# Wphoto.co: Comprehensive Photo Studio Services I'm "setting up Wphoto.co. It's a photo studio. I'm selling wedding photos and portrait photos and commercial photos and media and content management and image editing." This defines the core offerings of the new business, showcasing a broad spectrum of services beyond traditional photography. #Date: 2024-08-01 #Priority: High #Wphoto #photographystudio #services #businessmodel
+
+# Multi-Channel Contact Verification and Business Outreach I plan to send a message like "hey how's it going? Is this still your best like contact information?" when "reaching out on maybe LinkedIn while also simultaneously reaching out to their provided email address." This two-pronged approach aims to verify contact details and ensure effective communication across professional platforms. #Date: 2024-08-01 #Priority: Medium #contactmanagement #LinkedIn #emailoutreach #networking
+
+# Batch Processing for Efficient Email Campaigns I will "really go down a spreadsheet with a group batching together something like 50 a day or 50 at a time and then doing something like a couple batches out a day." This strategy emphasizes a systematic, high-volume approach to email outreach, designed to maximize productivity and reach a large number of contacts consistently. #Date: 2024-08-01 #Priority: High #emailmarketing #productivity #batchprocessing #workflow
+
+# Constituent Relationship Management for Follow-Up Tracking After initial outreach, "there's gonna be a lot of like back and forth then after that so that's where I'm gonna have to like track if I'm keeping up with them that's where the idea of having like a constituent relationship management thing might be good." This identifies a critical need for a system to manage ongoing client interactions and maintain relationships effectively. #Date: 2024-08-01 #Priority: High #CRM #relationshipmanagement #clienttracking #businessstrategy
+
+# Separate Projects for Networking and CRM I'm considering "two projects of networking and then another project of a contact relationship management where I use like a separate inbox or email address to do a lot of the work in it." This distinction highlights a strategic separation of initial outreach from ongoing client management, potentially improving focus and organization. #Date: 2024-08-01 #Priority: Medium #projectmanagement #networking #CRM #emailorganization
+
+# AI-Powered Unique Networking Letter Generation "We're going to say hey from line one in the spreadsheet use that as context along with this template to write out a very good and unique networking letter." This details the specific role of AI in crafting personalized and distinct messages, moving beyond generic templates for outreach. #Date: 2024-08-01 #Priority: High #AIwriting #personalizedcommunication #networking #templates
+
+# Real-Time Layout and Manual Review of AI-Generated Letters After AI generates the letters, "I will take that in the in the real time and lay it out into a message and send it." This emphasizes a human-in-the-loop approach, ensuring quality control and personalized adjustments even within an automated system. #Date: 2024-08-01 #Priority: Medium #AIworkflow #qualitycontrol #humaninloop #emaildispatch
+
+# Need for AppleScript Mail Merge with AI Modifiers I "do need an apple a mail merge apple script that would be good for that and then I need probably a section where I can paste in one of four different unique modifiers unless there's a more adaptable way for an AI tool to work with this that's what I'm hoping for." This specifies the technical requirement for the mail merge and expresses optimism for AI's flexibility in personalizing content. #Date: 2024-08-01 #Priority: High #AppleScript #mailmerge #AIadaptation #customization
+
+# Customer Journey: From Marketing Funnel to Client Contact I was "thinking about customer journey earlier and it was a good idea you know it's like what is the process of someone getting into the marketing funnel of my business seeing that I'm a photographer seeing enough accountable material like a portfolio of photos that I'm a photographer they're able to contact along with my name." This defines the entire client acquisition process from initial awareness to direct engagement. #Date: 2024-08-01 #Priority: Medium #customerjourney #marketingfunnel #clientacquisition #photographybusiness
+
+# New Client Questionnaire for Service Definition Upon contact, I will "send them a questionnaire that's like for a new new client a new client questionnaire kind of like they're going to work but it's like hey if you're interested here's what we do it's photos and it's an unknown price but it's photos and it's digital services and it's digital delivery." This tool aims to streamline client onboarding by clearly defining services and gathering initial project requirements. #Date: 2024-08-01 #Priority: High #clientonboarding #questionnaire #servicerequirements #digitaldelivery
+
+# Strategic Discounting from High Base Prices I should "provide tremendous discounts that's how I should probably do it so it's just saying oh I'm billing you or the bill of sale is for $1,600 like I just did it's like the price is $5,200 with a friends and family discount." This outlines a pricing strategy where discounts are presented from a much higher initial price, offering perceived value while maintaining a minimum billing threshold. #Date: 2024-08-01 #Priority: High #pricingstrategy #discounts #valueperception #sales
+
+# Optimizing Photo Catalogs: Apple Photos vs. Lightroom My archive catalog "should probably shift over to being an apple photos catalog and then seems like the apple photos catalog is going to work out faster for those specific kinds of things and then for this one you might consider doing a catalog direct workflow in Lightroom." This indicates a strategic shift in photo management tools, aiming for efficiency based on the type of work. #Date: 2024-08-01 #Priority: Medium #photocatalogs #ApplePhotos #Lightroom #workflowoptimization
+
+# Challenge of Preserving Raw Edits in Cross-Platform Transfers "I don't really know how transferring things Lightroom raw files to going inside of apple photos is raw files with the adjustments intact I don't know how it works exactly and if it's complicated it might be hard to figure out how to how to preserve the raw edits." This identifies a significant technical hurdle in maintaining image quality and integrity when migrating between different photo editing ecosystems. #Date: 2024-08-01 #Priority: High #rawfiles #photoediting #data preservation #Lightroom #ApplePhotos
+
+# Saving XIF Data as Sidecar Files in Lightroom "I've been trying to save the XIF data as a sidecar file in Lightroom and this has helped some of what I'm doing." This details a specific technical solution being employed to preserve metadata and edits, addressing a part of the cross-platform transfer challenge. #Date: 2024-08-01 #Priority: Low #XIFdata #sidecarfiles #Lightroom #metadata
+
+# Studio Shift to Apple Photos for Finished Albums "I'm really going to try and shift over to being a little more apple photos and at least having like finished albums in apple photos." This signifies a strategic decision to standardize the delivery format for client-ready projects within the Apple ecosystem. #Date: 2024-08-01 #Priority: High #ApplePhotos #studio workflow #finishedalbums #clientdelivery
+
+# Deploying iCloud Links and Photo Book Layouts Finished albums will be "ready to deploy in iCloud links as galleries online for 30 days and ready to deploy as photo book layouts like those photo books I've had laid out before those monographs." This outlines the various digital and print output methods for client projects, leveraging Apple's ecosystem for convenience. #Date: 2024-08-01 #Priority: Medium #iCloud #photogalleries #photobooks #digitalproducts
+
+# Digital Product Delivery: PDF Monograph "Those 40 photographs should go into a monograph and be delivered as a digital product so that's probably one of the things that I'm going to do is like hey along with this you also get this PDF that's all of these photographs as a viewing document so it's not just the photographs you get PDF doc of it for apple books or something like that maybe it's like for an iPad." This specifies a new digital product offering—a PDF version of a photo monograph—for enhanced viewing experience on various devices. #Date: 2024-08-01 #Priority: High #digitalproducts #PDF #monograph #AppleBooks #iPad
+
+# "No Fancy Decisions" Rule for Design The "new rules" include "no fancy decisions," meaning "no weird fonts" and avoiding "spending a lot of time trying to figure out you know which of these three fonts it should be." This philosophical shift aims to reduce decision fatigue and prioritize efficiency in design choices. #Date: 2024-08-01 #Priority: Medium #designprinciples #efficiency #decisionmaking #simplicity
+
+# Preserving Formulas in Spreadsheet Invoices I need to "try and see if I can have these formulas preserved when I transfer them over to numbers documents I should see if they transfer when I import them to um only doc items." This highlights a crucial technical concern regarding the integrity of financial data during document format conversions. #Date: 2024-08-01 #Priority: High #spreadsheets #formulas #Numbers #onlydoc #dataintegrity
+
+# AI Processing of Markdown Documents from `only doc` I'm considering "using only doc to roll a spreadsheet or a word document into markdown and then have AI process the document in Zed line by line which is probably not that great I guess you can go into the lines and then I'll make those changes I hope and then um I can ask Zed to build that out better." This explores an innovative workflow where `only doc` converts existing documents to Markdown for AI-powered editing and refinement within the Zed editor. #Date: 2024-08-01 #Priority: Medium #AIediting #Markdown #documentconversion #Zededitor
+
+# Developing "Billy's Notes on Photography" Educational Series I need to "put together a large Billy's notes on photography so it's just going to be like a Billy's workbook or Billy's notebook there should probably be a series of notebook and a series of workbook." This outlines an ambitious content creation project, establishing two distinct educational formats for photography. #Date: 2024-08-01 #Priority: High #education #photography #contentcreation #workbook #notebook
+
+# AI-Powered Image Keywording for Photographers It would be "pretty cool if I can have an AI system apply keywords to the photographs um in a certain type of format." This expresses a desire for advanced AI assistance in automating image metadata, specifically for keyword application, indicating a need for structured output. #Date: 2024-08-01 #Priority: High #AI #imagekeywording #metadata #photographymanagement
+
+# Integrating IPTC File Format Information with AI "I need like a way to enter in the IPTC file format information in Lightroom so that it modifies all my photos to be very accurate to my photo studio now and you know sort of what else I can do there but I'd like to see that happen maybe I can get instructions on how to make the change to the files as I export them or the files as they're saved using the library module and then also how to use AI to drop a photo and have it derive the AI keywords for that image." This details a complex integration goal: using AI to populate professional IPTC metadata in Lightroom, ensuring accuracy for the photo studio's operational details. #Date: 2024-08-01 #Priority: High #IPTC #metadata #Lightroom #AI #photographymanagement
+
+# Shift Focus from Customer Journey to New Leads I need to "not really worry a lot about customer journey and I need to worry more about just like contacts of leads that are new leads from new contacts." This represents a tactical pivot from a broad theoretical framework to a more direct, action-oriented approach for client acquisition. #Date: 2024-08-01 #Priority: High #leadgeneration #customeracquisition #businessstrategy #focus
+
+# Estimating Lead Conversion Rate I don't "expect to be more than 10 so tops it seems like 2,000 people would probably in a minor way provide a first level response." This provides a realistic, albeit low, expectation for initial conversion from mass outreach, informing subsequent CRM efforts. #Date: 2024-08-01 #Priority: Medium #leadconversion #salesfunnel #expectations #outreachmetrics
+
+# Utilizing Free Tier CRM Systems for Active Leads "I'll put them into a hub spot or mail champ free tier mail system and either for a newsletter or for a multiple follow-up marketing system that should be probably more scheduled at my pace than theirs." This outlines the practical application of free CRM platforms for nurturing active leads with structured communication. #Date: 2024-08-01 #Priority: High #CRM #HubSpot #Mailchimp #emailmarketing #leadnurturing
+
+# Coaching Offer: Photo and Image Editing Workbook I'm launching a "course where you get to work with me and do photo and image editing workbook stuff and we're going to work through these things together and do one-on-one coaching and you can pay now this fee that's listed here for these coaching sessions." This defines a new, interactive educational product offering that includes personalized coaching. #Date: 2024-08-01 #Priority: High #coaching #photoediting #imageediting #educationalproducts #onlinecourse
+
+# Short Domain Setup for WMP Photo Projects "I have some short domain set up through that as a product or W photo whatever." This hints at leveraging dedicated web presences for specific product offerings or educational content related to photography projects. #Date: 2024-08-01 #Priority: Low #domains #productlaunch #webpresence #Wphoto
+
+# Multi-Touch Offer Promotion Strategy "I will provide that offer to them something like four or seven times like hey I have this offer hey remember I have this offer hey would it help if I give you a discount on this offer here's what other people are saying about this offer remember this offer is about to close and it will be closed for the year." This details an aggressive, multi-stage sales strategy to ensure maximum visibility and conversion for new product offerings. #Date: 2024-08-01 #Priority: High #salesstrategy #promotion #marketingcampaign #offerframework
+
+# Annual Product Launch Schedule "Actually how is four products like that that I offer um August 1st November 1st February 1st and May 1st and I mark it two weeks up into the start of the May 1st deadline of class." This establishes a clear, recurring schedule for product releases, creating a predictable cycle for marketing and sales efforts. #Date: 2024-08-01 #Priority: High #productlaunch #annualschedule #marketingcalendar #businessplanning
+
+# Diverse Photography Course Topics Proposed "I offered those subject matter classes probably one of them on photo editing probably one of them on photo equipment gear use as in cameras one of them as on location uh management of photography equipment in a professional setting like a wedding where you have to have all your batteries in a row and then go back to your truck another one where you're on safari and you're setting up a war rig of your truck to go out into the desert or the canyon or the forest or the backcountry or something like that or abroad." This outlines a broad curriculum for photography courses, covering technical, logistical, and specialized scenarios. #Date: 2024-08-01 #Priority: Medium #photocourses #curriculum #gearmanagement #onlocationphotography
+
+# Delivering Media Under Contract: Core Business Model "I want to be a guy delivering media under contract delivering media under contract as in through paperwork." This succinctly defines the fundamental business model: providing media services with formal, legally binding agreements. #Date: 2024-08-01 #Priority: High #businessmodel #contractwork #mediaproduction #legalframework
+
+# Automating Document Generation with AppleScript Snippets "I wonder if I can use Apple script to get to get that piece from that that one text expanding app that has snippets of changing pieces it was like 10 or 15 bucks might buy that too." This explores a specific technical solution to streamline document creation by integrating AppleScript with a text expansion tool for quick access to pre-defined content. #Date: 2024-08-01 #Priority: Medium #AppleScript #textautomation #documentgeneration #productivitytools
+
+# Billing Rate and Business Fee Structure "If I was selling at 490 an hour for 10 hours it would be 4900 dollars and I would bill the editing that would be my business fee." This clearly states the desired hourly rate and projected business fee for specific services, establishing financial targets. #Date: 2024-08-01 #Priority: High #billingrate #businessfees #financialtargets #editing
+
+# Organizing Wphoto Documents for Efficiency "I should set those up so I have a folder of W photo documents I should have some of the material available so that we can agree to a booking we can have a contract or memo of understanding um some of this stuff is going to be like optional to them but it's just going to be some part of it I do need like an invoice and receipt and I need ways to make those faster." This emphasizes the critical need for structured document organization and accelerated generation of essential business paperwork. #Date: 2024-08-01 #Priority: High #documentmanagement #Wphoto #contracts #invoices #efficiency
+
+# Overcoming Slow Billing and Achieving Monthly Income Target "Today I'm building I'm trying to build I haven't built because it's too slow because I'm too slow because I haven't I don't have a way of saying like give me 2400 dollars please so I have like a lot of like time in that but I need to make those document templates I need to bill for the 2300 dollars a month." This directly addresses the current bottleneck of slow billing and articulates a clear monthly income goal tied to efficient document generation. #Date: 2024-08-01 #Priority: High #billing #financialgoals #productivity #documenttemplates
+
+# Streamlining Client Billing for Specific Accounts "I need to bill out the moorhouse account the carolin account and the matthew account one day for moorhouse half and half is what my goal is for carolin and law office most of it was contacts and other and then the morning stuff I'm going to account as VPN and PDF work and that'll be built to the office so that things remain normal." This outlines specific client accounts and their respective billing structures, indicating a detailed approach to financial management. #Date: 2024-08-01 #Priority: Medium #clientbilling #accountmanagement #financialtracking #VPNwork
+
+# Researching Employer Identification Number (EIN) and DBA "I should look at my employer identification number I should see if I can do a like a new employee identification number as this business studio and then we'll see what what rules are around that doing business as you know it's like an abbreviation I don't really know how that works." This identifies a crucial administrative and legal step for formalizing the business entity, including understanding "Doing Business As" (DBA) regulations. #Date: 2024-08-01 #Priority: High #EIN #DBA #businessregistration #legalcompliance
+
+# Communicating Business Needs and Preparedness "I need to communicate my needs I need to put myself out there I need to communicate that I have these types of business and that I have these types of paperwork templates ready to go to communicate that back to those people." This highlights the importance of proactive, clear communication about available services and the professionalism of having prepared business documents. #Date: 2024-08-01 #Priority: High #businesscommunication #marketing #professionalism #readiness
+
+# Project Management Tool Selection: Asana/Monday.com vs. Custom Solution "Most of it should probably live inside something like a sauna or monday.com if there's a better one of the two probably separations of concerns is a good idea it probably does work out that like one of the standard tools is they're not good for a reason but I would like to avoid them and I'd like to kind of roll my own for a little while given that I'm a small kind of shop that can be flexible with the way I work with people." This reflects a contemplation of established project management tools versus a preference for a custom, flexible solution for a small business. #Date: 2024-08-01 #Priority: Medium #projectmanagement #Asana #mondaycom #customsolutions #smallbusiness
+
+# Pricing Strategy for Raw Files and Asset Management "I should charge for raw files at like a very high price and then list those as products that'll sell or asset management stuff." This outlines a specific pricing strategy for valuable digital assets, positioning them as distinct, high-value products. #Date: 2024-08-01 #Priority: High #rawfiles #assetmanagement #pricingstrategy #digitalproducts
+
+# Urgent Goal: Secure One Fall Wedding Booking "It'd be really nice to try and get a if I get one fall booking like one more wedding in September then I can stay important you know so." This articulates a clear, immediate business objective that would significantly impact the stability and perceived success of the venture. #Date: 2024-08-01 #Priority: High #weddingphotography #bookinggoals #businessstability #urgency
+
+# Openness to Job Interview Opportunities "If someone calls me back for a job interview I can take a job interview so see if something comes up." This indicates a pragmatic approach, keeping career options open alongside entrepreneurial endeavors, showcasing flexibility and resilience. #Date: 2024-08-01 #Priority: Low #jobsearch #careerdevelopment #flexibility #opportunity
+
+/
+
+
+
+
+
+
+/
+
+ Recording 76 it's 7.45 in the evening. Been thinking about a few different things. Kind of walking over toward the Pizza Thief direction at least in the next hour. Walks up to Burnside really August 1st today. Kind of trippy. Trying to think about how to get out and do more outside stuff, more outdoor stuff before the end of October I guess. Also thinking a bit about the like contact relationship management stuff. I guess probably just like the contacts app or the Google contacts app or Gmail or mail merge. I think what I'm trying to do is write a good mail merge script that can be a type of Apple script that can pre-format and arrange first name and last name and a context-based subject matter in something kind of like a form. This is where I'm trying to consider using AI to do this. You know I'll just kind of one by one say here's a row of a spreadsheet. Take that, convert it to the details in this form letter as an AI agent and then send it over to mail for sending a newsletter and it would be trying to send some letter that's like hi first name. This is William Newman. I'm setting up Wphoto.co. It's a photo studio. I'm selling wedding photos and portrait photos and commercial photos and media and content management and image editing and you should call me and book my services for getting prints or getting your tech managed or doing IT project management. I guess kind of depending on what you're most about and then sending a hey how's it going? Is this still your best like contact information? When reaching out on maybe LinkedIn while also simultaneously reaching out to their provided email address because that will go to their home and LinkedIn address and I'll use the LinkedIn address specifically and I'll try and clean it out of my local contacts so like my family and my specific close friends and I'll try and just really go down a spreadsheet with a group batching together something like 50 a day or 50 at a time and then doing something like a couple batches out a day and then having that be a completion of an email and then I guess there's gonna be a lot of like back and forth then after that so that's where I'm gonna have to like track if I'm keeping up with them that's where the idea of having like a constituent relationship management thing might be good so maybe it's two projects of networking and then another project of a contact relationship management where I use like a separate inbox or email address to do a lot of the work in it so maybe one of the ideas was to kind of work with that mail marriage that wouldn't really be it's going to be Zed and that spreadsheet or that csv so we're going to say hey from line one in the spreadsheet use that as context along with this template to write out a very good and unique networking letter and then I will take that in the in the real time and lay it out into a message and send it and I should probably do this for multiple people it should just really be like white supply you know like I have the other the other piece is just sort of a form and so that's that's where it's great to have the first name last name stuff format in then I can check it so I do need to do the mail marriage I do need an apple a mail merge apple script that would be good for that and then I need probably a section where I can paste in one of four different unique modifiers unless there's a more adaptable way for an AI tool to work with this that's what I'm hoping for so I was thinking about customer journey earlier and it was a good idea you know it's like what is the process of someone getting into the marketing funnel of my business seeing that I'm a photographer seeing enough accountable material like a portfolio of photos that I'm a photographer they're able to contact along with my name so like how does that happen then like once they say that I send them a questionnaire that's like for a new new client a new client questionnaire kind of like they're going to work but it's like hey if you're interested here's what we do it's photos and it's an unknown price but it's photos and it's digital services and it's digital delivery and it'll be email and it'll be from these places and what you want you want photos for a few hours at this location and you want to see for you're looking for a lot of family or a lot of whatever location or something then the billing for that is here so that's a way to do it and then we can do discounts on top of whatever the billing state is so I don't bill less than that I just provide tremendous discounts that's how I should probably do it so it's just saying oh I'm billing you or the bill of sale is for $1,600 like I just did it's like the price is $5,200 with a friends and family discount so that it's well I'm always you know $1,400 or something like that whatever my rent costs and then you're gonna have to be kind of discreet about your products so you're not like working through too much you need to optimize your catalogs so you have your archive catalog that you should be working in and really that should probably shift over to being an apple photos catalog and then seems like the apple photos catalog is going to work out faster for those specific kinds of things and then for this one you might consider doing a catalog direct workflow in Lightroom I don't really know how transferring things Lightroom raw files to going inside of apple photos is raw files with the adjustments intact I don't know how it works exactly and if it's complicated it might be hard to figure out how to how to preserve the raw edits I've been trying to save the XIF data as a sidecar file in Lightroom and this has helped some of what I'm doing I should consider if I should consider like how I'm approaching the studio stuff or like what I'm doing there I'm really going to try and shift over to being a little more apple photos and at least having like finished albums in apple photos and then having things ready to deploy in iCloud links as galleries online for 30 days and ready to deploy as photo book layouts like those photo books I've had laid out before those monographs you know whatever I had this last weekend those 40 photographs should go into a monograph and be delivered as a digital product so that's probably one of the things that I'm going to do is like hey along with this you also get this PDF that's all of these photographs as a viewing document so it's not just the photographs you get PDF doc of it for apple books or something like that maybe it's like for an iPad so like an iPad one and a PDF one PDFs probably best and then no fancy decisions is the new rules so that means I guess like no weird fonts um spending a lot of time trying to figure out you know which of these three fonts it should be is probably bad but I should probably kind of stick with what systems I've got I have a few spreadsheet invoices that I should definitely use is like um at least like template forms that I have that exist with good formulas that I should go back to if I need to use them again I should try and see if I can have these formulas preserved when I transfer them over to numbers documents I should see if they transfer when I import them to um only doc items I'm not really sure what happens to formulas and they get transferred in the html I'm trying to consider this as a way of using only doc to roll a spreadsheet or a word document into markdown and then have AI process the document in Zed line by line which is probably not that great I guess you can go into the lines and then I'll make those changes I hope and then um I can ask Zed to build that out better I should do it while I have Gemini working I need to put together a large Billy's notes on photography so it's just going to be like a Billy's workbook or Billy's notebook there should probably be a series of notebook and a series of workbook uh notebook should be fieldbook like uh like uh just a lot of different photos from places while it was out and then maybe like uh another version of that will be like ways I've edited those photos so it's more like studio based maybe they can both be called notebook so that they're not really totally like book level I guess this means that like they're gonna be more journal like or um like a lot of different kind of short musings on things but I don't know if it'll be I don't know if that's even really that useful you know I should really just go like full platform here is a book even though the internal contents of it it's really just going to be like a a picture monograph of a zone of photographs from something maybe the beach um maybe a broad topic maybe this is where I can get a lot of great AI to see the image and to keyword it that would be pretty cool if I can have an AI system apply keywords to the photographs um in a certain type of format you know that's what I'm trying to figure out is like what's the most effective kind of format for that type of thing and maybe it can do a lot of that in iCloud you know I'm not sure it seems like I can but it also seems like it doesn't really surface those keyword ideas for me so maybe there's a way I can do that with AI to use some kind of multimodal piece drop the picture of it um provide the best output I guess I can ask you know like what are the best like I need like a way to enter in the IPTC file format information in Lightroom so that it modifies all my photos to be very accurate to my photo studio now and you know sort of what else I can do there but I'd like to see that happen maybe I can get instructions on how to make the change to the files as I export them or the files as they're saved using the library module and then also how to use AI to drop a photo and have it derive the AI keywords for that image it seems like a lot of them do it for me but I don't really I think there's a difference between the keywords that I'm going to search for and the IPTC file format for photographers and stuff and have like the like information about contact and contract stuff in there so that's kind of what I was thinking about was that sort of the thing so it might work that way like I'm trying to work on some stuff but I just didn't really seem to come together I am yeah I need to I need to not really worry a lot about customer journey and I need to worry more about just like contacts of leads that are new leads from new contacts and so I think that like yes I need to generate a way to contact all of those people get their best updated information or to see like who's active and then out of that list if who's active which I don't really expect to be more than 10 so tops it seems like 2,000 people would probably in a minor way provide a first level response then I'll put them into a hub spot or mail champ free tier mail system and either for a newsletter or for a multiple follow-up marketing system that should be probably more scheduled at my pace than theirs you know because if they contact me I'll just be personal that's what it should be you know but for the ones that are set up I should have like a like the one I see you know hey I'm launching this course where you get to work with me and do photo and image editing workbook stuff and we're going to work through these things together and do one-on-one coaching and you can pay now this fee that's listed here for these coaching sessions hey little bunny there's a little bunny on this head in this creek good evening good job getting little drinks go this way I like little bunny routes but like here's a uh an offer to like look at my notebook or workbook and some lessons on like WMP working on photo projects so I have some short domain set up through that as a product or W photo whatever and then I will say I will provide that offer to them something like four or seven times like hey I have this offer hey remember I have this offer hey would it help if I give you a discount on this offer here's what other people are saying about this offer remember this offer is about to close and it will be closed for the year and so actually how is four products like that that I offer um August 1st November 1st February 1st and May 1st and I mark it two weeks up into the start of the May 1st deadline of class and then I offered those subject matter classes probably one of them on photo editing probably one of them on photo equipment gear use as in cameras one of them as on location uh management of photography equipment in a professional setting like a wedding where you have to have all your batteries in a row and then go back to your truck another one where you're on safari and you're setting up a war rig of your truck to go out into the desert or the canyon or the forest or the backcountry or something like that or abroad so what is it probably like ideas around composing photographs ideas around editing photographs ideas around gear and production and content management as another one you know like this you know some steps easy it's like uh like how do you how do you use the air table to an AI to project manager photo business and should use it for a photo book or should you just use it for wedding photo clients and what's like a more opinionated take than just like yeah I'm sure and then can you have that be a class worth of material or a book worth of material or a notebook worth of material or work book of material I don't think so I don't know a lot more work than I'm thinking and we'd really have to be like 10 spots we have to be probably like 500 bucks you know which no one would do yeah you don't do that if you're doing like a zoom workspace call which is also possible for sure you know contact people on linkedin get them on a zoom workspace and walk them through a presentation on photography I guess the prerecords are probably good because you get the studio effect my productivity is low I don't really be a video maker I want to be this is what I'm learning I want to be a guy delivering media under contract delivering media under contract as in through paperwork so I want to be able to accomplish forms as templates and letterhead to deliver over pretty easy documents that will say hi and uh you know like how can I how can we do this uh man I wonder if I can use Apple script to get to get that piece from that that one text expanding app that has snippets of changing pieces it was like 10 or 15 bucks might buy that too um if I was selling at 490 an hour for 10 hours it would be 4900 dollars and I would bill the editing that would be my business fee and I already paid different than that and that's in those documents I should look at those documents and work that out well I should set those up so I have a folder of W photo documents I should have some of the material available so that we can agree to a booking we can have a contract or memo of understanding um some of this stuff is going to be like optional to them but it's just going to be some part of it I do need like an invoice and receipt and I need ways to make those faster today I'm building I'm trying to build I haven't built because it's too slow because I'm too slow because I haven't I don't have a way of saying like give me 2400 dollars please so I have like a lot of like time in that but I need to make those document templates I need to bill for the 2300 dollars a month I need to bill out the moorhouse account the carolin account and the matthew account one day for moorhouse half and half is what my goal is for carolin and law office most of it was contacts and other and then the morning stuff I'm going to account as VPN and PDF work and that'll be built to the office so that things remain normal looking for another month and then yeah I need faster ways to do this you know it's like if I had like a more dynamic spreadsheet of it I could just like change the the you know a couple values and then have a document ready to go but I don't I think though I have just purchased into this and then I can also have other documents on top of that that I can send out as well which would be fine but I'm never going to have any business anyway so it doesn't matter I should look at my employer identification number I should see if I can do a like a new employee identification number as this business studio and then we'll see what what rules are around that doing business as you know it's like an abbreviation I don't really know how that works I need to communicate my needs I need to put myself out there I need to communicate that I have these types of business and that I have these types of paperwork templates ready to go to communicate that back to those people most of it should probably live inside something like a sauna or monday.com if there's a better one of the two probably separations of concerns is a good idea it probably does work out that like one of the standard tools is they're not good for a reason but I would like to avoid them and I'd like to kind of roll my own for a little while given that I'm a small kind of shop that can be flexible with the way I work with people um and so it's fun to use like a saunfrew but maybe try a couple of the different tools I don't know what's going on though I don't know why I can't find uh clients or work so we'll see for photo stuff it's like it's just documents of photographs and I provide invoices or bills of sale for those as products and I charged high for them so I should charge for raw files at like a very high price and then list those as products that'll sell or asset management stuff you know anyway I should go and relax focus I guess for a bit but it'd be really nice to try and get a if I get one fall booking like one more wedding in September then I can stay important you know so and if someone calls me back for a job interview I can take a job interview so see if something comes up 
+
+
+
+
+////////////////
+
+
+
+
+
+
+
+
+
+
+
+///////::/:/
+
+
+￼
+￼
+￼
+

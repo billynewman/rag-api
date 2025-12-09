@@ -1,0 +1,175 @@
+Title: 6-23-25Created: 2025-06-23 11:20:40 AMModified: 2025-06-23 4:59:17 PM--------------------------------------------------6-23-25
+
+
+
+Today is Mon, Jun 23
+
+🏖 The Weather Will Be
+🌤The weather is currently: 70.034°F
+🔥High: 77.828°F
+❄️Low:  52.808°F
+
+📅 Today's Calendar
+
+📉Overdue:
+Start tax documents today.
+. 🧹 "Sweep the floor"
+
+
+
+
+
+
+
+
+11:30 AM at home at Mac book pro filling out calendar listening to Zachariah study chapter 1314 need to stop working with Indian recruiters. They are all a waste of time they do not listen they take up too much time. I never get an interview. I must focus on local only jobs. I must focus on specific reaching out to individuals. I need to focus on the money I can make from the job I am working. I need to finish my work with the photos. I need to see if I can get a 5 x 7 or 8 x 10 print. 
+
+I have made the prints for Carolyn. I will review them before I go to the office at one. I need to leave there in an hour. 
+I want to eat breakfast
+
+1:59 pm I am now at the law office. I am listening to Zephaniah bible study. I have the prints for cwm. I am working on gathering a template to email out to erica . Next I am trying to open a questionnaire and find a programing error in the first born and financial advisor fill box is miss programed. Then I need to follow up on fax scan to email program issue. How is it configured around the company. 
+
+
+PDF acrobat pro do I need it to work on pdf fillable docs? Yes? 
+
+
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Why Does the Honda Accord Navigation System Ask for a Blank USB Drive?
+The Honda Accord navigation system requests a blank USB drive as part of the map update process because it uses the drive to:
+Export specific vehicle/navigation system information (such as the VIN and current map version) from your car to the USB drive.
+Allow your computer to recognize your vehicle and download the correct map update files for your specific navigation system358.
+This initial step ensures that the update you download matches your car's hardware and software requirements.
+Where Do You Insert the USB Drive?
+Insert the blank USB drive into the data USB port of your Honda Accord. This port is usually located in the center console or near the infotainment system screen. It is distinct from charging-only USB ports; look for a port labeled with a smartphone or data icon658.
+Refer to your vehicle’s owner’s manual if you are unsure which port to use.
+Step-by-Step Instructions to Update Your Honda Accord Navigation Maps
+1. Prepare a USB Drive
+Use a blank USB drive with at least 16GB (some models require 32GB) formatted to FAT32156.
+2. Export Vehicle Data
+Insert the USB drive into the data USB port in your vehicle.
+On the navigation screen, go to the menu and select Settings > Device > Update Map (menu names may vary by model/year).
+Follow the prompts to export the vehicle’s navigation data onto the USB drive. Wait for confirmation that the data has been written to the drive58.
+3. Download Map Update on Your Computer
+Remove the USB drive from your vehicle and insert it into your computer.
+Go to the official Honda navigation update website (such as Garmin.com/honda or the Honda Toolbox site, depending on your system)38.
+Download and install the required software (Garmin Express or Honda Toolbox).
+Use the software to detect the USB drive, verify your vehicle, and download the latest map update files onto the USB drive38.
+4. Install the Update in Your Vehicle
+Safely eject the USB drive from your computer and return to your car.
+With the engine running and the vehicle in park, insert the USB drive into the same data USB port.
+On the navigation screen, select Settings > Device > Update Map, and follow the on-screen instructions to start the update process. The update may take 20–60 minutes56.
+Once complete, you’ll receive a confirmation message. Remove the USB drive6.
+Can Honda Accord Map Updates Be Done Over-the-Air (Wireless)?
+Most Honda Accord models do not support wireless (over-the-air) map updates; updates must be performed via USB as described above64.
+Some newer Honda models may allow system software updates over Wi-Fi, but navigation map updates typically still require a USB drive to transfer data between your vehicle and a computer64.
+Always check your owner’s manual or the on-screen instructions to confirm if your specific model supports OTA updates.
+Summary Table: Honda Accord Navigation Map Update
+￼
+If you have further questions or run into issues, consult your Honda owner’s manual or visit the official Honda navigation update support page for troubleshooting help26.
+https://support.garmin.com/en-US/?faq=inanOmVBKU3Z1MQVDmIUG8
+https://support.garmin.com/en-US/?faq=8vzoH5r1tRANWNbfmAyxvA
+https://www.youtube.com/watch?v=rgLTD36cnvg
+https://usb.honda.com
+https://www.youtube.com/watch?v=ZI2Morg8PT0
+https://hondanavi.navigation.com/static/WFS/Shop-HondaNA-Site/-/Shop-HondaNA/en_US/Documents/Bonneville-manual.pdf
+https://www.frankletahonda.com/how-to-update-your-honda-navigation-system-in-a-few-steps/
+https://www.youtube.com/watch?v=xVRCZwpmKAA
+https://www.techinfo.honda-eu.com/sites/default/files/2024-05/here-navigation-services-and-updates.pdf
+
+
+
+
+
+-
+
+
+
+
+-
+
+Summary: 📝 I'm at home on my MacBook Pro at 11:30 AM, filling out my calendar while listening to Zachariah study chapter 13-14. 🚫 I need to stop working with Indian recruiters because they are all a waste of time, don't listen, take up too much time, and I never get interviews from them. 🎯 I must focus exclusively on local jobs only and reach out to specific individuals directly. 💰 I need to concentrate on maximizing the money I can make from my current job. 📸 I have work to finish with photos and need to determine if I can get 5x7 or 8x10 prints made. ✅ I made prints for Carolyn and will review them before heading to the office at 1 PM. 🍽️ I want to eat breakfast before leaving in an hour. 🏢 At 1:59 PM I'm now at the law office listening to Zephaniah bible study with Carolyn's prints in hand. 📧 I'm working on creating an email template for Erica and troubleshooting a programming error in a questionnaire's "first born and financial advisor" fill box. 🖨️ I need to follow up on the fax scan-to-email program configuration issue and determine if I need PDF Acrobat Pro for fillable documents.
+Action Items:
+🚫 Stop accepting work from Indian recruiters immediately
+🎯 Focus job search efforts exclusively on local opportunities
+📞 Reach out directly to specific individuals for job opportunities
+💰 Identify ways to maximize income from current work position
+📸 Complete outstanding photo work projects
+🖼️ Investigate pricing for 5x7 or 8x10 print options
+👀 Review Carolyn's prints before 1 PM office departure
+📧 Finish creating email template to send to Erica
+🔧 Fix programming error in questionnaire's "first born and financial advisor" fill box
+📠 Troubleshoot and resolve fax scan-to-email program configuration company-wide
+💻 Determine if PDF Acrobat Pro purchase is necessary for fillable document work
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,423 @@
+Title: 3-12-2024Created: 2024-03-13 9:48:21 AMModified: 2024-03-13 11:57:22 AM--------------------------------------------------3-12-2024
+
+
+
+
+
+
+
+
+
+
+
+Wake up
+Scheduled: Mar 12, 2024 at 6:30 AM to 6:45 AM
+
+Morning Writing
+Scheduled: Mar 12, 2024 at 6:45 AM to 7:00 AM
+
+Weight lift / stretch
+Scheduled: Mar 12, 2024 at 7:00 AM to 7:30 AM
+
+shower / shave / 
+Scheduled: Mar 12, 2024 at 7:30 AM to 7:45 AM
+
+make coffee
+Scheduled: Mar 12, 2024 at 7:50 AM to 8:00 AM
+
+Dress
+Scheduled: Mar 12, 2024 at 8:00 AM to 8:30 AM
+
+[ Ai LLM ] study prompt scripting 
+Scheduled: Mar 12, 2024 at 8:15 AM to 8:30 AM
+
+
+Get outside
+Scheduled: Mar 12, 2024 at 8:30 AM to 8:45 AM
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+
+
+### Summary:
+🛌 I'm feeling comfortable in my room, reflecting on my day ahead and aiming to let go of yesterday's struggles.
+📅 Yesterday, my energy felt scattered, and I noticed the lingering effects of an alcohol hangover, which I aim to avoid for better clarity and productivity.
+🚶‍♂️ To counteract my lack of motivation, I plan to incorporate an early morning walk as part of my routine to kickstart my day with some exercise.
+✍️ I managed to transcribe my notes and work on my journal, alongside making progress on my unemployment file, which needs follow-up.
+🏞️ During a walk to the Witch's Castle, I had a productive resume writing session, focusing on outlining valuable experiences from my past jobs.
+📝 I'm set on updating my resume for the Health and Human Services section and making necessary edits on LinkedIn and other platforms.
+🤖 There's an AutoApply bot configuration file that requires my attention, aiming to streamline my job application process.
+🧠 I'm contemplating the mental models that complicate my life, recognizing the need to simplify my approach to challenges.
+❤️ Reflecting on my past relationships and the constraints I've placed on them, I'm questioning the rigid standards I've adhered to.
+🔄 I'm reevaluating my approach to relationships and dating, aspiring to meet new people and explore different facets of myself.
+
+### Action Items:
+1 📅 Follow up on the unemployment file today.
+2 🚶‍♂️ Go for an early morning walk to clear the mind and start the day with some exercise.
+3 🛁 Return from the walk, take a shower, and dress nicely to feel more activated and ready for the day.
+4 🏋️‍♂️ Incorporate some home exercise routines to maintain physical health.
+5 ✍️ Dedicate time for writing at home, focusing on personal and professional development.
+6 📝 Complete the resume update for the Health and Human Services section.
+7 💼 Update the LinkedIn profile and PDF version of the resume to reflect the latest achievements and experiences.
+8 🤖 Edit the configuration file for the AutoApply bot to enhance job application efficiency.
+9 🧠 Reevaluate the mental models that contribute to a neurotic or complicated approach to life and work towards simplifying them.
+10 ❤️ Reconsider the constraints placed on past relationships and open up to the possibility of meeting a diverse range of people.
+11 📆 Plan to date more actively this week and in the future to explore new types of relationships and parts of myself.
+12 🚶‍♂️ Make the morning walk a consistent part of the daily routine for ongoing benefits.
+13 📖 Spend some time journaling each day to reflect on progress and mental states.
+14 🏞️ Use walks in nature as opportunities for creative thinking and problem-solving, particularly for tasks like resume writing.
+15 💡 Contemplate and challenge the standards and "rules" previously applied to relationships to foster more genuine connections.
+16 🕵️‍♂️ Investigate and understand personal beliefs about relationships, marriage, and what counts as a significant other.
+17 🤔 Reflect on the role of religion and personal values in shaping views on relationships and commitment.
+18 🔄 Continuously update and refine professional documents like resumes to stay prepared for opportunities.
+19 📲 Explore and possibly update other professional networking platforms in addition to LinkedIn.
+20 🧐 Review bullet points and notes made over the last few days for any additional tasks or insights that may be beneficial.
+21 🤲 Embrace a more straightforward approach to life's challenges, avoiding overcomplication.
+22 💬 Engage in conversations and activities that challenge existing viewpoints, especially regarding relationships and self-imposed rules.
+23 🌐 Utilize online resources and communities for resume building and job search strategies.
+24 ⚙️ Regularly review and adjust the settings of productivity tools like the AutoApply bot to align with current goals.
+25 📚 Research and understand more about the concepts that have been influencing thoughts and actions, such as predestination and free will.
+
+
+### Action Items (continued):
+26 🍳 Prioritize eating a healthy breakfast to improve mental state and energy levels.
+27 📆 Reflect on the need for more outdoor activities and social engagement, especially on weekends.
+28 🔄 Reassess daily routines to incorporate errands and outdoor time for a balanced lifestyle.
+29 📱 Reach out to friends more regularly to maintain and strengthen social connections.
+30 🎧 Download and organize ASMR abstract podcast files to aid relaxation and sleep.
+31 🧹 Schedule a cleaning session for the house, including sweeping, vacuuming, and wiping down surfaces.
+32 🍽️ Catch up on washing dishes to maintain a clean and organized kitchen environment.
+33 💡 Fix or re-wrap the spiral purple light to enhance home ambiance.
+34 🎙️ Record audio for projects or personal reflection to facilitate creative expression.
+35 ✏️ Transcribe recorded audio and utilize GPT for note-taking and idea development.
+36 📚 Revisit and review previous journal entries for insights and reflection on personal growth.
+37 🥤 Consider incorporating seltzer juice into the daily routine for hydration and variety.
+38 🖥️ Set up the media center computer, ensuring functionality for entertainment and work.
+39 🔥 Install and set up the fireplace media for a cozy home environment.
+40 🖼️ Organize and display pictures to personalize and enhance living spaces.
+41 ✂️ Research haircut options and schedule an appointment for personal grooming.
+42 📈 Create a CSV file for organizing data or tasks, enhancing productivity and management.
+43 🎵 Download music from various bands to diversify personal playlists and enhance the listening experience.
+44 📱 Update the music library on the phone with a selection of classic and always enjoyable albums.
+45 🤔 Consider the quantity and type of music to keep on the phone for a balanced and enjoyable collection.
+46 🚶 Start the day actively by getting on feet and moving, even if it's just walking to another room.
+47 🚽 Include a routine bathroom visit in the morning schedule, possibly incorporating a weigh-in for health monitoring.
+48 ⚖️ Log weight and other health data regularly for tracking and motivation, ensuring accuracy in measurements.
+49 📝 Keep specific day notes in a journal or digital app to track health data and personal milestones.
+50 🕰️ Adjust to the new daylight savings time schedule, making the most of extended daylight hours in the afternoon.
+51 🌸 Make spring break plans, considering destinations like Southwest Arizona, New Mexico, or California for exploration and growth.
+52 🌆 Research city areas for potential relocation or lifestyle enhancement, aiming for a more fulfilling life experience.
+53 📚 Limit self-reflection time to ensure productivity and forward momentum, aiming for a concise daily practice of recording and dumping thoughts.
+54 🔄 Find ways to feel more activated and engaged in daily activities, reducing the emphasis on excessive writing or thoughtfulness.
+
+### Action Items (continued):
+55 🕰️ Dedicate a focus session to plan the day and identify desired outcomes to enhance productivity.
+56 ✂️ Eliminate unnecessary to-do list items to streamline daily tasks and improve focus.
+57 🌞 Take moments throughout the day to meditatively appreciate the current phase of life and its comforts.
+58 💔 Accept and process the end of a relationship with Marina, acknowledging the deceit and lack of alignment in values and goals.
+59 🙅‍♂️ Recognize the importance of ending relationships that do not contribute to personal growth and happiness.
+60 🧐 Reevaluate personal standards for partners, focusing on mutual respect, honesty, and shared values.
+61 🚫 Identify and cease any destructive patterns in relationships, such as overlooking serious flaws or making excuses for unacceptable behavior.
+62 🗣️ Consider seeking mature, supportive associates outside of the family circle to gain perspective and advice.
+63 🎯 Focus on personal growth and happiness without feeling the need to prove anything to others, embracing self-worth at the current age.
+64 📢 Adopt a stance of respect and assertiveness in interactions, ensuring personal boundaries are recognized and respected.
+65 🎙️ Produce podcast content, utilizing text and audio work to master and publish episodes.
+66 📹 Conduct video tests for camera capture setups to ensure quality and functionality for content creation.
+67 🛒 Place an Amazon order for essential equipment, including a wand, headphone earmuff, microphone cable, and power strips, considering the need for batteries.
+68 🏋️‍♂️ Incorporate physical activity into the routine, possibly lifting weights twice in the day.
+69 🎧 Focus on podcast audio production, prioritizing this task for the day's creative output.
+70 💰 Follow up on setting up direct deposit to ensure financial transactions are streamlined.
+71 📅 Organize upcoming dates and commitments to maintain clarity and prioritize important engagements.
+72 ✍️ Work on resume writing, focusing on articulating skills, experiences, and achievements to support job applications.
+73 📝 Transcribe morning pages and review for insights, actions, and reflections to guide personal and professional development.
+74 🚶‍♂️ Commit to a walk or hike to engage with nature, clear the mind, and stimulate creativity.
+75 ❓ Regularly question self-imposed restrictions or behaviors that may not be necessary or beneficial, distinguishing between personal preferences and meaningful principles.
+
+### Action Items (continued):
+76 🤔 Reconsider the impact of personal beliefs and practices, such as celibacy outside of marriage, on mental health and relationship satisfaction.
+77 💔 Accept the emotional toll and reality of breakups, acknowledging personal feelings without expecting universal agreement or support.
+78 🌟 Embrace the idea that not all relationships are meant to last, focusing on personal growth and future happiness rather than past failures.
+79 🚫 Identify and distance oneself from negative social circles and influences that do not contribute to personal well-being.
+80 💌 Recognize the importance of genuine connections in relationships, rather than staying in unhealthy situations out of obligation or expectation.
+81 😔 Process feelings of sadness and betrayal from past relationships, acknowledging the need for closure and healing.
+82 🔄 Reevaluate the approach to relationships and the expectations placed on partners, particularly regarding religious and moral standards.
+83 🤲 Extend kindness and understanding to oneself and others, moving away from judgment and harshness based on differing beliefs or lifestyles.
+84 🛑 Reconsider the notion of being "willfully cruel" to non-Christians or those with different beliefs, focusing on empathy and understanding.
+85 🙏 Reflect on the concept of forgiveness and redemption, both for oneself and others, regardless of past mistakes or differences.
+86 🎭 Explore the possibility of dating and forming new relationships without the pressure of conforming to past self-imposed restrictions.
+87 💬 Address and resolve past traumas and issues within relationships, such as instances of abuse, to move forward in a healthy manner.
+88 🏋️‍♂️ Encourage and support partners in their personal growth and contributions, valuing effort and commitment over material benefits.
+89 📈 Focus on building relationships with individuals who share similar values and work ethics, moving towards mutual respect and support.
+90 🕊️ Seek peace and resolution from past relationships, allowing for personal growth and the pursuit of happiness with new partners or independently.
+91 🎉 Celebrate newfound financial stability and independence, appreciating the freedom and opportunities it brings for personal fulfillment and joy.
+
+
+### Action Items (continued):
+92 💡 Embrace financial wisdom to maintain stability and quality of life, avoiding the pressure to conform to others' past experiences.
+93 🔄 Remind oneself of personal achievements and unique qualities, focusing on self-worth rather than external judgments.
+94 🛌 Practice self-compassion and patience, especially during periods of intense work or stress, to maintain mental health and productivity.
+95 🎙️ Streamline podcast production to make it a consistent and manageable part of the routine, utilizing efficient recording setups.
+96 📚 Leverage simple, hands-free methods for content creation to enhance comfort and focus during recording sessions.
+97 🖥️ Explore the use of multimedia setups like MX Linux with visual elements like fireplace videos to create a cozy environment.
+98 💾 Consider downloading and organizing media content locally for ease of access and use in creating a pleasant atmosphere.
+99 📸 Plan a photo slideshow as part of the day's media experience, integrating personal elements into the workspace.
+100 🛠️ Perform maintenance and updates on tech setups like the Fragrant Cavity and Umbral Lab.local systems to ensure optimal performance.
+101 💽 Evaluate the need for expanded storage solutions, possibly upgrading to a larger drive for server use during the next system rebuild.
+102 🎧 Listen to Linux and tech podcasts for inspiration and ideas for personal content creation, focusing on areas of interest.
+103 📹 Conduct video tests to explore different content formats and technical setups, aiming for quality and viewer engagement.
+104 📝 Utilize GPT models and other AI tools to enrich podcast content with relevant information and context, enhancing the listener experience.
+105 🚿 Plan breaks and personal care into the schedule, ensuring a balance between work and well-being to maintain energy and creativity.
+
+
+
+
+
+
+-
+
+
+🌞 Thesis: Beginning a new day with intention and reflection sets a positive tone. The morning brings an opportunity to leave yesterday's challenges behind and focus on the positives of a new day. Despite the lingering effects of a weekend hangover and a scattered energy, there's a determination to rise and embrace productivity.
+🔄 Thesis: Recognizing and addressing personal challenges is key to growth. Reflecting on self-imposed challenges and mental models reveals a tendency to complicate life unnecessarily. This introspection is crucial for navigating away from patterns that hinder personal growth and genuine connections.
+💡 Thesis: Engaging in productive activities fosters a sense of accomplishment. Recording notes, handling unemployment paperwork, and brainstorming for a resume update are achievements that counteract feelings of sluggishness. Incorporating an exercise routine and stepping out for walks are identified as strategies to combat morning inertia.
+🌱 Thesis: Exploring new perspectives in personal relationships opens pathways to genuine connections. Past constraints in dating, driven by rigid criteria, are recognized as restrictive. Embracing a more open approach to relationships is seen as a step towards finding companionship that transcends arbitrary standards.
+🔄 Thesis: Reconciling with past experiences enhances personal development. Acknowledging the significance of past relationships, despite their challenges, is essential for moving forward. This realization underlines the importance of expanding social horizons and actively engaging in the dating scene.
+📚 Thesis: Daily routines and hobbies contribute to overall well-being. Engaging in tasks like cleaning, audio recording, and ensuring a balanced lifestyle with rest and nutrition are highlighted as beneficial. Leisure planning, such as setting up a media center or exploring new music, adds enjoyment.
+🚀 Thesis: Embracing change and planning for the future energizes life with new possibilities. Adjusting to daylight savings and considering spring break plans in new destinations like Southwest Arizona or California are seen as opportunities for growth and exploration.
+📝 Thesis: Morning reflections serve as a constructive tool for clarity and intention setting. The practice of writing morning pages is valued for its ability to clear the mind and focus on embracing the day's possibilities, ensuring that introspection is constructive.
+
+
+
+☕ Thesis: Starting the day with focused intentions and a streamlined to-do list enhances productivity and satisfaction. The day begins with the goal of shedding resistance, aiming to foster a productive mindset. A morning routine, including a revitalizing cup of coffee and physical activity, sets the stage for a day focused on achieving tangible goals, such as podcast work and administrative tasks, despite the winter's temptation to retreat.
+🎭 Thesis: Personal relationships, marked by unmet expectations and diverging paths, offer valuable lessons in acceptance and growth. The relationship with Marina, characterized by painful truths and unmet expectations, highlights the common yet challenging human experience of dealing with deceit and departure in relationships. This introspection leads to a critical evaluation of personal actions, emphasizing the importance of realistic expectations and mutual respect in partnerships.
+🌱 Thesis: Embracing authentic values and aspirations is crucial for personal liberation and growth. A moment of contemplation reveals the need to distinguish between genuine moral obligations and self-imposed rules. This discernment is aimed at freeing oneself from unnecessary burdens, focusing on meaningful work, creative projects, and living a life aligned with true personal values.
+💔 Thesis: Navigating the aftermath of relationships and past choices reveals the complexity of personal growth and social dynamics. Reflecting on past relationships, particularly the practice of abstinence and its impact, underscores the importance of fulfilling connections and the complexity of navigating breakups within the social landscape, where empathy and understanding are often lacking.
+❤️ Thesis: Rebuilding life with genuine connections and aligned experiences is the path forward after heartache. The decision to exclude Marina from life, rooted in self-preservation and the desire for a mutually respectful partnership, marks a turning point towards rebuilding a life filled with meaningful relationships, work, and experiences that resonate with core values, emphasizing the importance of mutual love and respect in any relationship.
+
+
+
+🛤️ Thesis: Embracing the uniqueness of one's journey is essential for overcoming self-doubt and comparison. The text begins by addressing the common challenge of comparing one's financial and personal growth to others, emphasizing the importance of recognizing the individuality of each person's path. It highlights the counterproductivity of feeling "behind" and advocates for valuing personal achievements and circumstances.
+🧘 Thesis: Finding a balance between productivity and self-care fosters sustained motivation and creativity. The writer reflects on their independence and intelligence, stressing the deliberate choices made in shaping their life. There's a focus on maintaining productivity in passion projects, like podcasting, without succumbing to the pressure of unrealistic expectations, underlining the need for gentleness and balance.
+🎙️ Thesis: Leveraging a simple and efficient setup enhances the joy and ease of content creation. The ease of podcasting with a streamlined audio-only setup is celebrated for its liberating effect on content creation. This section outlines how the simplicity of the system supports a natural flow of ideas and plans to use this advantage for consistent and fulfilling content production.
+💻 Thesis: Crafting an inspiring work environment is pivotal for creative and technical endeavors. The narrative then moves to the writer's tech setup, including the use of MX Linux and a virtual fireplace, highlighting the importance of a functional yet pleasant workspace. Exploring enhancements and efficient maintenance of tech systems is seen as crucial for supporting creative projects.
+🌱 Thesis: The potential for future projects excites and motivates continued exploration and innovation. Looking forward to the growth of podcasting and other tech projects, the writer considers a range of topics for future content. The incorporation of innovative tools like GPT for research is anticipated to enrich the content, reflecting a commitment to engaging and informative exploration.
+⚡ Thesis: Dedicating time to content creation today lays the foundation for a meaningful connection with the audience. The focus for the day is set on recording and compiling segments for podcast episodes, with an emphasis on creating a repository that resonates with listeners and mirrors the writer's tech journey. This endeavor is framed as not just content production but as building a shared knowledge base.
+🌿 Thesis: Taking time to recharge is as important as engaging with creative projects. The session concludes with a reminder of the joy and satisfaction derived from creative work, coupled with the importance of recharging. The transition from work to personal time, marked by a refreshing shower, symbolizes readiness for the next part of the day, closing with a farewell and a promise to share more in the future.
+-
+
+
+
+
+-
+
+
+
+
+Hello and thank you for tuning into the morning pages, recorded on March 11th, 2024. It's a Monday morning, and I'm starting my day in the comfort of my room, nestled on my bed. Today, I'm determined to rise soon, leave behind the remnants of yesterday, and focus on the positives of a new day. Yesterday was a mix; while I managed to accomplish some tasks, my energy felt scattered, a contrast I aim to adjust today.
+
+Reflecting on the weekend, I've noticed the sluggish aftermath of an alcohol hangover, which seems to dull my morning sharpness. This feeling reminds me of summer days filled with a lack of clear motivation, despite the urge to be productive. However, I did manage to record and transcribe my notes, attend to my unemployment paperwork, which requires a follow-up today, and spend some time journaling. I also made an effort to step out for walks, recognizing the need to break away from the morning inertia and possibly incorporate an exercise routine to kickstart my day.
+
+During a walk to Witch's Castle yesterday, I engaged in a productive resume writing session, focusing on extracting valuable stories and skills from my past roles, particularly for the Health and Human Services section. This verbal brainstorming is a step towards refining my resume, which I plan to update on LinkedIn and other platforms.
+
+Amidst these reflections, I pondered on the self-imposed challenges that complicate my life, akin to playing on a harder mode. This introspection leads me to question the mental models that add unnecessary complexity to my endeavors. It's crucial for me to navigate away from such patterns, as they hinder not only my personal growth but also my pursuit of genuine connections and experiences.
+
+In my personal life, especially regarding relationships, I've encountered constraints that seem to stem from rigid criteria—like seeking partners who fit a very specific mold, which in retrospect, seems more restrictive than beneficial. This realization prompts me to embrace a more open and exploratory approach to dating, with the hope of finding someone whose company I genuinely enjoy, beyond the checkboxes of arbitrary rules.
+
+As I venture into this week, I'm encouraged to broaden my social horizons and express a more diverse aspect of myself. It's a journey towards finding balance, understanding, and maybe, a new chapter in the book of my life.
+
+
+
+As I reflect on past relationships and personal challenges, I recognize the need to reconcile with the reality that some experiences, although not successful, were significant parts of my journey. It's essential to acknowledge both the good and the challenging aspects, without letting the difficult times overshadow the growth they brought. Despite certain relationships not aligning with my initial expectations—lacking in shared values or future goals—it's crucial to move forward without dwelling on what could have been.
+
+Embracing the present, I'm committed to expanding my social circle and exploring new connections. It's time to prioritize meeting new people and engaging in the dating scene more actively, as I owe it to myself to seek out fulfilling relationships and experiences.
+
+In my quest for personal development, I continuously question what might be making life more complicated than necessary. Identifying and letting go of negative thoughts and unhelpful patterns is an ongoing process, one that I'm dedicated to improving.
+
+My daily routine is filled with small tasks and hobbies that contribute to my well-being, such as maintaining a clean living space, engaging in creative projects like audio recording and transcribing, and ensuring a balanced lifestyle with proper rest, prayer, and nutrition. Planning for leisure activities, like downloading music or setting up a media center, adds enjoyment and relaxation to my days.
+
+With the arrival of daylight savings time, I'm adjusting to the new schedule and looking forward to utilizing the longer daylight hours. This change prompts me to consider making plans for spring break, potentially exploring new destinations like Southwest Arizona, New Mexico, or California, to enrich my life with new experiences and growth opportunities.
+
+In my moments of reflection, I acknowledge the importance of not overanalyzing myself and ensuring that introspection serves as a constructive tool rather than a hindrance. The morning pages serve as a valuable outlet for my thoughts and concerns, allowing me to start each day with a clearer mind and a focused intention to embrace the day's possibilities.
+
+
+In the midst of seeking work that aligns with my passions and skills, I've come to realize the importance of shedding the habit of resistance. My goal today is to engage in a focused session to outline my aspirations for the day and pare down my to-do list to essentials. This approach is aimed at fostering a sense of productivity and satisfaction, even during slower periods or the winter season, where the temptation to retreat indoors is stronger.
+
+I find solace in the current rhythm of my life, cherishing the fun and comfort it brings. I'm mindful to savor these moments, recognizing they're fleeting and should be appreciated fully. Reflecting on personal relationships, especially with Marina, I acknowledge the painful truths of unmet expectations and the realization that our paths were diverging. It's a hard pill to swallow, the understanding that some relationships may end in deceit or departure, but it's a common human experience that I'm learning to accept.
+
+The introspection brings me to a critical evaluation of my actions and their impact on my relationships and personal growth. It's evident that holding onto unrealistic expectations and failing to recognize the true nature of a partnership can lead to dissatisfaction and, ultimately, separation. This realization prompts a deeper reflection on the qualities I value in a partner and the necessity of mutual respect and honesty in a healthy relationship.
+
+Looking forward, I'm focusing on tangible goals and personal development. The pursuit of meaningful work, effective communication, and creative projects like podcasts and audio production are at the forefront of my mind. I'm also considering practical needs, such as ordering essential equipment and supplies to facilitate my creative endeavors.
+
+Today's agenda is clear: start with a revitalizing cup of coffee, engage in physical activity, prioritize podcast audio work, follow up on necessary administrative tasks, and continue refining my resume. This structured approach is designed to optimize my productivity and keep me aligned with my broader life goals.
+
+In moments of contemplation, I'm prompted to question the self-imposed rules that complicate my life. It's crucial to distinguish between genuine moral obligations and personal preferences masquerading as dogma. This discernment is key to freeing myself from unnecessary burdens and embracing a life guided by authentic values and aspirations.
+
+
+
+Navigating the aftermath of past relationships and the choices made during those times has been a complex journey. The practice of abstinence, particularly in my earlier years, seemed to contribute more to a sense of neuroticism rather than fostering any genuine sense of well-being or connection. Reflecting on this, it appears that the healthiest periods of my life were those spent in fulfilling relationships, despite the pain their endings invariably brought.
+
+The social landscape around breakups is peculiar; my perception is that there is a lack of empathy or understanding for the personal turmoil involved. The common refrain that "both parties are still good people" feels dismissive of the genuine hurt and change that comes from a relationship ending. This dismissal can feel isolating, as if the nuances of my experiences are overlooked or undervalued.
+
+In considering the dynamics of my relationship with Marina, I confront a myriad of emotions. The efforts I made to support and uplift her, in hopes of mutual growth and happiness, now seem overshadowed by the realization that she may not have been the partner I needed. My responses to her actions, which I deemed necessary at the time, now prompt a deeper introspection about the role of compassion and understanding in my life.
+
+This introspection extends to my spiritual beliefs and how they influence my interactions with others. The notion that I should be harsh or dismissive towards those who do not share my faith is a point of contention within me. It raises important questions about the essence of Christian teachings and the expression of love and forgiveness in my daily life.
+
+The resolution to exclude Marina from my life was not taken lightly. The decision was rooted in a need for self-preservation and a desire for a partner who embodies mutual respect, effort, and shared values. The lack of these foundational elements, coupled with the refusal to address and amend harmful behaviors, made the relationship unsustainable.
+
+Looking forward, the focus shifts to rebuilding a life filled with genuine connections, meaningful work, and experiences that align with my core values. The pain of past betrayals serves as a stark reminder of the importance of mutual love and respect in any relationship. The freedom from financial worries and the ability to enjoy life's pleasures now feels like a blessing, an opportunity to rediscover joy and purpose in the aftermath of heartache.
+
+
+
+Navigating financial stability and personal growth can often lead to moments of self-doubt, especially when comparing one's journey to the seemingly more straightforward paths of others. It's crucial to remember that everyone's journey is unique, and feeling "behind" based on others' milestones is a perspective that doesn't account for individual circumstances and achievements.
+
+I take pride in my independence, intelligence, and the deliberate choices I make to shape my life. Recognizing the importance of being gentle with myself, I strive for productivity without overburdening myself with expectations. This balance is essential for sustaining motivation and creativity, particularly in projects I'm passionate about, like podcasting.
+
+The ease of creating content, especially with the setup I've established for audio-only podcasts, is incredibly liberating. This system allows me to record effortlessly, maintaining a natural flow of ideas without the need for cumbersome equipment. This simplicity is something I plan to leverage for consistent content creation, which I find both fulfilling and an effective means of expression.
+
+My tech setup, including my MX Linux system and the cozy ambiance provided by a virtual fireplace, is not just about functionality but also about creating a pleasant and inspiring work environment. I'm exploring ways to enhance this setup, like integrating local media for a more personalized experience and maintaining my tech systems to ensure they serve my needs efficiently.
+
+Looking ahead, I'm excited about the potential for my podcasts and other tech projects. I'm considering a range of topics, from personal tech journeys to specific hardware discussions, all aimed at creating engaging and informative content. The use of tools like GPT for research and context adds an innovative layer to this process, enabling me to provide richer content.
+
+Today, I'm focused on capitalizing on this momentum, dedicating time to record and compile various segments that can be transformed into compelling podcast episodes. This work isn't just about producing content; it's about creating a repository of knowledge and experiences that resonate with my audience and reflect my journey through the world of technology.
+
+As I wrap up this session and look forward to the rest of the day, I'm reminded of the importance of taking moments to recharge. Engaging with my projects brings me joy and satisfaction, and I'm eager to see where this creative journey takes me. Now, it's time to transition from work mode, take a refreshing shower, and prepare for the next part of my day. Thanks for joining me on this journey, and I look forward to sharing more with you soon. Goodbye for now.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+—
+
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+
+Do you understand what to do? Do you have questions?
+
+-
+
+Revise the provided 10 sections of the transcript adhering to the following criteria:
+		Context Preservation: Ensure each section retains the core message and context of the original, capturing the essential information without altering the intended meaning.
+		Brevity: Strive for conciseness in your edits, eliminating superfluous details to streamline the content, while preserving the critical essence of each section.
+		First-Person Narrative: Where applicable, shift the narrative perspective to the first person to foster a more personal and engaging connection with the reader.
+		Clarity and Conciseness: Improve clarity by breaking down complex sentences and removing redundant wording, aiming for simplicity and directness in expression.
+		Original Voice: Keep the unique tone and style of the original writer, ensuring that the edits reflect their distinctive voice and manner of expression.
+		Structured Writing: Reorganize the content into well-defined paragraphs, grouping related ideas for improved coherence and reader comprehension.
+		Influenced Style: Weave in stylistic elements that echo Jordan Peterson's analytical depth, Ernest Hemingway's stark, straightforward simplicity, and Hunter S. Thompson's vivid, energetic prose. Aim to blend these influences while keeping the original voice prominent.
+Your objective is to refine the transcript into content that is both compelling and succinct, resonating with the nuanced styles of the cited authors yet maintaining the original voice and integrity.
+
+Do you understand what to do? Do you have questions?
+
+
+-
+
+
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+
+Do you understand what to do? Do you have questions?
+
+
+
+——
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hello and thanks for listening to the morning pages, recorded 641, March 11th, 2024.  It's Monday morning, 641. I'm in my room.  I'm pretty comfortable. I'm on my bed.  I'm going to try and get up soon and start a good day.  I'm going to try and release what was yesterday and focus on what is good today.  Yesterday I did okay.  My energy was scattered or off.  And I think that I want to try and make that a little different.  Today and through this weekend I noticed a little bit that it seemed like sometimes that alcohol hangover did affect me or did make me feel a little slower the next morning.  And given that I was trying to have a little sharper brain and feeling it was difficult to get moving and get as many things done.  It felt a little bit like it did in the summer where there was just like, I stood around but there was difficulty to have any clear motivation for something.  I noticed that a bit yesterday.  I was able to record and transcribe my notes.  I was able to get my unemployment file which I have to follow up with today.  I was able to...  What else did I do? I was able to journal a little bit.  There was nothing, you know. I was able to...  Go on some walks out of the house by about one o'clock. I was trying to leave.  I'm getting a little too stuck early in the morning. I think I need to get out.  Almost first thing for like an exercise break or something.  I might try that today even, you know.  Check the weather. Maybe go out like first thing in some different clothes before I shower.  And do a walk or something.  Come back together to the house. Shower. Dress nice.  Feel activated. Do some exercise at home.  Do some work at home. Some writing at home.  I did a resume writing session while I was on my walk yesterday to the Witch's Castle.  And that was a good writing session up the creek.  I tried to focus specifically on words and ideas and stories from my past couple jobs that I'd like to outline on this resume.  And I was hoping that speaking it out would help me get the transcription I need to build out what's in my...  stuff for...  What was I saying? The transcript for the resume writing session I did will help me build out sentences in my resume for the Health and Human Services section.  These things I need to complete...  today probably. And I need to try and get a...  resume update completed on...  LinkedIn...  website and PDF.  And I need to edit the config file for the AutoApply bot.  I went through and I made bullet point notes the last couple of days. I was going to try and see if some of those made sense. See if I did them as I talk about it in my morning pages.  What am I doing to make this harder?  I was thinking about that. It was something I'd heard maybe and it was like...  I think it was about parenting or something or about being a kid or something. It was like, what are you doing to make this harder?  What are you doing to play on hard mode at this?  And I was trying to think about that. You know, like...  There seems to be some mental modeling that I'm undergoing that is...  making it more neurotic or complicated for me, which is something I certainly need to remove and move away from.  Because it's unfair to me and it's unfair to what is good.  And it seems to be a part of evil to have me hold back, which is sad that it is deceitful like that.  But it really seems like something close to that where I'm supposed to feel like I'm...  What would it be? Like some church thing where I'm not supposed to engage or I'm supposed to not be married again?  I've only had one girlfriend according to rules.  Or you know, I'm always supposed to... Girlfriends are qualified under certain rule sets.  They're the only ones that count. They have to be Christian virgins who are conservative with good families who are married.  And those are the only girls that can count for long-term relationships and other ones don't.  And also I think that's why I felt like "Mermaidna" counted, where other girls didn't count.  And I guess counted means that I'm not allowed to break up with them, which is sort of a silly thing.  It isn't the type of... I don't know, it's like some weird kind of predestination thing I'm having.  But there's also so much of this that it would be the free will side of...  The Bible was there, but this is my life. And this is the writing of the book of Billy.  And these are the things that are happening to me. These are the deceits that occur for the women that I've met.  And I like the notation that I'm getting from the stories that are the wisdom.  And I like understanding the ups and downs of the past people.  But I don't like the... I don't know, I need to understand some stuff about church and divorce or something like that.  I mean, broadly it's like I don't care about the church.  And I wanted to do right by God to meet the woman in my life that I was supposed to.  And to stay loyal to that person.  And I don't know, maybe that's what I didn't do, but I wanted to have that thing work out.  And so now that I'm here, it's like, well, you know, I put in like most of the hard work and energy into the relationship of the person that I'd met early.  And I think now it should be that I try and find a person that I like being around.  It seems like that should be part of it from the beginning.  But a lot of it was like, oh, can I find someone that follows the rules that I'm supposed to apply myself to?  And I guess that's, you know, it's an okay way to do stuff, but I'm hopeful that I can find some new people, some new types of people.  I'm going to try and date more this week and now probably from here on out.  I'd really like to start meeting some people and expressing like a different part of myself.  So I was hopeful for, and I'm hopeful I can have some more of this perspective where I don't miss it as much because I see it as having been something that didn't work.
+
+
+
+ So I try and miss that it did work.  But I also need to have kind of more squarely in my mind, like all the memories of it just being like a very difficult, dysfunctional, chaotic circumstance that wasn't really leading to marriage because it just she wasn't Christian.  She wasn't conservative. She wasn't working. She wasn't subordinate.  And I remember like at the time, I was just like, yeah, I don't want to be with you. I don't like you.  I want to break up with you, but I just don't want to like tell you about that because I'm supposed to not break up with you.  But I'd like to and you know, I would like to have gone down and tried to smash the coffee shop girls.  [silence]  [silence]  I hope it's fun.  I'm trying to meet a couple more people. I think I owe that to myself to be meeting people and dating during this time.  [silence]  [silence]  [silence]  All right. What am I doing to make this harder?  [silence]  What things am I not accepting?  What ways am I like holding on to negative thoughts?  [silence]  [silence]  [silence]  [silence]  [silence]  All right. Well, I'll think about what am I doing to make this harder? I've done a lot probably.  [silence]  But I'm trying to work on it. I got a good rest.  I pray.  I need to eat. That'll help my mental state a lot more. Breakfast is on the list today.  Yesterday I woke up. I made my coffee. Did I have weekend plans? I should have gone out more.  I need to go run some errands and stuff, but it was nice staying in.  I messaged some friends.  I didn't get my ASMR abstract podcast files downloaded, but I should spend some time on that today and get it done.  I think that's one of the things that I'm having more resistance on.  I should sweep the house and do some cleaning like a vacuum wipe down. I didn't do those things yesterday.  I should do some of the dishes.  Or I should re-wrap that spiral purple light.  I gotta record some audio. I gotta transcribe it. I gotta GPT those notes.  I'm trying to read back yesterday's journal today. I did that yesterday.  Seltzer juice.  Media center computer setup.  I didn't get that done. I think I got the fireplace sorta on there, but I didn't get the pictures.  I didn't research my haircut.  I didn't make a CSV file.  This goes into more detail about different videos to try and download.  I should download some different bands' music.  I listen to them on Spotify, so I want to try and get a couple of playlists set up.  They're just set up on my Jellyfin through YouTube videos.  That might be a cool way to do it.  I was thinking about what music should I get and put on my phone now that would make sense.  Just direct on my phone.  I should probably wipe a lot of the stuff I have and put something like four albums worth on there.  Some classic stuff that I'd be happy to hear no matter what.  I don't know if I want additional music that's just popular songs like that out there.  Other than stuff I just pull up on YouTube or something.  I'm trying to think of that. It's cool to have availability.  If I had a really small library of some different pieces I think it would work out well.  I'm on my feet. I'm walking up to the door.  Trying to get things moving this morning. I'm heading to the bathroom.  I'm trying to weigh myself. I'm trying to add that in too.  I'm trying to watch my weight in my notes logged here too.  I notice it logs okay through that shortcut system but it's also a little off sometimes.  I'm trying to also keep some specific day notes in here.  It's cool to pop back and see the different markers and stuff that I put there for the health data information.  I'm trying to see if there are easy ways to mark or make notes of some of that stuff.  It's been interesting.  Yesterday daylight savings time. That threw me off a little bit.  It was always a lot later in the day than I thought it was.  Probably even like right now it's 5.30 something you know.  As it would have been a few days ago now we sprung forward it's 6.30.  So I'm trying to make use of the new schedule of daylight hours in the afternoon.  But it is kind of funny that it's just like a shift of time.  I'm still just like working remote and kind of doing the same things.  I would have been about awake at this time anyway but it's funny to see how it works.  I was noticing the...  I should make some spring break plans.  I should look at where or what I might do.  If I'm able I'd like to go down to Southwest Arizona, New Mexico.  Or maybe that area of California.  And I'd like to...  Go to some populated areas. I'd like to do some research.  I'd like to go to some city areas too and try and grow my life into some stuff that would be interesting.  [knocking]  [knocking]  [silence]  [inaudible whispering]  [inaudible whispering]  [knocking]  I'm distracted.  Lots of notes from yesterday.  My self-reflection is fine.  I need to be moving forward.  I need to not spend time thinking about myself is a big part of it.  This should just be something like ten minutes a day to get my thoughts put down and to...  To have this be where those fears are dumped in some way.  I don't know if I really resolved any answers here. I just kind of put it out and see if there's something that can come of it.  But I don't know. It's something that I'm concerned with. I think about.  Yeah, I'm pretty considerate of that stuff.  Yeah, so a place where I just record and dump thoughts. I guess that's the morning pages thing.  Maybe there's a way that I can do something to make it feel more like I'm activated.  Or you know, it's cool to write notes down and stuff, but it also feels like a little bit too much writing.  Or a little too much thoughtfulness and stuff. 
+
+
+So, I don't know.  I do need to look for work that is suitable for me.  And I know I need to stop practicing resistance.  That's what I'm hoping I can overcome today. And I will try and do that through a focus session of identifying what I want for my day.  And trying to eliminate to-do list items.  So that it is a fair or good day to move through.  And that I feel productive. Or that I know I'm being productive. Even though it seems like it's slow or I'm home or it's winter time.  I think I'm doing very well with the type of work that I've been up to. The type of pacing that I've been trying to provide myself.  And I've appreciated that. I think the lifestyle that I have is fun and comfortable right now.  And I've also appreciated that. I'm trying to enjoy it while I can without overcomplicating it.  It would be a real shame if in six months this was a period where I had the time or the place to enjoy myself.  Either for the last few months of all that time and the job and the remote work and stuff.  And it's like, "Oh, it's a sweet part of my life to just get to feel and enjoy and to sit there through and remember."  And I'm trying to do that more sweetly. And I want to try and have that set up through the day.  Just sit and kind of meditate sweetly about how your life is good.  And it's a real shame that the little jealous problems about the past seem to pop up.  More and more it seems like the outcome for this is to separate.  And I didn't know, but I knew.  And it was that Marina was... Marina didn't want to go out because she was doing this.  She was seeing someone here or doing something out here.  So that's why the last five years we haven't done anything.  And she didn't love me and she was lying and concealing to me.  And I don't know why I won't accept those things. I'm just like, "Yeah."  Some women conceal and cheat and leave. And that's kind of a pretty common outcome of it.  So it was just one of those things.  And it was a woman that you said years ago was not the woman for you to marry.  I think that's maybe the sadness that I've started to approach is, "Oh, yeah. Well, it was, you know, I said...  So I guess it was me."  And that makes me sad. You know, it's like, "Oh, I didn't even truly love her."  And I was frustrated with her and hoping that she would agree to her commitments.  But I don't know if that just seems like loving someone.  And I don't. Like, I don't qualify her as a good woman.  So I must not love her. Right?  That's kind of what it ended up coming to a lot of the time.  You need a job. You need to stop lying. You need to stop being jealous.  You do have to do those things. It is not okay. You are disrespecting every part of a relationship or me.  You're lying and concealing things.  And so there was just a lot of that where it was like, "Oh, yeah, Billy, if you were, like, mature...  If you had at least even one mature associate in your life, which might even be worthwhile to try and get now that, you know, it's not your dad.  So you got to stop pretending it is. Like, cut him out of your life. He's a stupid man.  Just be nice to him."  Like, but there's no, like, fixing this for other people.  And there's no, like, making it perfect or making it, like, work out correctly.  And...  Yeah, I just didn't enjoy it. Like, there's just so much of it for years that I decided already was like, "Hey, we need to break up because you're not doing it."  And I told everybody I could, you know, just like, "You're not working. You don't try. This isn't going to make sense. Like, you're just a bad, townie woman from Corvallis."  And if we had kids, they'd have to wear glasses, and they'd have some weird genetics allergies, and they'd have anxiety disorders.  And we'd get a divorce because you don't know how to deal with yourself or with your feelings or with your mom.  And we're old and we're still at your parents' house. And that's all bad, too.  So it's just like, "Oh, yeah, Billy, you're doing things that don't work and aren't good and that make your life harder.  And you do not have to do any of those things for anyone. And you don't have to prove anything to anyone. You've got nothing left to prove."  And that's the thing of where I'm landing. It's like, "Hey, I'm as old as Jesus was. I've got nothing left to prove."  There's something about that to this age, too, of just like, "Hey, I'm 35. I have nothing to prove to you."  "Watch your mouth. I'm not a boy."  Needs to be my response.  Any kind of respect or seriousness needs to be a response.  [silence]  Yeah, communication.  Might be fun to build some skills with that.  I'm trying to stay in the grind right now of working hard. I've been trying to produce a lot of text and audio.  I need to produce a lot of podcasts. If I can, I'd like to be able to produce some of those podcasts today, just even through this method of doing this and then mastering the audio would be worth it to try.  And then I need to do the video tests for the camera capture stuff.  It's all so set up that it's like, "Well, if I'm not doing it right now, I won't do it." That's sort of what it feels like sometimes.  But I should put it on Amazon order. I need to get a wand. I need to get a headphone earmuff. I need to get a microphone cable.  I need to get two power strips.  Perhaps batteries?  [silence]  Couple ideas. Not sure of the rest.  All right, so my work for today. What should my work for today be?  [silence]  All right, it's 3.11, so I should wake up. I should have coffee today. I should lift two times?  [silence]  I should work on my podcast audio.  [silence]  I'm going to follow up with direct deposit. That has to be figured out this week.  I'm going to organize my dates.  [silence]  I'm going to write my resume.  [silence]  My card.  [silence]  [mumbling]  Just jabber. I had it back.  Resume writing, build out. What's the other stuff I need to do?  Am I going to do that today? I think I want to focus on podcast audio first, so I'll try that.  [silence]  Morning pages, transcript.  [silence]  Review notes from yesterday.  Walk one. Hike.  [silence]  [silence]  [clicking]  [silence]  What am I doing to make things harder on myself?  Is refraining always that I'm not allowed to do that?  When it's really probably not even a Christian commandment that I not behave that way.  It's just like a type of preference decision that I'm making that I'm also calling church.
+
+
+
+  It seems kind of strange. Probably specifically things like not having sex is something that is causing that issue.  Early on it did in high school and college. It just was like a...  It seemed like neuroticism that never made me feel more healthy and made me feel like I was functioning better as a good human.  It did seem better when I was in healthy, fun relationships.  However, I'm just incredibly sad by them and their outcomes and what they do and mean.  I wholly consider, and I think I might be the only one that's ever done this, but I consider a breakup a bad thing.  Or it's like the people that I'm around that aren't getting broken up with seem to not really care at all about what I've gone through or what's changed.  You know, like, "Oh, you guys are both still good people." And it's like, "No. That wasn't good."  And apparently it's like, "Oh, that's just only something that matters to me."  And there's really no social judgment on being a horrible woman.  Or at least it appears that way, and it probably appears that way under these low-yield conditions.  But a lot of it is like, "Oh, okay, I have to get out of here."  Or it's like, "Oh, if just some shitty people associated with my friend group are who I'm around, then that's who has to go."  Or if some DJs are hanging out with my ex, those roommate DJs of Thomas' old friend group, it's like, "Why am I even around at all?"  And I can see it in their face when I saw them the last three times that they were just totally out of line.  And I've had no fun spending any time with their group more broadly.  So if I get a call or an invite, then I'll go.  Yeah, I don't know. We'll see.  It seems like the invites are slowing down, but it's also okay.  Marina's kind of trying to put in that zone of effort so that she can have those friends and probably so she can be doing those things.  And it's really sad, you know, all the work that I did for all those years to try and get her into a position where she would respond and deliver that to me.  And certainly she's just going to deliver it to someone else because she thinks I was mean to her at the time.  And certainly I was mean to her and I meant it and I would do it again.  I'm supposed to be. I am supposed to be a mean person to people who are not Christian.  Is this the thing I'm talking about? Is this the idea that's not helping me?  That I'm supposed to be willfully cruel to people even if they say they love me because they're not participating in the type of idea framework that I've asked them to.  And I think that they don't understand that.  That's been interesting where it's like, "Oh hey, I'm a Christian." Like, "Alright, yeah, cool. I won't judge you."  And it's like, "No, no, no, no. You don't understand. You need to go to hell. That's why I bring it up. You need to go to hell."  Why do I care if I'm good, if I'm forgiven, if I'm not good?  It's just the social judgment of these moments.  I can change the way that I feel at a time and not provide the commitments that I've agreed to and that's certainly where I'm at now where, yeah, shit, you know, I'm at a time I don't get to date now.  But it's also not the right choice for me to act as though I'm supposed to be widowed for the rest of my life and never see or talk to or interact with other people.  Marina was just like part of my depression that I don't want to have sex with Marina. It was years because she had hit me in the face and I did not want to be fucking a person who abused me or be around someone who hit me. And I wanted them to do more work, to apologize or to atone for what that was and to make right what had gone wrong in the relationship.  And what that would have been was getting a job, performing the function to correct the lack of work, which is get a job. It was expressly made clear to her for years she didn't do that on purpose.  She didn't do it on purpose so to take advantage of me so that she would be able to retrieve more resources of mine out of my generosity without repaying any of them.  So that she believed it was equal to the value of me staying in the house.  Like me getting free rent was equivalent to her working, which is not the case. Because the work is about its labor, not about the income.  I don't know if she ever got it. You do need to do work. Because it's what is right. Not because you have a job or you need money. You need to do work.  So that is a good woman to leave. That is a good woman to not be a mother of your children.  It is the premonition you had in your youth. It is the resolve that the angels of the Lord have blessed you with that you are moving in different directions than that woman.  You can resolve and return yourself to a person who gets to do good things and fun things with real people and real experiences with your real moral character after you were left.  After you, Billy, it was like someone stopped loving you and they left you and they cheated on you and they betrayed you.  They're gonna hate you. They don't love you.  How many years did you want to go with someone who doesn't love you?  I want to go with someone who doesn't love you.  I want to go with someone who doesn't love you.  Loyalty aside, I didn't want to be in a loveless marriage. I've had more fun having sex with random people that have come up and I've enjoyed my life here now.  It's been more interesting. It's beautiful that I've had more money than I've ever had before.  I've been so scared about money and it's the most beautiful thing, Lord, to not have to worry about every dollar right now.  
+
+
+I hope I'm smart enough with my money to stay here or to stay well.  I'm so sad that when I talk to other people, it's like, "Yeah, we were paying that much rent 10 years ago. What's wrong with you? We all had jobs in Portland in our mid-20s. What are you doing?"  It's like, "So?"  I don't know. Sometimes I have inadequate feelings, but it's like, "Well, I've got nothing left to prove."  I'm a good man and an interesting man and a person with independence that is smart and trying to make the best choices that he can.  I need to be light with myself. I need to be productive through this push, but I really need to try and relax and have my work be managed instead of a big push a lot of the time.  So I need this stuff to come out a little easier, more consistently. Podcasts, something like that for sure. That'd be easy to put out.  I want to try and have that. It's something I'm setting up here pretty soon.  I'm cruising over to my desk in my little chair spot.  Yeah, see?  Now I'm sitting in my chair. I've got my phone in my podcast holder. All I have to do is just sit here. I don't even have to hold the thing in my mouth or anything like that.  I can just sit totally relaxed, hands-free talk. This might be for sure the best way I've ever had to podcast. It's one of the best ways I have right now to journal too, which is cool.  I'm doing these audio-only podcasts. I can just crush on these all day because it's so simple to put this audio setup together.  And the voice recorder, it just doesn't have the same restrictions. If it turns out that it would be a good idea to just pull the M4A file over, convert it to an MP3, and then export that as the audio clip that gets rendered down into the podcast.  It's really a fine workflow method, really. I was thinking about that. That'd be cool because I can record in one click at any time and have the stem of a podcast created in just a couple minutes.  So that'd be pretty cool. I have my fireplace video going. I have my MX Linux system up and rolling. It's got a YouTube video of a fireplace playing right now.  I could download a clip of this in whatever proper format and then have it local to the computer to play. I think that'd be kind of fun.  The idea was to have a 24-hour video ready to play that would provide continuous playback of either a fireplace or of some other kind of scene scape that maybe I could rotate in a playlist or something.  And then probably photographs is what I was hoping to do. I have a photo slideshow through parts of the day. Maybe parts of the day that aren't as cozy to require a fireplace or a media center.  But it's fun having this little mini computer set up here. I can probably put some local media on it and have it working for that. But it's also fun to have it just as a dummy machine that's connected up to the Jellyfin library, playing some media from there that's serviced or provided as a service through the Jellyfin system.  So I need to do some updates and maintenance stuff between the Fragrant Cavity Start 9 box and the Umbral Lab.local box.  But really hardly anything. Just to add some songs or some files or something to make sure that some things are working well configured. Maybe I can just do an easy reboot on them.  I need to try and use the Fragrant Cavity one a little bit more. I need to try and get a large storage drive attached so that I can actually make use of it as a server drive space.  So I might do that if I rebuild to Umbral 1.0. Which probably will have to wait until April or May, I guess.  But if I rebuild then I'll try and do that on a larger drive. But it just should be easy enough to back it up and then put it correctly onto another location where I can get access to an external drive.  So I'll try and do something about that. But it's just too much consideration. Really it should just be like this. It's like what the podcast should be. Like, oh I got this thing, it's Homelab, or whatever.  I'll try this way and that way. And that can be just like a stem for the Media Tech podcast. I should really be sitting on those. Doing them now. I should go through and do like a push this morning. Listen to some Linux stuff, some tech stuff.  And then just go through and do bits for the day of like, hey this is what the Apple Vision Pro, it sucks. Or whatever it is.  And then try and go through and talk about different camera stuff, different tech stuff, different computer stuff. I want to try and do the GPT model thing where I'm recording and talking but then also throwing out information to be pulled up by chat GPT as context.  So I can do that for sure with all the camera specs and all the camera tooling and stuff. And I can do that for sure with a lot of other research project stuff that I want to try and do.  So that'd be fun. It seems like it's just the easiest way to do stuff. It's also probably an annoying or slow format of content to just sit and talk by yourself, stream of consciousness, but then also throw it to a computer at times.  When it was made more comfortable to not seem artificial, then it seemed like it worked fine. It's just kind of like a Bill Burr podcast where he's talking and he's like, "Oh, computer!"  And then it's kind of like a joke or something fun, then it's cool. If it's annoying and clumsy, like you're pretending you're talking to a co-host, then that would be really frustrating.  So a couple of thoughts on it I have. But I was thinking, yeah, if I was chilling here, I could get in a few breaks a day. Imagine if I was just doing this for probably the rest of the day. I could just sit here and record out different chunks of podcasts based on notes that I've got for a while.  And then just pull up a set of notes, probably using the same GPT stuff or whatever for this. And then just read from it and describe it as notes.  And those bits and clips and stuff would be reassembled together in random order to be sets of new podcasts.  So definitely considering that to be a big push today. I'll try and do some of that later. And then also I'll try and do some of the video test stuff too if I can.  I'll try and get this little zone set up so I can punch over and record some video and see if a couple video tests are cool. But I think it'll be nice to do that.  I'll try and save my voice for a while too. I'm sure I can go through and do some photo podcast temps and some media tech ones for sure. I can do a bunch of like Raspberry Pis and home servers, home lab stuff, networking, Docker stuff.  I don't know, different camera stuff. But I want it to be kind of more like that side of stuff instead of just gear or like brand new tech news pieces or something.  I'll try and do that. I'm trying to have it be like something kind of more on the personal journal of some technology stuff. But I'm sure I can go through and sort of do the same GPT research stuff where I can try and talk about what's there, what I'm finding.  Like what kind of Linux distribution or what kind of tech information I can pull up a spec. It might be worth it for me to get to use something like that.  And I probably could find some cool information out over time. So, so exciting.  Well, yeah, I strap it there and do a transcription, jump in the shower. Thanks. Bye.  Bye.  [BLANK_AUDIO]

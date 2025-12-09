@@ -1,0 +1,2 @@
+Title: Hardware Inventory ManagementCreated: 2025-04-18 9:33:55 PMModified: 2025-04-18 9:33:55 PM--------------------------------------------------Hardware Inventory Management
+Creating inventory of outdated equipment for potential resale, including cleaning and data removal procedures. **Date:** 2025-02-13 **Priority:** Medium #inventory #hardware #asset-management 

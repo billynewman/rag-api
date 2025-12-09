@@ -1,0 +1,2 @@
+Title: Business Communication SetupCreated: 2025-04-18 9:33:50 PMModified: 2025-04-18 9:33:50 PM--------------------------------------------------Business Communication Setup
+Investigating Google Voice on secondary device (Pixel/Galaxy Note) for dedicated business line. **Date:** 2025-02-19 **Priority:** Medium #business #communication #tools 

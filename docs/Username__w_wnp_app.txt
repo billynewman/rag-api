@@ -1,0 +1,9 @@
+Title: Username:	w@wnp.appCreated: 2024-02-06 2:53:32 PMModified: 2024-02-06 2:53:33 PM--------------------------------------------------
+Username:	w@wnp.app
+Password:	Use the email account’s password.
+Incoming Server:	mail.wnp.app
+IMAP Port: 993 POP3 Port: 995
+Outgoing Server:	mail.wnp.app
+SMTP Port: 465
+IMAP, POP3, and SMTP require authentication.
+￼

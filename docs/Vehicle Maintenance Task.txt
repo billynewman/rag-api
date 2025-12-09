@@ -1,0 +1,2 @@
+Title: Vehicle Maintenance TaskCreated: 2025-04-18 9:33:48 PMModified: 2025-04-18 9:33:48 PM--------------------------------------------------Vehicle Maintenance Task
+Truck requires cleaning and maintenance check before next coffee shop work session. **Date:** 2025-02-20 **Priority:** Low #maintenance #vehicle #tasks 

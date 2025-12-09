@@ -1,0 +1,62 @@
+Title: 11.18.25Created: 2025-11-18 6:29:04 PMModified: 2025-11-18 6:32:36 PM--------------------------------------------------11.18.25
+
+
+
+
+
+
+6:30 PM. At home now. After a day of work. At work early enough. I was there at 9:15. Yesterday was much more busy with many signings and maybe print things and mini tasks to do. Henry, see it in Xu all day, Friday and Monday. Siri. Tired. Slow today. Printing tomorrow. Working on splitting docs for Erickson today and then doing things in the afternoon for Fuchs and back my and Brunker answer the email. Now I am at home. I have been working all day. I am running an 8B model on an eight gig graphics card and I get a lot of fast tokens from it and it does some good work, but it does kind of get Squirrley and throw out a lot of slop answers. I hope I can trade it to provide better and more clear output for me. I don’t know how to do that exactly. Or what text at two at 2 PM or correct? I am interested in installing Jupiter notebooks. This is a process for me to have some notes and some rack tools to run python and pipe torch on a home system. This is interesting. This is for training and on model.
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+-
+
+
+
+
+
+
+-
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+
+

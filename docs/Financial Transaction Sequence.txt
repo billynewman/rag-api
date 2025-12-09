@@ -1,0 +1,2 @@
+Title: Financial Transaction SequenceCreated: 2025-04-18 9:33:45 PMModified: 2025-04-18 9:33:45 PM--------------------------------------------------Financial Transaction Sequence
+Need to coordinate Strike to bank transfer, Venmo payment, and gas bill payment. Planning for instant transfer fees. **Date:** 2025-03-01 **Priority:** High #finance #payments #bills #planning 

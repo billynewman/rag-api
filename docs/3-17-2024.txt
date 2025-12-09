@@ -1,0 +1,443 @@
+Title: 3-17-2024Created: 2024-03-17 10:50:22 AMModified: 2024-03-17 1:33:11 PM--------------------------------------------------3-17-2024
+
+
+
+
+
+Today is Sun, Mar 17
+
+🏖 The Weather Will Be
+🌤The weather is currently: 55.868°F
+🔥High: 70.394°F
+❄️Low:  43.34°F
+
+📅 Today's Calendar
+St. Patrick’s Day
+St. Patrick's Day
+Early morning
+Early morning
+Wake up
+Build calendar, events and schedule
+schedule and set up calendar morning pages record
+Lift one / shower dress
+Self care, tooth, whitening, lotion, eyepatch, cold exposure
+Dressed , coffee
+email triage Transcribe morning pages, build notes doc
+GPT edit transcript/ review previous notes
+UI onlineRead within the frame
+Research for photo workshop, project coast high desert
+Eat lunch remember protein shake
+Walk on 23rd
+Be outside
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+
+Do you understand what to do? Do you have questions?
+
+-
+
+Revise the provided 10 sections of the transcript adhering to the following criteria:
+		Context Preservation: Ensure each section retains the core message and context of the original, capturing the essential information without altering the intended meaning.
+		Brevity: Strive for conciseness in your edits, eliminating superfluous details to streamline the content, while preserving the critical essence of each section.
+		First-Person Narrative: Where applicable, shift the narrative perspective to the first person to foster a more personal and engaging connection with the reader.
+		Clarity and Conciseness: Improve clarity by breaking down complex sentences and removing redundant wording, aiming for simplicity and directness in expression.
+		Original Voice: Keep the unique tone and style of the original writer, ensuring that the edits reflect their distinctive voice and manner of expression.
+		Structured Writing: Reorganize the content into well-defined paragraphs, grouping related ideas for improved coherence and reader comprehension.
+		Influenced Style: Weave in stylistic elements that echo Jordan Peterson's analytical depth, Ernest Hemingway's stark, straightforward simplicity, and Hunter S. Thompson's vivid, energetic prose. Aim to blend these influences while keeping the original voice prominent.
+Your objective is to refine the transcript into content that is both compelling and succinct, resonating with the nuanced styles of the cited authors yet maintaining the original voice and integrity.
+
+Do you understand what to do? Do you have questions?
+
+
+-
+
+
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+
+Do you understand what to do? Do you have questions?
+
+
+
+——
+
+
+
+
+
+
+Summary:
+📅 Good morning, it's St. Patrick's Day, 2024, and I'm starting my day with a bit of journaling.
+🌤️ The weather is crisp, sunny, and close to 70 degrees, making it an ideal day to open the windows and enjoy.
+🍀 Reflecting on last St. Patrick's Day in California, the post-breakup period was tough, but work with a Chinese media player company, Giada, was a distraction.
+🗓️ Today, I'm organizing my day, starting with setting up my Pomodoro calendar for the morning.
+🚶‍♂️ Debating whether to go for an early walk or hike to avoid crowds, or enjoy the warmer weather later, possibly visiting Prince Coffee for an orange blossom mocha again.
+📝 Recounting yesterday's activities, I plan to review my calendar to outline today's tasks.
+💻 Experiencing technical issues with the voice note transcription app, considering reinstalling it and adding Whisper to my Mac Pro for productivity.
+🎷 Started my morning with jazz music, followed by a shower, coffee, and calendar planning.
+🌆 Enjoyed walking, visiting Barista Coffee to work outdoors, and embracing the city's outdoor spots for work and leisure.
+🥯 Concluded the noon with a bagel sandwich from Henry Higgins, noting the best items tend to run out early.
+
+Action Items:
+1 🔄 Revisit and reflect on past St. Patrick's Day experiences to appreciate personal growth and changes.
+2 📆 Set up the Pomodoro calendar for effective time management in the morning.
+3 🚶‍♂️ Decide on the timing for a walk or hike based on crowd preferences and weather conditions.
+4 ☕ Consider visiting Prince Coffee for a favorite beverage, an orange blossom mocha.
+5 🗂️ Review yesterday's calendar to plan and prioritize today's activities.
+6 🛠️ Troubleshoot the voice note transcription app by possibly deleting and reinstalling it.
+7 💾 Install Whisper on the Mac Pro to enhance productivity tools.
+8 🎶 Start the morning with a relaxing or motivating genre of music like jazz.
+9 🚿 Maintain a morning routine that includes a shower, getting dressed, and making coffee.
+10 📅 Dedicate time to build and review the day's calendar for structured activities.
+11 🏞️ Enjoy outdoor activities like walking and working in pleasant spots around the city.
+12 💻 Bring a laptop to outdoor spots for a change of scenery while working or trying new things.
+13 🎙️ Record morning pages or notes while walking to capture thoughts and ideas spontaneously.
+14 🥪 Visit Henry Higgins for a bagel sandwich, keeping in mind the timing to get the best selection.
+15 🌞 Take advantage of sunny and warm weather to improve mood and productivity.
+16 🍃 Open windows to freshen up the living space and enjoy the nice weather.
+17 🖊️ Use journaling as a reflective practice to start the day with clarity and intention.
+18 🕰️ Consider the Pomodoro technique for time management and to increase focus during work tasks.
+19 🌺 Treat oneself to a favorite coffee or specialty drink as a small, enjoyable break in the routine.
+20 🔄 Evaluate and potentially update productivity tools and apps to keep workflows efficient.
+
+Action Items (continued):
+21 📝 Edit and review ChatGPT notes, aiming for a substantial word count like 14,000 words for productivity.
+22 🎙️ Begin transcription work on specific sections, such as Section 132, to maintain progress on projects.
+23 ☕ Enjoy a seasonal beverage like an orange blossom mocha at a local coffee shop for a pleasant break.
+24 🚶‍♂️ Schedule and take walks to different locations, like from a bagel shop to Prince Coffee, for a change of environment and inspiration.
+25 📱 Utilize GPT apps for educational conversations on topics like Venus and the Mayans during hikes or walks.
+26 🎧 Consider implementing GPT into future podcast recording efforts for innovative content creation.
+27 📅 Add productive and informative notes to the calendar for future reference and task tracking.
+28 🍅 Learn about productivity methods like the Pomodoro Technique and how it can be applied to daily routines.
+29 ⏱️ Set up a series of 25-minute Pomodoro timers across the day to manage time effectively.
+30 🔍 Inquire about specific topics, like the workings of generative pre-trained transformers, for personal education and application.
+31 🔋 Manage device battery life to ensure availability for tasks and avoid interruptions, like a phone dying during a hike.
+32 🌳 Enjoy nature trails and hikes for relaxation and a break from technology, noting the busy atmosphere and the presence of families and pets.
+33 🎨 Take time to appreciate art and creativity in public spaces, like people drawing on trails.
+34 🌮 Treat oneself to a simple pleasure like tacos after a hike for a satisfying meal.
+35 💤 Schedule time for rest, like a nap after physical activity, to recharge energy levels.
+36 🌆 Explore local streets, like 23rd Street, for evening walks and fresh air.
+37 📞 Maintain connections with family, such as calling parents for check-ins and updates.
+38 🍝 Evaluate dining options and their value, like the experience at Grasa, to make informed choices on where to eat based on price and portion size.
+39 🕖 Be aware of business hours for restaurants to plan meals, especially when eating out late.
+40 🍻 Visit local spots like Grandma's Secret for socializing and catching up with friends in the evening.
+
+Action Items (continued):
+41 🍦 Plan a visit to Salt and Straw for ice cream, embracing the social and lively atmosphere.
+42 🎂 Remember to celebrate or acknowledge significant events like friends' birthdays, enhancing relationships.
+43 🍹 Track beverage consumption, particularly when trying new drinks, to refine tastes and preferences.
+44 🔄 Consider repeating the experience of tracking drink choices during social outings for insights and enjoyment.
+45 🤝 Spend quality time with friends, both local and visiting, to maintain and deepen connections.
+46 🏠 Discuss varied topics of interest, such as architecture and craftsman houses, to enrich conversations.
+47 🛫 Bid farewell to visiting friends, ensuring a warm departure and expressing hopes for future reunions.
+48 🧥 Discuss and share stories about unique items like counterfeit fashion or accessories, adding humor and personality to interactions.
+49 🌃 Enjoy the late-night city atmosphere, including after-hours conversations and casual street gatherings.
+50 🏍️ Observe and appreciate diverse modes of transportation among friends, like motorcycles or walking, adding to the night's experiences.
+51 💤 Ensure a restful end to the day, valuing the importance of sleep after a socially engaging night.
+52 📅 Review and go through reminders to stay on track with personal and professional tasks.
+53 🎙️ Explore creative projects, such as podcasting or working with soundboards and logic, to develop skills and interests.
+54 📸 Share moments and experiences on social media, like Instagram, to connect with a wider audience and document beautiful days.
+55 🕰️ Aim for a flexible day without over-scheduling, allowing for spontaneity and relaxation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🌄 **Good morning, St. Patrick's Day 2024:** It's a crisp, sunny morning on March 17th, with the promise of a day nearing 70 degrees. The narrator begins by expressing their intention to document a bit of their day through a journal entry before diving into the day's tasks, highlighting the beautiful weather and the opening of windows to let in the fresh air, setting a positive tone for St. Patrick's Day.
+
+📅 **Reflecting on the Past:** The narrator reminisces about the previous St. Patrick's Day, spent in California during a challenging time post-breakup. They recall working on that day and meeting with representatives from Giada, a media player company from China, discussing mini PCs, which adds a touch of normalcy to the otherwise emotional memory.
+
+🌞 **Embracing the Present:** This year, the day is bright and inviting. The narrator views it as an opportunity to organize their day, starting with setting up a Pomodoro schedule for the morning. They contemplate the best time for a walk or hike, considering the crowd and weather, and look forward to revisiting Prince Coffee for an orange blossom mocha, connecting their current mood to simple pleasures and routines.
+
+🗓️ **Planning and Productivity:** The narrator discusses their plans for the day, mentioning the use of a calendar to track activities and the intent to review the previous day's schedule for insights. They also touch on technical challenges with a voice note transcription app and the desire to install productivity tools on their Mac Pro, illustrating a focus on efficiency and problem-solving.
+
+🚶‍♂️ **Yesterday's Activities:** Reflecting on the previous day, the narrator outlines a productive morning routine, including waking up early, dealing with a glitchy app, and enjoying jazz music. The day progressed with a shower, coffee, and outdoor activities, including a visit to Barista Coffee and a walk to Henry Higgins for a bagel sandwich, emphasizing a blend of productivity and leisure.
+
+💻 **Outdoor Exploration with Technology:** The narrator aims to replicate the enjoyable aspects of the previous day by taking their laptop to outdoor spots, merging work with the pleasure of being outside. This plan includes recording notes while wandering the city, showcasing a balance between productivity and enjoying the environment on St. Patrick's Day.
+
+
+
+
+
+🥯 **Savoring Moments and Productivity:** After enjoying a good breakfast bagel sandwich, the narrator dives into editing ChatGPT notes, achieving a significant milestone of 14,000 words and beginning transcription work on Section 132. This period of focused work exemplifies the blend of productivity and enjoyment, with the rewarding orange blossom mocha at Prince Coffee marking a pleasant interlude.
+
+🚶‍♂️ **Journey of Discovery:** Post-editing session, the narrator embarks on a walk home, reflecting on the satisfaction of completed work. The journey is not just physical but also intellectual, as they engage with GPT on their phone, discussing topics like Venus, the Mayans, and the Pomodoro technique, highlighting a curious mind at play.
+
+🌲 **Nature and Learning:** The hike that starts around two o'clock becomes a backdrop for continued exploration and learning, with the narrator using GPT to delve into various subjects. This blend of physical activity and mental stimulation underscores a day characterized by active engagement with both the environment and technology.
+
+🤔 **Introspection and Peace:** The day progresses with a peaceful hike, despite the bustling trail filled with people and dogs. This segment of solitude, away from technological distractions, allows the narrator to immerse in nature and personal reflection, providing a contrast to the earlier part of the day.
+
+🌮 **Evening Reflections:** The day winds down with simple pleasures like tacos and a nap, followed by a walk and conversations with family. The narrator critiques their dining choice at Grasa, reflecting on the value and satisfaction of their meal, showcasing their thoughtful consideration of everyday experiences.
+
+🌃 **Community Connections:** The evening concludes in the bustling environment of Grandma's Secret, where the narrator encounters familiar faces, reinforcing the sense of community and connection. This moment captures the essence of the day - a blend of personal achievements, leisure, learning, and social interaction.
+
+
+
+
+
+
+🎉 **Social Interactions and Celebrations:** The evening unfolds with engaging conversations outside Grandma's Secret, where the narrator waits for a spot to open up. The casual, friendly atmosphere allows for easy chatting and catching up, particularly with Maddie, whose recent birthday adds a celebratory note to the gathering. The group's decision to visit Salt and Straw for ice cream underscores the light-hearted, communal vibe of the day.
+
+🍹 **Culinary Experiences and Memories:** Inside the bar, the narrator savors a series of crafted drinks, starting with a whiskey sour-style cocktail and progressing through a stirred drink, a Boulevardier, and an Old Pal. These moments are not just about the drinks but also about the experiences and memories created, with the narrator making a conscious effort to keep track of the beverages enjoyed, reflecting a desire to savor and remember the finer details of the night.
+
+🗨️ **Diverse Conversations and Connections:** The social dynamics extend to discussions with Nate or Nick from Houston, delving into a variety of topics from craftsman houses and pre-war architecture to personal anecdotes. This diversity of conversation topics highlights the narrator's wide-ranging interests and ability to connect with people from different backgrounds.
+
+🌜 **Late-Night Reflections and Goodbyes:** As the night winds down, the interactions continue outside, with light-hearted exchanges about the narrator's blue suede jacket and a "Chinese Rolex," adding a humorous touch to the farewells. The departure of friends, each going their own way, marks the end of the social part of the evening, with the narrator reflecting on a night well-spent despite possibly overspending and overindulging.
+
+🏠 **Return Home and Looking Forward:** The narrative closes with the narrator's walk home and contemplation of the day ahead. Intentions for a productive yet flexible day are set, with plans to enjoy the outdoors, visit Prince Coffee, manage reminders, and engage in creative pursuits like podcasting and posting on Instagram. The inclusion of a cat's meow adds a personal, relatable touch to the conclusion of the day's summary.
+
+This structured recap captures the essence of a day in the life of Billy Newman on March 16th, 2024, emphasizing social connections, personal reflections, and forward-looking aspirations, all woven together with the narrator's unique voice and experiences.
+
+
+
+
+-
+
+
+
+
+
+
+
+-
+
+
+Good morning, on this crisp and sunny St. Patrick's Day of 2024, I find myself reflecting and planning. A year ago, amidst the turmoil of a breakup, I spent the day engaging with a Chinese media company over mini PCs. Today, with the sun promising a day near 70 degrees, I'm setting up my day with a blend of productivity and leisure. I've laid out my morning in Pomodoro segments, contemplating an early hike to avoid the crowds or a later stroll to bask in the warmth. The allure of an orange blossom mocha from Prince Coffee tempts me again.
+
+Yesterday's reflections are guided by my calendar, a system that helps me navigate my experiences. I wrestled with a glitchy voice note transcription app, pondering a switch to whisper on my Mac Pro for better efficiency. My morning routine was set to the rhythm of jazz, leading to a day spent outdoors, laptop in tow, seeking inspiration from the city's vibrant corners.
+
+I frequented Barista Coffee, immersing myself in the simple pleasure of outdoor seating, and later, savored a bagel sandwich at Henry Higgins, albeit with the realization that the best picks were gone. Today, I strive to capture the essence of these moments, balancing the serenity of nature with the vibrancy of city life, all while navigating the complexities of my inner landscape.
+
+
+
+After a satisfying breakfast bagel, I delved into editing my ChatGPT notes, managing to sift through about 14,000 words and even starting on transcription Section 132. The work flowed into the early afternoon at Prince Coffee, where the allure of an orange blossom mocha offered a delightful break. This seasonal treat, reasonably priced, turned into a cherished ritual I'm eager to repeat.
+
+My afternoon was marked by a hike, a time I spent conversing with GPT on my phone about Venus and the Mayans, indulging my curiosity in the cycles of Venus. This interaction sparked ideas for future podcast endeavors. Along the trail, my thoughts meandered to the Pomodoro technique, its origins tied to the Italian word for tomato, symbolized by the tomato-shaped kitchen timers. I've structured my day around this method, with 36 segments dedicated to productivity.
+
+The trail was bustling with life - children's laughter, the patter of dogs, and artists absorbed in their work. I savored these moments of connection with nature and the community. By late afternoon, after a peaceful hike and a brief stop for tacos, I succumbed to a nap, recharging for the evening.
+
+The evening unfolded with a stroll, a catch-up with my parents, and dinner from Grasa, though the portions left me contemplating the value. The night capped off with a visit to Grandma's Secret, buzzing with familiar faces and the warmth of camaraderie. This day, a tapestry of productivity, reflection, and connection, wrapped up as I mingled among friends, the hum of conversation blending into the night.
+
+
+
+After a satisfying breakfast bagel sandwich, I dove into editing my ChatGPT notes at Prince Coffee, making significant progress with a hefty 14,000 words and starting on Section 132. Amidst the tranquil setting, I indulged in an orange blossom mocha, a seasonal delight I’m keen to repeat this morning.
+
+My day unfolded with a blend of productivity and leisure, using GPT on my phone to enhance a hike with intriguing dialogues about Venus and the Mayans, a nod to future podcast endeavors. The Pomodoro technique structured my day, with 36 sessions carved out, a method I explored further through GPT's insights.
+
+As the afternoon waned, my trail hike offered a peaceful respite, though bustling with families and dogs. The tranquility was punctuated by a visit to a taco shop, followed by a refreshing nap.
+
+The evening brought social warmth, connecting with friends on 23rd Street and dining at Grasa, albeit with a note to reconsider given the value. The night extended at Grandma's Secret, a bustling spot where I reunited with friends and celebrated Maddie’s belated birthday. Our group ventured to Salt and Straw, embracing the lively atmosphere over ice cream.
+
+My drink tally, a new habit, included a series of crafted cocktails, marking a convivial night with discussions ranging from craftsman houses to pre-war architecture, shared with friends old and new. The night concluded with lighthearted banter about my blue suede jacket and a counterfeit watch, before parting ways in the early hours.
+
+Reflecting on the day’s tapestry of experiences, from the serene to the social, it paints a vivid picture of my life’s moments. As I embrace today, my plans are open yet intentional, with a visit to Prince Coffee and a gentle reminder to savor the day without overcommitting. Here’s to the simple joys and the rich palette of life.
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+**St. Patrick's Day Reflections and Daily Musings: March 17, 2024**
+
+Good morning! It's a bright and sunny St. Patrick's Day, March 17, 2024, and the time is 8:25 AM. As I record this journal entry, I'm reminded of the essence of mornings like these - crisp, sunny, and promising a day close to 70 degrees. It's the kind of day that makes you want to throw open your windows and let the fresh air in, especially on a peaceful Sunday.
+
+Reflecting on last year's St. Patrick's Day, I was in California, navigating through the aftermath of a breakup. The day was marked by a visit to the office, where we met with representatives from Giada, a media player company based in China. They presented us with some mini PCs, an interesting encounter on a day typically reserved for celebration.
+
+Fast forward to today, the contrast couldn't be more striking. The weather is inviting, and I'm contemplating how best to structure my day. I've already set up my Pomodoro calendar for the morning, pondering whether to take an early hike before the crowds or enjoy a leisurely walk later when it's warmer. A return visit to Prince Coffee is tempting, especially for another taste of their orange blossom mocha.
+
+Yesterday's endeavors are also worth noting. I was up by 8 AM, sorting through voice notes and grappling with a glitchy transcription app. It's a reminder of the little technical hitches that pepper our days, like considering the installation of the Whisper app on my Mac Pro for enhanced productivity.
+
+By 8:30 AM, jazz music filled the air, setting a serene backdrop for the day ahead. After a refreshing shower, I was ready to face the day by 9:55 AM, coffee in hand. The agenda was to optimize my day's calendar, leading me to step out a little before 11 AM.
+
+The day unfolded with a visit to Barista Coffee, where I soaked up the outdoor ambiance and caught up on some work. The goal was simple - to relish the outdoor spots and indulge in some creative musings on my laptop. Amidst my wanderings, I recorded morning pages notes, a practice that adds depth to my daily reflections.
+
+A noon-time stroll brought me to Henry Higgins for a bagel sandwich with bacon, a small pleasure even if the pickings were slim by that time of day.
+
+As I navigate today's plans and ponder over yesterday's activities, it's clear that each day brings its own rhythm, challenges, and joys. Here's to embracing the beauty of the present, the lessons from the past, and the anticipation of what's to come. Happy St. Patrick's Day!
+
+
+
+Continuing the narrative of St. Patrick's Day, 2024, the day unfolded with a delightful breakfast bagel sandwich, setting a positive tone for the morning. My focus then shifted to editing notes on ChatGPT, a task that proved quite productive as I managed to sift through around 14,000 words. This editing session, which took place at Prince Coffee, was accompanied by the delightful taste of an orange blossom mocha, a seasonal specialty that I find particularly enjoyable.
+
+The process of transcribing Section 132 began, a task I planned to continue today. Around 1:30 PM, after wrapping up my work at the coffee shop, I embarked on my journey home, reflecting on the completion of the GPT notes and the pleasant coffee experience.
+
+In the early afternoon, I started a hike, embracing the tranquility of nature while engaging with GPT through a voice application on my phone. Our conversation spanned topics from Venus and the Mayans to the intriguing cycles of Venus, enriching my knowledge and sparking ideas for future podcast recordings.
+
+During the hike, I pondered the Pomodoro technique, named after the Italian word for tomato, inspired by the tomato-shaped kitchen timers. This method involves setting 25-minute intervals for focused work, a strategy I've integrated into my daily routine with a series of timers to track productivity.
+
+Curiosity led me to inquire more about GPT, exploring the depths of what generative pre-trained transformers entail. However, as my phone's battery succumbed, the latter part of my hike was spent in peaceful contemplation, accompanied by the vibrant life on the trail – children, dogs, and artists at work.
+
+By late afternoon, I concluded my hike and treated myself to two tacos from a local taco shop before succumbing to a brief nap. The evening was spent wandering 23rd Street, engaging in conversations with my parents, and grappling with the dilemma of dining at Grasa, where the quantity of food seldom meets expectations given the price.
+
+The night wound down with a visit to Grandma's Secret around 9:30 PM, a bustling spot where I encountered friends Matt, Caitlin, and Maddie. It was a fitting end to a day filled with productivity, reflection, and social interactions, encapsulating the essence of life's simple yet profound pleasures.
+
+
+
+
+Wrapping up the St. Patrick's Day reflections, the evening transitioned into an engaging social affair at Grandma's Secret. The bustling atmosphere required a brief wait outside, but it was a small price for the enjoyable conversations and camaraderie that awaited. Inside, the chance to catch up with Maddie, whose birthday had just passed, added a celebratory undertone to the gathering. The group's decision to visit Salt and Straw afterward spoke to the spirited mood, underscoring the simple joy of sharing ice cream on a lively day in Portland.
+
+The interactions were not just limited to pleasantries; they extended to appreciating the art of mixology through a series of meticulously crafted drinks. From a whiskey sour variant to the more complex Boulevardier and Old Pal, the evening was as much about savoring these concoctions as it was about the company and conversations. The encounter with Nate (or Nick) from Houston, who shared insights on craftsman houses and pre-war architecture, further enriched the discussions, illustrating the diverse topics that can spontaneously emerge in such gatherings.
+
+As the night wound down, the group lingered outside, exchanging laughs and goodbyes, a testament to the bonds formed over the course of the evening. Despite the eventual dispersal, with Matt riding off on his motorcycle and Nick retiring to his Airbnb, the sense of connection lingered.
+
+Reflecting on the expenditure and indulgence of the night, there's a candid acknowledgment of the fine balance between enjoyment and excess. Yet, the overarching sentiment is one of contentment, derived from the rich tapestry of experiences that such nights offer.
+
+As dawn breaks on March 17th, the narrative shifts back to the present, outlining the day's aspirations. A return to Prince Coffee, podcasting endeavors, and the intention to capture the beauty of the day on Instagram hint at a day filled with creativity and leisure. Amidst the plans, there's a conscious desire to maintain flexibility, ensuring that the day remains open to spontaneous joys and discoveries.
+
+In summary, this 15-minute account encapsulates a day in the life of Billy Newman on March 16th, 2024, weaving together the threads of routine, reflection, and revelry. As the recording concludes at 8:40 AM on St. Patrick's Day, it leaves behind a narrative rich with the textures of life's myriad experiences.
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Good morning, this is recording 1/34 for St. Patrick's Day, 2024. It's March 17th. It's 8/25 in the morning.  I'm recording a short bit of journal information today in this and then trying to get busy with my day.  It is nice weather. The sun is up. It's very crisp and sunny out and it's supposed to be another day that's close to 70 degrees.  Today is Sunday. I'm trying to open up my windows now and yeah, having a very nice St. Patrick's Day is great.  Remembering one year ago, it was St. Patrick's Day. I was in California. It didn't feel always the best after the breakup.  It was a day I went to the office and Giada, a media player company out of China, was there to present to us some silly mini PCs.  Maybe they were used. Maybe they were not. But we talked to them on St. Patrick's Day.  And it was okay to do that.  Now, this year, it's a bright and nice day. I see it as a Sunday. I see that I am trying to get my calendar going.  I have just set up the first half of my Pomodoro calendar for the morning.  And I am debating whether I should leave for a walk or hike early before all the crowds are out or if I should go later when the weather is warm and comfortable.  Perhaps both. I'd like to go back to Prince Coffee for an orange blossom mocha again. It was good.  I wanted to talk about my day yesterday and my experiences.  I have my calendar I can go through, which should help me identify some of those things. That's probably a good system for this.  I can look at yesterday's calendar and see what I'll be up to. Interesting.  I'm trying to figure it out. I haven't figured it all out. Yesterday, I was up by around 8 a.m. and I started a transcript to process some of the voice notes from a couple of the files from the day before.  The voice note transcription app is kind of acting a little funny. It's got a glitch right now. So I need to figure that out.  Probably by deleting and reinstalling it. And I also need to figure out how to get whisper installed on my Mac Pro because I think that would be a good productivity tool as well.  And if it's easy, then maybe another system here too.  By 830, I had the computers up and I had some jazz on.  And then I took a shower about nine o'clock. I was dressed and ready by like 955 and I made some coffee.  And then I worked on building up my day calendar on 10 o'clock. I was walking and out of the house a little bit before 11 a.m.  And I didn't get a coffee, but I walked up to Barista Coffee, sat outside for a bit and did some stuff on my computer.  But very nice to sit outside at a couple of spots. That's what I'm trying to do today. Just walk out, enjoy some outdoor spots and sit around for a little bit.  Bring a laptop around, try some stuff that would be kind of fun.  And I did some recording of some morning pages notes for a little bit while I walked around outside on 23rd and in between places around Barista.  And then right around noon, I walked over to Henry Higgins and I got a bagel sandwich with bacon on it.  And it was OK. But by that time of day, I think a lot of the good stuff is already gone.  
+
+
+
+
+But it was a good breakfast bagel sandwich.  Then I worked on editing some chat GPT notes.  I walked from there after a little while to Prince Coffee.  But yeah, I worked on those GPT notes for a bit and I got through, I think about 14000 words.  And I started the transcription on Section 132, which I can probably run and process notes on today.  And then what was it like one o'clock to.  Yeah, it's about like 130.  I was doing the transcription and then I started walking home from Prince Coffee at like 130 is when I finished that.  So did the GPT notes, got to finish. Had an orange blossom mocha there, which is very nice.  I'd like to go early this morning and do the same thing. It's one of the nicer little mocha experiences around here.  A seasonal thing about the same price as over a multitude. So it's like, I just got a cool one.  And then I got back, I started the hike around two o'clock.  I left the house and I was using GPT for the app on my phone with the voice thing of you just talk to it,  have it talk back to you to talk to me about like Venus and the Mayans.  And I was trying to learn a little bit about what I remembered from the research about calculating some cycles of Venus and what it was there.  But that's a process I want to use for the future podcast recording efforts that might someday do.  And then I added some notes in the calendar. Oh, yeah.  I was trying to learn about like the Pomodoro method of like how that was made was like the Italian word for tomato.  And it's like a kitchen timer. Look like a tomato. It's called a Pomodoro timer, I guess.  And you said 25 minute timers like I'm dealing with. I set up this calendar where I've got like 36, 25 minute timers across the day that I'm tracking the things I'm doing.  And then I was asking GPT about like what it is or like what the generative pre-trained transformer is.  So I thought that was cool to check out. And then my phone died and I hiked the trail in peace.  And with my thoughts, very busy. Lots of kids, lots of people on the trail.  Lots of dogs and stuff. Sat a couple of times. Enjoyed myself. Nice place to be. Couple of people out with art and stuff. Drawing is cute.  But I hiked the trail. See, it looks like from started around two o'clock.  I was out at two thirty. I was at a three o'clock on the trail. I was out at three thirty on the trail.  I was out at four thirty on the trail. And then I got back about four thirty and I stopped at the taco shop.  I had two tacos. And then I fell asleep and took a nap. Five o'clock.  And part six o'clock and I was up. And then.  I walked around 23rd Street.  I talked to my mom and dad and then I got the dinner out of Grasa, which is always not enough food.  For what it is, is what my feelings about it are. So I've tried to figure that out.  You know, I probably shouldn't go to that one anymore versus the price and stuff and probably what I could order at other places.  But I was on the phone for a little while. Yeah, it was like.  Late, you know? Yeah, I think they're open until 10. That's why I ordered from them, because they were open after nine o'clock.  But everywhere else that closes pretty early. So, yeah, that was like a wrap. Like most of the night right there is like, yeah, nine thirty.  And then. Yeah, I pulled into Grandma's Secret about nine thirty.  It's pretty busy in there, which is cool. It's busy most of the night early on.  But Matt was in there. Caitlin and Maddie were just hanging out in there, which is cool to see them. 
+
+
+
+ I had to wait outside for a while, hang and wait for a spot to open up. But it was cool.  They get to talk and chat and stuff. And then, yeah, I had to cruise over and catch up with Maddie.  So, yeah, they were doing this stuff. And, yeah, it was fun. And I enjoyed it.  And it was nice talking to everybody. They were hanging out here in the Portland area and stuff, having fun.  And I guess it was Maddie's birthday last week. And so they were hanging out over here.  They picked up some stuff and then they went up to Salt and Straw.  Salt and Straw is cool. I want to go to Salt and Straw. I want ice cream.  It was a nice day. So there's a bunch of people out getting ice cream and stuff. So it was busy, but it was fun.  I like to get ice cream. And, yeah, it's cool getting to hang with Matt and those guys.  The first drink I got, I'm trying to keep track of those two, was the...  I showed up, I was talking to Maddie for a while and then talked to Rin for a second.  She was very nice. She got me a drink made up. It was a...  Shaken... Some kind of whiskey sour style type of drink.  And...  Then I got a stirred drink. Then I got a Boulevardier and then I got an Old Pal.  So I kept track of those last night, which is cool. I'm going to try and do that a couple more times.  So let's find out with those little notes. But it was cool hanging with...  Was it Nate or Nick from Houston? And he's leaving today to fly out to go back home and set up.  Yeah, spent a couple days up here. But yes, we talked to him and talked to Matt for a long time about a bunch of different stuff.  Craftsman houses, pre-war architecture. All sorts of stuff.  So, you know, whatever kind of ranges all over the place with those guys and stuff.  So it's fun. And maybe there's a lot of stuff. It's cool. Bins and places too, which is nice.  And...  Then...  Yeah, I finished my Old Pal. It was like twelve thirty or something like that by just about one o'clock.  They kicked us out of there, which was cool. And then we hung out side in the front for a few minutes.  And then talked with Rin and Devin and Matt and Nick and...  Gave him a couple of post-amuseable lead pants. That was funny.  And then...  Talked to him about my blue suede jacket. And now it's a counterfeit Tom Ford.  Watches a Chinese Rolex.  That was funny. But yeah, it was cute talking to him. And then we just crossed the street where I think Nick's Airbnb was or something.  And then we talked there for another couple of minutes about what he was up to. Stuff like that.  I think we were there until almost one twenty. And then Matt had a motorcycle.  And he got his bike and rode home. And then Nick walked across the street to his place.  Crashed out. He's going to get ready to go. Probably is now. And yeah, I walked home and...  Went to bed. But yeah, good night. Fun time at the bar. Had some laughs and stuff. So it was cool getting to relax.  For sure spent probably too much money. Probably drank more than I should have.  But it was a sweet time. Stuff had a good time. So that was fun. So that was most of the experience of my day yesterday being out.  Probably more experiences and stuff and textures I can grab from that sort of stuff. But as it goes.  Not a bad 15 minute summary of a day in the life of Billy Newman from March 16th, 2024.  As of yesterday, this was recorded March 17th, St. Patrick's Day. In the morning at 8.  40 a.m. now. Goodbye.  Oh, wait. And today. Yeah, what do I do? Be outside. Go to Prince Coffee.  And you go through my reminders and see what other stuff I've got there. I need a podcast.  I should try and podcast through this or through some of the means I want to try and pull up the soundboard and logic and the colors project to practice with.  I want to post some Instagram content of it being nice out.  I want to have a flexible day and not over-schedule.  (cat meows)
+
+
+
+
+
+
+
+

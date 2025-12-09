@@ -1,0 +1,336 @@
+Title: 1/17/2024Created: 2024-01-17 5:50:29 PMModified: 2024-03-02 4:06:12 PM--------------------------------------------------1/17/2024
+
+Today is Wed, Jan 17
+
+🏖 The Weather Will Be
+🌤The weather is currently: 31.226°F
+🔥High: 36.662°F
+❄️Low:  25.214°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+Get outside
+Focus Work
+Discovery & Strategic Planning Session with One Stop Creates
+walk 
+Coffee House Office Hours
+Billy Newman  and Phil Dean
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Bed Time @ 6:30 AM
+6:45 AM
+7:00 AM
+7:30 AM
+7:45 AM
+
+☑️ Today's Tasks
+📈Due Today:
+Get steak @ 12:00 AM
+Pi hole configure @ 12:00 AM
+Buy NDR7506 headphone muff @ 12:00 AM
+Linux on pi system @ 12:00 AM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Order sweat block
+Move Photo's iPhone
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Buy supplements
+HHS build homepage
+Set up raspberry pi or live as start 9 with hard driver attached.
+HHS build programs
+Chair upstairs
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+Download a shell app for Shortcuts
+Tissue recovery - trigger point massage
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Read the war of art
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+Marion County PAY DATE
+1 Image
+#108 Relax with rain Podcast posted
+Whisper waas
+
+——
+
+
+
+
+🎙️ **Summary:**
+In the icy morning, the narrator wakes and prepares for the day, reflecting on a dream and the need to enhance their resume for upcoming interviews. ☕ They venture to a local coffee shop amidst a snowstorm, balancing remote work and technical tinkering at home. 🛠️ Engaging in various projects, from setting up a home lab to refining internet speeds, the narrator seeks to optimize their home setup and professional opportunities.
+
+---
+
+**Action Items/Tasks/To-Dos/Consider:**
+1. ☕ Prepare for interviews by researching the companies and refreshing energy levels.
+2. 📄 Revamp the resume to be more specific and structured, reducing platitudes.
+3. 🛠️ Tinker with home network setups and explore Linux distributions.
+4. 🔄 Focus on completing a few key projects, considering the stability of home tech setups.
+5. 💻 Evaluate and possibly upgrade internet speeds for better home server functionality.
+6. 📚 Define clear uses for computers, such as studio, gaming, or editing tasks.
+7. 🗓️ Set reminders and schedule content for publishing, aiming for consistency in output.
+8. 🎮 Maintain interest in tech projects by transitioning them to stable, useful setups when initial curiosity wanes.
+
+
+
+
+🎙️ **Summary:**
+The narrator appreciates the stability of their Jellyfin setup on the Start 9 home server for media playback, considering expanding storage. 🌨️ They navigate icy conditions, opting to stay indoors, and reflect on the need to organize and back up data across various devices. 📁 Focusing on data management, the narrator contemplates trimming down unnecessary tech and prioritizing projects that align with personal and professional goals.
+
+---
+
+**Action Items/Tasks/To-Dos/Consider:**
+1. 🖥️ Explore expanding storage on the Start 9 for a more robust Jellyfin media server.
+2. 🧊 Take precautions when venturing outside in icy conditions; prioritize safety.
+3. 📊 Assess and reconfigure the home network setup, considering DNS stability and TailScale support.
+4. 💾 Organize and back up important data across devices, focusing on clearing unnecessary files.
+5. 📚 Evaluate the necessity of multiple devices and tech projects; consider downsizing to essential tools.
+6. 🚀 Prioritize projects that offer tangible benefits, such as website development or content creation.
+7. 📸 Import and organize key photo libraries, such as wedding photos, into a central system for easy access.
+8. 🛠️ Streamline technology use to support job searching or income-generating activities more effectively.
+
+
+
+
+
+——
+Please process the upcoming sections of text with the following objectives:
+		Summarization: Condense the content into a 3-sentence summary. Capture the essence of the text, highlighting key points and themes. Use relevant emojis to represent each main idea within the summary, enhancing visual appeal and immediate understanding.
+		Action Items Identification: Extract actionable tasks, to-dos, and considerations from the text. List these items clearly, using appropriate emoji symbols as bullet points to categorize and emphasize each action.
+Ensure that the summary and action items reflect the core information and necessary steps derived from the text. Your output should be formatted as shown in the example below:
+Example Format:
+“
+Summary:
+🕢📅 [Brief description of the date and time, with relevant details.]
+🚿 [Key activities and preparations needed, using concise language.]
+❄️ [Summary of weather conditions and their implications, adding context.]
+📋 [Insights or reflections drawn from the text, with future considerations.]
+Action Items:
+		🛠️ [Specific task related to the plumber's visit, with time frame.]
+		🚿 [Personal preparation activities, detailed in a clear, actionable manner.]”
+This approach aims to create a succinct overview of the text's content, accompanied by a structured list of actions, making it easy to grasp the main points and follow up with necessary tasks.
+——
+
+
+
+
+
+
+
+
+
+
+
+
+——
+Please reorganize the provided text section into a coherent outline, ensuring each new paragraph centers around a distinct thesis and supporting idea. Follow these instructions:
+		Identify Core Ideas: Extract the main ideas from the text to serve as the foundation for each new paragraph.
+		Formulate Theses: For every paragraph, craft a clear thesis statement that encapsulates the central idea.
+		Supporting Details: Develop each paragraph with supporting details that reinforce the thesis, ensuring logical progression and coherence.
+		New Structure: Reassemble the text so that it flows logically from one idea to the next, with seamless transitions between paragraphs.
+		Clarity and Engagement: Ensure each paragraph is written clearly and engagingly, making the text accessible and interesting to the reader.
+		Preserve Original Voice: While restructuring, retain the unique voice and style of the original writer to maintain the authenticity of the text.
+The objective is to transform the existing text into a well-organized document, where each paragraph is built around a strong, central thesis, supported by relevant details and examples. This new structure should enhance the readability and coherence of the text, making it more impactful and engaging for the reader.
+Include emojis at the head of the paragraph. 
+——
+
+
+
+
+
+
+
+
+
+
+——
+Please edit the provided 10 sections of the transcript with the following guidelines:
+		Context Preservation: Ensure the revised text retains the original context and message.
+		Brevity: Aim for conciseness in your revisions, removing unnecessary details without losing the essence.
+		First-Person Narrative: Convert the narrative to the first person, where applicable, to create a more intimate and direct connection with the reader.
+		Clarity and Conciseness: Enhance clarity by simplifying complex sentences and eliminating verbose expressions.
+		Original Voice: Maintain the unique voice of the original writer, ensuring the revisions reflect their style and tone.
+		Structured Writing: Organize the content into clear, concise paragraphs, grouping related ideas together for better flow and readability.
+		Influenced Style: Infuse the writing with elements reminiscent of Jordan Peterson's analytical depth, Ernest Hemingway's straightforward simplicity, and Hunter S. Thompson's vivid, punchy prose.
+Your goal is to transform the transcript into engaging, clear, and succinct content that resonates with the styles of the mentioned authors while keeping the original voice intact.
+——
+
+
+
+
+
+
+
+
+It's 9:01 am, and I'm finally stirring from my bed. My day began unusually early; I found myself wide awake at 5 am, but only for a fleeting half-hour before sleep reclaimed me. The chill outside has necessitated constant heating in my home, a comforting reprieve from the biting cold. Peering out the window, I notice the quiet streets, an unusual sight perhaps owed to the icy conditions. The aftermath of a significant ice storm is evident; slush covers the roads, tree branches, and power lines are ensconced in a delicate layer of ice, about a quarter-inch thick. I ponder if the sidewalks have been cleared, they seem less treacherous, possibly shoveled. The crunch of footsteps on ice is audible, a reminder of the day's frigid start, and amidst this frosty scene, the routine task of taking out the trash continues.
+
+Today holds promise with a few interviews lined up, necessitating a surge of energy and preparation. One is with a creative shop, intriguing yet unfamiliar, which means I need to delve into some research soon, ideally in the next 20 minutes. It's high time to gather my thoughts, get organized, and embrace the day with a resounding "hell yeah."
+
+As I gear up for these opportunities, it's evident that my automated job application tool, affectionately dubbed 'the autoboot,' has been a helpful ally. However, it's become increasingly clear that my resume needs a significant overhaul. Described by some as lackluster and superficial, it fails to capture the essence of my capabilities and achievements. It's cluttered with generic phrases that offer no real insight into my skills or experiences. A more structured and detailed approach is necessary, one that avoids platitudes and emphasizes concrete accomplishments. Without this refinement, securing a desirable position seems a distant reality, given the lukewarm responses it currently elicits.
+
+Amid these reflections, a vivid dream from earlier resurfaces in my mind. In it, I confront someone with blunt honesty, expressing indifference towards their opinions. Their accusation of meanness and a bystander's agreement in the dream prompt a moment of introspection. It's a call to authenticity, to be true to oneself, yet it also serves as a reminder of the fine line between candor and courtesy. The dream subtly hints at the importance of maturity, suggesting that while we should remain genuine, there's no need for the harshness often exhibited in youth.
+
+As the clock inches towards 10 am, the pressing need for a shower becomes apparent, a necessary step before fully facing the day's challenges. The icy grip of the storm outside contrasts sharply with the warmth of my home and the internal whirlwind of preparation and introspection marking the start of this day.
+
+
+Yesterday's ice storm has turned today into an indoor day for me, blanketing everything with a quarter-inch layer of ice and making the ground treacherously slick. Despite the icy grip outside, life finds a way to persist; main roads are cleared and operational. In a brave venture out, I made it to Dragonfly Coffeehouse, a cozy refuge that stayed open until two o'clock. There, amidst the warmth and the comforting clatter of cups, I found a slice of normalcy, working away and even taking a meeting—a small interview for a position at algo.com, where they're looking for a program manager for a network project.
+
+In addition to this, I've been tasked with crafting a succinct four-sentence blurb for a technical role at Apple, a job that doesn't quite excite me. My day is also filled with tinkering on various home network projects, diving into the realms of Linux and other distributions, and setting up a home lab. This includes backing up files and trying to organize my digital life, which, while useful, can sometimes feel a bit scattered and unfocused.
+
+The challenge of maintaining focus is real, especially when dealing with the unstable nature of some of my setups. I've been experimenting with a Raspberry Pi 4, finding it fun yet somewhat unreliable for running committed services. While one device performs admirably, executing some cool functions, it falls short with TailScale, limiting me to connections over Tor. This workaround, while functional, complicates my network setup, intertwining with TailScale configurations and affecting my local network.
+
+Today is a blend of productivity and personal projects, a day where the icy exterior world contrasts sharply with the warm, bustling activity of a coffeehouse and the quiet, focused environment of my home workspace. As I navigate technical challenges and professional opportunities, I'm reminded of the delicate balance between what's useful and what's merely interesting to tinker with.
+
+Today, I found solace in the cozy confines of Dragonfly Coffeehouse amidst the icy embrace of yesterday's storm. Venturing out, the world seemed cloaked in a crystalline layer, with a quarter inch of ice glazing everything in sight. The ground beneath my feet was a slick tapestry, yet the main roads whispered promises of the outside world, remaining open and inviting.
+
+Nestled in the warmth of the coffeehouse until the afternoon, I embraced a semblance of normalcy. It was here, in this comforting nook, that I conducted a small interview for algo.com, who are on the lookout for a program manager for a network project. My day also demanded attention to a brief yet significant task – crafting a four-sentence blurb for a technical position at Apple, a role I'm ambivalent about pursuing.
+
+The allure of tinkering beckoned me home, where I delved into the realms of Linux and various distributions, orchestrating a symphony of home network endeavors. My projects, a patchwork of utility and curiosity, ranged from setting up backups to experimenting with a home lab setup. Despite their scattered nature, each task held a fragment of purpose, a piece of a puzzle I was determined to solve.
+
+Among my technological adventures, the Raspberry Pi 4 stood out, a compact yet potent vessel of potential. Its capabilities intrigued me, especially for running services like tail scale, although its stability under such demands remained a question. My experiments also ventured into the realm of Tor, a necessity that complicated my tail scale setup but promised a unique utility for my local network.
+
+The concept of a full-sized computer hosting my projects lingered in my thoughts, a tantalizing possibility for accessing more robust applications like GPT models or whisper models. While I appreciated the compact efficiency of the Pi and the MX Linux box, the latter particularly for hosting my sync pad, the prospect of a more powerful home server setup was enticing.
+
+As I pondered over my internet speeds and the feasibility of enhancing them, my mind wandered to the broader purpose of these machines. The vision of a studio computer began to take shape, a dedicated space for my creative and technical endeavors. Yet, amidst these grand plans, the need for organization and clarity beckoned – setting reminders, publishing content, and refining my focus.
+
+January was waning, and my content output, particularly my rain podcasts, was not where I hoped it would be. The ambition to publish three a week for the next three years loomed large, a goal that required not just planning but a commitment to execution. My home lab, with its array of monitors and equipment, stood as a testament to my love for experimentation. Yet, I knew that soon, my interest might shift, urging me to anchor it in stability, perhaps as an audio player.
+
+The gaming PC project was a highlight, a creative endeavor that brought me joy. And as I reflected on the past success of the rain podcast, I recognized the need to replicate such achievements, whether through reruns of the Blue Newman photo content or other ventures. The challenge was not in starting but in completing these projects, in pushing through to turn fleeting interests into lasting achievements.
+
+**Embracing the Icy Seclusion: A Day of Tech and Reflection**
+
+It's been an icy day, one that nudged me towards staying indoors, nestled amidst the quiet of my home. The aftermath of a recent snowstorm has left a delicate quarter-inch layer of ice draping over everything, rendering the world outside a slick, glistening tableau. Despite this, life finds a way to persist; the main roads have been cleared, and local spots like the Dragonfly Coffeehouse remained a beacon of warmth and normalcy until the early afternoon. I ventured out briefly, finding solace and a semblance of routine in the cozy café corners, even managing to take a meeting for algo.com amidst the comforting clatter of cups and conversation.
+
+The day has also been one of technological tinkering and contemplation. My home network beckons with potential projects – from experimenting with Linux distributions to setting up a more robust home server. The allure of configuring a Raspberry Pi 4 for various uses is strong, despite its limitations for running committed services like Tail Scale. It's a puzzle, balancing the utility and the novelty of such endeavors, especially when considering the integration of GPT and other models for more substantial computing tasks.
+
+In a similar vein, my home server setup, particularly with Jellyfin on Start 9, has proven to be a stable solution for media playback. It's a system I'm keen to expand, potentially integrating Tail Scale in the future for easier access. The piehole project, though intriguing, has proven a bit more complex than anticipated, cautioning me against hasty changes that might destabilize my DNS settings.
+
+The concept of dedicating individual boards to specific tasks is appealing, not least for the clarity it brings to my sprawling array of projects. A Jellyfin audio server, for instance, could serve as a dedicated hub for my extensive audio library, accessible remotely but safely ensconced within the reliable framework of my home network.
+
+Yet, amidst this technological sprawl, there's a reflection on the content I produce – or rather, the disparity between the potential of my setup and the actual output. It's a reminder of the need to streamline, to focus on completing projects rather than perpetually adding to the list. The slow, icy days have provided a backdrop for this introspection, offering a forced pause to consider the direction of my endeavors.
+
+The challenge of navigating the ice outside mirrors the internal navigation of my projects and priorities. The struggle is real, both in the physical world, where the elderly tread carefully against the ice, and in the realm of my personal projects, where the balance between ambition and execution is a slippery slope.
+
+As the ice slowly thaws, I'm reminded of the need to consolidate my efforts, to hone in on what works and to gently set aside that which does not serve my goals. It's a time for focusing on the reliable, the stable, and the truly useful, even as the allure of new projects and technologies beckons. The key, perhaps, is to find the right balance, to ensure that the breadth of my interests does not dilute the depth of my accomplishments.
+
+
+Alright, let's break this down. I've got this 4TB drive that needs a bit of a makeover. I want it to be like a central hub for all my files - documents, downloads, photos, movies, you name it. Plus, I'm thinking of setting up a partition for a remote time machine backup. It's a bit of a puzzle though; I'm not entirely sure where it should sit. Maybe it's best to keep it where it is, or perhaps one of them should stay put while I set up a remote backup to another hard drive connected to my MacBook Pro. Right now, it's serving various purposes, mainly for my MacBook Pro. I'm contemplating having it do backups from my desk here. 
+
+Interestingly, it's been a bit finicky connecting to my Mac Pro, but it immediately synced up with my MacBook Air. Go figure. I've stored a ton of media on it, but I can't pinpoint what's different about the USB ports on each device. I need to investigate further. 
+
+I also have this photo file, kind of like a marina file, which I'm pretty sure is backed up into an all photos catalog. However, I need to double-check if everything's duplicated correctly and trim down the excess libraries. It's all about getting things organized and appropriately backed up. 
+
+Now, let's talk about data organization and backup. I need to tidy up these PCs, starting with the downloads folders and documents folders. Then, I'll sift through the cruft files, store them in a documents folder, and sort out the unnecessary ones for deletion. After that, it's time to clean house on my MacBook Air, MacBook Pro, and Mac Pro. I'll wipe out the downloads, documents, and local files, leaving only an active hard drive for my projects and documents. Additionally, I want to have a server dedicated to archiving a vast array of files and folders. 
+
+I've made progress on some fronts and documented it well, but now I need to ensure the right data lands in the right drive. I've got these large raw files and video files that need some attention. Batch rendering might be the way to go for some of these video files, but I'm not entirely sure yet. I'll need to prioritize which ones to re-render or re-encode, focusing on the ones that truly matter. 
+
+However, I find myself questioning what I'm doing with all this data. Am I just hoarding it for eternity, or am I actively using it? I need to discern what's truly important and act accordingly. It's a bit of a journey, but I'm determined to navigate it with purpose.
+
+So, let's talk about this Jellyfin thing I've been playing with. It's going alright, but it's not quite what I hoped for. You know, I wanted it to keep playing seamlessly, but it's hit or miss. We'll see if it manages to power through the whole playlist. Time will tell, I guess.
+
+Now, about trimming down my tech arsenal - I'm thinking it's time for some streamlining. Maybe sticking to one trusty MacBook instead of juggling a bunch of Linux thumb drives that I'm unlikely to use. Simplify, simplify, simplify. 
+
+You know, sometimes it's all about efficiency. Focus on securing a job or making money. Efficiency is the name of the game, right? 
+
+I remember ditching open source maps for Google Maps because, well, I needed that info pronto. It's all about getting what you need, when you need it, without any hassle. And hey, focusing on my own infrastructure like working on my websites and content spreadsheets sounds like a solid plan. Raspberry Pis are cool and all, but they're not always the most versatile option.
+
+Speaking of infrastructure, that Start9 setup seems promising. Once I've got my ducks in a row with a good drive, I can tackle a bunch of different projects. Time to kick things into high gear and get those projects rolling, right?
+
+Now, onto my Mac Pro - sounds like I've got some photo files to wrangle. Getting my photo business sorted out there is definitely a priority.
+
+And hey, importing those wedding photos into my All Photos library? That's a task for today. Get those memories organized and archived.
+
+Alright, over and out. Time to dive into that to-do list and make things happen!
+
+
+Hey, what's the deal with this? It's kind of working, but not exactly how I hoped. I mean, this Jellyfin thing, it's alright, but it keeps cutting out on me. I was hoping for smooth sailing through my playlist, you know? Let's see if it gets its act together. Time will tell.
+
+Anyway, I've been thinking about simplifying things. Maybe it's time to ditch all these random Linux thumb drives and just stick with one trusty MacBook. Less clutter, less distraction. I've got to stay focused on the real goal: finding a job and making some cash. That's my golden rule - do what works best and fastest.
+
+Remember when I switched from open source maps to Google Maps for instant info? It's like that. I don't want to mess around with complicated setups like Nextcloud instances for map data. I need things streamlined. And speaking of streamlining, I've got my eye on building up my websites, sorting out those content spreadsheets, and figuring out how to expand my online presence.
+
+Putting files on Raspberry Pis is cool and all, but it's pretty limited for my needs. That's where Start9 comes in. If I can get everything sorted with a good drive, the possibilities are endless. There are so many projects I want to dive into, but I need to step up my game and get them done faster.
+
+One thing on today's to-do list: importing those wedding photos into my All Photos library. It's about time I got that sorted. Alright, time to get to it. Over and out.
+
+Seems like you've got a lot on your plate! Let's break it down. So, this Jellyfin thing you're dabbling with, it's going alright but it's not quite hitting the mark, right? You wanted it to keep playing seamlessly, but it's been a bit hit or miss. Well, let's see if it manages to power through the whole playlist. Time will tell, I suppose. 
+
+Now, about trimming down your tech arsenal - totally get where you're coming from. It might be time to streamline and stick to one trusty MacBook instead of juggling multiple Linux thumb drives that you're unlikely to use. Sometimes, simplicity is key, especially when your main focus should be securing a job or making money. Efficiency is the name of the game, right? 
+
+You mentioned ditching open source maps for Google Maps because, well, you need that info pronto. It's all about getting what you need, when you need it, without any hassle. And hey, focusing on your own infrastructure like working on your websites and content spreadsheets sounds like a solid plan. Raspberry Pis are cool and all, but they're not always the most versatile option. 
+
+Speaking of infrastructure, that Start9 setup seems promising. Once you've got your ducks in a row with a good drive, you can tackle a bunch of different projects. Time to kick things into high gear and get those projects rolling, right? 
+
+Now, onto your Mac Pro - sounds like you've got some photo files to wrangle. Getting your photo business sorted out there is definitely a priority. 
+
+And hey, importing those wedding photos into your All Photos library? That's a task for today. Get those memories organized and archived. 
+
+Alright, over and out. Time to dive into that to-do list and make things happen!
+
+
+
+
+——
+Please edit and restructure the following text, adhering to these guidelines:
+		Preserve Word Count: Maintain the original length of the text as closely as possible.
+		Correct Errors: Fix any spelling, grammatical, and contextual errors.
+		Reorganize Content: Rearrange the sentences and ideas for better flow and coherence. Introduce new paragraphs to separate distinct ideas or topics.
+		Enhance Clarity: Improve sentence structure to enhance clarity, ensuring the text is easily understandable.
+		Format for Readability: Adapt the formatting suitable for a book or blog, focusing on readability.
+		Conversational Tone: Retain a conversational tone, making the text engaging and relatable.
+		Preserve Voice and Vocabulary: Keep the original voice and vocabulary of the writer, ensuring the revised text reflects the same style and language nuances.
+The text is a transcript of spoken words. Your task is to transform it into a well-organized, conversational, and reader-friendly draft, suitable for publication as a book chapter or a blog post. Do you understand these instructions?
+
+ 
+——-
+It is 9.01am. I am getting up. I woke up at 5am for about 30 minutes. Then I went back to sleep.  The heat's been running out. Which is good. It's cold. It's icy. There's not much traffic out this morning.  I'm looking out. The road's covered in slush. A pretty good ice storm. Looking at the tree branch. The power lines. I see a little bit of ice built up.  quarter inch  sure that's something  huge side works?  maybe they shoveled it?  sounds pretty crunchy up there  and the trash is out?  poor little civics on my stuff  yeah so it's nine there's gonna be a few  interviews today so I gotta get my energy  ro-ro-rolling and get ready for these  interviews I've got one at that creative shop  it's nice I don't know what it is so I gotta do  some research probably starting in 20  minutes silly  get my life together  hell yeah  well yeah it's getting the interview so it's  working that good  the auto bot I've got working on me to  do the job I need to however build a new  resume that is actually good  apparently my resume is like cheap and shitty  and doesn't talk about anything once  someone actually reads it so some of it's  like I don't machine learning to find some stuff on it  maybe but I think I need to adapt it to  be very well structured and specific I  think too many platitude words are used  in there without any specifics I don't think I'm  gonna be able to get as good a job with  it and it doesn't seem to provide me the  good response that I would hope  I woke up to a dream earlier a dream that I was  telling a person that was talking to  that I didn't like them I didn't care  about their opinion they responded that's  mean and the third person said that's  what I would do if I was there if I was a  real person I'd say that too something  like that there's some call out of me to  be who I am or not rude or bad but also  maybe hey we're not all children be nice  children yeah but we don't need to ask  people going to Disneyland when they're  35  watch it out for the ice storm night 10  a.m. I'm into the shower but
+
+Today I have stayed in because of the ice and snow. We had a snowstorm or ice storm yesterday.  There's probably a quarter inch of ice on everything. The ground is very slick. Some of the main roads are open.  I walked up to Dragonfly Coffeehouse and they were open until two o'clock. I stayed there for a while,  so it felt like I was able to get out for a period of time. That was nice and comforting.  I appreciated being able to do that and work from there. I took a meeting from there, a small interview for algo.com.  They need a program manager for a network something thing.  And I also need to finish writing a four-sentence blurb for another technical job at Apple that  I don't want to get.  And I'm trying to work on some home network stuff.  I'm trying to play with Linux and some other distributions.  I've got some home backup stuff going where I'm trying to save some files.  I'm trying to set up a little home lab.  A lot of it's kind of scattered around to things that are sort of useful but maybe not  always completely that useful for me to do.  I need to try and focus and get a couple things accomplished.  I think the um rule is really quite unstable is sort of what I'm noticing.  So that might be fun to try and do.  So it's kind of fun to tinker with but it's sort of difficult to run like a committed  service at least on this like Raspberry Pi 4.  Maybe I'm wrong about that.  The other one is working well and does some cool stuff but is not really able to run tail  scale the way that I want it to.  So I'm only able to connect over Tor so it really makes it like something that I can use  I need to like work on the Tor setup but I think that messes with my tail scale setup.  for my like local network.  
+
+So I like the Pi because I can set up something on tail scale.  And I like the home network stuff though of the other one.  if it ran on a full sized computer.  Mostly though I kind of noticed that it could run on this but it would also probably be better  Like it would be cool to access the GPT stuff on a full sized computer or some whisper model  on a full sized computer.  But I like having the hosted stuff set up though.  Before I tried it on the MX Linux box that I have the sync pad running on and that was  I want to try and get like a better home server thing going.  okay but it also wasn't something I wanted to use all the time.  So we'll see if I can get a connection working fast enough.  get by small amounts of, like a small payment increase.  I think my internet, I need to check my internet speeds and then what increase speeds I can  And I need to try and get a definition of what I want these computers for like a studio computer,  I need to kind of like lock in a little bit.  But I need to get my reminders set and I need to get my content stuff set so that it's out  and ready to publish.  I'm almost at the end of January and I've only got like a couple of rain podcasts published.  gaming or audio or video editing, photo editing stuff.  And I need to try and build out my automations like I've been talking about forever.  So like three a week for the next like three years, that's great.  I have the home lab stuff kind of set up.  I'm working with the monitor and stuff.  Soon I'll lose interest in that and I'll try and shift over to it being a pretty stable  I need to do the same with just reruns of the Blue Newman photo content or for something  I made the gaming PC thing which is cool.  Well I put the whole rain podcast out for the couple of years so that's great.  else I need to pick one of those and try and push through to complete it.  audio player or audio player.  
+
+I like the Jellyfin set up on my home server Start 9.  If I can get great storage on that, that's been a really stable system for home playback.  I might be able to use the Tor system.  I understand there'll be tail scale support in the future.  Maybe I can understand that better and get around that.  I don't totally understand that yet well enough.  But I think I might be able to do that.  So I might want to put in more full storage on a system that's just on the Start 9.  The piehole stuff is interesting but that's been kind of complicated to put together.  I was also thinking about doing individual boards for individual jobs.  And I don't want to mess up my DNS settings if I have an unstable system.  So there would be a Jellyfin audio server that just has a big audio playback library.  That one runs with just a couple thumb drives plugged into it.  It's just set up to run a Jellyfin server.  That might be kind of fun.  Then I can tail scale to it if it's on Umbral with a small install on one of the 8GB cards.  And then attach storage like a couple of those thumb drives put in.  any playback delay for just some MP3s or FLAC files if I'm just doing audio.  If I have some video rips, that might be interesting.  I'd probably put in a couple of those 32GB USB 2.0 thumb drives and really never notice  But I really do not have many managed video edit pieces to put in there.  I have way too many computers to have this small amount of content coming out.  So I need to try and sort that problem out.  I have notes on notes and administration and stuff.  And I have some things kind of figured out.  But most of it's kind of a mess.  Some of it I've got to figure out pretty fast here.  But yeah, today I stayed in from the snow.  A lot of ice and stuff.  It's just kind of barely hanging in there.  I tried walking up the street.  Walked back down and around.  Got a stick to help me get through.  That was pretty tough.  A lot of old people struggling.  Hope everybody's okay.  Hope there's not a lot of broken stuff out there.  Reminded me of breaking my bones and stuff.  A lot of people struggling.  And I was thinking, "Ah, I'm staying in until it thaws.  Then I'll go on a couple long walks and stuff.  But for now I'm going to try and stay in."  It's been almost a week though of it being icy and stuff.  So yeah, it's kind of slow.  It's definitely slowed down some people if they were trying to get out and move around  So I know some things that work and are reliable.  And I see some things that aren't working and aren't reliable.  I'm going to try and double down on the right stuff.  I like some weird hard drive or hardware stuff.  But I've been able to do some stuff at home.  I've kind of spread myself out and it looks like a couple different projects.  fast.  And yeah, hard drive stuff.  But also haven't really accomplished that much.  I need to get some new hard drives or something.  There's some of them that are just always kind of unstable.  
+
+So I'm going to try and get that 4TB one reconfigured so that it is like a raw store of documents,  downloads, photos, movies, media, and then also maybe like a partition of a time machine  backup, like a remote time machine backup that will probably run.  I can't quite say.  It should probably stay where it is.  Or one of them will stay there and I should have remote backup to a hard drive connected  Right now I'm kind of using that for some different stuff though.  to the MacBook Pro is what I'm thinking.  So I could probably have it set up and have it do backups from this desk over here.  It's having a hard time connecting to the Mac Pro.  It connected right away to the MacBook Air.  I don't get that.  I backed up a lot of the media on it.  I don't know what's different about the USB ports there.  I need to try and double check though.  I have a photo file.  That's like a marina file.  I'm pretty certain that's backed up into an all photos catalog there.  But I need to get the all photos catalog duplicated correctly.  I need to remove a couple of those extra libraries.  I really need to trim all that stuff down so that it's appropriately backed up into things.  Try figuring it out.  But I need to get this data backup done, data organization and backup, I need to clear out  these PC's, that's a good goal, so I can take the downloads folders, documents folders, and  move a lot of the cruft files over to either be, well first like stored in a documents folder  and then probably sorted and deleted if they're unnecessary.  And then I need to go in to the MacBook Air, MacBook Pro, and Mac Pro and wipe downloads,  wipe documents, wipe local files out, and then have an active hard drive for the laptop  that is my projects and documents.  And have a server that has a big large archive of files and folders.  I have some things working and are documenting well.  I need to figure out how to get the right data into the right drive.  I have some large raw files and raw video files that I'm trying to figure out how to work with.  I need to do some batch rendering of some video files probably.  And I need to have all of those video files that I have, I need to re-render or re-encode  into a format that's best.  Not really sure how to handle that at this time, a lot of them are never really going  to be used so I don't think I should do that with them.  I think I should go through and find key videos that I should do that with.  Then also, what am I doing with all this data if I'm just going to hold on to all this stuff  forever and not use it.  I need to look at things that are important and then do those.  
+
+What is up with this?  This is kind of good.  This jelly-fin thing is going okay but it doesn't keep playing.  It's like I wanted it to keep going, right?  Okay, I see if it keeps working.  We'll see if it goes through this whole playlist and stuff.  Maybe it does.  I guess time passes.  So it's okay to use this thing.  But also, it just seems like a lot of weight of things that are going to go.  I should probably trim down to just have one nice MacBook instead of a bunch of weird Linux  thumb drives that I'm not going to use and stuff.  It's just kind of a distraction of probably what I need to do, which is get a job or make  money.  When I am working hard and doing that, it's like I just need to do the thing that works  the best the fastest.  That's kind of my rule.  Last year, I was like, "Oh yeah, forget about open source maps.  I need Google Maps on my phone now because I need the information the right way as a service  to me right away."  So I don't want to mess with the next cloud instance to get my map data down.  So I see a lot of it's going to be similar stuff.  Other things that would help me more directly that are kind of my own infrastructure building  is working on my own website, working on my second business website, working on the content  spreadsheets that I need to write and the written stuff that I need to do, and then figuring  out how to distribute that in the right places so I can kind of expand that.  Like putting files and folders on Raspberry Pis is a pretty limited service to me.  The Start9 thing I think is going to be useful.  If I can get things sorted the right way with a good drive, then I should try and do a couple  of different things.  There's a lot of projects out there that I want to try and do, and it's been wonderful  having the time to do it, but I need to try and push myself to do those things faster now.  I need to try and go into my Mac Pro and work on some photo files and work on that stuff  so that I have my photo business work sorted out there.  Yeah, it's strange.  I have a lot to do.  I need to import the wedding photos into my All Photos library.  I'm going to do that today.  I'm going to find the All Photos library and import the wedding photos to it.  That's what I'm going to do.  Okay, over and out.
+
+—-
+
+
+

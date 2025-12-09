@@ -1,0 +1,280 @@
+Title: 1-9-25Created: 2025-01-09 9:04:20 AMModified: 2025-01-11 11:50:44 AM--------------------------------------------------1-9-25
+
+1. Morning Walk and Observations
+Key Idea: The narrator documents their early morning walk and its setting.
+(a) Date and time: January 9th, Thursday morning, recording notes for January 8th. 
+(b) Environment: Clear, cold, and starry. Temperature around 40 degrees. 
+(c) Personal reflection: A sense of being in the right place. 
+2. Afternoon Walk Reflection
+Key Idea: A walk later in the day brings observations and reflections.
+(a) Date and time: January 9th, 2:50 PM. 
+(b) Weather: Sunny and pleasant, with the sun lower in the sky. 
+(c) Photography: Carrying a D4S camera but lacking subjects to photograph. 
+(d) Emotional state: Enjoys editing photos but feels burdened by unresolved issues. 
+3. Breaking Free from Past Stagnation
+Key Idea: Striving to move beyond personal and professional stagnation.
+(a) Long-term struggles: Feeling stuck for months or years. 
+(b) Seeking renewal: Hopes to improve productivity and engage in meaningful work. 
+(c) Future goals: Aspirations to work on IT projects, such as setting up legal tech systems. 
+4. Simplifying Tools and Processes
+Key Idea: Streamlining productivity tools and methods.
+(a) Overwhelmed by project management tools like Asana. 
+(b) Plan: Use simpler tools like reminders and spreadsheets. 
+(c) Focus on actionable time management and job applications. 
+5. Rebranding and Professional Identity
+Key Idea: Refining personal branding and online presence.
+(a) Update professional profiles: LinkedIn, resumes, and portfolio. 
+(b) Decide on consistent use of name: William or Billy, based on context. 
+(c) Clarify website purpose: Separate photo portfolio from other professional branding. 
+6. Calendar and Task Management
+Key Idea: Creating effective task and time management systems.
+(a) Strategy: Divide tasks into seasonal epics (e.g., winter, spring) and bi-weekly sprints. 
+(b) Reminders for bills and home tasks: Set accurate due dates and priorities. 
+(c) Simplify: Limit tasks and events to manageable numbers (seven or fewer). 
+7. Technology and System Optimization
+Key Idea: Optimizing devices and software for productivity.
+(a) Reduce complexity: Remove unnecessary software and systems. 
+(b) Improve efficiency: Focus on Linux configurations, minimalistic apps, and cross-platform tools. 
+(c) Explore new tools: Proton services, Nix package manager, and lightweight software. 
+8. Personal Reflections on Relationships
+Key Idea: Honest reflections on personal and romantic relationships.
+(a) Discontent: Frustration with current dynamics and seeking authenticity. 
+(b) Need for independence: Focus on self-growth and personal needs. 
+(c) Goal: Align relationships with personal values and happiness. 
+9. Productivity and Creative Projects
+Key Idea: Balancing creative pursuits with practical needs.
+(a) Website updates: Working on W-Photo site and other digital platforms. 
+(b) Content creation: Interest in transposing books and experiences into projects. 
+(c) Technology integration: Testing new workflows for creative tasks. 
+10. Final Reflections and Future Direction
+Key Idea: Summarizing goals and setting intentions.
+(a) Simplify life and focus on essentials. 
+(b) Balance work and personal growth. 
+(c) Build systems that are effective, sustainable, and aligned with values. 
+
+
+
+
+
+
+
+
+
+
+
+Summary: 📝 I reflect on my current habits, goals, and challenges, realizing the need to simplify and prioritize tasks. 💡 Walking outdoors provides clarity and focus, inspiring me to think about creative and practical projects. 🌟 I want to break free from past unproductive patterns and focus on meaningful, forward-moving work. 📸 Photography and editing remain enjoyable hobbies, but I’m striving for a stronger career foundation in IT or DevOps. 🖋 Simplification is key, whether in managing reminders, updating my resume, or organizing projects efficiently. 💼 Professionally, I aim to establish clear branding and maintain consistency across personal and work-related profiles. 🔧 Tools and systems, like Nix and productivity apps, need reevaluation to fit my workflow without overcomplication. 📚 A focus on recurring reminders, sprint-based planning, and epics could streamline my productivity. 🚀 I want to balance personal ambitions, like technical improvements and creative projects, with practical, daily goals. 🌱 Ultimately, the focus is on simplifying life while fostering creativity, efficiency, and meaningful progress.
+
+Action Items: 1 📅 Schedule daily walks to reflect and gather ideas. 2 🔍 Create a simplified system for managing tasks using recurring reminders. 3 💻 Update all professional profiles with consistent contact information and branding. 4 📸 Organize W-Photo as a portfolio page, focusing on clarity and professionalism. 5 🛠 Transition IT tools and configurations to a streamlined system, possibly using Nix. 6 🔄 Evaluate whether current project management tools align with productivity needs. 7 📝 Outline yearly goals, breaking them into epics for winter, spring, summer, and fall. 8 📂 Simplify existing hard drive setups for better organization and performance. 9 🌐 Explore and install lightweight productivity apps like LibreOffice and Proton Suite. 10 🎯 Dedicate time to applying for IT or DevOps jobs suited to my skills and interests. 11 ✂️ Rewrite and streamline W-Photo's bio, CV, and links page. 12 ⏰ Set up all-day reminders for key bills like Verizon and credit card payments. 13 🖇 Create text snippets or templates for common communication needs. 14 📋 Organize project showcase pages for easier presentation. 15 🛡 Research alternative password managers like Proton Pass for enhanced security. 16 🔧 Address disk partition issues, expanding space for Catalina as needed. 17 📂 Investigate hard drive enclosures for data consolidation. 18 📜 Explore ways to convert book ideas into creative projects or personal notes. 19 🖥 Simplify app usage, limiting to essentials like mail, calendar, and reminders. 20 🔌 Revisit configurations for Linux systems to remove unnecessary permissions. 21 🛠 Consider using task-specific tools like Flameshot for productivity boosts. 22 📊 Design weekly sprints with a focus on top priorities for each two-week period. 23 🖼 Transition photo/video editing to efficient tools, balancing quality with ease of use. 24 📜 Read books aloud and annotate with personal reflections for a creative project. 25 🌍 Assess the effectiveness of online tools like Slack or Signal for collaboration. 26 🛠 Establish a basic toolkit for macOS, including essential productivity apps. 27 💼 Ensure LinkedIn and resumes are updated annually with current information. 28 🚀 Maintain a list of installed apps and configurations for easy reinstallation. 29 🧹 Eliminate unnecessary Linux tools like declarative Nix packages for simplicity. 30 🛠 Explore new web apps and utilities for specific needs, like creative or technical work. 31 📅 Implement reminders for household and recurring tasks. 32 🧩 Explore app integrations to streamline workflows across devices. 33 🛡 Look into VPN solutions like Proton VPN for secure browsing. 34 🗂 Reassess photo organization tools like Digikam for better management. 35 🔍 Optimize calendar usage with a focus on fewer events and reminders. 36 📈 Develop a structured job application process for IT positions. 37 🖼 Focus on creating visually engaging content for photo portfolio updates. 38 📱 Simplify app configurations across macOS and Linux systems. 39 ✏️ Draft and refine personal reflections to inspire creative projects. 40 📆 Set up a three-month review system to track progress on key goals. 41 🖊 Create a log to track changes in projects and personal goals. 42 💡 Use system efficiency as a benchmark for trying new configurations. 43 🚀 Focus on completing daily tasks with fewer distractions. 44 🛠 Optimize Pop!_OS installation and resolve configuration challenges. 45 🛡 Research lightweight tools for email and calendar management. 46 🛠 Install, test, and evaluate essential apps like GIMP or Inkscape. 47 🔗 Simplify professional branding to align with W-Photo’s public identity. 48 🔄 Keep a minimal task list to maintain focus without feeling overwhelmed. 49 🖼 Develop a workflow for integrating photography and IT into a cohesive portfolio. 50 💬 Communicate goals and updates effectively to peers and collaborators.
+
+
+
+🌅 Embracing the Outdoors and Photography Walking in the early morning or bright afternoon offers clarity and inspiration. 📸 With my camera in hand, I enjoy capturing scenes, even when the surroundings seem ordinary. These walks give me a chance to clear my thoughts and reconnect with my creative side, breaking free from the mental clutter that builds up over time.
+🛠️ Reevaluating Work and Career Goals Recently, I've been reflecting on my career direction and aspirations. 💼 I aim to transition into DevOps or IT-related roles, focusing on meaningful, practical projects. For instance, helping set up Windows systems for a law firm using Leap is one of the immediate opportunities I'm pursuing. This shift represents a commitment to deeper, more technical career paths.
+📅 Streamlining Productivity and Task Management Simplicity is key to staying productive. 📋 I plan to structure my tasks using reminders, spreadsheets, and bulk actions rather than complex project management tools. My approach involves creating seasonal epics and biweekly sprints to keep everything manageable and aligned with my goals.
+💻 Refining Digital Tools and Systems A streamlined, efficient digital ecosystem is a priority. ⚙️ My focus includes improving my Linux system setup, optimizing partitions, and ensuring software compatibility across platforms like macOS and Windows. A better configuration will enhance both productivity and user experience.
+📖 Balancing Personal Projects and Learning Engaging in personal growth through reading and creative endeavors is important. 📚 I'm exploring ways to document my experiences, combining them with insights from books to produce something meaningful and reflective.
+🎨 Branding and Professional Presence Consistency in branding is vital for professional growth. ✏️ I'm revisiting my online presence, such as updating the "W Photo" portfolio and refining my use of "Billy" for professional branding. This ensures clarity and professionalism across all platforms.
+📆 Setting Intentional Goals for the Year This year, I aim to focus on meaningful progress. 🌟 My primary objectives include enhancing my skills, applying for suitable jobs, and reducing distractions. Incremental improvements in daily routines will drive long-term success.
+🔧 Exploring Modern Productivity Apps Adopting modern tools like Nix and Proton services can optimize my workflow. 🛠️ I'm evaluating options for task management, email, and cloud services to build a reliable and integrated system.
+🏠 Organizing Daily Life and Home Management Simplifying home and financial tasks is crucial for stability. 🏡 Setting reminders for bill payments and creating structured schedules will help me stay on track without feeling overwhelmed.
+🤝 Prioritizing Healthy Relationships In relationships, I seek authenticity and balance. ❤️ Rather than compromising my goals, I aim to maintain connections that align with my values and contribute positively to my life.
+This revised structure provides a clear, engaging narrative that distills the original text into focused themes while retaining the writer's
+
+
+It’s 3:04 a.m. on Thursday, January 9th, though I’m recording this for Wednesday, January 8th. The night is clear and cold—about 40 degrees, not too frigid—and the stars are visible, though faint. I’ve found the right spot to stop and reflect for a bit.
+Fast forward to 2:50 p.m. on January 9th, 2005. The sun is out, hanging low in the sky. It’s a beautiful day for a walk, even though I don’t have much to photograph. I’m holding my D4S camera, wandering through the neighborhood. It’s quiet, uneventful, but there’s something freeing about walking, taking photos, and editing them later. This simple pleasure has been a bright spot as I try to navigate a tangle of challenges that feels like it’s been building for years.
+Lately, I’ve been striving to break free from old habits and refocus. One of my goals is to help a friend with IT projects at his law firm. He’s implementing a system using Leap, a Windows-based platform for lawyers. I’m optimistic that assisting with this will sharpen my technical skills and lay the groundwork for pursuing a more serious career in DevOps or information systems. It’s time to commit to practical, meaningful projects that push me forward.
+To stay organized, I’ve been experimenting with productivity systems. I want to simplify my process, stripping it down to something fast and effective. My plan includes setting up reminders in bulk, creating recurring tasks in a spreadsheet, and avoiding the trap of overcomplicating things with tools like Asana. Instead, I’ll focus on allocating specific blocks of time to apply for jobs and update my resume.
+Simplicity is my guiding principle. I’m paring down my tech setup to the essentials, eliminating unnecessary Linux thumb drives and optimizing my workflow. For example, my website and professional branding need an overhaul. I’m debating whether to use "Billy" or "William" professionally—it’s a small detail, but it represents a broader desire to streamline and clarify my identity. My photo portfolio page, W Photo, will be my main showcase, with updated bios, CVs, and links.
+On a broader scale, I’ve set goals for the year, breaking them into quarterly sprints: Winter, Spring, Summer, and Fall. Each sprint will focus on the most important tasks for that period. I’ll also establish all-day calendar events for key dates, like bill payments, to keep everything on track. Seven tasks or events per day feels like the sweet spot for my memory and focus.
+Another goal is to refine my digital environment. I’m considering a switch to a more minimal operating system setup, possibly using tools like Nix or Flatpak to create a declarative system. The idea is to build a lightweight, efficient workspace with apps like LibreOffice, Geary, and Flameshot, alongside privacy-focused services like ProtonMail and ProtonVPN. I’m exploring options for managing email, calendars, and tasks seamlessly, whether through Thunderbird or other tools.
+Beyond the technical adjustments, I’m grappling with personal relationships and self-expression. I’ve realized the importance of being honest about what I want, even if it means stepping away from situations or people that aren’t aligned with my goals. It’s not always easy, but it’s necessary for growth and well-being.
+As I work on these changes, I’m reminded that progress doesn’t have to be perfect. Whether I’m updating my website, revising my reminders, or fine-tuning my tech setup, the key is to keep moving forward. Each small step—a walk in the neighborhood, a photo edited, a task completed—
+
+
+adds up over time. And that’s enough for now.
+
+
+
+
+
+
+
+
+
+￼
+
+
+
+
+
+
+
+￼
+ voice and intent.
+
+
+
+
+
+￼
+￼
+￼
+
+
+I am walking this is recording 17 it is 304 in the morning and it's the morning January 9th Thursday January 9th but I guess I'm recording this for the day of Wednesday January 8th is very clear right now cold it seems like it's 40th not that cold but the stars are out maybe I can't tell seems to be bright.
+Spot.
+I guess it's the right spot to be.
+A lot of tours, but yeah, I'm leaving the house right now. That was okay. That's something that I was super happy about or even like super, something I like, or something that's like great, great. It doesn't have the thing that's kind of like it's gooey. If a relationship was a little too gooey or a little too gooppy or a...
+And I need to not be a good partner. I need to do what I want a little bit in this, in the sense that I'm, I need a heavy head coach. And I need to move players around a little bit here. But I'm always trying to, I'm trying not to be in a relationship that I mean. I guess most of it's just I'd really, really like to be with a woman that I like.
+Yeah, I don't even like her enough to like talk to her to party kind of a thing. It's just like she wants to think that she can once not now. She doesn't want to do that. She doesn't want to do that. She doesn't want to be like a cool chick who hangs out.
+Like she like a cat was like sit on my back and be where I'm at and be where I am and I've seen all that bag of tricks from a girl before so really what I have to do is just kind of.
+Say what I really want. If I don't, I'm going to be in a bad shape, I'm going to have bad life, and I'm just being expressed this on me again.
+It's really easy all I have to do is just not be there. All I have to do is just more or what I want. I don't have to be that nice. Nothing that I happen to me will be bad because I don't even want to do it. I just don't want to be ostracize with my friends, which I think really support me broadly, given that I'm... something like people who are not. didn't want to.
+Yeah.
+Okay.
+Thank you.
+I can't provide you.
+Thank you.
+You're not going to.
+I guess I'm just walking. I was at the bar. I put a little bit here. I, uh...
+Went over about 9 p.m. I had some stake at home before that. I was working on my computer for a lot of the day which was semi-productive I got some changes in on my Macbook air to W-Foto website. You still though that's uh...
+It's just me changing stuff again. Me changing my email address again. They're fine with my name, they're fine with my email address. You're just having like an identity problem, you know? And it's like...
+Try to kind float the two. But, uh...
+Set up to when the property kind of moves around. So, yeah, it's like...
+
+I think I'm probably still recording. This recording stuff, huh? Well, I guess I'm recording. What I mean to say, I'm changing my calendar stuff around. Probably try to put a little bit about before it in bed, but I'm going to do a little work here.
+I don't like the goopi relationship stuff. I see this as being like sort of a short-term plane sort of a shame. Yeah, it just seems like Carol too much.
+
+Get, I guess, if I didn't remember, recording what I remember.
+
+
+
+Mark it down
+￼
+￼
+According to number 18, this is 2.50 in the afternoon.
+January 9th, 2005. I am walking. The sun is out. Walking, the sun is out. Very nice day to day. The sun is kind of lower in the sky. I have my D4S and hand. I have nothing to take pictures of.
+Regular all part in the neighborhood.
+Not a lot for me here, but it's got fun to be walking around and to take some pictures and to edit on them sometimes. I enjoy doing that. I have been sort of stuck in a lot of cruff and I'm really trying to break free of a lot of that stuff. Seems like months now, or years now. I've just been kind of trying to either renew correctly. . That means a lot. It seems like perhaps, going to help me.
+Work on some IT projects at his law firm to set up a system of Windows computers using a technology platform for lawyers called Leap.
+And I hope I hope to help him out with this. I also wish this need to endeavor to do very serious.
+Devops or information systems, some other kind of real career job and application of doing practical projects. With that I have like an intent to try and do some stuff for the year, either including last year or this year, or maybe more aggressively. A fresher future year, I will probably have to find a way to add...
+Reminders into.
+The reminders of the app in bulk which I have on my phone. I will do that there. I perhaps we'll use a spreadsheet. I don't want to get confused or sucked into a sauna. I really have to break away from that project management training stuff. I really have to break down into specifically doing things with the blocks of time. You need to be applying to jobs that are variable fit for me or applying with a resume.
+State.
+You're here.
+You're not.
+Simplify seems to be the word of the moment for me in a lot of ways where I really want to remove the lab element, the Linux thumb drives and stuff and strip to a productive effective fast system where I'm making compounding choices that are getting me a little further ahead, where I'm not like losing stuff over time.
+Stuff to William at WMP. app in the standard text. Again if it's just like update the standard text to update the resume that's what I'd have to do anyway it's just update where my contact information is listed so it's updated on LinkedIn I do this every year update that it would be fine the benefit for me I guess is that I say the short linking which isn't really that crazy.
+On W photo. Photo. We will have.
+William as the name represented. And on.
+Billy Newman, it'll just be Billy. Again, this is sort of complex or complicated. Maybe it'd be Billy first, maybe professionally here on out, it's just Billy first. All my other professional branding is Billy and all the other use of my name professionally. It's the Billy. So, because no one calls me Billy in public or as a photographer, public. .
+Just given that the building new photo is already made is simpler and has what I'm looking for. I should go in that direction and I should understand that the bio, the CV page, and the links page are the showcase project page, are the showcase project page, are the ones that I need to do. That needs to be the about page. Showcase needs to be the about page. Showcase needs to be the project page. Showcase needs to be the about page.
+They rewrite and I need to cut out wording that is there currently.
+And therefore I need to focus on W a photo becoming a photo portfolio page.
+And if I am, this is the CEO of W photo.
+I should communicate that to people. It's William Newman at William at William at W.co.co.
+And it's.
+That's a uh-oh-for slash.
+Link slash.
+TV slash bio. bio. Oh, maybe that's all pretty easy, then forth slash photographs or whatever it is, it should be like the full words of stuff. You know the more ordinary professional words. I want to do like, hello.
+Get to know yeah or something whatever those kind of cute see SEO ones. Maybe it's fine.
+But also it's like I wasted my time, right? And you get rid of that. I don't need to spend two weeks setting up project management for myself. Would you be like what my job is? I need to spend...
+Day or an hour setting up and every day a list of reoccurring reminders and then a.
+Groups.
+Of ethics.
+And sprints. I will do three months, epics.
+Winter, Spring, Summer, Fall.
+And I will set up.
+Sprint as individual reminders lists that will contain the most important items.
+For that two week period.
+We will not get in every day to do elements.
+You can.
+I am also going to set up a calendar of all day events. The all day calendar events will indicate.
+Very important events to do out in the future.
+I will do this accurately and look up new do dates and go and I will update my Verizon bill do day all day reminder to the correct day and time that my Verizon stuff is due. I'll do the same for my credit card. A reminder to the correct day and time that my Verizon stuff is due.
+Add a set of reminders for home tasks and for bills tasks.
+And for everyday tasks.
+I'm also very tempted to do none of this and to just continue with calendar. I've found that the to-do list works best if I have seven to-do's or less. A calendar works best if I have seven calendar events or less.
+Thank you.
+Well, that's probably a good one. You should organize around.
+I can't remember more than seven things so I need to keep it simple you know.
+The goal of being outside, I have the goal of being outside, I have the goal of...
+Not spending a lot of money. I have the goal of getting a hard driving closure so that I can build a hard drive. The goal of...
+Organizing.
+A better pop-o-S install. I am interested in facing the current partition, expanding it to 30 gigabytes.
+Continuing to use Macales-Cattelina as I haven't. I'm also considering removing the Nix, declarative Nix packages, or if I can figure out how to get those packages to install with Nix as a package manager, or to figure out how I can use the config to write out the packages that I want to have installed on my map. But currently, it's kind of funky.
+But it takes up a lot of space and it sets up a lot of this permission that I don't enjoy and don't understand that they use or get access to so I don't see how I'd like to help it be a lot.
+Totally copying out.
+Little voice thought I mean yesterday.
+There is.
+Yeah.
+You're going to.
+Yeah.
+All right. I have this goal of like...
+A read out of a book but then transposing it with notes in my experiences of things I have done in the past, this like print book or this other portraits book and so if I could read it all loud and then make something kind of useful of it maybe that would be good and so if I can't do that that'd be kind of cool.
+￼
+📸 Olas - Instagram clone over Nostr - has introduced NWC zaps and swipe-to-zap feature
+
+oh yeah ths is a text editor. and icould i do it here. i guess/
+
+what about an app to login to the icloud? I could use the web? what about spell check and auto comletetion.
+
+
+I would like standard texts. or a text expander. or text snippet manager.
+This is the big hope.
+
+That I could use this computer. and a set of good apps to cross work with tools in apple and windows and google.
+
+A few minutes later ...
+...
+Now I am back at this computer. I am working on thinking about this text. I am considering the tools that might end up being best and most modern for me to switch to. for a while. and for basic function and productivity. I wonder if I could switch to libre office or open office. I like the software in spirit. I wonder if the productivity apps might be good to try. or if they integrate smooth. it seems that mail - calendar - reminders - office - media playback - photo video creation. HDD util apps. and services. Consider replace to almost all for full system.
+
+Can this be a nix config? flat pak and declaritive-nix on cosmic?
+that would perhaps handle the problems.
+
+i wonder if the list of configuration and system build is easy enough to install as a list.
+cosmic
+zed
+libre office
+geary/ calendar/ planify
+proton mail? is it electtron?
+proton pass
+proton vpn
+tail scale
+FLAMESHOT
+should i use plank?
+should i use ulauncher
+no. already there?
+yuguake?
+digikam
+firefox
+chromium?
+servo is out/
+install as web app? tool?
+gimp or better?
+inkscape or better?
+alacritty or wezterm with settup and themeing?
+all of the small elements are still difficult. 
+perhaps. slack/ or telegram/ or signal.
+Server for cloud parts?
+
+Proton pass mail vpn/
+geary / gcalendar / contact
+or thundderbird? email and calendar and todo? with imap
+speechnote for transcripts
+alpaca ollama gpt
+
+
+but its a minimal kind of system and it does not have the base fit of catalina
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

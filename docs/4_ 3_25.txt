@@ -1,0 +1,210 @@
+Title: 4– 3–25Created: 2025-04-03 7:22:53 AMModified: 2025-04-04 11:13:53 AM--------------------------------------------------4– 3–25
+
+
+Today is Thu, Apr 03
+
+🏖 The Weather Will Be
+🌤The weather is currently: 43.826°F
+🔥High: 56.48°F
+❄️Low:  41.396°F
+
+📅 Today's Calendar
+
+
+
+
+
+7:38 AM. And I am home. I am setting up my journal. I am working fast. I have just woken up. I am trying to get some things set up for my day in a fast way. I am trying to make some coffee and eat now. my state is I am in Portland. I have just woken up. I am 36I a.m. going to interview today. My story is that I am going to interview for a job at 2 PM. This is a good job for web design. I am going to study for this job and prepare for this interview. I will study things about HTML. I will study things about ADA and accessibility. I will try to study the job personnel, and the work. I am in a spiritual feeling mood. I have been praying and I have been feeling the moments in the light and the blessings around me and I am trying to stay connected to the spirit. I hope you things that I am putting together our good things in the world of God. And I pray that if they are right that they be moved forward but that could be in gods hands.
+
+
+4:40 PM in the afternoon. I am in my little smart casual suit. I am home. I have done a few things today. It has been a good productive day. I had an interview with TriMet. They need a web specialist to edit HTN, our web pages and make fixes. This is a stretch for me but I am very interested. It pays well. I have some skills for this. And my background is a good fit. But otherwise it is a stretch. I do not know HTML cold in this way, and my literacy of it is not this acute. 
+
+I like the job. I like the team. I will like the pay. I need to reframe the amount I know how to. Edit and best ADA problems in HTML and CSS good and boring. I just sent a thank you letter to the hiring manager. Another interview earlier I wished. And a EM job looking for someone with 12 years experience designing an ATM. I have none Adobe experience manager, so looks like I’m a bad fit. This one however, I would be good at. I need to rebuild my
+Résumé to reflect this web specialist job scope.
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+Email draft
+
+Hi, I have just finished my interview with TriMet.
+I really enjoyed the interview, and I was very happy to speak with the team and with Dave Whipple. I hope I was able to answer their questions, and to communicate about my past experience in ADA web development at health and human services and past Technical Project Manager code QA work. 
+
+Please send my thanks to Dave Whipple and that team for interviewing me today. 
+
+
+
+Hi Dave,
+Thank you for the opportunity to interview for the Technical Web Specialist role. I appreciated learning more about TriMet’s accessibility goals and how the team is prioritizing inclusive digital experiences. My past work at HHS and 15Five has prepared me well to support ADA and WCAG Level AA compliance, and I’m excited about the chance to contribute. Please don’t hesitate to reach out if you need anything further from me.
+-
+//
+
+Hi Rianne,
+
+I just finished the interview with Dave and the TriMet team, it went great! We had a good discussion about my HTML/CSS work at HHS and how that experience would fit their accessibility needs. I'm really interested in the role, and I think it's a strong fit with my background, especially after hearing more about their current projects.
+
+Could you please send this thank you note to Dave :
+
+"
+Hi Dave,
+
+Thank you for meeting with me today to discuss the Technical Web Specialist role at TriMet. I especially appreciated learning about your team's approach to maintaining accessibility standards across trimet.org and how you're working to enhance the digital experience for all transit users.
+
+Our discussion about maintaining WCAG compliance while handling regular content updates aligns perfectly with my experience at HHS, where I focused on similar accessibility-driven web production work. I'm excited about the possibility of contributing to your team's efforts, and supporting accessibility initiatives.
+
+Looking forward to hearing from you.
+
+Billy Newman
+Cell: (541) 441-4272 
+Email: billy@billynewmanphoto.com 
+Site: https://billynewmanphoto.com 
+
+"
+
+
+
+Also, here is a list of references if it is appropriate.
+
+
+Melissa Gable
+Marion County HHS Communication Manager
+mgable@marion.co.us
+linkedin.com/in/melissa-gable-6a328857/
+971-375-6736
+
+Usama Kafil
+Outform Technical Project Manager
+usama@berkeley.edu
+linkedin.com/in/usamakafil
+510-320-8117
+
+Norrene Godfrey
+Nike Digital Creation Lead
+norrene.godfrey@gmail.com
+linkedin.com/in/norrene-godfrey-9b71485
+503-806-2215
+
+Jessica Fuiten
+Nike Digital Creation Lead Manager
+jessica.fuiten@nike.com
+503-998-0177
+
+Greg Hewitt
+15five Marketing Manger
+gregoryj.hewitt@gmail.com
+linkedin.com/in/gjhewitt
+317-549-5597
+
+
+Let me know if you need anything else!
+
+Thanks,
+
+Billy Newman
+Cell: (541) 441-4272 
+Email: billy@billynewmanphoto.com 
+Site: https://billynewmanphoto.com 
+
+///
+
+
+
+
+
+
+
+Yes! vCard (.vcf) files support many additional fields beyond basic contact details, including birthday, ringtone, address, and more. Here’s how these fields map in a vCard file and how you can include them in your CSV before conversion.
+
+Supported Fields in vCard (.vcf)
+
+Here are some commonly used fields and their vCard equivalents:
+
+Contact Info	vCard Field Example	Notes
+First Name	FN:John Doe	Required for display name
+Last Name	N:Doe;John;;;	Stored separately in vCard
+Phone	TEL;TYPE=HOME:+1-555-1234	Supports multiple types (HOME, WORK, MOBILE)
+Email	EMAIL;TYPE=WORK:john@email.com	Supports multiple types (HOME, WORK)
+Address	ADR;TYPE=HOME:;;123 Main St;Portland;OR;97201;USA	Structured as PO Box;Street;City;State;Zip;Country
+Birthday	BDAY:1990-01-15	Format: YYYY-MM-DD
+Ringtone	X-RINGTONE:CustomRingtone.m4r	Custom ringtones can be referenced but may not auto-apply
+Nickname	NICKNAME:Johnny	Optional field
+Website (URL)	URL:https://example.com	Supports multiple URLs
+Social Profiles	X-SOCIALPROFILE;type=Twitter:https://twitter.com/johndoe	Custom field for social links
+Job Title	TITLE:Designer	Professional title
+Company	ORG:Apple	Company name
+Notes	NOTE:VIP Client	Any additional text
+
+How to Structure a CSV for These Fields
+
+If you’re starting with a CSV file, include these column headers to map correctly when converting to vCard:
+
+First Name	Last Name	Phone (Home)	Phone (Work)	Email	Address	City	State	Zip	Country	Birthday	Ringtone	Website	Notes
+John	Doe	+1-555-1234	+1-555-5678	john@email.com	123 Main St	Portland	OR	97201	USA	1990-01-15	CustomRingtone.m4r	https://example.com	VIP Client
+
+After organizing your CSV, you can convert it to vCard (.vcf) using:
+
+	•	Google Contacts (import CSV → export as vCard)
+	•	Online CSV to vCard converters (e.g., this one)
+	•	Excel + Scripts (for advanced users)
+
+Limitations & Workarounds
+
+	•	Ringtones: iOS doesn’t directly import ringtone settings from vCard, but you can add them manually.
+	•	Custom Labels: Some fields (like social profiles) may not import perfectly in iOS but will show up in the contact’s Notes section.
+	•	Address Formatting: Ensure addresses are structured properly (;; separates components in vCard format).
+
+Would you like a sample vCard file to test?
+
+
+
+
+
+￼
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+
+
+
+This is listed as recording number five. It's April 3rd at 6.14 p.m. and walking out of Pete's Thief. I'm feeling well. I'm wearing a suit jacket, smart casual outfit, Ralph the Red, Polo, quarter zip sweater, baby blue collar shirt, black thank yous, a Rolex. Probably can't really do any other specific choice any better than any of these I suppose. Got my hand going good you know. I'm 36 I'm doing okay. I had an interview today it was with TriMet. TriMet is the bus station thing. They have a website. It's all HTML. I haven't built a website like that before but I am okay at doing web specialist stuff. I can go to a bunch of web pages and make edits to the page, make process improvements and then make published updates for ADA compliance so that there's like alt tag, meta tag, transcript info stuff. I should have done more research for the specifics around ADA compliance on the web. I should have created more scenarios that I could have explained around working with ADA compliance. This seems to be like one of the things that it gets asked about a lot. I should try and find some other things like that because it seems like a type of website specialist that gets hired for use a bit. You know I could try and like put a few of those different things that maybe specialize a little bit not having an understanding of doing that. If I get this job I certainly could. If I get this job I have to do a crash course of learning HTML, learning CSS, practicing and rendering and publishing standalone sites in HTML and CSS which would be a good thing for me to do built. I'm considering how I can try and go through and write a document for them perhaps today, perhaps tonight about the ways that I can work with the requirements and the things that they want out of the job over the course of the year. I'd like to try and find a way to describe to them the ways that I have a portfolio of work experience in the past that demonstrates that I am a well-equipped person for the stuff that they're talking about. So I want to try and tell them about the portfolio work that I have from most recently doing work with Health and Human Services to do ADA compliant work that was specific and valuable with links and ways to demonstrate that. The downside of that is that I really didn't do that much ADA compliant work with Health and Human Services. I think the most places are kind of overstating that. I'm trying to have a little bit of understanding of what I can do. I really do just kind of float around with content management systems most of the time and other GPT like text editing tools. So I am hopeful that I can work in some text editor tools to break down and organize HTML code for standalone pages that I can post online. I'd like to try and show a portfolio of things that I have that could demonstrate this in a short way, some short research piece, multi paragraphs that I can send to Dave in an update. Some of the things that we're talking about we're doing ADA compliant website development. They're also talking about doing HTML standalone web page development and CSS standalone development. And they're just text files that are published online which is a level of content management that I'm just really probably not professionally equipped for. But it would be an interesting learning curve experience. It's like HTML class your way back. So it's a lot of info to blow it up. Probably any other web developer would be better at it than I am but I should probably try and re-configure for what I should do. We've got to leave you where I need to go. Try with faith to do my best to be in the moment to work with the other people the best way I can. I can't trim up the spirit and emotion. The movement of it all within myself. I'm hopeful. I'm trying to consider what I can do about that. The website specialist stuff seems like a great job. 40 bucks an hour sounds awesome. 30 hours a week to 40 hours a week. A lot of part time. Or a lot of work for home. A lot of temporary office meetings only kind of a thing. I think that would be an awesome kind of schedule and man would it just be the greatest timing. Heck until the next best fit job comes to you. But it's really like a lot better fit than a lot of them have been so I pray about it and if it is a fact before me I will try hard. If it is not I will let it go. I've had a very good time a very peaceful time. It's been a very nice time working with Matthew. I should really let him know that it's been very expensive for him. Oh man it's very silly. So I really appreciate that. I need to make a purchase of my rent for the month. I need to communicate with my landlord Linda that I have been unemployed. That's taken me a little bit of time to figure out stuff for my next job. I don't know what it's going to be like for me for the next little bit. I'm hopeful that something good comes in for me. And yeah I'm finally able to start working. I'm here in Paychex and in the most beautiful way I can start paying rent in Portland again. And I can kind of shuffle myself around a little bit. And then in the other way more complex yeah something happens I can try and learn and look for the types of things I can do to better get applications. It seems like more companies are in a hiring thing maybe not. We'll see what this all this economic stuff does but if there's opportunity then I'm hopeful it's some hiring. Just give that flexible interview for stuff that's out of the area. I should try and get better outcomes. I think I'm not getting to enough high level applications on company sites. And I think this means that there's a lot of parts that I lose out on that I should file for. I'm just doing easy apply. I'm not doing that harder direct at the company on the web page applications with all the tricky questions that ask stuff hard. You know it's the kind of application that's going to take me like an hour to take a question break it down and answer it kind of a thing and answer out of this stuff. It's going to be like one of those ask a question kind of things but really if you do like even like 30% effort of it you're going to be you know 90% further than someone who doesn't even put the application in. So I guess you should do something like that. There's a lot of them that I could probably get some callbacks on at least over the course of a year. I hope is though that you know this because crew calls me back they have a good job. They seem like a pretty nice group folk and it's pretty easy spot it seems like to get to downtown. So it would be really nice to just get to cruise over there. I get used to a tri-met spot. I feel really blessed to be in the spot that I am and I'm also trying to feel better about the position that Matthew's put me in and stuff over the last couple months. That's been really cool. I really appreciate that. I'll try and feel free and relieved and open and I think there's hope or I gotta faith that things in the past have done as best I can like I'm moving toward whatever I can in the future that'll be the next step the next phase you know. I'm running out of money but whatever I saved over a couple months you know I had a run for a year so I did the most that I could and uh I'm glad I got to get to be here for one for two years. Like I'd be happy to go with someone else. Maybe there's options for that too. I know kind of reset this for that. Can I get a mountain home you know something with the view in Skopoos? No, probably not. Maybe just something nearby. I'm gonna go walk by grandma's. I guess I heard that the bar was closed tonight. It's okay with me. I was working earlier through the book of John and I think I was like past like chapter 12 like chapter 15-ish and then I shifted over to Genesis and I think I was like chapter 15 and it's kind of like the flood and like just post flood stuff all was going on and I was like oh I'm going to go into this stuff because you're pretty fast. I think it's like 10 parts. I should go through the book itself too. Might be good for me. What's my state? Got a little suit jacket thing on. I don't try to look like I'm doing something. It's after five. I got pretty good energy. I've been falling asleep a lot. I woke up early once. 430ish I could have gotten up. Then I stayed asleep and I reset. And Oh yeah. Yes I see the sign of the door. It says it closed. I don't know which direction it came from but you know a little bit of yourself and super swell time about it. That's cool you know. Apparently it seems like now walking down my way toward new seasons perhaps too by myself a chocolate chip cookie and then maybe I'll go on a walk up further up the road. But also maybe not because my phone just died I was nervous in. If I want to go meet up with my buddies then I can't. Well I guess I can't. I guess I kind of know where they are because they're over probably a function and they're saying they're heading to or they're over at the portal T house spot which is a spot I don't go to enough. I don't really hang out over there at all but it seems like it's pretty fun you know. You can. So it's kind of cool. So a guy across the street an older man has a cockatoo sitting on his finger and they're going on a walk like little birds so it's cute. I'm yeah thinking more about the job interview I had to talk about how I could work with html and ada pages and how I'm the best man for the job best things I can say for the health and human services and for teamwork stuff. I had a question about what was the best team I talked about Nike and the work that I had with the cross-functional groups there how Apple was a bad team. There was disorganization of other teams. The question I had that was not very well answered was one about how I get better at ADA compliant websites and making things and how I did some of the other projects. I talked to them a little bit about mchelthy.net. I tried to talk to them a little bit about all the stuff that I did. ADA staff I didn't really say like I studied I got a certificate or I got a lot of compliance I said that I like I learned a follow direction from someone else about ADA compliant stuff and in ways I didn't know about it before I went design pieces and I was noticing a little bit that probably the same factors of like sales go forward with most people where it seems like the slower form of speaking might be better to communicate with a lot of these people. I was trying to go like a little fast and like do a fast run down of stuff that would communicate like a lot of parts quickly have a command of a couple ideas so it's trying to show even though really I'm probably insecure and I don't have a command of a lot of the ideas but I'm fine for a guy around here that they're talking to about bus station site blog updates. Hey you know I'm a lot better than what you talk to a lot of the time so it's not bad cool dogs hanging out nice walking up here no cookies looks like I missed out coconut water banana water cd water dollar 25 for cells of waters I wonder if I'm pretty better off you know just getting a loaf of lemon cake here you iced carrot cake muffins you know seems like they scored one of these guys made some coffee at home up here on a better spot and I am so far with spending a billion dollars on lattes I guess I should kind of change my routine you know what would it be if I had moved out of town I wonder if I got friends or people to meet you know well I got no I got no cookies so I'm thinking maybe I could get a salsa but then I don't want to walk with salsa and I think maybe now I can go up here and get a chocolate milk okay so if I'm doing a job application I'm trying to write an essay I'm trying to talk to them about wildfire, how they do ADA stuff, how the hell the human series has started doing ADA I'm probably expanded on that and explaining a little better of what I did to be involved I guess I could grab a whipping cream but it just doesn't seem like I should good music today you know lads that one's on it's right they just yeah they don't let the let out very much they broke their you know eight bucks for ice cream is this Hawaii 10.99 for jenny 11.99 for mcconnells I want a pokeball kind of this is looking cool but I don't need an avocado or a tomato so yeah I'm gonna cruise over to self-check out and drink my chocolate milk and then I might whip back home and try to drive my phone a little bit or leave the tracks a little bit and then continue doing some stuff with this one I probably have a more active mind if I was reading some notes you know going over something I guess it's like what would I have like yeah mc healthy is a site that's got some ADA compliance stuff but there's still probably a lot of like stuff that doesn't pass certification and stuff that doesn't pass what they do like looking for and there's a lot of like hand-opticated just other people so some of that's good but it's probably not developed enough to really like deliver over in like a write-up in a new way that would help me and probably just kind of be exposed to the outside parts that's not my that's not that's that's that's all right yeah I'm in line at the thing in these seasons and I'm gonna get my chocolate milk bye
+
+
+
+
+
+
+￼
+
+
+This is recording number six it's 822 in the evening it's April 3rd it's 2025 I'm feeling healthy it's 813 in the evening just a little small bit of light in the sky which is very fun and nice I liked that a lot I like the spring time I'm putting down some voice notes I have my interview today with TriMet for a web design specialist position I'm thinking about my state it was pretty good I just had a little visit and a little date with everything I like about it with Sarah and I got to see you and I got to visit and see hi and have a fun little step in and a half a beer at function and then we did crossword night stuff and then we just walked home I walked Sarah home and walked to a car I'm walking back to my house now I'll render these transcripts I'll add them to my notes for the day I would like to work on my spreadsheet for contacts I am going to try to use chat GPT as a CSV editing tool and I am going to try to see if quad or chat GPT is best to edit those it's a large spreadsheet and so I think it might have a lot of data to tabulate however it might be the type of project that's kind of interesting for me to render through it so I might try it if I can do it mostly through the free version then I would if I need something else that might do it I'll try and see if there's some other things in Google Gemini or otherwise but for now I think perhaps I will try to use the cloud AI CSV editor if I can I will get these edited to have the augmented CSV contact import and then I will import those into Google contacts and then I will search those against my emails perhaps and I will add new people to my address book I should find out if there is a Siri command or a natural language command to add things to my address of book I think a specific thing I should do when I start working on the CSV is remove files I was gonna wait too many way too many super strange unrelated contacts that I will not need to use so many of those should be removed if there are contacts that our friends that I do know that I should try to expand those into my network I wish I've done that years ago I'm gonna make a big mailing list of people I think I should make it a specific set of lists or maybe there's a set of maybe two sets I can put through where there's a group that should be a higher priority set of around 200 that are the places and people I interact with in the last 10 years and they should be kind of the high-level profiles and then beyond that I should have very strict lists that I for businesses or network contacts or people that I just have email contacts with which may be large email business contacts for a recruiter or company and I'm thinking about setting up a new Apple ID system for the several other devices that are there I think this may be better than setting up on my very own one and I'd like to do this maybe it'd be good to have like an anonymous one maybe it'd be good to have one that's just sort of cross associated I think that might be interesting I would like to set it up with the Apple ID email address the contacts are all kind of under the same circuit but the first thing I'm gonna do is try and render out the CSV file so that I can add it to Google contacts and then I will augment it through whatever Google can update either update the cell phones or pictures and similarly as I import it into Apple I would like to update the contacts there too I wonder if there is a good process for this within Android for adding friends phone numbers to things I should look at my Facebook takeout and my other takeout services to see if I have the right contact information for those friends from Facebook or from Twitter or from contacts on my Android phone past I understand that a lot of those are very old friendships very old elements of my network very kind of different places you know people from college that sort of thing so I think I will just address them in a list as such but I will still render their information perhaps the thing I guess about it being old is that it just might be very out of date if it's a own-ad-email address I think I should just leave it out if someone I won't talk to have a talk to that I'll just kind of maybe focus on making it higher quality seeming data for a time this might be a good way to go about it I can get rid of a lot of the agent recruiters and foreign email addresses and I wonder if I can try and trim it down to some people that I might be actually well networked with and there's really only a couple people I know in a professional capacity that's a professional concern that I should address you know I should try to be like networking with more than 20 people a day and I would say in that for a hundred days I don't know what about you , alright I'm out the door, I'm walking in. I have some Bible studies that'll start I think I have 50 feet of HDMI cable and I don't know what to do with it I feel good about the interview only within a few small changes could I have made some type of different choice but I could have been more prepared to talk about ADA material [Breathing]
+
+
+
+

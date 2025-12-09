@@ -1,0 +1,538 @@
+Title: 8-31-25Created: 2025-08-31 12:11:47 PMModified: 2025-08-31 5:58:41 PM--------------------------------------------------8-31-25
+
+
+Today is Sun, Aug 31
+
+🏖 The Weather Will Be
+🌤The weather is currently: 77°F
+🔥High: 82°F
+❄️Low:  60°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+Photography Business Infrastructure
+Professional Networking Strategy
+Ffmpeg or hand break re render batch s script
+Stop google ai bill
+Cell phone bill no
+
+
+
+
+
+12:12 at home working on photo spot removal and other adjustments. Fun. 47 done - uhhh
+
+
+
+
+
+
+💡State Story Strategy
+📅 Calendar
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+☀️Weather
+🌱 Today
+
+
+
+
+
+
+-
+
+
+
+1. Introduction to the Weekend’s Activities**
+
+The author sets a late-night scene on Labor Day weekend, taking a moment to smoke and reflect. Despite the holiday, it has been a busy period filled with social interactions and a significant amount of time dedicated to computer and server-related tasks. The author also shares a brief, observant moment, noticing the neighborhood cats, which adds a touch of everyday detail to the scene.
+
+a. The author has been busy with social interactions and computer work.
+b. The author takes a moment to relax and observe the surroundings.
+c. The author mentions the presence of cats, adding a personal touch.
+
+### **2. Expanding Digital Infrastructure**
+
+A significant focus of the author’s recent work has been on developing a series of subdomains to organize and deploy a variety of services, software, and content packages. The author is also exploring more complex domain structures, such as nested or “double” subdomains, to further categorize and manage these digital offerings, signaling a deeper dive into web architecture.
+
+a. The author is working on creating multiple subdomains.
+b. The goal is to host various services and software packages.
+c. The author is considering more complex subdomain structures.
+
+### **3. Evaluating CRM Systems**
+
+The author is evaluating different Customer Relationship Management (CRM) systems to support their projects. While HubSpot was an initial consideration, its paid features are a drawback. In contrast, SuiteCRM emerges as a more appealing alternative due to its open-source nature and comprehensive, free features that rival those of paid services like Salesforce.
+
+a. The author is comparing HubSpot and SuiteCRM.
+b. HubSpot’s cost is a significant disadvantage.
+c. SuiteCRM offers a free, open-source alternative with powerful features.
+
+### **4. Tools for Document and Project Management**
+
+In addition to CRM exploration, the author has implemented a document management system, which they believe will be valuable for handling contracts. They are also experimenting with other software tools for office and project planning, though not all have been successful. The author is now considering `cast-a-pod` as a potential solution for creating a private media feed.
+
+a. A new document management system is in place for contracts.
+b. The author is testing various project management tools.
+c. `cast-a-pod` is being considered for private media hosting.
+
+### **5. Goals for Lead Generation and Automation**
+
+A primary objective for implementing a CRM is to automate the process of lead generation. The author aims to create automated email campaigns to engage potential clients for photography and document management services. This ambition is coupled with a self-reflection on their current pricing, recognizing the potential to charge significantly more for their expertise.
+
+a. The CRM will be used for automated lead generation.
+b. The author plans to target clients for photography and document services.
+c. The author reflects on the need to increase their service fees.
+
+### **6. Exploring New Content Management Systems**
+
+The author expresses a desire to expand their technical skills by learning Drupal, an open-source Content Management System (CMS). They see this as a valuable alternative to proprietary systems like AEM and believe that mastering Drupal will also enhance their project management capabilities, indicating a proactive approach to skill development.
+
+a. The author plans to learn Drupal to expand their skillset.
+b. Drupal is viewed as a strong, open-source alternative to AEM.
+c. The author believes Drupal will also improve their project management skills.
+
+### **7. Overcoming Time and Resource Constraints**
+
+Despite their enthusiasm for these new projects, the author acknowledges a significant obstacle: the immense amount of time and effort required to implement them effectively. They feel overwhelmed by the workload, recognizing that developing a fully functional CRM with automated content delivery is a massive undertaking for a single person, causing them to lose focus on other critical tasks.
+
+a. The author is struggling with the time commitment of their projects.
+b. The workload is too much for one person to handle alone.
+c. The new projects are diverting focus from other important tasks.
+
+### **8. Enhancing Document Assembly and Formatting**
+
+The author is investigating advanced document assembly tools to automate the creation of complex documents. This exploration is tied to a broader goal of producing highly professional and well-formatted documents, particularly with a legalistic style. They express dissatisfaction with the automated formatting from AI tools and aim to replicate the precise layout of traditional legal documents.
+
+a. The author is researching tools for automated document assembly.
+b. The focus is on creating professionally formatted, legal-style documents.
+c. The author is unhappy with the formatting from current AI tools.
+
+### **9. Addressing the Photo Editing Backlog**
+
+The author is facing a significant backlog in a photo editing project, with a demanding workflow that includes cataloging, embedding metadata, comparing file formats, and performing detailed edits. The author admits to struggling with focus and motivation, which is delaying the project’s completion and creating a bottleneck in their work.
+
+a. The author is behind on a major photo editing project.
+b. The editing process is complex and requires significant attention to detail.
+c. Lack of focus is a major challenge in completing the project.
+
+### **10. The Need for Improved Structure and Focus**
+
+In a moment of self-assessment, the author identifies a critical need for improved personal and professional structure. They recognize that their current, unplanned approach to the workday leads to inefficiency and reduced income. The author concludes that implementing better planning, setting clear deadlines, and maintaining focus are essential for improving their productivity and financial success.
+
+a. The author recognizes the need for a more structured work routine.
+b. The current lack of planning is leading to financial losses.
+c. Better deadlines and focus are key to future success.
+
+-
+
+
+
+
+
+Summary:
+📝 I spent Labor Day weekend working on computer and server stuff, building subdomains to organize different software and content packages across my domains.
+💻 I'm exploring CRM systems like HubSpot and SuiteCRM to automate lead generation and client communication, though the setup is more complex than expected.
+📊 I installed document management systems including OnlyOffice for project planning and time tracking, plus tested various other tools with mixed results.
+❌ Several software installations turned out to be dead ends, particularly the music streaming application that wasn't modern enough for my needs.
+💰 I'm realizing I'm probably not charging enough for my services after seeing $15,000 quotes for three-document SaaS development projects.
+📸 I have thousands of photos that need editing, cataloging, and metadata updates, but I'm struggling with focus and workflow efficiency in the editing process.
+⚡ My biggest challenge is maintaining focus through the step-by-step editing process without taking frequent breaks that interrupt productivity.
+🎯 I need to finish photography deliverables this week while simultaneously building business systems for photo, document, and media services.
+📅 August billing needs to be completed using my time tracking data, and I need better scheduling to avoid charging half of what I could earn.
+🚀 My goal is to create a basic service website targeting lawyers and businesses needing document automation, despite not being a programmer.
+Action Items:
+🌐 Try a double subdomain like aiprojects.m.wmp on top of existing m.wmp.rpp structure
+🔍 Research different types of tools that can integrate with HubSpot
+💸 Look into Salesforce free tier options to learn the system
+⚙️ Set up automations in SuiteCRM to get full enterprise features without cost
+📋 Test OnlyOffice for tracking time and attaching documents to workspaces
+🗑️ Remove the poorly built music streaming application
+🎵 Figure out how to build a music catalog or stream from Jellyfin
+📻 Use Castopod to upload media to a private feed for linking
+🤖 Get CRM automation working to send emails saying "Hey, first name, last name, what's your deal?"
+🎯 Generate leads from people willing to be contacted for photo work
+🎯 Generate leads from people willing to be contacted for document management work
+💵 Research proper pricing structure - stop undercharging for services
+📄 Write industry white papers on materials I'm working with
+📝 Try writing a Wikipedia entry on structural processes for a topic
+📊 Write a standard operating procedure document for a specific topic
+🌐 Try out Drupal CMS system to understand project management
+🐳 Get document assembly program installed using Docker container
+⚓ Set up Portainer on Umbrel node for container management
+📸 Get photo proofs out with minimal additional work
+📝 Set up document assembly like Google Forms for question-to-document workflow
+📄 Get very good header and footer in professional format
+✏️ Get Times New Roman legal formatting laid out on document pages
+📋 Copy words from GPT draft into proper document format
+📧 Learn more about using CRM system to send emails
+☁️ Continue using iCloud links for client photo delivery
+📖 Set up everything needed to build a PDF book with photos
+🖱️ Click through each photo individually to fix proportional filtering
+📊 Catalog photographs correctly with proper organization
+🏷️ Change IPTC data across all photos
+🏷️ Change EXIF data across all photos
+⚖️ Add license information to all photos
+📝 Add photo rights information to all photos
+👤 Add photographer credit to all photos
+🌐 Add website information to all photos
+🔍 Compare TIFFs with noise correction versus DNGs
+🎨 Do direct TIFF Photoshop edits and saves for select images
+✂️ Identify photos already past spot removal stage
+🎨 Get photos to blue processing stage
+✅ Complete data management for photography project
+⚫ Create alternate black and white versions of images
+📸 Select good outtake images for inclusion
+🎯 Reduce photo selection to about 20 images for fine editing
+🎨 Improve color editing workflow efficiency
+🛒 Consider buying the control panel for editing work
+📞 Set up Google Voice number properly
+📱 Set up Telegram account and check both Telegram accounts
+📱 Verify I still have primary Telegram account
+📱 Check secondary Telegram account status
+📱 Explore Signal channel options for communication
+💬 Get back to Slack and explore available channels
+💰 Figure out document automation and start charging money for it
+⏰ Implement hourly billing structure
+🔗 Learn how to make systems integrate with templates
+📊 Set up CRM data auto-population for client contact
+📄 Learn DocuSign integration thoroughly
+🤖 Test if I'm adept enough to run GPT model for YAML formatting
+📊 Build CSV file for podcast that I never completed
+🌧️ Improve "Relax with Rain" podcast with stereo recording rain sounds
+🔊 Swap out files with high-fidelity raindrops
+🎙️ Create real podcast about photography services
+❓ Develop "What is photography to you?" question and answer format
+📅 Create better plans with specific deadlines
+⏰ Leave at 11:30 for lunch to get to work on time
+📋 Plan out each day in advance
+💰 Write out complete August billing tomorrow
+📊 Organize time tracking data for billing
+🏠 Handle personal housework tasks (house visits, keys, car moving)
+🌐 Make basic service website for photo, document, and media services
+⚖️ Target lawyers needing document automation services
+📋 Set up scripts for client interviews
+🖥️ Create hosted document systems for clients
+📋 Build pre-built templates to duplicate and rewrite for other services
+
+
+
+
+
+
+
+
+
+
+
+-
+
+🔧 Freelancer's Evening: Systems, Deadlines, and Reality Checks
+1. 🌙 Evening Setting and Mindset
+Current state: Labor Day weekend reflection at 10 PM a. Outside break after indoor work day b. Social interactions went well today c. Feeling reasonably positive about progress d. Observing cats around building provides calm
+2. 💻 Technical Infrastructure Progress
+Domain and subdomain architecture development a. Built multiple subdomains for service organization b. Software packages distributed across domains c. Content packages linked to different services d. Exploring double subdomain chains (aiprojects.m.wmp) e. Questions about long-term value of technical learning
+3. 📊 CRM System Exploration
+Customer relationship management setup challenges a. HubSpot integration looks promising but costs money b. Salesforce remains confusing, need free tier research c. SuiteCRM offers open-source alternative to expensive enterprise tools d. Full automation features available without subscription fees e. Document management for contracts shows potential
+4. 📁 Document Management Testing
+Office productivity tool evaluation a. OnlyOffice installed for text document backup b. Better suited for project planning than daily use c. Time tracking and workspace document attachment features d. Resource planning capabilities worth exploring e. Integration potential with other systems unclear
+5. ❌ Failed Software Experiments
+Identifying dead-end installations a. Music streaming software poorly built and outdated b. Jellyfin or external services better alternatives c. Castopod for private media feed creation still viable d. Focus shift toward proven, maintained solutions e. Time investment in wrong tools costly mistake
+6. 💰 Pricing and Business Model Reality
+Revenue challenges and market positioning a. Current pricing likely too low for services offered b. $15,000 for three-document SaaS development observed c. Not qualified to bill as developer despite technical work d. Insurance and capital requirements for SaaS business prohibitive e. Need hourly billing structure for sustainable income
+7. 📸 Photography Project Bottlenecks
+Urgent deadline management for photo editing work a. Thousands of photos require processing and cataloging b. IPTC and EXIF data updates needed across entire collection c. License information and photographer credits missing d. TIFF noise correction vs DNG comparison pending e. Lightroom to Photoshop workflow optimization required f. Selection down to 20 final images for intensive editing
+8. ⚡ Workflow and Focus Issues
+Personal productivity and energy management a. Frequent breaks interrupt step-by-step editing process b. Color correction fatigue leads to falling asleep c. Crop, spot removal, and selection tasks pile up d. Manual shooting style creates inconsistent exposure batches e. Hand cramping from extended mouse and keyboard use f. Poor scheduling leads to charging half potential rates
+9. 🚀 Business Development Strategy
+Service positioning and client acquisition goals a. Lead generation through CRM automation uncertain b. Photo, document, and media services portfolio development c. Target market: lawyers needing document automation d. White paper and Wikipedia content creation for credibility e. Drupal CMS learning for large website project management f. Google Voice, Telegram, Signal communication channels active
+10. 🎯 Reality Check and Next Steps
+Honest assessment of capabilities and market position a. Not a programmer but learning technical systems b. One-person operation limits complex automation development c. August billing needs completion with time tracking data d. Focus required on core photography deliverables this week e. Content creation goals: professional podcast about photography services f. Better time management essential for sustainable business model
+
+
+
+-
+
+
+
+
+
+
+# Double Subdomain Architecture for Service Organization
+Building subdomain chains allows for hierarchical service organization where aiprojects.m.wmp creates a whole different thing on top of existing m.wmp.rpp structure. This approach enables multiple software and content packages to be distributed across short domain systems without cluttering the main domain. The architecture supports scaling different types of services while maintaining organized access points for clients and systems. #Date: 2025-08-31 #Priority: Medium #webdev #domains #architecture #organization
+
+# SuiteCRM as Enterprise Alternative Without Enterprise Costs
+SuiteCRM occupies the sweet spot where it's open source, hosted, full-featured and free, delivering what Salesforce enterprise edition offers without payment requirements. The system provides automations and servers that typically cost thousands while remaining accessible to solo operators. This represents a fundamental shift from paying for enterprise features to hosting them independently. #Date: 2025-08-31 #Priority: High #crm #opensource #automation #business
+
+# OnlyOffice for Resource Planning Over Daily Document Work
+OnlyOffice functions better as a project planning and resource management tool rather than daily document creation software. The system encourages time tracking and workspace document attachment, suggesting it's designed for structured project workflows. This specialization makes it valuable as a backup system and planning tool rather than a primary document editor. #Date: 2025-08-31 #Priority: Medium #productivity #planning #documents #workflow
+
+# Dead Software Recognition Saves Future Time Investment
+The music streaming application proved dead because it's not well built or modern enough for current needs, demonstrating the importance of early software evaluation. Recognizing failed installations quickly prevents continued time investment in inadequate tools. Better alternatives like Jellyfin exist for established music streaming needs. #Date: 2025-08-31 #Priority: Low #software #evaluation #timemanagement #deadends
+
+# CRM Email Automation for Hot Lead Generation
+The automation goal involves getting CRM systems to send personalized emails saying "Hey, first name, last name, what's your deal?" to surface hot leads willing to be contacted for photo work or document management services. This approach targets people already in the system who might convert to paying clients. The automation reduces manual outreach while maintaining personal connection. #Date: 2025-08-31 #Priority: High #crm #automation #leads #sales
+
+# Pricing Revelation Through Market Research
+Discovering $15,000 quotes for three-document SaaS development revealed significant underpricing of current services. Not being a qualified developer creates billing uncertainty, but the market rate comparison shows room for substantial price increases. The gap between current pricing and market rates represents lost revenue opportunity. #Date: 2025-08-31 #Priority: High #pricing #business #revenue #market
+
+# Photo Metadata Management as Business Requirement
+Thousands of photos require IPTC and EXIF data updates including license information, photo rights, photographer credits, and website details across entire collections. This metadata work represents essential business infrastructure for professional photo delivery. Proper data management enables client deliverables and protects intellectual property rights. #Date: 2025-08-31 #Priority: High #photography #metadata #business #intellectual-property
+
+# TIFF Noise Correction Versus DNG Processing Comparison
+The effectiveness of TIFF noise correction versus original DNG processing remains unproven and requires systematic comparison to determine workflow value. Some images may benefit from direct Photoshop TIFF editing while others work better through Lightroom processing. This evaluation determines future post-processing workflow efficiency and time investment. #Date: 2025-08-31 #Priority: Medium #photography #postprocessing #workflow #efficiency
+
+# Sequential Editing Focus Breakdown Pattern
+The inability to shift from step to step in photo editing without taking breaks creates workflow bottlenecks that prevent efficient progress through thousands of images. Color correction fatigue leads to falling asleep, while crop and spot removal tasks pile up unfinished. This pattern indicates need for workflow restructuring or break scheduling. #Date: 2025-08-31 #Priority: High #productivity #focus #workflow #photography
+
+# Manual Shooting Style Creates Inconsistent Editing Batches
+Shooting all over the place with metering instead of manual controls prevents creation of photo batches that need similar adjustment stacks. This inconsistent exposure approach makes batch editing ineffective since each image requires individual attention. Manual shooting discipline would enable more efficient post-processing workflows. #Date: 2025-08-31 #Priority: Medium #photography #technique #workflow #efficiency
+
+# Twenty Image Selection Strategy for Fine Editing Focus
+Reducing final selection to approximately 20 images enables focused fine editing work rather than getting lost in thousands of photos. This constraint forces better initial selection decisions and concentrates effort on deliverable quality. The limited selection makes intensive color and detail work manageable within project timelines. #Date: 2025-08-31 #Priority: High #photography #selection #focus #deliverables
+
+# Control Panel Investment for Professional Editing Efficiency
+The editing control panel shows promise for professional workflow improvement but questions remain about return on investment given current income levels. Hand cramping from extended mouse and keyboard use indicates need for ergonomic solutions. Professional tools require sufficient income to justify expense and learning curve. #Date: 2025-08-31 #Priority: Medium #tools #investment #ergonomics #efficiency
+
+# Document Assembly Through Google Forms Model
+Document assembly systems work like Google Forms where different questions get asked and responses automatically populate into formatted documents. Law offices use this to replace HotDocs systems for automated document generation. The approach requires markdown document pre-formatting work that offices must be willing to implement. #Date: 2025-08-31 #Priority: Medium #automation #documents #legal #forms
+
+# Times New Roman Legal Formatting as Professional Standard
+Legal document formatting requires very good headers, footers, and Times New Roman typography laid out professionally on document pages. This standard formatting needs to be stolen from existing professional documents and combined with content written in GPT. The format quality exceeds auto-formatting capabilities currently available in AI tools. #Date: 2025-08-31 #Priority: Medium #formatting #legal #documents #standards
+
+# Docker Container Requirement for Document Assembly Installation
+Document assembly program installation requires Docker container setup through Portainer on Umbrel node, representing significant technical overhead. The complexity of container management adds another layer of technical work before accessing document automation benefits. This infrastructure requirement may exceed solo operator capabilities. #Date: 2025-08-31 #Priority: Low #docker #containers #technical #infrastructure
+
+# iCloud Photo Delivery as Current Client Solution
+iCloud links provide fast, effective photo delivery that opens well on phones, web browsers, and other platforms for current client work. This solution works well enough for immediate needs while more complex delivery systems are being developed. The simplicity enables quick client satisfaction without technical complications. #Date: 2025-08-31 #Priority: Low #delivery #clients #photography #simplicity
+
+# PDF Book Assembly Manual Work Requirements
+Building PDF books with photos requires individual clicking through each image to fix proportional filtering since automatic processing doesn't work correctly. This manual work must be done in batches to manage the annoying amount of clicks required. The process represents time-intensive work that could be optimized with better tools. #Date: 2025-08-31 #Priority: Medium #pdf #books #manual-work #optimization
+
+# Lightroom to Photoshop Workflow for Intensive Edits
+Processing version from Lightroom proves better for most photos, but some images require direct TIFF Photoshop editing and saves for optimal results. This hybrid approach combines Lightroom's batch processing efficiency with Photoshop's precision editing capabilities. The workflow decision depends on individual image requirements and quality standards. #Date: 2025-08-31 #Priority: Medium #lightroom #photoshop #workflow #editing
+
+# Spot Removal Stage as Photo Processing Milestone
+Photos already past spot removal stage can move to blue processing stage, creating a clear workflow progression through editing phases. This staging system helps track progress through thousands of images and identifies which photos are ready for final processing. The milestone approach breaks overwhelming photo collections into manageable workflow segments. #Date: 2025-08-31 #Priority: Medium #photography #workflow #milestones #processing
+
+# One Person Bandwidth Limitations for Complex System Development
+Setting up CRM automations with backend content requires more bandwidth than one person can manage effectively, especially when combined with multiple other technical projects. The complexity of programming and system integration exceeds solo operator capabilities. This limitation forces focus on simpler, more manageable solutions rather than comprehensive automation. #Date: 2025-08-31 #Priority: High #limitations #solo-work #bandwidth #systems
+
+# Five Significant Job Tasks Create Focus Competition
+Four or five other significant job tasks demand attention this month while technical system development continues, creating focus competition and deadline pressure. The multiple priorities prevent deep work on any single project and reduce overall effectiveness. Task management requires choosing priorities rather than attempting everything simultaneously. #Date: 2025-08-31 #Priority: High #focus #priorities #deadlines #management
+
+# Photo Project Delay Costs Money and Opportunity
+Photo editing delays create cascading costs through lost money and missed opportunities since income depends on timely delivery. Being behind schedule prevents earning money while project costs continue accumulating. The delay cycle threatens project profitability and client relationships. #Date: 2025-08-31 #Priority: High #photography #deadlines #money #opportunity-cost
+
+# Castopod for Private Media Feed Creation
+Castopod enables uploading media to private feeds that can be linked easily for client access or personal use. This approach provides media distribution without complex streaming infrastructure. The private feed model offers controlled access while maintaining simple linking for end users. #Date: 2025-08-31 #Priority: Low #media #distribution #privacy #feeds
+
+# Telegram Openness for AI and News Channels
+Telegram appears more open and active than Signal with better channels for news and AI bot interactions. The platform provides access to information and automated services not available on other messaging platforms. This openness makes it valuable for staying current with technology and industry developments. #Date: 2025-08-31 #Priority: Low #communication #telegram #ai #news
+
+# Slack Channel Exploration Without Chat Posting
+Returning to Slack offers access to unknown channels worth reading for industry information and project opportunities. However, posting chats publicly isn't desired - the value lies in reading existing conversations and using features for specific project communication. This passive approach to professional networking maintains privacy while gaining access to industry knowledge. #Date: 2025-08-31 #Priority: Low #slack #networking #professional #communication
+
+# Hourly Billing Implementation for Learning Time
+Document automation work should be billed hourly, including time spent learning system integration for template auto-population from CRM data. This billing approach captures the value of technical learning that benefits client projects. Learning time investment becomes billable when it directly supports client deliverables and system functionality. #Date: 2025-08-31 #Priority: High #billing #hourly #learning #automation
+
+# DocuSign Integration as Marketable Skill Development
+Learning DocuSign integration thoroughly creates marketable skills for document workflow automation that serves legal and business clients. The integration knowledge enables charging for sophisticated document processing services. Mastering this tool opens opportunities for higher-value client work requiring document automation. #Date: 2025-08-31 #Priority: Medium #docusign #integration #skills #legal
+
+# GPT Model for YAML Formatting Automation
+Testing whether current skill level enables running GPT models to build YAML formatting automatically could streamline document automation processes. This capability would accelerate template creation and reduce manual formatting work. The automation potential justifies exploring AI integration for repetitive formatting tasks. #Date: 2025-08-31 #Priority: Medium #gpt #yaml #automation #formatting
+
+# Abandoned Podcast CSV File Creation
+The CSV file for podcast creation remains incomplete, representing unfinished content infrastructure that could support media business development. This abandoned project indicates pattern of starting initiatives without completion. Finishing this foundational work enables podcast distribution and content management. #Date: 2025-08-31 #Priority: Low #podcast #csv #content #completion
+
+# Relax with Rain Podcast Quality Improvement
+The existing "Relax with Rain" podcast needs stereo recording rain sounds and high-fidelity raindrops to replace current audio files. This improvement represents incremental content enhancement that builds on existing work rather than starting new projects. Quality upgrades to finished products demonstrate professional development progression. #Date: 2025-08-31 #Priority: Low #podcast #audio #quality #improvement
+
+# Photography Services Podcast as Professional Content
+Creating a real podcast about photography services using "What is photography to you?" question and answer format provides more professional value than personal rambling content. This format enables industry expertise sharing while building professional reputation. The structured approach contrasts with unfocused personal commentary. #Date: 2025-08-31 #Priority: Medium #podcast #photography #professional #content
+
+# Deadline-Driven Work Sessions with Hard Stops
+Better planning requires focusing on specific tasks up to predetermined time points, then stopping and moving to the next commitment. This time-boxing approach prevents work from expanding beyond allocated time slots. Hard stops enable meeting scheduled commitments rather than running late consistently. #Date: 2025-08-31 #Priority: High #planning #deadlines #timeboxing #scheduling
+
+# Poor Scheduling Pattern Reduces Billable Hours
+Current pattern of showering at 12:45, leaving at 1:15, arriving at 1:45 results in charging for half of potential billable hours due to late arrival. This scheduling inefficiency directly impacts income by reducing available work time. Better morning planning enables full-day billing and professional punctuality. #Date: 2025-08-31 #Priority: High #scheduling #billing #punctuality #income
+
+# August Billing Completion Using Time Tracking Data
+August billing documentation needs completion using accumulated time tracking data that covers most work days well. The tracking system implementation represents improved business practice over previous months. Detailed billing supports proper invoicing and business financial management. #Date: 2025-08-31 #Priority: High #billing #tracking #business #august
+
+# Personal Housework Integration with Business Tasks
+House visits, key management, and car logistics get mixed into business task scheduling, blurring lines between personal and professional time management. This integration affects billing accuracy and professional schedule maintenance. Separating personal tasks from billable work improves business clarity and time allocation. #Date: 2025-08-31 #Priority: Medium #scheduling #personal #business #separation
+
+# Basic Service Website for Multi-Domain Offerings
+The goal involves creating a basic website stating availability for photo services, document services, media services, and data management system services. This simple approach focuses on clear service communication rather than complex marketing. The straightforward presentation enables client understanding of available capabilities. #Date: 2025-08-31 #Priority: Medium #website #services #marketing #communication
+
+# Fifteen Thousand Dollar Document Development as Market Standard
+Three-document creation in programmable server architecture commands $15,000 over three months, establishing market rates for software-as-a-service document development. This pricing represents developer-project manager hybrid role value in legal and business markets. The rate indicates significant revenue potential for properly positioned technical services. #Date: 2025-08-31 #Priority: High #pricing #development #market #revenue
+
+# Pre-Built Template Duplication for Client Systems
+Setting up scripts for client interviews and hosted document systems works by having pre-built templates that get duplicated and rewritten for different services. This approach enables selling customized solutions to lawyers while building on proven foundations. Template libraries reduce development time while maintaining customization capabilities. #Date: 2025-08-31 #Priority: Medium #templates #duplication #clients #legal
+
+# Non-Programmer Identity Limits Technical Positioning
+Not being a programmer, not even a bad programmer, fundamentally constrains what can be realistically accomplished as a solo technical operator. This identity limitation affects billing confidence, project scope, and market positioning. Acknowledging programming limitations helps focus on achievable technical services rather than overreaching into development work. #Date: 2025-08-31 #Priority: High #identity #limitations #programming #positioning
+
+# Insurance and Capital Requirements Block SaaS Operations
+Running software-as-a-service business requires significant money and insurance that exceeds current resource availability, making SaaS development financially impractical. The infrastructure requirements for proper SaaS operations create barriers to entry that solo operators cannot overcome. This limitation guides focus toward service-based rather than product-based business models. #Date: 2025-08-31 #Priority: Medium #saas #insurance #capital #barriers
+
+# Learning Projects Without Job Prospects Waste Resources
+Getting distracted by learning tasks, jobs, and projects that don't lead to actual employment offers represents resource misallocation despite educational value. The enjoyment of learning new systems must be balanced against practical income generation needs. Foundational learning only pays off when it directly supports billable client work. #Date: 2025-08-31 #Priority: High #learning #focus #resources #income
+
+# Color Editing Fatigue Leads to Workflow Breakdown
+Extended color correction work causes fatigue severe enough to fall asleep during editing sessions, breaking workflow momentum and preventing completion of editing phases. This physical limitation affects productivity and project completion timelines. The fatigue pattern indicates need for different editing approaches or scheduled breaks. #Date: 2025-08-31 #Priority: Medium #editing #fatigue #workflow #productivity
+
+# Hand Cramping from Extended Computer Use
+Extensive mouse and keyboard use causes surprising hand cramping that limits extended editing sessions and technical work capacity. This physical constraint affects tool investment decisions and work session planning. Ergonomic considerations become essential for sustainable computer-based work. #Date: 2025-08-31 #Priority: Medium #ergonomics #health #computer-use #sustainability
+
+# White Paper Writing for Industry Credibility
+Writing industry white papers on technical materials provides credibility and expertise demonstration for potential clients seeking document and technical services. This content creation supports business development by showcasing knowledge and professional capabilities. White papers serve as marketing tools that demonstrate competence to high-value clients. #Date: 2025-08-31 #Priority: Medium #content #credibility #whitepaper #marketing
+
+# Wikipedia and Standard Operating Procedure Documentation
+Creating Wikipedia entries or standard operating procedures on structural processes demonstrates technical writing capabilities while building public portfolio of expertise. This documentation work serves dual purposes of knowledge sharing and professional credential building. Public technical writing showcases abilities to potential clients needing similar documentation services. #Date: 2025-08-31 #Priority: Low #documentation #wikipedia #procedures #portfolio
+
+# Drupal CMS Learning for Large Website Understanding
+Drupal CMS exploration provides open-source alternative to proprietary AEM while building skills for large website project management. The platform's use on major websites makes it valuable for understanding enterprise content management systems. This learning supports positioning for larger client projects requiring CMS expertise. #Date: 2025-08-31 #Priority: Medium #drupal #cms #enterprise #learning
+
+# Manual PDF Book Assembly Due to Filtering Failures
+PDF book creation with photos requires individual clicking through each image because automatic proportional filtering doesn't work correctly. This manual process must be completed in batches to manage the annoying amount of clicks needed. The workflow represents time-intensive work that automation should handle but currently doesn't. #Date: 2025-08-31 #Priority: Medium #pdf #manual-work #automation #books
+
+# HubSpot Integration Benefits Versus Cost Analysis
+HubSpot appears more integrated than alternatives but requires payment, creating cost-benefit analysis for CRM investment. The integration advantages must be weighed against budget constraints and alternative free solutions. This decision affects long-term business system architecture and monthly operational costs. #Date: 2025-08-31 #Priority: Medium #hubspot #integration #cost #analysis
+
+# Communication Channel Portfolio Management
+Managing Google Voice number, multiple Telegram accounts, Signal channels, and Slack access creates communication infrastructure for different client and business needs. Each platform serves different purposes - Google Voice for business calls, Telegram for AI and news, Slack for professional networking. The portfolio approach enables appropriate channel selection for different communication types. #Date: 2025-08-31 #Priority: Low #communication #channels #business #infrastructure
+
+# CRM Data Entry Limitations for Solo Operations
+Getting meaningful data into CRM systems beyond manually adding information for each new choice represents ongoing challenge for solo operators without automated data sources. The manual entry requirement limits CRM effectiveness and creates ongoing administrative burden. This limitation affects lead management and client communication automation. #Date: 2025-08-31 #Priority: Medium #crm #data-entry #limitations #manual-work
+
+# Evening Reflection Pattern for Problem Processing
+Labor Day weekend evening provides clarity for processing daily work challenges and technical project status while observing cats and taking breaks from indoor work. These quiet moments enable assessment of progress and problem identification. The reflection time supports better decision-making about project priorities and resource allocation. #Date: 2025-08-31 #Priority: Low #reflection #evening #clarity #assessment
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+
+
+
+Late Night Reflections: Building Systems and Chasing Deadlines
+It's almost 10 o'clock on this Labor Day weekend evening. I'm outside smoking, taking a break from being inside all day. I've been keeping busy, talking to a couple of people, which is okay. It's nice to be friendly and social, and maybe I'm doing all right.
+I can see a kitty upstairs on the third floor, sitting by the window getting some good looks out. I bet it's watching another set of little cats. It's probably jealous of the two cats down here on the ground level - they're pretty cool too. Up there is where Joey, the kitty, hangs out sometimes. I think he's already in bed for the night.
+The Technical Deep Dive
+Today I did a bunch of computer stuff, a bunch of server work. Will it ever materialize into something beneficial? The answer's probably no, but it's probably good to learn some stuff. I guess I kind of get by.
+I built a bunch of subdomains today, which is cool. I figured out how to get a bunch of services on some domains that I have, trying to put together different types of software packages and content packages for various things that are available. I'm working with the subdomain systems so I can put out different subdomains off the short domain systems I've got.
+I should try a double subdomain now. I've got something like m.wmp.rpp, but what if I did some other thing on top of that? I could have another chain on that. What if I did something like aiprojects.m.wmp? That would be a whole different thing entirely.
+The CRM Adventure
+The hope was to set up a CRM system. I started using HubSpot, which is probably more integrated, but it seems like I'm going to have to pay for it. Setting up HubSpot is enjoyable though. I should really look into different types of tools that I can use with HubSpot. I don't really understand Salesforce either, so I should see what free tier options are available, just to learn about that as a system.
+Apparently SuiteCRM is right in the zone where it's more open source and hosted, but it's full-featured and free. You can get what the Salesforce enterprise edition offers - basically a lot of automations and servers without having to pay for it, which is cool. I like the CRM piece. I like the document management system that I put in there for contracts and stuff.
+I used OnlyOffice too, to put up some documents. It seems like it's going to be more for text documents, maybe as a backup. I don't know if I can really use it day-to-day exactly. It's actually pretty good for office planning and project planning stuff - resource planning maybe. It seems like you're supposed to track your time and attach documents to workspaces.
+Dead Ends and Music Streaming
+I installed a couple of things that are probably going to be dead ends. That music one is definitely dead - it's just not really well built or modern in the way that I need. I'd be better off just having music with me or on Jellyfin or some other service. But if I can easily figure out how to build a catalog or stream from there, that'd be good. Otherwise I might use the Castopod piece to upload to a feed where I have a bunch of media as a private feed that I could just link over to. That'd probably be good enough for me.
+The CRM Automation Challenge
+I'm trying to see if I can get the CRM to do anything meaningful, which is actually still up in the air. Can I get it to work with automation for contacts or emails to say something like, "Hey, first name, last name, what's your deal?" It might not work actually.
+The idea was to surface some hot leads - to generate a set of leads from people willing to be contacted again for photo work or document management work. It's not bad work if you can get it. I'm probably just not charging enough though.
+Looking at pricing today, I realized I'm not a developer, so I'm not really qualified to bill like one. But I saw something like $15,000 to make three documents as forms in a programmable server architecture - a software-as-a-service business setup. I don't want to run that kind of operation though. I'd need so much money and insurance to run that properly.
+Content and Documentation Goals
+I could write industry white papers on these materials, though I don't know if I could actually do that well. I should try writing something for Wikipedia or a standard operating procedure on structural processes for a certain topic. I'd like to use a document system to try some of those apps out.
+I'd also like to try a Drupal CMS system. I think that's going to be similar to needing to understand AEM, whereas that's proprietary and Drupal is open source. I think it's used on some big websites, so I should be using Drupal to understand project management stuff.
+The Time Crunch Reality
+The problem is that each of these things just takes too much time for me to really break out the problem and move it forward in the right ways. To set up the automations to get the CRM working well and to have the content on the backend for the CRM to use when sending people messages - it's just more work than I'm really going to be able to put together as one person. I don't have enough bandwidth to put that kind of thing together.
+I have no idea how to put that much programming together or create that kind of system. And it's already making me lose focus on the four or five other significant job tasks I'm supposed to try and do this month.
+Photography Project Pressures
+One of them was getting those photos edited and turned around, and it's been too long now. It's costing money, costing opportunity, and I'm not going to make any money if I have to start actually doing work when I'm already way behind. I really need to get those proofs out with almost no additional work, and I need it to be much less work to actually get the clients.
+The ideas are cool - having great documents would be good - but I don't have the document assembly stuff correctly set up yet. I'd like to get the document assembly program installed, but that requires a Docker container. I was looking at trying to get Portainer set up on my Umbrel node, but again, that's just a lot of work.
+Document Assembly Dreams
+If I had that working, I could put together forms like Google Forms, where different questions get asked and then it assembles everything into a document. I can see how it puts together items into a document, and I guess law offices use this stuff. They use it to put together documents instead of HotDocs like they used to use.
+But apparently it takes a certain amount of markdown document pre-formatting work. Any law office using this has to be willing to put up with that process. A lot of this just needs to be printed and stacked papers in Times New Roman.
+That's what I'm trying to do - get a very good header and footer in a professional format, then get Times New Roman legal formatting laid out on a document page. I want to steal one of their documents and add in the words from a draft document I'm writing in GPT. I'll copy those words into the proper format because the document formatting is better than the auto-format we're getting in GPT right now.
+Learning Goals and Current Workflow
+I want to learn more about document assembly and how that can work. I want to learn more about using the CRM system to send emails. I want to learn more about using these features, though right now I'm working with a client using iCloud to send them links. It's very fast, opens well on their phone, opens well on the web and browsers. It's pretty good.
+I need to make sure I have everything set up to build a book. I'm trying to build a PDF book with the photos, but it's not going to do the proportional filtering correctly, so I'm going to have to click each one and do the page changes. I'll have to do that in batches because it's an annoying amount of manual work.
+The Photography Workflow Bottleneck
+I need to go through the photographs and catalog them correctly. I need to change the IPTC data and EXIF data, making sure it has license information, photo rights information, photographer and website details across all those photos.
+I should really spend time comparing the TIFFs where I did noise correction versus the DNGs to see if it was actually an improvement or if that was a waste of time. I'm leaning toward it probably not being that effective, but for a couple of things I should just go into Photoshop and do direct TIFF Photoshop edits and saves. The processing version from Lightroom is probably still better.
+A lot of photos aren't going to need that intensive work, but I should do it anyway. I should identify the photos that are already past the spot removal stage, get them to the next stage, and try to get the data management completed. Really, by the next couple of days I need to be very complete and have most of this project rendered out.
+Then I need to shift over to alternate black and white versions of images and outtake images that are going to be good. Those are some of the things I need to accomplish this week.
+The Editing Struggle
+It's important to me that I move forward on this, but I don't know why it's going so slowly. I'm moving through thousands of photos, but I should really move forward with them more efficiently. The problem is I don't think I'm able to shift from step to step to step without taking a lot of breaks.
+I'm not able to edit the color correction effectively - I get tired, even fall asleep sometimes. I'm not able to edit the crop, get to the spot removal, or even just do a selection of photos to reduce them to the ones I want to edit.
+I need to get better at the selection process - picking one photo from each category that I like, then duplicating the right adjustments over to the surrounding photos. But given my shooting style, it's not very effective that way. I'm not shooting manual and I'm not really adapting to the exposure and lighting properly. I'm all over the place with metering, so I don't end up with batches of photos that all need the same adjustment stacks. That makes it harder.
+I should really be down to about 20 images for fine editing, which isn't really that much work. I've gotten through a lot of color editing, which is cool. I like having that control panel - I really should probably buy it. If I was really good at that, I could probably do a lot more work and save time. But I'm surprised by how much hand cramping comes from just moving the mouse around and using the keyboard extensively.
+The Money Question
+I really like the tools and would like to have them work well, but it's just not really going to be something where I make enough money to justify the investment.
+I need to figure out the CRM stuff, but I don't really know how to get it to connect to anything or get data in there other than things I have to physically add every time I make a new choice. Maybe that's okay - maybe it'll work out better than I think.
+I have that Google Voice number, which is kind of helpful. I should set up that Telegram account and check those two Telegrams to make sure I still have the primary one, plus the other one. There's also the Signal channel, though I don't really message people there. Telegram seems more open and active, with more channels for news and AI bot stuff.
+I was trying to get back to Slack to see if there's an opportunity to use some Slack features. There are probably Slack channels I don't know about that would be worth reading, but I don't really want to be posting chats there. Maybe for communication about specific projects it would work.
+Billing and Business Reality
+I need to figure out how to do document automation and charge money for it. I need to charge hourly. I need to remember to bill for learning how to make systems integrate with templates to bring over data from CRMs so all those fields auto-populate when contacting people.
+I'm getting better at it. I need to figure out if I can do it in the software I'm using, which is probably the route forward. The DocuSign integration is fun to learn. It might be good to know if I'm adept enough to run a GPT model to build out the YAML formatting.
+I should build the CSV file for my podcast, which I never did. I don't know why I can't focus or stay awake long enough to complete these tasks. At least I did the "Relax with Rain" one. I should really improve that one - get the stereo recording rain sounds and swap out the files with high-fidelity raindrops.
+Content Creation Aspirations
+More than that, I should have a real podcast about photography services. Something like "What is photography to you?" - a question and answer style commentary. That would be more useful than just rambling about sitting around, looking at birds, and working on computers.
+I need better plans and better deadlines where I can focus on something up to a specific point in time, then stop and move on. Like having planned work in the afternoon, but actually leaving at 11:30 for lunch to get to work on time - having a planned-out day.
+Instead, I end up stacking up a bunch of tasks, taking a shower at 12:45, leaving at 1:15, getting there at 1:45, and only being able to charge for half of what I could otherwise. Those kinds of scheduling issues aren't great for the money-making system, but I think I'm built for this kind of work.
+I need to make the cash for August bills, and I should write out my whole billing tomorrow. That would be good to do. I have most of the month well-tracked this time - I worked pretty hard to have tracking systems going. I'm not sure if I have detailed records for some dates, but I have pretty good tracking for most work days.
+There's some personal housework mixed in there - going out to the house, getting keys, moving the car. Some of it's manageable, but I need to get my act together and move faster.
+The Focus Problem
+I don't know why I keep getting distracted by other tasks, jobs, and projects. It's fun to learn about this stuff, but if I'm not really being offered actual jobs or real tasks, then it's not going to be sustainable. I feel like I need to keep doing the foundational work though.
+The goal is to make a pretty basic site that says, "Hey, I'm here for photo services, document services, media services, and data management system services." Then I could charge $15,000 to make three documents in three months and be a type of developer-project manager who sets up systems for clients.
+I'd set up scripts and interviews for their hosted document systems by having a couple pre-built, then duplicating those systems and rewriting them for other services. I'd sell those to lawyers.
+But here's the thing - I'm not a programmer. I'm not even a bad programmer. So that's the tough reality I'm working with.
+
+
+
+
+////////////////////////
+
+
+
+
+
+
+
+
+\\\\\\\\\\\\\\\\\\\\\\\\\
+
+
+
+
+
+
+
+
+
+
+
+(airplane engine) This is recording 88, I think. It's a 850, no, 9.59, it's like 10 o'clock. (airplane engine) I'm outside, I'm smoking, I've been inside a lot today. It's Labor Day weekend, I've been kinda busy. I've talked to a couple people, which is okay. It's nice to be friendly and stuff, and maybe I'm doing all right. Oh, I see a kitty upstairs. I like the third floor. Sitting by the window getting some good looks out. I bet that's looking at another set of little keys. It's probably jealous. Then there's these two keys that are down here. On the ground level, they're pretty cool too. And then up here is where Joey, the kitty, hangs out sometimes. I think he's already in bed. But today I did a bunch of computer stuff, bunch of server stuff. Will it ever materialize into something beneficial? The answer's probably now. It's probably kinda good to learn some stuff. I guess I kinda get by. But today I did build a bunch of subdomains, which is cool, yeah, so I just figured that I got bunch of services on some domains that I have and trying to put together different types of software packages and content packages for some things that are available. But trying to work with the subdomain systems that I have so I could just put out different subdomains off of the short domain systems that I've got. I should try a double subdomain now. I've got like m.wmp.rpp, but what if I did? I don't know, some other thing on top of that. You know, I could have some other chain on that. You know, what if I did a, I don't know, like aiprojects.m.wmp. I think it's like a whole other different thing. (breathing) So the hope, I guess, was to set up a CRM, so I started using HubSpot, which is probably maybe more integrated, but it seems like I'm gonna have to pay for it. What I do is, subSpot up, that's enjoyable. I should really look into different types of tools that I can use with HubSpot. I really don't understand sales force itself either, so I should see kind of what free tier options are, just to learn about that as a system. But apparently this sweet CRM, or suit CRM, is right in the zone, where it's a little bit more open source, and it's a lot of like, oh, you know, host drone. But it's like full featured and free, and you can, like the sales force enterprise edition is. So basically, there's a lot of like automations and servers and stuff that can happen. Without having to pay for it, which is cool. So I like that. I like the CRM piece. I like the document management system that I put in there. I think that's worth the contracts and stuff. And then I used a thing office too, to put up some documents. Seems like it's gonna be more for like text documents. Maybe it's like a backup kind of thing. I don't know if I can really use it like day to day, exactly. It's actually pretty good for like some office planning and project planning stuff. It seems like resource planning. Maybe that's what it's supposed to be for. It seems like you're supposed to like track your time and attach documents to work spaces. That sort of thing. So we'll see. Then I had a couple of that I installed that are probably gonna be a dead. I think like that music one is a dead. It's just not really very well built or modern in the way that I need. So they're gonna be better off. Just having some music with me or on Jellyfin or on some other service. But if I can like really easily figure out how to build a catalog or stream from there, that'd be good. Otherwise I might use the cast-a-pod piece to just, no. (engine revving) Yeah, I need to use the cast-a-pod piece to just like upload to a feed where I have a bunch of media that's like a private feed that I could just link over to. That'd probably be good enough for me. (engine revving) Yeah, I guess I'm trying to see if I can figure out if I can get the CRM to do anything, which is actually still up in the air if I can get to really actually work with an automation with one of the contacts or one of the emails to say something like, hey, first name, last name. What's your deal? And it might not work, actually. The idea was like trying to like surface up some hot leads. But to try and generate up a set of leads from those that are willing to be contacted again for some kind of photo work or document management work. And not bad work if you can get it, you know. I guess I'm probably just like not charging enough. It's looking at that thing today, you know what I mean? Like I'm not a developer, so I'm not really qualified to bill, but I think it was like 15,000 bucks to make like three documents as forms in a programmable server architecture. So it was like a software as a service kind of business, you know, like set up that as a server. Don't let people know that. I guess just kind of white label it, secure. I don't want to run that. And then I'd have to have so much money and insurance to run that kind of thing, but I could like just whatever. Right. Industry white papers on these materials. I don't know if I could do that, you know. I should try and write a Wikipedia and like a standard operating procedure on some like a structural set of things for a certain topic. I'd like to use a document system there to kind of try some of those apps out. So we'll see if I can do that. Oh, and I'd also like to try a Drupal CMS system out. I think that's going to be similar to needing to understand AEM. Whereas that's proprietary Drupal is still open source. And I think it's used on some big websites. So I should be using Drupal to understand how to do some project management stuff. And that's kind of cool. It's really just too much time. Like each of these things just takes like too much time for me to like really like break the problem out and move it forward in the right ways. Like to really like set up the automations to get the CRM to work well and to have the content on the back end for the CRM to use to send people. It's just more work that I'm really going to be able to put together as like one person. I don't have enough eyes to put that kind of thing together. So I have no idea how to put that much programming together or put that kind of system together. And that's already kind of mainly like lose focus on the like four or five other pretty significant job tasks that I'm supposed to try and do this month. One of them may have been get those photos edited and turned out it's been now like too long. And so it's costing money, it's costing opportunity. And then I'm not going to like make any money. If I have to start actually doing any of the work, I'd be way behind now. Yeah. So I really need to be like almost nowhere to get those proofs out. And I need it to be like a lot less work to try and get the clients themselves. And you're trying to deliver a better product. And... Yeah. So the ideas are cool. You know, if I have like great documents and that'll be good, but I don't have a lot of the document assembly stuff correctly set up at this time yet. I'd like to get the document doc assembly program installed, but that takes a Docker container. I was looking at it, perhaps trying to get Portainer set up on my Umbrella node. Also, I could figure out perhaps how to run it otherwise now, but again, that's just like a lot of work and stuff. And then it would be to have that. I could put together some forms, kind of like Google forms, where there's different questions that get asked and then it puts together a thing. However, I am seeing where it does put together the items into a document. (thunder rumbling) So the document building is cool. And I guess they use it for law offices. And I guess they use this to put together documents in place of hot docs like they used to use in the past. But apparently it takes a certain amount of markdown document pre-formatting work. This has to be a law office that's willing to put up with that. A lot of this just has to be like printed and stacked papers in Times New Roman. So that's kind of what I'm trying to do is copy that of get my very good header, very good footer in a professional kind of format and then get my Times New Roman legal formatting laid out onto a page, a document page and really like steal one of their documents and add in the words from a draft document that I'm writing in GPT. And I'll copy those words into the format because the format in the documents is better. I don't like the auto format and stuff that we're getting at a GPT right now. We need to have a better way to building those documents to be certain. I wanna try and learn more about doc assembly and how that can work. I wanna try and learn more about using the CRM system to send the emails. I wanna try and learn more about using (crickets chirping) a few of these features like the send system where really like I'm also, I'm working with the client right now, but I'm just using iCloud to send them an iCloud link and it's a very fast link. It's a very nice photo. So it opens well on their phone. It opens well on the web, opens well on a browser. It's pretty good. So also, okay, now I need to do you make sure that I have it set up to build a book. I'm trying to build the PDF book. I think I'm gonna have to put it together with the photos, but it's not gonna do the proportional filter incorrectly, so I'm gonna have to click each one of those and do the page change. So I'll have to do that in a couple of batches because it's really just like an annoying amount of work to just make the clicks. So hopefully if I can debug that part first, I might be able to save a lot of time, but I'm not really sure. So I'm gonna try and work a little faster getting the work parts done. Well, I guess that means I need to have the... I need to go through the photographs. I need to catalog them correctly. I need to change the IPTC data and access data, and I need to have it sure that it has license information, photo rights information, photographer and website, and... Then make sure that's across all those photos. And I should really go through and be spending some time comparing the TIFFs that I did the noise correction on and the DNGs and see if it was really an improvement or if that was a waste of time. I'm kind of leaning on probably ultimately not that effective, but for a couple things that I should just go to Photoshop. I need to go in and do direct TIFF Photoshop edits and saves. Process version I think is better from Lightroom, so I should probably still do it from Lightroom. And a lot of photos aren't going to need that, but I should do that anyway. I should go through and identify the photos that are already essentially past the spot removal stage. We'll pass those to blue stage and try and get the data management of this done, but really by the next couple of days I need to be very complete and rendered out of most of this project. And then I really need to shift over to alternate black and whites of images through the photos of the day. And outtake images that are going to be kind of good. And so those are some of the things that I'm going to need to do and I'm going to have to do a lot of those this week. It is important to me that I move forward on this. I don't know what's going on so slowly with it. It's like I'm moving through a lot of photos. I'm seeing thousands of photos. I should really move forward with them, I think is a problem. I don't think I'm going to be able to shift from step to step to step without taking a lot of breaks. Maybe that's probably the problem. I'm not able to edit the color. I really like even like just particularly I fall asleep sort of thing. I'm not able to edit the crop. I'm not able to get to edit the spot. I'm not able to get to edit the color or even just like do a selection of reducing photos to the ones I want to edit. So that's a lot of it. I think I need to be better I guess in that then editing. So I'm going to really have to go hard in on the selection like the one photo from the category that I like. And then duplicating the right adjustments over to the surrounding photos. But given that way of shooting, it's just not very effective that way. 'Cause like I'm not shooting manual and I'm not really like adapting to the exposure light that way. I'm kind of like all over the place with the metering. And it sort of ends up really not really being a lot of batches of photos that are all about the same adjustment stacks that I add to each other. That makes it harder. That's really where I should be like down to 20 images, you know, which is not really a lot of fine editing. But yeah, for sure, like a lot of color editing stuff I've popped through, which is cool. I like that. I like having the control board. I really probably should buy that. If I was really good at that, I could probably, probably do a lot of work, so I'd say some time. I might really just hurt my hand. I'm really surprised by how much cramping it is on just the moving the keyboard around stuff. So, or moving the mouse and stuff on that. So I do really like that. I would really like to have it work, but it's just not really gonna be something that I'm gonna make enough money. So, anyway. . Yeah, I need to figure out the CRM stuff. I don't really know how to get that to connect to anything or to really get data in there, other than like things that I have to physically add in at every time I make a new choice. Maybe that's okay. Maybe it'll work out better than I think. I don't know. I have that, that Google voice number, which is kind of helpful, but perhaps I'll set that telegram account. I should check those two telegrams to see that I still have the primary one. And then see that I have this other one. There's also the signal channel one there too. I don't really message people there. Seems like telegram is more open and in the mix. And I guess like has more channels for news or for AI bot stuff. So that's where I was trying to get back to Slack and see if there's an opportunity to use some Slack stuff. There's probably Slack channels that I don't know about, that'd be something to read, but I really don't want to be posting any chats there. Maybe for communication about some stuff, taking them to about something on it. So I hope that guy thing works out. I'm gonna get some information down. (indistinct) But yeah, I haven't really used Slack in a long time, a couple of years, you know? It's too bad. I should have gig. I don't know if it all just being a bunch of dumb shit and it's stressful, so I'm glad it's over. (wind blowing) Trying to figure out really with some of this stuff, how to do some document automation stuff and I need to be charging money for it. I need to be charging hourly for it. I need to remember to be doing that. I need to remember to bill for how to learn how to make leap and word integrate with template to bring over a lot of data from their CRM. So all those fields auto-populate when they're trying to contact people. I'm getting better at it. I need to figure out if I'm able to do it in leap, which is probably the route forward. The docusign stuff is fun for me to learn how to do. It might be good for me to know if I'm adapt at it enough to run a GPT model to build out the YAML in the format. I mean, screaming, I really shouldn't even get into that. I should build the CSV file for my easy make podcast, which I never did. So what's it to me, you know? I don't know, I don't get it. I don't know why I can't focus or stay awake for long enough to do it. You know, at least I did the Relax with Rain one. If that was there, I should really adjust that one even itself. I should get the stereo recording rain sounds and swap out the files. - Now I say it's like, you're at a motorcycle for a little while. - And then, yeah, I have the stereo. - High fidelity raindrops. But more than that, I should have a real podcast. You know, the real photo, and I should have a real like for its service to others podcast. What is photography to you kind of thing? You know, like a thing about like a question and answer style commentary of the day. That's sort of more useful than just like, I sat on my ass, I looked at the bird, I'm lying most of the time. I like computers. Sometimes I'm on my laptop, sometimes I'm on my phone. So yeah, all of that is kind of like a difficult route. But yes, I need to have all of those things very well finished. Yeah, better plans for me. And you know, like better deadlines, you know, like I can focus on something up to a point in time to stop and bail. No, it's kind of the goal. You know, like have work in the afternoon. But I guess what? I don't even like leave at 1130 to go to lunch to then go to work on time. Like have a planned out day. I just kind of end up stacking up a bunch of bad shit and then taking a shower at 1245, leaving at 115, getting there at 145, charging for like half of what I could otherwise. So those kinds of things, I think, aren't great for the money-making system of it. But I think I also built for that. You know, I'm just kind of like walking into it right now. I need to make the cash for, the month of August, it was Bill. And you actually write out my whole billing tomorrow, probably. And that would be good for you to do. I have a lot of the months well-tracked this time. It works pretty hard to have trackings going on. But actually, I'm not sure if I'll get a lot of detail on some of the dates. I have, most of the time, I have pretty good tracking for like some of those work days and stuff. But then there's also like a lot of times that I don't think I have as much. So, I'll try to put it together. I think there's a little bit of a personal more housework that I did in there to go out to the house and get the key going to the room and move the car. And then, (wind blowing) some of it's kind of okay. I need to get my shit together though. I need to move faster. I'm not able to. I don't know why I'm going out or slowing down to these other tasks or jobs or kind of games and stuff. It's sort of fun to like learn about it. But if I'm not really like offered a job or some real tasks to do something, then it's not really going to be easy and I feel like I need to keep kind of doing the stuff. The goal is to kind of make a pretty basic site though. Just be like, "Hey, you know, baby." And I am here for some photo services or some document services or some media services or some, yeah, sort of data, YAML, Markdown, document management system services. And then I would charge them $15,000 to make three documents in three months. Noice. And then I would be a type of developer, project manager. I set up scripts for interviews, for their hosted document systems. I do that by having a couple of them pre-built and then I would duplicate those systems and rewrite them to be for other services. I sell those to lawyers. I'm sure I have a hard time. I'm not a programmer. I don't even like a bad programmer. So that's tough. stuff. [BLANK_AUDIO] 
+
+
+
+
+
+
+
+
+￼

@@ -1,0 +1,65 @@
+Title: Law Office workday notes 2-12-25Created: 2025-02-12 1:24:19 PMModified: 2025-02-13 12:37:08 AM--------------------------------------------------Law Office workday notes 2-12-25
+
+issue:
+1. Verify Email Delivery
+Check Email Address: Ensure that the recipient's email address is entered correctly.
+Check Spam/Junk Folder: Ask recipients to check their spam or junk folders for the email.
+Safe List Adobe Sign Emails: Instruct recipients to add adobesign@adobesign.com and echosign@echosign.com to their address book or safe list to avoid filtering12.
+2. Adjust Security Settings
+If the recipient's email system has stringent security settings that block emails with active HTML links, attachments, or images, ask them to reduce these settings temporarily or turn off filtering entirely12.
+3. Whitelist Adobe Sign Domains
+Request recipients' IT teams to whitelist Adobe Sign domains (adobesign.com and echosign.com) on their email servers. This will prevent emails from being blocked or dropped outright23.
+4. Resend the Document
+Use the "Reminder" feature in Adobe Sign to resend the email notification. This can sometimes bypass temporary issues with email delivery1.
+5. Check for Bounced Emails
+If emails are bouncing back, confirm with the recipient's IT department whether their domain or email server is blocking Adobe Sign emails. If necessary, contact Adobe Support to investigate and resolve any domain block issues34.
+6. Test with Alternate Emails
+Send a test document to an alternate email address (e.g., Gmail or Yahoo) to determine if the issue is specific to the recipient's domain8.
+7. Check Adobe Sign Status
+Confirm that there are no service outages or disruptions on Adobe's end by visiting their status page.
+8. Use Adobe Sign Account Inbox
+Ask recipients with an active Adobe Sign account to check their "Waiting for You" folder directly in their account if they did not receive an email notification9.
+If these steps do not resolve the issue, escalate it by contacting Adobe Support and providing details such as recipient email addresses, timestamps, and any error messages received.
+
+
+
+
+
+For corporate use, NordLayer is the recommended VPN service from Nord, not the standard NordVPN14. 
+NordLayer is specifically designed for businesses and offers several advantages:
+Enhanced security features: NordLayer provides centralized control, allowing administrators to manage users, monitor activity, and enforce security policies from a single dashboard4.
+Scalability: It can accommodate companies of any size, integrating seamlessly with existing applications and resources2.
+Network segmentation: Administrators can create and manage teams, gateways, and servers, assigning specific users to specific resources4.
+Global access: With over 30 server locations, NordLayer ensures reliable and fast connections for remote teams worldwide2.
+Advanced features: NordLayer offers secure internet browsing, DNS filtering, malware protection, and an Always On VPN feature4.
+Compliance: It helps businesses meet various compliance requirements, which is crucial for corporate environments4.v
+
+
+
+To recover the change history or a previous version of your Word document in Windows 10 and OneDrive, follow these steps:
+1. Check Version History in OneDrive
+If your document is saved on OneDrive:
+Open the Word document.
+Click on the file name at the top of the Word window or go to File > Info.
+Select Version History. This will display a list of previous versions with timestamps.
+Choose a version to review or restore by clicking Open Version or Restore25.
+2. Use AutoSave and AutoRecover
+If AutoSave is enabled:
+Open Word and go to File > Info > Manage Document > Recover Unsaved Documents.
+Look for your document in the list of AutoRecovered files and open it.
+Save it to a secure location if it contains the desired content49.
+3. Check File History (Windows Feature)
+If File History is enabled on your PC:
+Navigate to the folder where your document is stored.
+Right-click on the file and select Properties.
+Go to the Previous Versions tab (if available).
+Select an earlier version and click Restore7.
+4. Explore Temporary Files
+Word may save temporary versions of documents:
+Check these locations for temp files: C:\Users\<Your_Username>\AppData\Local\Microsoft\Word C:\Users\<Your_Username>\AppData\Local\Temp
+Look for files with extensions like .asd or .tmp and open them in Word1.
+5. Use Track Changes (if enabled)
+If you had Track Changes enabled:
+Open the document and go to Review > Tracking > Final Showing Markup.
+Review changes in the right-hand pane and revert edits manually if needed4.
+These methods should help you recover your document's change history or previous versions. If none of these options work, it may not be possible to retrieve older versions without prior backups or versioning enabled.

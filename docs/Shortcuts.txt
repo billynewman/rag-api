@@ -1,0 +1,113 @@
+Title: ShortcutsCreated: 2024-05-20 1:49:33 AMModified: 2024-05-20 1:55:18 AM--------------------------------------------------Shortcuts
+
+Mac Mail app 
+that can help you navigate and manage your emails more efficiently:
+General Shortcuts
+Start a new email: Command + N
+Open a new Mail viewer window: Option + Command + N
+Get new emails: Shift + Command + N
+Send email: Shift + Command + D
+Print email: Command + P
+Navigation Shortcuts
+Go to Inbox: Command + 1
+Go to Sent: Command + 4
+Go to Trash: Command + 5
+Go to Junk: Command + 6
+Move between Mail and Calendar: Command + 2
+Formatting Shortcuts
+Bold text: Command + B
+Italicize text: Command + I
+Underline text: Command + U
+Increase font size: Command + +
+Decrease font size: Command + -
+Email Management Shortcuts
+Reply to email: Command + R
+Reply All: Shift + Command + R
+Forward email: Shift + Command + F
+Mark as read/unread: Shift + Command + U
+Mark as junk: Shift + Command + J
+Delete selected email: Command + Delete
+Attachment Shortcuts
+Attach a file: Shift + Command + A
+Save all attachments: Option + Command + S
+Viewing and Organizing
+Show or hide the Mail sidebar: Control + Command + S
+Search for emails: Command + F
+Show or hide the Bcc address field: Option + Command + B
+
+
+
+
+
+Apple Calendar
+  app on Mac, which can help you navigate and manage your calendar more efficiently:
+Navigation Shortcuts
+Go to today's date: Command + T
+Go to a specific date: Shift + Command + T
+Go to the next day, week, month, or year: Command + Right Arrow
+Go to the previous day, week, month, or year: Command + Left Arrow
+Switch to Day view: Command + 1
+Switch to Week view: Command + 2
+Switch to Month view: Command + 3
+Switch to Year view: Command + 4
+Enter or exit full-screen view: Control + Command + F
+Event Management Shortcuts
+Add a new event: Command + N
+Edit the selected event: Command + E
+Edit the selected event in the inspector window: Option + Command + I
+Move the selected event 15 minutes earlier (in Day or Week view): Control + Option + Up Arrow
+Move the selected event 15 minutes later (in Day or Week view): Control + Option + Down Arrow
+View and Select Shortcuts
+Show or hide the calendar list: Option + Command + S
+Refresh all calendars: Command + R
+Print a day, week, month, or year calendar: Command + P
+Search for events: Command + F
+Formatting and Editing Shortcuts
+Make text bigger: Command + Plus Sign (+)
+Make text smaller: Command + Minus Sign (-)
+
+
+
+
+
+
+
+Apple Notes app on Mac
+ that can help you work more efficiently:
+General Shortcuts
+Create a new note: Command + N
+Create a new folder: Shift + Command + N
+Show or hide folders: Option + Command + S
+Show the main Notes window: Command + 0
+Show notes in list view: Command + 1
+Show notes in gallery view: Command + 2
+Search all notes: Option + Command + F
+Print a note: Command + P
+Editing and Formatting Shortcuts
+Attach a file: Shift + Command + A
+Create a link: Command + K
+Insert a table: Option + Command + T
+Apply Title format: Shift + Command + T
+Apply Heading format: Shift + Command + H
+Apply Subheading format: Shift + Command + J
+Apply Body format: Shift + Command + B
+Bold text: Command + B
+Italicize text: Command + I
+Underline text: Command + U
+Increase font size: Command + +
+Decrease font size: Command + -
+Apply Checklist format: Shift + Command + L
+Mark or unmark a checklist item: Shift + Command + U
+List Shortcuts
+Increase list level: Command + ] or Tab
+Decrease list level: Command + [ or Shift + Tab
+Add a line break (soft return) in a list: Control + Return
+Move a list item up: Control + Command + Up Arrow
+Move a list item down: Control + Command + Down Arrow
+Table Shortcuts
+Move to the next cell to the right: Tab
+Move to the next cell to the left: Shift + Tab
+Add a new row below: Option + Command + Down Arrow
+Add a new row above: Option + Command + Up Arrow
+Add a new column to the right: Option + Command + Right Arrow
+Add a new column to the left: Option + Command + Left Arrow

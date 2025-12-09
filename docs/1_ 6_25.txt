@@ -1,0 +1,440 @@
+Title: 1– 6–25Created: 2025-01-06 9:09:14 AMModified: 2025-01-09 3:30:52 AM--------------------------------------------------1– 6–25
+
+	
+Outline of Refined Text
+
+1. Current Environment
+Main Idea: Describes the weather and setting for the day.
+a. Location: Sitting at home, edge of bed.
+b. Weather: Sunny with a clear blue sky, 54°F—warm for this region.
+c. Comparison: Other parts of the country, especially the Midwest, are experiencing a polar vortex and blizzards.
+d. Plans: May go out for coffee and take photos with the camera.
+
+2. Current Work Focus
+Main Idea: Focused on computer-related tasks and evaluating new systems.
+a. Testing Pop!_OS Cosmic on older hardware.
+b. Evaluating usability on ThinkPad and as a partition on MacBook Pro.
+c. Considering a trip to Best Buy for an SSD M.2 enclosure drive.
+
+3. Hardware Organization and Optimization
+Main Idea: Plans to reorganize and format old storage devices.
+a. Remove and format unused thumb drives.
+b. Clean up outdated ISO distros from Linux systems.
+c. Improve storage efficiency for productivity purposes.
+
+4. Operating System Evaluation
+Main Idea: Weighing Linux and macOS features for productivity.
+a. Strengths of macOS: Better integration across apps, iCloud, and productivity tools.
+b. Weaknesses of Linux: Limited auto-correct tools and fragmented solutions that often require configurations.
+c. Linux potential: Customization options through Flatpak apps, although not fully seamless.
+
+5. Balancing Platforms for Productivity
+Main Idea: Recognizes macOS as a reliable system but explores Linux for flexibility.
+a. Apple’s ecosystem: Integrated tools like Reminders, Calendar, and Notes work seamlessly across devices.
+b. Alternative options: Investigating webmail clients or Notes apps that support CalDav and IMAP protocols.
+c. Long-term goal: Develop systems that combine productivity with affordability and customization.
+
+6. Domain and Email Planning
+Main Idea: Streamlining domains and emails for a more professional presence.
+a. Domains to focus on:
+BillyNewmanPhoto.com
+WPhoto.co
+WNP.app
+b. Possible domain cuts:
+Remove Billy.Photo ($37/year cost).
+c. Email considerations:
+Emails for branding—Billy@BillyNewmanPhoto.com, bn@wphoto.co, william@wnp.app.
+
+7. Brand Identity and Expansion
+Main Idea: Building a cohesive brand image.
+a. Focus: Reinforce Billy Newman Photo as the primary business name.
+b. Develop: WPhoto.co and WNP.app as supporting brands.
+c. Maintain: WNP.my for redirects or server functions.
+
+8. Business Goals for 2025
+Main Idea: Create a scalable business plan for photography and tech services.
+a. Roles: Position Billy as CEO of WPhoto.co.
+b. Services: Photography for weddings, portraits, and commercial clients.
+c. Projects: Expand into web development and tech project management.
+
+9. Marketing and Outreach Strategies
+Main Idea: Develop marketing strategies to attract clients.
+a. Direct sales through LinkedIn and email campaigns.
+b. Social media outreach via Instagram and TikTok.
+c. Podcast and media development to support branding.
+d. Focus: Clear messaging—introducing Billy as a photographer and web developer.
+
+10. Growth and Execution Plan
+Main Idea: Establish workflows and take action to achieve goals.
+a. Media Creation: Leverage photos, podcasts, and web content.
+b. Consistent Branding: Reinforce identity across domains and emails.
+c. Hustle Mentality: Prioritize active client outreach and business growth.
+d. Execution: Balance technical work, client engagement, and marketing campaigns.
+
+This structured outline simplifies the text, organizes thoughts, and maintains clarity while emphasizing productivity and growth strategies.
+
+
+
+
+
+
+Today is Mon, Jan 06
+
+🏖 The Weather Will Be
+🌤The weather is currently: 42.818°F
+🔥High: 53.816°F
+❄️Low:  39.056°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+complete showcase page
+linkedin jira / figma asana training.
+pay bill cc/ cell/ gas/ power
+
+
+
+Tulip shop 
+
+### **Summary**  
+📝 I’m at home enjoying a sunny day with unusually warm weather while other parts of the country face harsh blizzards.  
+💡 I’m considering going out for coffee and taking photos in the neighborhood to enjoy the weather and practice photography.  
+🌟 Currently, I’m exploring Pop!_OS Cosmic to improve performance on older hardware and test its compatibility.  
+🛠️ I may install the OS on a ThinkPad and as a partition on my MacBook Pro for more versatility.  
+💾 I need to organize storage, format old thumb drives, and clean outdated Linux distros for better efficiency.  
+🖥️ While macOS offers integrated tools and seamless productivity, Linux requires more customization to match its functionality.  
+📧 I’m planning to streamline email accounts and domains to establish a professional online presence.  
+🌐 Domains like BillyNewmanPhoto.com, WPhoto.co, and WNP.app will be the foundation for my business and branding.  
+📸 My goal is to grow as a photographer and web developer, focusing on commercial and portrait work.  
+📢 Marketing through social media, email outreach, and podcasts will help attract clients and scale my business.  
+
+---
+
+### **Action Items**  
+
+#### **Tech and System Setup**  
+1 🔍 Test Pop!_OS Cosmic on older hardware to check performance and compatibility.  
+2 💾 Partition Pop!_OS Cosmic on MacBook Pro for dual-OS functionality.  
+3 🛠️ Set up Pop!_OS Cosmic on the ThinkPad to test usability.  
+4 🛒 Visit Best Buy to purchase an enclosure drive for SSD M.2 storage.  
+5 🔧 Remove outdated Linux distros from thumb drives.  
+6 🗑️ Format and repurpose old USB drives for better storage management.  
+7 ⚙️ Configure Flatpak apps to add more functionality in Linux.  
+8 🔗 Test CalDav and IMAP setups for cross-platform email and calendar integration.  
+9 📑 Compare Linux tools to macOS features for auto-correct and other workflows.  
+10 🔄 Explore MX Plasma as an alternative Linux distro.  
+
+#### **Web Presence and Domain Management**  
+11 🌐 Maintain BillyNewmanPhoto.com as the primary domain.  
+12 💰 Cancel Billy.Photo to save $37 annually.  
+13 📧 Set up email accounts: billy@billynewmanphoto.com, bn@wphoto.co, william@wnp.app.  
+14 📨 Test email delivery and IMAP configurations across devices.  
+15 🌍 Develop content and branding plans for WPhoto.co.  
+16 🛠️ Build a site framework for WNP.app.  
+17 🔄 Use WNP.my for server functions and link redirects.  
+18 🛡️ Secure domain hosting and SSL certificates for all sites.  
+19 🖼️ Create visual branding assets for domains.  
+20 💬 Update contact information and email links on each site.  
+
+#### **Photography Business Development**  
+21 📸 Plan photoshoots around the neighborhood to build a portfolio.  
+22 📆 Schedule meetings with potential clients for wedding and portrait photography.  
+23 📞 Reach out to businesses for commercial photography opportunities.  
+24 📝 Create service packages and pricing options for clients.  
+25 📢 Draft email templates for marketing campaigns.  
+26 📸 Offer discounted sessions to attract early bookings.  
+27 📷 Update portfolio with recent work to showcase skills.  
+28 🎨 Design business cards and flyers for promotions.  
+29 🔗 Network through Instagram and TikTok to build connections.  
+30 💼 Post consistent updates about projects and availability on social platforms.  
+
+#### **Marketing and Outreach**  
+31 📧 Send personalized emails to potential clients and collaborators.  
+32 📱 Direct message contacts on Instagram and TikTok to introduce services.  
+33 🎙️ Record podcast episodes to highlight expertise in photography and tech.  
+34 📡 Share podcasts through social media and email newsletters.  
+35 🌟 Create testimonial posts and reviews from past clients.  
+36 🖼️ Post behind-the-scenes photos and videos to increase engagement.  
+37 📊 Track engagement metrics on social platforms to refine strategies.  
+38 📣 Run targeted ads on Instagram and Facebook for visibility.  
+39 🎯 Use LinkedIn to connect with businesses needing tech and photo services.  
+40 🎥 Experiment with video marketing content for Reels and TikTok.  
+
+#### **Business Strategy and Goals**  
+41 📊 Set revenue targets for photography and web development services.  
+42 📆 Create a 12-month calendar with project timelines and deadlines.  
+43 📋 Draft proposals for web development and project management services.  
+44 📜 Outline contract templates for client agreements.  
+45 💻 Offer tech project management services, leveraging past experience.  
+46 🗂️ Organize client inquiries and leads in a CRM system.  
+47 📅 Schedule weekly check-ins for progress tracking and planning.  
+48 💼 Research competitors to identify gaps in the market.  
+49 🔄 Update website with SEO-optimized content and blog posts.  
+50 📖 Document workflows and processes for consistent project delivery.  J lip
+
+
+
+### **Revised and Structured Text**  
+
+---
+
+🌞 **Enjoying a Warm and Sunny Day**  
+Today, I’m at home, sitting at the edge of my bed, enjoying the clear blue skies and mild 54°F weather. It feels unusually warm for this time of year, especially when compared to other parts of the country, like the Midwest, which is facing white-out blizzards due to a polar vortex. The sunny weather here on the West Coast feels like a rare gift, and I’m considering stepping outside for coffee and a short photography walk around the neighborhood.  
+
+---
+
+💻 **Exploring New Systems and Hardware Compatibility**  
+I’ve been testing Pop!_OS Cosmic on some older hardware to see if it can improve performance and meet my computing needs. I’m evaluating its potential as an operating system for my ThinkPad and as a secondary OS on my MacBook Pro through a partition. This setup could offer flexibility and customization, making it easier to work across multiple devices. I might also head to Best Buy to pick up an enclosure drive for my SSD M.2 to streamline storage upgrades.  
+
+---
+
+🛠️ **Organizing Storage and Cleaning Old Data**  
+Improving my workflow starts with cleaning up old storage devices. I plan to format unused thumb drives and remove outdated Linux distros that are no longer in use. This process will help free up storage space and ensure I’m only working with the most relevant files and tools. It’s also an opportunity to reassess whether older tools or systems are worth keeping or need replacing.  
+
+---
+
+⚙️ **Weighing Operating System Options**  
+While Linux systems like Pop!_OS and MX Plasma offer flexibility, macOS stands out for its seamless integration and productivity features. macOS tools such as Reminders, Notes, Calendar, and Photos are highly connected through iCloud, providing a smooth experience across devices. Linux, on the other hand, requires extensive configurations and workarounds, like Flatpak apps, to approximate macOS functionality. I’m considering whether Linux’s customization potential can justify the extra effort, especially for long-term projects.  
+
+---
+
+📧 **Streamlining Domains and Emails for Professional Use**  
+I’m rethinking my domain and email structure to create a more professional and cohesive online presence. The plan is to focus on BillyNewmanPhoto.com as my primary domain while building out WPhoto.co and WNP.app as additional platforms. I’m considering canceling Billy.Photo to save costs and shifting focus to emails like billy@billynewmanphoto.com, bn@wphoto.co, and william@wnp.app to establish consistency across my branding efforts.  
+
+---
+
+🌐 **Branding and Online Identity Development**  
+My goal is to strengthen my personal and professional branding by consolidating my domains and aligning them with my services. BillyNewmanPhoto.com will remain central to my photography business, while WPhoto.co and WNP.app will support related ventures. I may also use WNP.my as a link redirect service or server support site, creating an interconnected digital ecosystem.  
+
+---
+
+📸 **Building a Photography Business Plan**  
+I’m focusing on expanding my photography services, targeting commercial clients, portraits, and weddings. Positioning myself as CEO of WPhoto.co, I aim to develop a streamlined approach to marketing and client acquisition. Establishing clear service packages, pricing models, and promotional strategies will help build credibility and attract new clients. I’m also planning to update my portfolio and use it to showcase recent work.  
+
+---
+
+📢 **Marketing and Outreach Strategies**  
+Effective outreach is crucial for growth, and I’m prioritizing social media, email marketing, and direct engagement to expand my client base. Platforms like Instagram, TikTok, and LinkedIn offer opportunities to connect with potential clients and promote my services. I also plan to leverage podcasts and blog content to enhance visibility and build authority in photography and web development.  
+
+---
+
+🎯 **Leveraging Media and Content Creation**  
+In addition to photography, I’m incorporating media production into my strategy. This includes podcast episodes, video content, and blog posts that highlight my expertise and projects. These materials will serve as promotional tools while also adding value for my audience. Creating consistent, high-quality content will keep my business visible and engaging.  
+
+---
+
+📆 **Setting Goals and Executing Plans**  
+The coming year will be focused on achieving growth through clear goals and strategic execution. This means balancing technical work, client outreach, and content creation while optimizing workflows and productivity systems. I’ll use tools like calendars, task managers, and CRMs to track progress and stay organized. By combining my skills in photography, web development, and project management, I hope to build a sustainable and thriving business.  
+
+
+
+### **Exploring Ideas, Systems, and New Directions**  
+
+---
+
+**A Sunny Day and New Plans**  
+Today, I’m at home, sitting at the edge of my bed, enjoying the sunshine and blue skies. It’s 54 degrees outside—warm for this time of year, especially compared to the blizzards sweeping across the Midwest right now. While much of the country faces harsh winter weather, the West Coast feels like a completely different world. With the sun out, I’m considering heading to a nearby coffee shop and bringing my camera along for a quick walk through the neighborhood. It could be the perfect day to take some photos and enjoy the outdoors before diving back into work.  
+
+---
+
+**Testing New Tools and Operating Systems**  
+Lately, I’ve been experimenting with Pop!_OS Cosmic, a Linux-based operating system, to see if it might work better with some of my older hardware. I’m testing its functionality on a ThinkPad and considering setting it up as a partition on my MacBook Pro. The idea is to create a flexible system where I can switch between macOS and Linux, depending on my needs. To make this work, I may need to stop by Best Buy to pick up an enclosure drive for my SSD M.2, which is sitting unused in a drawer.  
+
+---
+
+**Cleaning Up Old Storage Devices**  
+Organizing and decluttering my storage is another task I’ve been thinking about. I have several thumb drives lying around, some with old Linux distros from a year or two ago. Formatting them could help free up space and streamline my workflow. It’s a good opportunity to clear out tools I no longer need and refocus on building a more efficient system for my work.  
+
+---
+
+**Balancing macOS and Linux Features**  
+While I enjoy the flexibility and customization options Linux provides, macOS still offers a level of polish and integration that’s hard to beat. Features like system-wide autocorrect, iCloud synchronization, and built-in productivity apps—Reminders, Notes, Calendar, and Photos—make macOS incredibly efficient. Linux, on the other hand, requires more configuration and often relies on third-party tools like Flatpak to approximate similar functionality. I’m exploring whether I can create a Linux setup that’s close enough to macOS for day-to-day use, but it’s clear that macOS still has the edge when it comes to seamless workflows.  
+
+---
+
+**Reevaluating Domains and Email Structures**  
+Part of my focus right now is streamlining my online presence, particularly with domain names and email addresses. My primary domain, BillyNewmanPhoto.com, will continue to be the foundation of my brand, but I also want to build out platforms like WPhoto.co and WNP.app. Meanwhile, I’m considering canceling Billy.Photo to save on costs—it’s $37 per year, and I’d rather allocate that budget elsewhere. Updating my email addresses to billy@billynewmanphoto.com, bn@wphoto.co, and william@wnp.app will help me create a more professional and consistent identity across all my platforms.  
+
+---
+
+**Building a Cohesive Brand Identity**  
+With these domains, my plan is to create a unified brand that reflects both my photography and web development work. BillyNewmanPhoto.com will remain the centerpiece of my photography business, while WPhoto.co will highlight additional services, like commercial shoots and portraits. WNP.app could focus on web development and project management, helping me showcase my broader technical skills. I may also use WNP.my as a utility domain for short links and server setups, tying everything together into a cohesive online ecosystem.  
+
+---
+
+**Developing a Photography Business Plan**  
+One of my main goals for the year is to expand my photography business. I’m positioning myself as the CEO of WPhoto.co, focusing on building a portfolio that appeals to both commercial clients and couples looking for wedding and portrait photography. Creating clear service packages and pricing options is a priority, along with developing promotional strategies to attract more clients. I’m also working on updating my portfolio with recent work to better showcase my skills.  
+
+---
+
+**Marketing Through Social Media and Outreach**  
+To grow the business, I’m prioritizing outreach through platforms like Instagram, TikTok, and LinkedIn. Social media is an effective way to connect with clients, especially for visual work like photography. I also plan to use email marketing and direct messaging to introduce my services and offer special promotions. Podcasting and blogging will play a role too, helping me share insights and build a stronger connection with my audience.  
+
+---
+
+**Incorporating Media and Content Creation**  
+Beyond photography, I want to integrate more media content into my marketing strategy. This includes recording podcast episodes, creating video content, and writing blog posts about my projects and experiences. These formats give me a chance to share more of my personality and expertise while offering value to potential clients. Consistency will be key—publishing new content regularly to keep my audience engaged and growing.  
+
+---
+
+**Setting Goals and Staying Organized**  
+The coming months will be about staying focused and organized as I build out my business. I plan to set clear goals, track progress, and use tools like calendars and task managers to stay on top of deadlines. With a mix of photography, web development, and project management, there’s a lot to balance—but having a solid plan will help me stay productive and motivated.  
+
+---
+
+**Building Toward the Future**  
+Ultimately, this year is about creating a stronger foundation for my work, whether it’s through refining my technical setup, improving my online presence, or reaching out to new clients. By combining creativity, organization, and a bit of hustle, I’m aiming to build something sustainable—something that reflects who I am and the work I’m passionate about. With the right tools and strategies in place, I’m excited to see where this journey takes me.  
+
+
+
+
+
+
+
+
+
+
+
+
+I am at home right now. I am sitting at the edge of my bed. The sun is out. The sky is very blue today. The weather today will be something like 54°. It seems very warm for this part of the country. Many parts of the country are in a polar vortex. So right here. Midwest is in white out blizzard. But here on the West Coast. Today is sunny.
+I might go out for some coffee and take photos with my camera around the neighborhood.  I am working on some computer things and trying to figure out if building out in your system is a good idea for me. 
+
+I am currently working with pop. OS cosmic to see if there are some ways that those tools can you help me out with some of my old hardware. 
+
+I am considering using Popo as cosmic on the thinkpad, and perhaps as a partition on my MacBook Pro.  I am also considering going to Best Buy to get enclosure drive for the SSDM2 that is in the drawer.
+
+I perhaps could accomplish something by removing the thumb drives and formatting them if it appears, they are not a current use. Like format the ISO distro from an old Lennox from a year ago or two. 
+
+This is perhaps a good idea. 
+Considering trying to explore more of a Mx plasma. 
+However, after saying that for a long time, I said, I do understand that  macOS Catalina and other version of macOS windows or plasma for that matter have many more operating system level of functions and options that help me get through my workday. Even down to operating system level auto correct of misspelled words across the system almost new tools for this exist on Linux. Perhaps I can get close to that functionality if I make a lot of configurations, and use some beta level apps that have been package for flatpack. This is OK and some solutions exist here. But a lot of the solutions are limited, and they do not have the cross functional capability that the native written apps and their integration with iCloud have. Again that is why macOS Catalina, my iCloud account, and there very well and thick integrated use into a PFS and use into other apple, integrated packages for applications like reminders, notes, calendar photos, I do not have productivity applications that are accomplishing. This information was usually out in a way that it’s effective in native across multiple devices. The way that I have appreciated on my iPhone and Apple devices, however broadly I am interested in trying to have an alternative system at work and there are some good elements to what is provided to me with Apple. However, I do see that there are proprietary sides to that development, that is to say perhaps a web mail. Client or a type of Notes app would work fine and can use the Cal Dav or IMAP system. I wonder if I can set up a correct 2025 email address . 
+Billy@billynewmanphoto.com or bn@wphoto.co or william@wphoto.co william@wnp.app 
+
+To go with this idea is to remove Billy.photo because it is $37 a year. 
+
+The goal is to focus down again on Billy Newman photo.com
+
+Also, to build out W photo.co 
+
+Also, to integrate wnp.app  
+
+These websites domains will remain 
+I also have Wnp.my Not for email, perhaps for server / short, link redirect.  
+
+
+So billy@billynewmanphoto.com
+Bn@wphoto.co
+william@wphoto.com
+William@wnp.app.
+Billynewmanphoto @iCloud
+
+W@wnp.app
+
+What is Billy is ceo of wphoto.co
+Building site, reach out to people and build a photo business of clients commercial and portrait for the year. Like work like hustle. 
+And web at tech project management, like your site says.
+
+What if you are a pro Photographer and web developer Billy? What if you do that for the year? 
+
+That means media is a part of what I develop including podcast and outreach. But a lot of it is direct sales through LinkedIn and email and contact of people on Instagram and TikTok. Perhaps to say hello. I am Billy I am a photographer. I will photographed her wedding for a good price and I will book it now. 
+￼
+￼
+￼
+￼
+This is recording number 15 the time is 722 p.m and it is a very clear night right now I'm looking at O' Ryan and all the stars there and Jupiter and over by Gemini I see Mars and see the color and see the beauty and I see the see the movie and see the movie I see I'm seeing I'm leaving. I'm leaving Sarah. I'm interested, I've been out for a lot today. I just am leaving Sarah.
+Gilly and prior to that I was on a walk we went over to function we got a beer before function We were up just a block at Salt and Straw and it was nice and fun.
+But she could get sick with that stuff so she didn't really like the ice cream and so before that I Was at pizzassee's basically and they had a Sicilian slice and I had a chicken not Tiltsner Which was good I'm probably gonna go back and get another slice of Sicilian tonight for the clothes because I liked it. a 2014.
+11 inch MacBook Air is $104 with a 1 terabyte hard drive it is $200, but also more realistically a 2017. 13 inch.
+You're not.
+Thank you.
+Like 150 bucks.
+So I'll try and do a brief price comparison kind of see like that.
+Which one might be better? I think it's easier.
+To upgrade and max out the 2015-17's MacBook Air line. But yeah, they get like 1 terabyte drives, which I was hoping to do.
+Like if I just replaced everything with.
+Hey.
+Way bigger internal hard drives, max out ramp for a three or four computer system. It's like to do that, should I have a system that operates with...
+Sort of third party distributed apps. I've been trying to do this for a while and it's really been difficult to kind of arrive at a.
+Ultimate self-hosted solution. Maybe there's a few things that would be perfectly fine, doing like an IMAP calendar, an IMAP nail system. And it seems to work fine with the realm. It's like fantastic cow or other like Mac native, other like Mac native, or other like Mac native, work well. Or they're not electron, or they're just well designed. And then, I like, and I like, Mac, or they're not electron, or they're just well designed.
+Phoenix. And so...
+This is where I'd like to try and have an autofil and a.
+Other type of browser control.
+For figuring my laptop, my laptop on accounts there. But part of it is to reduce data and connection, so if I just go back to having a more reduced category of calendar, I'd probably be fine. One idea is to cut down to to cut in half the number of calendar events I have, so for 18 hours, I will cover 18, 18, 1 hour events,
+Of the important factors that occurred every four hours. So I work in four hour blocks and then I kind of self-manage those blocks with notes or more details within that category. And then within those I have the six or seven spectrum color categories and then within that I can have notes on my best behavior throughout the last year. I have the six or seven spectrum color categories and then within that I can have notes on my best behavior throughout the last year.
+Something's happened to move before. So that's where I need to be working very specifically. The other zone is reduction or probably going to be simplification. Keep it simple, stupid needs to be a really high level one. If I already have the category solution, I really need to probably stop trying to find replacement tools for it as much. and then finding four better ones and then applying to.
+Sites. And then what is that? So 50, very easy attempts to contact a recruiter a day. And 50, or sorry, five, very complex job applications a day.
+And then you see something like 10.
+Click on the site to apply application today. This all used to be accompanied with specific writing that includes and introduces the effort of mail merge to create a letter with the name of the person that it is addressed to be in it as though I am speaking to them. And the specific sentence about the context of me and why I am speaking to them.
+Need to address my standard tax.
+I'm trying to have for a little bit, but I haven't really been able to find a way to make Cosmic work for me to do all things that I like. I think it's as easy as fast right now, which I'll ask around about and I'm going to see if the cosmic desktop finder is as useful as I think it is. It seems like it's just kind of early in development right now. Whereas Phunar or...
+Done.
+Window manager and plasma seem to be good, stable. They seem to work. And they seem to have a lot of options for view options or tree options. And like a lot of.
+Seems like a lot is there, so it seems pretty useful for me to use, you know? So that's where I'm wondering, it's like, okay, so if the answer is, you have three computers that are made to be built to work with MacLS Catalina. Like this kind of like right in the pocket of their development and production.
+The Zen browser that I also believe was Firefox and appears to be loading on Mac. So that's a...
+I'm taking soon now.
+Is that all?
+Try and do that with.
+I think what I was running into was like space and size right it's like I can't make up a big enough partition on the MacBook Air or the.
+Other ones, really make it work. I can try and check out and see if that. You want it.
+What size of a hard drive was there but I think it's it's both 128 and then it's a 256 over here So what I really need to do is just drop in hard drive space Don't need more CPU power I just need more hard drive space if I can do that cheaper that'd be great I can have 500s or 700 gigabytes free to just be my my.
+Operating system on there as a graphic interface. And I think with like the set of apps I have, you know with Final Cut, with Lightroom and Happy, with the terminal systems I got, with the other like integrations I got. The thing I'm missing in as a service is maybe shortcuts, but I don't think I am. I'd really like to learn how to write Apple script using Claude. I think that might be a very helpful process for me.
+Thank you.
+And look model.
+If I were really get anything, I'd be able to get to the store tomorrow and get the best buy.
+And actually put up some, like not be dysfunctional, but like hang some art, get some prints, put all the pieces together. I need to be put the pieces together, you know? And I need to demonstrate that I am simplifying things and reducing things. So if it's an email address, it needs to be simplified. Billy at Billy and McPhoto.
+William at W.Foto.co.
+Those are both things that seem like email addresses and they are my name and they are very short.
+So it's worse considering that also W. C. D.N. at Proton mail. Maybe Billiam and photo at Proton mail.
+Maybe billing him in.
+Outlet at email.com and then stripping out the 999 from some stuff is an option.
+I should try and think of what email accounts are out there that I might be able to use. And then I should think of a...
+Pseudonym of accounts that I'm able to put together.
+That might be more of like a brand internet name. So maybe W photos fine, maybe WMP.
+Maybe there's something else out there, but there should be kind of a professional like Billy Brand. This is, this needs to be simplified. This can't talk. So, Billy Newman photo is an email address on stuff. If I have a address, it's that, if I have a name, it needs to be a dad or William.
+And I need to probably set it up to forward to the same place and then return from the address. So we'll kind of see what I can do there or if I could make that a little more simple within. But I need to remove some of the domains like the Dilly. photo has to go as a project and then W photo has to develop as a project so that the that's, I'm not doing that then I need to have it ready back up and set to go. Anyway, dumb idea.
+Going on.
+You're going to.
+But, it goes like, should I learn about like the Wayland, Pool Bar auctions that might be out there? Download as a client and then configure a normal file to build? No, I did not need to do that. Should I be building spreadsheets of my own neat estate content? Just as like one of the projects that I do to go up, like I did for the relax of red thing.
+This is not fast enough. You know, I understand for like a high end data crunching performance. I like my experience in DigiCam or my experience in Photoshop, but given that I'm not even able to run a program as competent as a final cut for Photoshop, Lightroom.
+I'm not really able to find out.
+These programs have crushed problems. But it seems like that's part of it, you know, it seems like Catalina, maybe like Mockray is faster when it's brand new, and there's no crux when there's no, uh...
+Packages installed additional services. That's one thing that I was trying to think is like, well, I gotta like keep it very trim, you know. But maybe I can kind of isolate some of those known packages keep it from over the past. And I guess there's always like better stuff, you know, but it's like, like maybe there's a screenshot out that's built natively into Pop-O-S, in the pop-o-o-S. on this system.
+Should I complicate matters and introduce additional complexity? Should I reduce and eliminate?
+I have the software tools that I don't need to build kind of the feature-rich stuff that I want to do, you know? Trying to figure out like, how useful are these?
+Notifications. Like for notes it seems to be useful since I have an iPhone.
+Like maybe if I didn't get this next cloud system rolling in a very stable way you could see that being an interesting way to set up next slide I'll look up that.
+The drives in it.
+But, maybe I can get another like M2 Nand Mini to go in.
+Yeah, I see, can I get it? Hey, how's it going? I see, can I get? One, one more slice of the, uh... Sicilian one? That'd be awesome. Thanks so much. And that's everything, for me, I figure, yeah, it would be awesome.
+Yeah. Oh, yeah, I'm in here like every day.
+Thanks so much. Thanks so much. Yeah, I've probably rewrite it there. Thank you guys.
+Thank you.
+I'm sorry. You put a call. Oh, sorry.
+Thank you.
+Well, 25 minutes are recorded? I got a pizza slice. I don't want a cup. And, well, yeah, I'm talking about stuff. Looking at what, like, Pop O'Sek, Kossack, I'm a little out, kind of fun to check out. For sure, that like, I think it's got a new build coming out in a month or so, which I'm interested in trying to use that one too. I think that one's going to be...
+Just some incremental updates but you know it's it's kind of one of the more flexible built systems with Linux out there for me right now. There's also like Linux Mint which is fine.
+And that's some of those kind of more nerdy built features which are useful for a lot of people. I don't know why like Linux is a like considering it for a little more than that. So it probably is fun, but it seems like I've got like a time between backup. There's some like extensions that are kind of cool. I should get into some extensions that they can do that. I get like a time machine backup. I'm going to.
+Because it's really just duplicating stuff right now. So I kind of go through it and make sure.
+Yeah, what is I like white the MacBook Pro and.
+Start with Hot O.S. Cosmic on there. This is like a full build into the system. And then see if I can build out some.
+Configurations there, you know, some tweaks to configurations, some software. I know like a lot of people kind of complain that. A lot of the software seems sort of like it's a bad electron app or maybe it's like a web wrapper. I need to learn a little bit more about the tool tips that I was here where you can use it.
+It's like a rust-built web app tool, you know, you can take like Asana.com. Hey, thank you so much for that. That's maybe like a web app, so it'll...
+Build down to your computer today, this is like a page that will load up. So if that's true, that's cool. So we'll see kind of app. But anyway, my thing is going to happen.
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

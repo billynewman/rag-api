@@ -1,0 +1,31 @@
+Title: Hello Kelsey, good morning.Created: 2023-02-10 9:26:46 AMModified: 2023-02-10 10:18:10 AM--------------------------------------------------
+Hello Kelsey, good morning.
+
+After speaking with our developer, and confirming with Araz, I have some answers about the data in the spreadsheet.
+
+The reason there are multiple data entries for the same album cover is because a user is pressing the button many times quickly during their use of the interface.
+The user interface is built so that when an album cover is pressed again, the song restarts, and plays again. To move to the next song, the user will select the album art in the user interface for the next track. 
+
+This is currently the way the user interface is built to work. This allows the user to restart the playing track from the beginning again. 
+
+
+If you wanted to change, we can do that. It is a small enough user interface change that we can make the content not restart when the button is pressed in the user interface again. 
+The button press will ignore the currently playing media. 
+
+
+
+
+Write email about multiple the album cover and that it restarts
+
+
+What am I seeing this number
+Answer. Because they are tapping the album many times. 
+
+
+The result is the numbers I the sheet. 
+
+
+If you want that to change. We can do that
+
+It’s small enough it can be implemented to not restart.  But ignore on currently played media. 
+

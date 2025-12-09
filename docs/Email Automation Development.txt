@@ -1,0 +1,2 @@
+Title: Email Automation DevelopmentCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------Email Automation Development
+Creating Apple Script for email merge capabilities to support business outreach campaigns. **Date:** 2025-02-09 **Priority:** Medium #automation #email #applescript 

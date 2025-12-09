@@ -1,0 +1,7 @@
+Title: 1017Created: 2022-10-17 2:42:57 PMModified: 2022-10-17 2:44:09 PM--------------------------------------------------1017
+
+
+
+This is a quick test to see how the voice transcription service works. Notepad in iOS 16. I am trying to work on this to see what it is like to try and note down different ideas that I have more quickly. I think that this is a good way to put down lots of words and text for different ideas that I have. I am trying to learn about the German system of notetaking, and I want to implement it in obsidian where I am working on fragments and more complete notes, and then final publish notes that I ready pieces. I think this is a good way to try and create contact for different pieces and I think this might be a way for me to combine different pieces of information to make presentations, or Podcast, or notes or blog post.
+
+

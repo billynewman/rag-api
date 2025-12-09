@@ -1,0 +1,2 @@
+Title: On1 Photo Raw Faces UX ChallengesCreated: 2025-04-24 1:10:39 PMModified: 2025-04-24 1:10:39 PM--------------------------------------------------On1 Photo Raw Faces UX Challenges  
+Though mentioned as a potential Lightroom competitor, On1 Photo Raw’s interface is described as confusing. This points to a key challenge in adoption: even promising software must balance power with usability to win over entrenched users. #Date: 2025-04-24 #Priority: Low #usability #on1photo #softwaredesign 

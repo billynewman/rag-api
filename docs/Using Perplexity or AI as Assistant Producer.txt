@@ -1,0 +1,2 @@
+Title: Using Perplexity or AI as Assistant ProducerCreated: 2025-04-19 3:57:08 PMModified: 2025-04-19 3:57:08 PM--------------------------------------------------Using Perplexity or AI as Assistant Producer  
+Deploying tools like Perplexity as “second producers” transforms the content creation process. These assistants can handle link-gathering, research summaries, and even content sequencing, saving hours. #Date: 2025-04-19 #Priority: High #AItools #productionworkflow #delegation 

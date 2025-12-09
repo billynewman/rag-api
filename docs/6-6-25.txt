@@ -1,0 +1,100 @@
+Title: 6-6-25Created: 2025-06-06 10:27:38 AMModified: 2025-06-06 11:48:25 AM--------------------------------------------------6-6-25
+
+
+
+
+
+
+
+10:37 at home working at my desk on the MacBook Pro filling out my calendar and my notes and replying to emails and forwarding watch guard firewall key to Uptime and working at the law office later today. Mostly clear skies mostly nice weather feels like summer trying to get a handle on things I have only a few options I have been reading a lot of the Bible going through the IU Bible. This is been good and I have been going to six or seven bucks a day. I’ve been going back over some books like Romans and Corinthians and second Corinthians and I’ve been going over some prophecy books like Joel and Amos and Hosea and I have been listening to Enoch. I went through that a few days ago. It was good and clearer than some of the others. I should go back through Isaiah and is he Kehoe Ezekiel. Right now I am reading first Corinthians.
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+/////
+
+
+
+
+
+
+/////
+
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+ 
+		In Word, go to File > Options > Add-ins.  Click Go next to Manage COM Add-ins.  Deselect any third-party add-ins such as Adobe PDF and Adobe Document Cloud as they can conflict with the LEAP add-in (Microsoft add-ins are acceptable).  Ensure the LEAP Office for Word add-in is selected.  Go to File > Options > Trust Center.  Click Trust Center Settings > Macro Settings.  Select Enable All Macros and tick Trust Access to the VBA project object model
+-
+
+
+Purpose: An Automation Repair is for resolving issues with LEAP's integration with Microsoft Office applications.
+When to use: If there are problems with LEAP add-ins for Microsoft Word, Excel, or Outlook, such as unable to open Word documents or Outlook emails from a LEAP matter. 
+These are the five steps to do an Automation Repair.
+		Close LEAP and all Microsoft Office applications (Word, Outlook, and Excel).  Press the Windows key + R Type %programfiles% and press Enter Open the LEAP Office folder  Delete the Office Automation folder  Remove the following Files and Folders from Local App Data Press the Windows key + R Type %localappdata% and press Enter Open the Microsoft Corporation folder Delete the Folders with LEAP in the name  Download the LEAP Desktop installer. Run the installer and accept the install prompts.   Next, Perform a Microsoft Office Repair
+Press the Windows key + R
+Type appwiz.cpl and press Enter
+Select Microsoft 365 Apps > right click > Change > Quick Repair > Repair
+		          If the User Account Control Settings screen appears, get in touch with your IT professional to enter the credentials. 
+Examples of issues that may require an Automation Repair include:
+Microsoft Word/Excel:
+New or existing documents are not opening in Microsoft Word or are crashing Microsoft Word.
+The LEAP add-in for Microsoft Word is not loading or is missing. (LEAP Word ribbon) 
+The LEAP add-in for Microsoft Excel is not loading or is missing. (LEAP Excel ribbon) 
+Slowness or freezing when opening a document from a LEAP matter.
+Error: COM object that has been separated from its underlying RCW cannot be used
+Unable to see a Word document or note saved to matter in the matter correspondence window.
+The remote procedure call failed (Exception from HRESULT: 0800706BE)
+The RPC server is unavailable (Exception from HRESULT: 0x800706BA)
+Exception error HRESULT:0x800A01A8
+Issues opening Excel / Word documents from LEAP
+ 
+Microsoft Outlook:
+Unable to save emails from Outlook to LEAP.
+LEAP Office for Outlook add-in is missing.
+The Save to Matter button is not loading or is missing.
+Issues connecting LEAP to Outlook.
+The LEAP add-in for Microsoft Outlook is not saving emails or opening emails.
+Emails are not moving to the 'Inbound LEAP Matter Based Emails' folder after being saved to a matter in LEAP if the option 'Move Assigned Email(s)' is enabled.
+Unable to drag and drop emails to LEAP.
+Slowness or freezing when opening an email from a LEAP matter.
+Missing the 'Inbound LEAP Matter Based Emails' folder and 'Outbound LEAP Matter Based Emails' folder in Microsoft Outlook.

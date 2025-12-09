@@ -1,0 +1,239 @@
+Title: Feyon Stand-up render meeting 10-14-2024Created: 2024-10-15 10:23:04 AMModified: 2024-10-15 10:23:04 AM--------------------------------------------------Feyon Stand-up render meeting 10-14-2024
+
+Introduction: The text is a transcript of a conversation explaining a project management system. The speaker is giving an overview of the system to a new employee.
+
+a. The system tracks projects for different brands, seasons, and content types. b. The system uses a variety of tools and processes to track progress and manage tasks.
+
+Project Structure: Projects are organized by brand, season, and content type.
+
+a. Example: RJ stands for "rejuvenation" and corresponds to the summer season. b. Each project has a completion percentage that is automatically calculated.
+
+Team Responsibilities: Different teams are responsible for different aspects of the projects.
+
+a. Prince Anna has his own page, Gogso, where he manages his tasks. b. The tech team has a separate section for their work.
+
+Reporting: Reports are generated to track progress and identify areas for improvement.
+
+a. Reports list all the tasks that were completed each week. b. The system uses queries to generate reports based on specific criteria.
+
+Training Recommendations: The speaker recommends that the new employee explore certain sections of the system for training purposes.
+10.
+a. The "in-progress" section is recommended as a starting point. b. The new employee should talk to Fiat, who is helping to develop the system.
+11.
+Platform Overview: The system is built on a platform called P2, which offers a variety of features for managing projects.
+12.
+a. P2 allows users to filter tasks by status, such as "blocked" or "ready for QA.” b. The speaker emphasizes the importance of using filters to keep track of tasks.
+13.
+Task Statuses: The system uses a variety of task statuses to track the progress of work.
+14.
+a. Key statuses include "In Progress," "In Review," "Done," "Won't Do," and "Obsolete.” b. "Obsolete" is used for tasks that are no longer relevant but should not be deleted.
+15.
+Blocked Tasks: The speaker emphasizes the importance of properly managing blocked tasks.
+16.
+a. When a task is blocked, a link to the blocking issue should be included. b. This helps to ensure that blocked tasks are addressed in a timely manner.
+17.
+Project List: The new employee is tasked with creating a list of projects for the last quarter of the year.
+18.
+a. The list should include epics with the Q4 label and any designs for 2024. b. Filters can be used to generate this list.
+19.
+Conclusion: The conversation ends with the speaker expressing excitement about the new employee joining the team.
+20.
+a. The speaker acknowledges the new employee's dedication and commitment. b. The conversation is set to continue the next day.
+
+
+
+
+
+-
+Summary and Action Items from "New Recording 7 copy.m4a"
+Summary:
+📝 "OP is actually done." 🎉 It seems like a significant project or task, referred to as "OP," has been successfully completed. 💡 There are ongoing discussions about various work orders and their statuses, indicating active project management and tracking. ⚙️ 🌟 The team is actively troubleshooting issues, ensuring tasks progress smoothly, and working collaboratively to resolve any roadblocks. 🤝
+Action Items:
+🔍 Investigate why schemes are in "ready for issue" status, but not appearing in the drives, despite customer approval in the asset library.
+💬 Check if the missing assets on the drives might be due to the name discrepancy related to "burnished" at the end.
+🔄 If the asset names end with "multi," update the work order information accordingly.
+📧 Send an email to initiate QC for the "elevated silo edits" work order.
+⚙️ Continue monitoring the work order status accuracy issue and update the Jira ticket with any relevant information.
+💬 Communicate with Ryan regarding the ongoing work order status issue and any updates from his end.
+🔍 Investigate why certain text or elements are causing rendering issues in the two tickets Jing is working on.
+🔧 Prioritize addressing the rendering issues for the 130 assets on current western holiday imagery orders.
+📅 Aim to have the fixes for the 130 western holiday imagery assets completed by the end of the week.
+🔄 Confirm with Marco if the "forest D3" work order feedback has been addressed.
+✅ Verify if all delivered zip files for "forest D3" have been corrected with the appropriate "bons" that should be delivered.
+✅ Ensure all data statuses for "forest D3" SKUs have been reverted to "ready for delivery."
+🔎 Investigate the mismatch between S3 content and the rendering for other holiday image developers undergoing regular rendering.
+💬 Check in with Ko regarding the progress on "fall elevates F" and "holiday elevates" tasks.
+📧 Update Kora and Marco on the email thread to ensure smooth progress on QC for "fall elevates."
+📊 Have Marco update the numbers to track the progress on QC for "fall elevates."
+💬 Discuss the issue with Monica who reportedly handled a batch related to the missing assets.
+🔄 Confirm with Nellia about the specific list of assets she observed as missing from the drives.
+🔍 Review the rest of the assets on the list Nellia provided to confirm their status and availability in the drives.
+🐛 Address any further rendering issues that may arise for other holiday image developers.
+🔄 Follow up with Jing on the progress and estimated completion time for the fixes on the two rendering tickets.
+🗓️ Schedule a follow-up meeting to discuss the progress on all outstanding issues and tasks.
+📝 Document the resolution of the "forest D3" issue and the steps taken to correct it.
+🔄 Review the new workflow for "burnished" assets using masks in Auto.
+👥 Collaborate with the Auto team to ensure the "burnished" mask workflow is consistently followed.
+📝 Document the "burnished" naming convention and workflow for future reference.
+🔄 Ensure all team members involved in asset naming and delivery are aware of the correct procedures.
+🤔 Consider implementing a system to automatically flag potential naming discrepancies to prevent similar issues in the future.
+🔄 Standardize the naming conventions across all platforms and workflows to minimize confusion.
+⚙️ Evaluate if the current work order status update process needs improvement to ensure accuracy.
+💬 Discuss potential solutions with Ryan to address the work order status accuracy issue effectively.
+🔍 Investigate if any system glitches or bugs are contributing to the inaccurate work order statuses.
+💻 Explore automating work order status updates based on predefined triggers or actions.
+🔄 Implement a system for real-time monitoring of work order statuses to detect and address discrepancies promptly.
+🤔 Evaluate the effectiveness of the Jira ticketing system for tracking and resolving issues.
+🔄 Consider alternative or supplementary tools if the Jira system proves inadequate for managing issues.
+🤔 Brainstorm potential improvements to the overall workflow to prevent recurring issues.
+👥 Foster better communication and collaboration between teams to ensure smooth project execution.
+📝 Create clear guidelines and documentation for all workflows and procedures related to asset creation, delivery, and issue resolution.
+🔄 Implement regular training sessions for all team members to reinforce best practices and address any knowledge gaps.
+💻 Investigate and implement tools that can facilitate better task management, communication, and collaboration across teams.
+🤔 Explore the possibility of integrating different platforms and tools used by various teams to streamline workflows.
+✅ Regularly audit asset libraries and drives to ensure data accuracy and consistency.
+⚙️ Develop and implement a robust quality control process for all assets before they are marked as "ready for issue."
+🕵️‍♀️ Proactively monitor potential risks or bottlenecks in the workflow to ensure timely project completion.
+💬 Maintain open communication with all stakeholders to provide regular updates and address any concerns.
+🔄 Continuously evaluate and improve existing processes and workflows based on feedback and performance data.
+👥 Encourage a culture of proactive problem-solving and continuous improvement within the team.
+🎉 Celebrate successes and acknowledge the team's hard work and dedication.
+🤔 Stay informed about industry best practices and emerging technologies relevant to the team's work.
+
+
+
+-
+✅ Project Completion and Ongoing Tasks: "OP is actually done. OP is done. Yes. Yes." A significant project or task, referred to as "OP," has been successfully completed. However, there are several ongoing tasks and projects that require attention. This includes addressing issues with work order statuses, missing assets in drives, and rendering problems.
+⚙️ Work Order Status Discrepancies: "for elevated color swap edits. We're still having issues with the work order status not being accurate. And I I need to update the Jira ticket on that one and just alert Ryan. He did some work on it at the end of last weekend." There are ongoing issues with the accuracy of work order statuses, particularly for "elevated color swap edits." This problem requires updating the relevant Jira ticket and informing Ryan, who has been working on resolving this issue.
+🕵️‍♀️ Missing Assets in Drives: "Nellia brought up just earlier today that um is not created yet, but these schemes are already in ready for issue status. I looked at the list you sent. I I checked like the first four assets and they are customer approved in asset library. So that's weird. Um I guess like where are you seeing that it's not in the drives?" There is a discrepancy between the asset status in the system and their availability in the drives. While certain assets are marked as "ready for issue" and have customer approval in the asset library, they are not appearing in the drives. This discrepancy needs further investigation.
+❓ Potential Naming Discrepancy: "Um maybe maybe it's just the name of it like um maybe the like on Roger Tech it's it has burnished at the end of it. So maybe it exists without burnished at the end. Auto has a new workflow for burnished. They're using a mask instead, but they're supposed to copy over the mask with the burnished oan name. Not sure if that's the reason why you can't see it on the dries. They probably forgot a step." One possible explanation for the missing assets is a naming discrepancy related to "burnished" at the end of the asset names. It's suggested that the assets might exist without "burnished" in their names due to a new workflow in Auto using masks. This needs to be verified.
+🔄 Name-Dependent Work Order Update: "yeah the name ends with multi then um the um work order information will have to be updated so that I can send them." If the asset names end with "multi," the corresponding work order information requires an update. This update is necessary for proceeding with the work order.
+📧 Initiate QC for "Elevated Silo Edits": "for that elevated sillow edits worker C. Did we get an email to start QC? No. I just looked at that this morning and saw that things were looking good. So, I haven't sent an email, I guess, to that one. I just sent one for elevated color swap. Excuse me. I did send one to QC this morning for the color swap, but not for the elevated silo edits. So, I'll send one right now. We finish up here." An email to initiate Quality Control (QC) for the "elevated silo edits" work order needs to be sent. This email is essential for starting the QC process for this specific work order.
+😫 Rendering Issues: "And then um okay and then and then so on the rendering side of this work order a couple issues um got this these tickets here. Uh Jing you still working on these two tickets. So the first ticket I have a fix and the I'm testing it right now and then the second one will be my next priority." There are rendering issues associated with a specific work order. Jing is currently working on resolving these issues, which are tracked via two tickets.
+🔧 Western Asset Prioritization: "Um this part was about all the uh western assets that various like issues that we modeling team help to fix. Um for now we just we're just prioritizing um the 130 assets that are on any um current western holiday imager orders and at this time we're still expecting those fixes to be done by uh end of this week. Um but we'll be checking in as this continue with this." The focus is on fixing issues related to "western assets." The priority is to address the 130 assets associated with current "western holiday imager" orders. These fixes are expected to be completed by the end of the week.
+mismatch:** "And then also mentioned uh other holiday image developers are undergoing a regular um rendering. We're seeing a mismatch between um what was actually in S3. a little different. Um, but for now everything else Thank God and then anything moving forward there shouldn't be any " A mismatch has been observed between the content in S3 and the rendered output for "other holiday image developers." This discrepancy needs further investigation to understand the cause and potential impact.
+🤝 Collaborative Task Management: "take elevates. We're just waiting for Ko to get back. Um, but he will focus on finishing up the fall elevates F first and then he already sent holiday elevates a surrender and then he can send the rest of the as well." Ko is responsible for completing the "fall elevates F" and "holiday elevates" tasks. The team is awaiting his return to finalize these tasks. This highlights the collaborative nature of the project, with different team members handling specific aspects.
+
+
+
+-
+Okay, so "OP" is done! That's fantastic news! 🎉 It sounds like a major milestone has been reached. But, as with any project, there are always a few loose ends to tie up, right? Let's take a look at what still needs attention.
+First off, it appears there are some hiccups with the work order statuses. They aren't always reflecting the actual progress accurately. This is especially true for the "elevated color swap edits." We need to keep Ryan in the loop on this, as he's been working on ironing out these kinks. A quick update on the Jira ticket should do the trick. It’s good to see that assets are moving, even if the status updates aren’t quite caught up yet.
+Now, about those missing assets in the drives. It's a bit of a head-scratcher because they show up as "ready for issue" and even have the customer's stamp of approval in the asset library. But when we go looking for them in the drives – poof – they've vanished! 👻 The first four assets on the list check out, so maybe it's just a few stragglers.
+One thought - could it be a simple naming issue? Sometimes it's the smallest things that trip us up. You know how "burnished" is added to the end of some asset names on Roger Tech? Well, Auto switched things up a bit and started using masks instead. Maybe the assets are there but missing that "burnished" tag. It's worth checking out! And if the names happen to end with "multi," we'll need to tweak the work order info before sending them off.
+Speaking of sending things off, we need to get the QC ball rolling for the "elevated silo edits." A quick email should get that process moving.
+On the rendering front, we've got a couple of tickets that Jing is tackling. It sounds like those fixes are in progress, which is reassuring. Also, we've noticed a little mismatch with what's in S3 and the rendered output for some other holiday image developers. Not a major crisis, but something to keep an eye on.
+And let's not forget those "western assets" that the modeling team has been diligently working on! We're focusing on getting those 130 assets for the current "western holiday imager" orders polished and ready to go by week's end. Keeping our fingers crossed! 🤞
+Lastly, it seems we're waiting on Ko to wrap up the "fall elevates F" and "holiday elevates." It's all hands on deck, and everyone's chipping in to keep things moving smoothly.
+So, there you have it! A quick rundown of where we stand. Plenty of progress made, a few bumps in the road to navigate, and a whole lot of teamwork to get us to the finish line! 😊
+
+
+
+
+
+
+
+
+////
+No, that one's moving along P. Um, this issue. All right. Okay. So, hopefully nothing else comes up for home, but definitely bring it up if anything else. But these are these are now moving forward.
+
+Yes. Okay. All right. Okay. Uh that's everything from home. Um quality elevated work order C. Um it's like the previous um issues were done. I think it's just general feedback now, right? Uh yeah, just modeling faces right now and then um general feedback. Um I'm still waiting for uh there's still like I think 10K SK for review. So I just got to wait for those and then wait for them on the fixes. Like do you know if someone's actually able to get on it?
+I mean there's a I think Monica did it already. It was like issues with
+I batch today this morning. So they should be
+okay. Okay. Uh and then Nellia brought up just earlier today that um is not created yet, but these schemes are already in ready for issue status. I looked at the list you sent. I I checked like the first four assets and they are customer approved in asset library. So that's weird. Um I guess like where are you seeing that it's not in the drives?
+
+Um maybe maybe it's just the name of it like um maybe the like on Roger Tech it's it has burnished at the end of it. So maybe it exists without burnished at the end. Auto has a new workflow for burnished. They're using a mask instead, but they're supposed to copy over the mask with the burnished oan name. Not sure if that's the reason why you can't see it on the dries. They probably forgot a step.
+
+I think you can uh you can check with Yeah.
+
+Yeah. Check with At least like the first I I'll look through the rest really quickly afterwards, but at least the first four ses which is supposed to mean that it's ready to go. Um yeah, I'll let you know about the other ones and confirm why you're not seeing the um
+
+yeah the name ends with multi then um the um work order information will have to be updated so that I can send them.
+
+Oh, the same.
+
+Yeah, it's like they're named incorrectly because when I look when I look them up on the drives like there isn't anything in the model in the model folder or
+
+take elevates. We're just waiting for Ko to get back. Um, but he will focus on finishing up the fall elevates F first and then he already sent holiday elevates a surrender and then he can send the rest of the as well. So this will be like the larger this will be like the larger test for that. new workflow that that set up. Um, oh cat, since Jamie's out now, who did you have lined up to to QCDS?
+
+Um, it's on Kora and Marco is going to be like updating the numbers so we know where we're at.
+
+Okay.
+
+So, as long as on Kora is on the email, we can help get along.
+
+Okay. Okay. I'll let Thank you. Okay. P kids uh like are you still having issues with the the work order statuses at least two?
+
+Um so from the first one elevated so it's
+
+that seems fine that that work order seems like it's in a good position and the the status seems like it's accurate. for elevated color swap edits. We're still having issues with the work order status not being accurate. And I I need to update the Jira ticket on that one and just alert Ryan. He did some work on it at the end of last weekend. He did sort of push our our content along. So, we have more assets to QC. So, we're looking good and there's a lot of stuff that's sort of ceing. Although I'm not sure if it's in job master yet, but
+
+so I do need to address with him again the work order status issue.
+
+Okay. Okay. So, so there's a good amount that looks like it's going through, but you're still seeing some. That's
+
+But the status isn't accurate. Yeah. But it seems like assets are moving, which is good.
+
+Status is still accurate. Okay. Ryan, you're still looking into this then?
+
+Um, yeah. look at it some more.
+
+Okay, thank you.
+
+And I can I can send like a note or just a little update on the ticket.
+
+Okay.
+
+What we're looking at
+
+for that elevated sillow edits worker C. Did we get an email to start QC?
+
+No. I just looked at that this morning and saw that things were looking good. So, I haven't sent an email, I guess, to that one.
+
+I just sent one for elevated color swap. Excuse me. I did send one to QC this morning for the color swap, but not for the elevated silo edits. So, I'll send one right now. We finish up here.
+
+Okay. Thank you.
+
+Oh, yeah. Marco, you did you update or did you figure out what the forest D3 work if I last mentioned excuse that word deliver but they alert feedback.
+
+Uh yeah, they he fixed the issue. So it turns out that because of the initial issue of things being marked ready for delivery not processing properly. Um I guess there was just like a backlog of like data statuses for particular SKs that once everything was working
+
+it would revert and then
+
+go to ready for delivery mult So just deliver things
+
+that were feedback. Uh him and I worked on it on Friday. So we corrected the delivered zip file with the appropriate bons that should be delivered.
+
+Okay.
+
+And everything else was moved to be back.
+
+I think we're looking good for now.
+
+Okay. Okay. So basically the statuses are as correct as
+
+you And then um okay and then and then so on the rendering side of this work order a couple issues um got this these tickets here. Uh Jing you still working on these two tickets.
+
+So the first ticket I have a fix and the I'm testing it right now
+
+and then the second one will be my next priority.
+
+Okay. Are you still able to move forward? Is it is this like for only certain like certain text or certain
+
+Yeah, I guess for both of these tickets you
+
+can't. Okay.
+
+Okay. All right. So, unfortunately, Jing, we're waiting to see what you can find for you soon. Um yeah, thank you.
+
+Thanks. Okay. And then also mentioned uh other holiday image developers are undergoing a regular um rendering. We're seeing a mismatch between um what was actually in S3. a little different.
+
+Um, but for now everything else Thank God and then anything moving forward there shouldn't be any Um this part was about all the uh western assets that various like issues that we modeling team help to fix. Um for now we just we're just prioritizing um the 130 assets that are on any um current western holiday imager orders and at this time we're still expecting those fixes to be done by uh end of this week. Um but we'll be checking in as this continue with this. Okay, everything I've got here to go over last weekend. Uh, anything else? All right, you guys are good.
+
+Yeah. Yeah.
+
+Yeah.
+
+Okay. We're good for everyone.
+
+Thank you. Hello. Hello.

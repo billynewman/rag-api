@@ -1,0 +1,2 @@
+Title: Local LLM Implementation PlanCreated: 2025-04-18 9:33:52 PMModified: 2025-04-18 9:33:52 PM--------------------------------------------------Local LLM Implementation Plan
+Experimenting with Llama model. Interest in testing DeepSeek and Claude alternatives for custom RAG setup against personal notes. **Date:** 2025-02-13 **Priority:** Medium #AI #LLM #technical #implementation 

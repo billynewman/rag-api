@@ -1,0 +1,41 @@
+Title: 9-1-2024Created: 2024-09-01 10:48:47 AMModified: 2024-09-04 10:26:38 AM--------------------------------------------------9-1-2024
+
+
+Today is Sun, Sep 01
+
+🏖 The Weather Will Be
+🌤The weather is currently: 93.992°F
+🔥High: 96.188°F
+❄️Low:  50.558°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Change car insurance
+Envoy SSD enclosure
+Buy Camera clock battery
+CITI COSTCO CARD Payment Due Date
+
+
+
+Read the Wikipedia articles, don't complicate. :-)
+
+Then read the Scrum Guide ( http://www.scrumguides.org/)... The rest you'll learn going forward (working) and enabling agile techniques step by step. Agile is a process, not a cooking recipe. It takes time.
+
+The secret is to not deviate from the standards until the team masters them. It's a long process.
+
+So what you should know for an interview? The basics, so that you can work in the team. The Scrum Guide is enough, the principles explained on the Wikipedia articles are enough for a developer. Scrum masters, product owners (in scrum) should know more, but normally you don't hire a scrum master, you grow that position inside the company
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

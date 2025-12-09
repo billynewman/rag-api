@@ -1,0 +1,502 @@
+Title: 9-11-2024Created: 2024-09-11 5:42:04 AMModified: 2024-10-04 10:58:49 AM--------------------------------------------------9-11-2024
+
+Today is Wed, Sep 11
+
+🏖 The Weather Will Be
+🌤The weather is currently: 53.942°F
+🔥High: 68.18°F
+❄️Low:  55.112°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+
+Change car insurance
+Envoy SSD enclosure
+Buy Camera clock battery
+CITI COSTCO CARD Payment Due Date
+
+Add strip Apple Pay link 
+Ryn photo and link tree GS
+
+
+5:42 in the morning. I am at the corner of my bed I have showered I am getting dressed. My watch still has the right time today September 11. It was Tuesday 23 years ago.  Doesn’t seem like 23 years is a long time in history. 
+It rained this morning 
+-
+
+1. Morning Routine and Preparation
+a. Recording time: 6:04 AM
+b. Daily prep: shower, dressed, logged into Mac Pro
+c. Beginning tasks: moving things around, preparing to start sound work
+2. Website Issues and Maintenance
+a. Bluehost outage affecting websites: WPHOTO.CO and Billy.photo
+b. Considering other methods: sending Maine, using App Store
+c. Tech exploration: iPhone without logging in, accessing VPN
+d. Challenge with VPNs: High-security setup feels unnecessary
+3. Work Simplification
+a. Focus on reducing complexity
+b. Reflecting on the need to prioritize existing development projects
+c. Mention of Stripe integration: added Apple Pay button on WPHOTO.CO
+d. Testing payment system: future potential of using Stripe
+4. Funding Page and Site Optimization
+a. Plans to modify the front-end: changing "Support" to "Funding"
+b. Building a more solid funding structure: linking payment systems
+c. Site reorganization: adjusting photo books, categorizing properly
+5. Photography Projects and Portfolio Updates
+a. Editing photos: DNGs from Hawaii for portfolio
+b. Updating corporate and portrait photography sections
+c. Resume updates: adding studio management experience in Maui
+d. Reworking employment history: adding Pacific Dream and Airbnb
+6. Resume and Job Applications
+a. Need to build a portfolio: showcasing landscapes, portraits, grid content
+b. Sending applications: aiming for roles like Creative Director, Technical Program Manager
+c. Following up with recruiters: responding to job leads and ensuring submissions are complete
+7. Photography Gear Maintenance
+a. Nikon camera issues: internal battery failure causing date errors
+b. Plans to fix: buying a replacement battery at Fred Meyer or Amazon
+8. Email Management and Job Correspondence
+a. Managing communication: replying to WordPress update, discussing new job opportunities
+b. Key email interaction: follow-up on Samsung Electronics web content developer position
+c. Rewriting job-related messages for clarity
+9. Health and Water Concerns
+a. Noticing issue with water filter: strange taste, possible microplastic contamination
+b. Considering a switch to a zero-water filter for health reasons
+10. General Tech Setup and Experimentation
+a. Exploring secure phone setup: iPhone without Apple ID, encrypted backups
+b. Exploring secure browsing: possible use of Tails OS or VPN
+
+
+
+
+Summary: 📝 I started my day by logging into my Mac Pro, checking emails, and dealing with a BlueHost outage that affected my website. 💡 I’ve been working on integrating Stripe payments on my W photo.co page, allowing users to pay through Apple Pay. 🌟 I need to streamline my development process by focusing on simplifying things. 💻 Yesterday, I worked on retooling my front-end pages, including adding a funding link to my site and adjusting my portfolio pages. 🛠️ I also need to edit my resume and work history, adding details about my time in Maui and my Airbnb and Pacific Dream projects. 📸 My next project is to edit some portraits from Hawaii and update my photography portfolio, including landscapes, portraits, and corporate shots. 🔋 A priority is replacing the battery for my Nikon to resolve photo metadata issues. ✉️ I sent follow-up emails for job applications, ensuring my profile submissions are complete. 📷 I’m preparing for upcoming photography projects this fall and need to make sure my camera gear is fully functional. 💧 There’s an issue with my water filter, and I need to consider replacing it to avoid potential health concerns.
+
+Action Items:
+📅 Check website status after the BlueHost outage.
+🔍 Investigate alternative secure phone setups, including VPNs and encrypted backups.
+💻 Complete the Stripe Apple Pay integration on W photo.co for payments.
+📑 Add Stripe functionality to W&P website and create a funding page.
+🔧 Retool front-end pages to include funding and adjust the Books page.
+✏️ Update resume with Maui work history, including Airbnb and Pacific Dream.
+🖼️ Edit Hawaii portraits and add them to the corporate photography portfolio.
+🔋 Replace the Nikon camera battery to fix photo metadata issues.
+📸 Prepare for fall photography projects, focusing on landscapes and portraits.
+🧾 Follow up with the Samsung web content developer position.
+📧 Ensure that all required information for Samsung profile submission is sent.
+✉️ Send follow-up emails for other pending job applications.
+🖥️ Review the W&P site to ensure proper categorization of portfolio content.
+🛠️ Refine the Books page to categorize work accurately.
+📂 Organize a portfolio for landscape and portrait work to send to job opportunities.
+✏️ Revise work history timeline for better clarity in job applications.
+🔄 Follow up with feedback from recent job interviews, including Nike and William Sonoma.
+🔍 Look for Nikon watch batteries locally or order from Amazon.
+📅 Plan photography trips for the fall season.
+🛠️ Fix errors in the Nikon camera’s internal battery to prevent file naming issues.
+💧 Investigate the potential issue with the water filter causing a strange taste.
+🚰 Consider buying a new water filter bin like ZeroWater to address the problem.
+📑 Research water filtration concerns and alternatives to avoid microplastics.
+🔧 Explore secure and private iPhone setups for enhanced privacy.
+🔍 Explore VPN setups to enhance device security and privacy.
+🔧 Work on setting up a local iTunes encrypted backup for iPhone.
+📧 Archive emails and clean up the inbox for better organization.
+🔄 Set up automatic email templates for job follow-ups using keyboard shortcuts.
+📧 Follow up with job recruiter about the technical program manager position at Nike.
+📝 Write generic email follow-up templates for future use in job applications.
+🔧 Investigate ways to resettle the canopy on the van to reduce dust accumulation.
+🛠️ Fix dust issues in the van before continuing travels for photography projects.
+📅 Plan work on the van to maintain its interior condition.
+📷 Plan equipment checks and maintenance for upcoming fall photography projects.
+✉️ Follow up with other interview opportunities received.
+🔍 Investigate camera settings to fix photo metadata and file-naming issues.
+📧 Respond to WordPress email regarding the update to version 6.6.2.
+🔄 Plan work trips around potential new contract work for flexibility.
+🔧 Address potential security concerns with iPhone by experimenting with secure browsing setups.
+🛠️ Experiment with TailScale or Linux-based secure phone setups.
+🔍 Look into setting up encrypted phone backups for better security.
+📝 Send thank-you emails to recruiters for current job applications.
+📅 Plan a more structured daily schedule to accommodate upcoming projects and tasks.
+📧 Continue organizing follow-up emails for all pending job applications.
+🔄 Investigate alternative payment methods like Stripe for better integration on websites.
+🛠️ Rework and reassemble the photography portfolio for creative director positions.
+📂 Organize a PDF version of the portfolio for easier job application submissions.
+📧 Ensure timely follow-ups on job opportunities with creative director and technical program manager positions.
+📅 Plan photography gear purchases or repairs, including filters and other accessories.
+🔍 Research camera settings and best practices to avoid data or file errors during shoots.
+-
+
+
+🌅 **Morning Routine and Setup**  
+Starting the day with a structured morning routine, I've already showered, dressed, and begun logging into my Mac Pro. The plan involves moving a few tasks around and setting up sound configurations to continue the workflow smoothly. 🖥️
+
+💻 **Website Outages and Issues**  
+Yesterday, there was a BlueHost outage affecting my websites (Wphoto, WMP, Billy.photo). This has me thinking about new ways of handling app stores or securing data, especially using VPNs for better protection. But I realize that I need to simplify rather than complicate these processes. 🔧
+
+💡 **Focus on Simplification and Stripe Integration**  
+I worked on Stripe integration, setting up an Apple Pay button on Wphoto.co. When clicked, it takes users to a Stripe page where they can make payments. This could be a useful feature, adding convenience to the funding process and laying the groundwork for additional site updates. Streamlining the payment system is a step toward building a solid funding funnel. 💸
+
+📊 **Front-End Adjustments and Funding Strategy**  
+Now that the payment process is in place, I need to make some adjustments to the front-end. Specifically, changing the "Support" page to "Funding" and making the page more intuitive for users. Additionally, there’s work to be done in categorizing the content properly on the portfolio and front-books pages. 📂
+
+📸 **Portfolio and Resume Updates**  
+I need to curate a solid portfolio that showcases my landscape photography, portrait work, and grid content. This will accompany my resume as I apply for higher-end positions, such as Creative Director or Technical Program Manager roles. Adding recent experiences, especially the work in Maui, is key to making my resume reflect my range of experience. ✨
+
+📷 **Camera Maintenance and Photography Projects**  
+I plan to get my Nikon D4S back in full working order by replacing the internal battery. This will resolve an issue where photos are incorrectly dated, allowing me to continue capturing and editing landscape and portrait shots this fall. Photography remains a central project. 📷
+
+✉️ **Emails and Job Follow-Ups**  
+I spent part of the morning reviewing emails, including a WordPress update notification. There were also follow-ups for positions such as the Samsung Electronics Web Content Developer role. I crafted a more polished email response, making sure to check if the recruiter has all the necessary information to proceed with my application. 📧
+
+🛠️ **Job Application Process**  
+After hearing back from recruiters, it’s clear that I need to continue applying to multiple roles, especially for Technical Program Manager positions. It’s about keeping options open, ensuring that I’m not just applying to contracts but also full-time roles. Each application moves me closer to a new opportunity. 🚀
+
+🚐 **Life on the Road and Future Projects**  
+As I work toward securing a new contract or job, I envision a balance between professional work and personal projects like traveling in my van, taking photos, and experiencing life on the road. The van needs some attention (dust issues), but it’s part of my plan for a flexible, nomadic lifestyle. 🏞️
+
+💧 **Water Filtration and Health**  
+I’ve noticed some issues with my current water filter, potentially due to microplastics. I’m considering switching to a better filtration system, like ZeroWater. My current water doesn’t taste right, affecting my overall health and hydration. 🌊
+
+📱 **Experimenting with Secure Phone Setups**  
+I’m exploring the idea of setting up an iPhone without an Apple ID or iCloud, focusing on local backups and using basic apps. This could be paired with tools like Tailscale or VPNs to maintain a higher level of security for personal communications. This might seem excessive, but I’m curious about the security benefits. 🔐
+
+🔗 **Conclusion and Moving Forward**  
+In the end, the goal is to stay focused on my core projects, from photography to job applications, while also experimenting with new setups that could improve security or efficiency. As I move forward, simplifying my workflow and ensuring my systems are secure are top priorities. 🌟
+
+
+
+-
+Okay, it’s 6:04 a.m. I'm at my computer desk, already showered, dressed, and wearing my watch. I’m logging into my Mac Pro, moving things around. I'm about to start working on some audio, maybe test out some configurations and see what I can improve.
+Yesterday, I ran into an issue with a Bluehost outage that affected a couple of my sites—WPhoto and Billy.photo. The downtime got me thinking about site security and possibly using more secure methods like a VPN. I’ve been considering experimenting with an iPhone that isn’t logged into any Apple ID, just to use it as a basic phone and hotspot for secure browsing.
+While configuring all of this, I realized I need to focus on simplifying things—just reducing distractions and honing in on what matters. Yesterday, I also worked on adding a Stripe integration to the WPhoto site. Now, there’s an Apple Pay button that leads to a Stripe page where people can pay me. It’s a small step, but I’m curious to see how effective it’ll be. If it works well, I’ll replicate this setup on the WNP site and streamline the funding page.
+Speaking of updates, I should probably change the support page on my site to a “Funding” page. It would help make things clearer. I’ll also need to tweak the front page, ensuring everything is categorized correctly, particularly the photo galleries. For example, I need to grab the DNG files from my Hawaii portraits, edit them, and add those to my portfolio under corporate and portrait photography. These are the little things that build credibility for my studio management experience, especially the time I spent working in Maui.
+I’m also thinking about updating my resume to reflect those years. It needs to better showcase my experience from 2018 through the pandemic years, maybe even adding back roles like Airbnb and Pacific Dream into that timeline. I’ll also roll back the years for Guaranty and include my work with the Presentation Design Group.
+Today’s agenda involves building a solid portfolio—something that combines landscapes, portraits, and grid content that I’ve been gathering. If I can package it well, I’ll be ready to apply for creative director or technical program manager positions at top companies.
+Oh, speaking of tools, I need to get a new watch battery for my Nikon. Maybe Fred Meyer has it? If not, Amazon. It’s a small but crucial fix—I’ve been having issues with my photos all showing the same timestamp due to the camera’s internal clock resetting. Once I fix that, I won’t have to deal with duplicate file names or incorrect dates.
+Back to my email now. Looks like I’ve been updated to WordPress 6.6.2 for my Billy.photo site. There’s also an email about a position for a web content developer at Samsung. I’m interested in the role, especially since it involves SEO, HTML, and Java. I’ll follow up to confirm my application submission.
+Actually, I’m tweaking my email replies for these job applications. I crafted a clean, polite follow-up template to make sure I cover all my bases when communicating with potential employers. It’s little things like these that help streamline the process and make sure I stay on top of my job hunt.
+Speaking of job updates, I heard back from Julian Rodriguez about an interview. The feedback was positive, but they’re interviewing another candidate for comparison. So, no final word yet, but I’m hopeful. I’m also expecting an update from a different contract job today.
+It's funny, I had my hopes up for a William Sonoma contract, but it looks like that didn’t work out. Still, the idea of bouncing between short-term contracts for a few months, then taking time off to travel and photograph sounds appealing. That’s why it’s so important to get my camera in top shape for fall—one of the best seasons for outdoor photography.
+As for other stuff on my to-do list: I need to figure out why my water tastes off. I replaced the filter, but it still has this strange taste. Maybe something got into the plastic or the filter isn’t working properly? I might need to look into getting a zero-water system or something similar.
+I’ve also been toying with the idea of setting up a secure phone—maybe an iPhone with no Apple ID, no iCloud, just local encrypted backups. I’d use it for secure communication and basic apps. But I’m still figuring out why I’d need such a high level of security.
+Anyway, I’ve taken my vitamins and grabbed my protein shake—26 grams, which is decent. I’ve noticed my weight creeping back toward 170 pounds, which is fine, but surprising. I'm just trying to stay on top of my health while managing everything else.
+With all that said, I’ve got a busy day ahead. Time to tackle the next set of tasks and see where the day takes me.
+
+
+-
+
+￼
+
+Okay, now I am recording 316 at 604 morning and I'm at my computer desk. I've already taken a shower. I've gotten dressed. I'm going on my watch. I'm logging into my Mac Pro. I'm moving some things around, which is cool. I'm going to try and start some sound here in a second.
+Anymore.
+See what else I can do looking at my email and I remember yesterday there was a blue host outage that caused my site and on my other site W photo WMP and Billy dot photo I think end-to-end that's interesting.
+Secure sense sort of stuff. I'm wondering about that or about other.
+Ways of sending Maine or of using App Store or an App Store. I was thinking about like a phone, like an iPhone without logging in, running sort of a newer version to just make phone calls and.
+I guess access a hotspot.
+That connects to a VPN.
+The BPN thing seems like the problem too and it just seems like such a weird high security thing. But why?
+Let's try some more configuration now, you know, see what I can do. But I think, like I remember, it's all just a machination and really I need to reduce, reduce, reduce.
+Yeah.
+And I probably need to just like work on the development of the things that I've got. Oh, I worked on Stripe yesterday too. In fact, I'm going to hold that one up a little bit. Where I was, I think it's on the W photo.co page where I have an Apple Pay button listed now. And as you click it, it will take you to a Stripe page.
+Or you can pay me.
+I guess like any amount of money and.
+Select Apple pay as a means to complete the purchase and I think it's like a 3% fee.
+And deposit into my account after a couple of days. It's something I should try a couple times.
+Otherwise, I think it's just like sending money back and forth sort of the thing, but it might be a cool way to try and do some stuff. I was thinking about that and then really trying to, so if I got that done, I have the paying thing, they actually add that to the W&P side. And that should really build out like a really solid funding link tree page there, which I have a pretty good one, so I think, just no funnel for it.
+Interesting.
+I think you need to make some changes on the front end page. Probably changing the support page to funding.
+Yes, what's weird work, I need like funding.
+Yeah.
+And then that should go to like an easy page for pay out of those things that I need to read tool the front books page so that that's categorized correctly and has the right things on it. I was just noticing that I have access to the.
+Photos from Hawaii that are the portraits. I need to grab those DNGs and make an easy portrait edit of those images.
+And add those to a portrait and corporate photography portfolio.
+I need is to include work of experiences I've had in managing a studio or working in an environment.
+I need to change my work history to be time in Maui.
+I'm going to do 18 to 22.
+Or 21, something like that, somewhere in the pandemic, you know, I'll change it around.
+I need to make those changes into my resume I'll add AirB&B and I'll add Pacific Dream back in between.
+2021.
+2020, 2019, and 2018, and I'll roll guaranteed back in time, and also add in.
+Something for a presentation design group.
+Did you have been?
+Perhaps I'll hear back from the job today.
+But I need to make a portfolio. That's a good expression of some of the landscape stuff that I've got and then Some of the portrait stuff that I've got and then some of the like grid content that I have around and if I have those things kind of.
+Correctly assembled then I'll be able to.
+Ship those out or add that to a PDF and call that a portfolio and send that along with a resume to positions for something like creative director or technical program manager.
+Positions that I'm going to try to apply for at higher end organizations.
+I'm getting up to get my copy.
+I am.
+I'm trying to remember here.
+I need to get a watch battery for my Nikon.
+I think Fred Meyer might have it, maybe another store around here. Otherwise I'll order it from Amazon, but I have it yet, so there's no reason to believe I will.
+This will resolve the problem I have.
+That the photos keep appearing to all be taken on the same date.
+When I reset a card.
+I think it might even.
+Write the files as the same name file with the same date, so I want to try and have this be.
+Corrected so that there are no errors that the internal battery state is held.
+Yeah, it works.
+You know.
+I'm looking at my email now in the mail app and I am.
+Going to archive this message.
+I'm looking at the next one from wordpress. This says I've been updated to 6.6.2 for building and photo. Thank you.
+Fake email. I have this one that I replied to, I acknowledge you agreed to terms and conditions below and authorize the Intelles with to submit your resume for the position.
+Show-related messages.
+Content management.
+52 an hour.
+Mountain View California, California, Samsung Electronics, web content developer.
+Digital Health website pages.
+I think overall the health of the pages.
+Experience understanding SEO.
+HTML Java.
+All right. Well, I'm going to reply to this guy because I think this one's cool.
+Brah. Good morning.
+Thank you for your help with this application.
+Yesterday I'm interested in this position.
+And I want to check to.
+Make sure you have.
+Oh, there.
+Data.
+Need for me to submit my profile.
+To Samsung.
+Okay.
+And then I'm going to see if I can GPT at this thing up a little bit.
+All right. Now, GPT is rendering out a more polished version. Thank you. The GPUs.
+Good morning. I hope you were doing well. Thank you again for your assistance with the application process yesterday. I just wanted to follow up and ensure that you have everything you need from me to complete my profile submission for the Samsung position. Please let me know if there's any additional information and documentation required. Thank you for your team Special Guards. William New Man.
+All right.
+I'm gonna try and grab this guy.
+Come back over here to the email, paste in this end.
+Yeah.
+All right, America was today. This one.
+I've gotten myself here, I've gotten myself here, and here I'm a W at.
+Art for its way.
+Same here.
+All right, back to GP2 again, and then we're going to say rewrite.
+Jack here is saying.
+I have a new one here.
+Now I'm going back to my email and I'm probably just going to drop this to the next couple people. Say reply here, paste this in.
+They have a good morning. Thank you for the application.
+Said that the application is then.
+That one is off.
+Okay.
+And now I'm going to have it rewritten for generic position follow-up.
+And now that I've got a follow-up, I'm going to go up here to my system preferences.
+And I'm going to go to keyboard, and I'm going to go to shortcuts, text, and then I go to plus. And I'm going to have my...
+My text here.
+Just going to say all the best records.
+Good morning. I hope you're doing well.
+Fill all messages here. I have just that one.
+And now I have the next one here.
+What was the new name? All right, so the keyboard, good morning, hope you're doing well.
+So there's to be a.
+Follow up.
+Follow up one.
+Okay, we're going to try that. So, I have this one. Yes, I'm interested in the opportunity that I sent to Labina.
+For a technical program manager at Nike it looks like. I'm like a command R and do FU1.
+Taste. Good morning. Hope you're well. Thank you again for your assistance. Want to follow up? By profile position we discussed, please let me know if there's any additional information for this mission.
+Appreciate your back from you, Regards, and Command Shift D, that is now being transmitted.
+And then, what is it here?
+Is it here that it comes here? No, I think it's just like a pretty quiet.
+Type of audio recorder. Maybe I'm just talking quietly too, maybe that's what it is. But I guess it's just sort of the way that these headphones pick up stuff, right?
+Okay, where is it? Yeah, Levena gets it.
+All right.
+I think I replied to that person.
+Let's see what was the choice here I am connecting because I wanted to give you an update.
+Hi for a purpose boating. This is Julian Rodriguez. I wanted to interview another person for comparison. feedback was you were spot on, talked through PM background and experienced in detail. Now to Casey.
+Supposed to meet with her end of day, today, final decision.
+Not yet connected Friday.
+Interesting. So this one.
+Great confirmation urge hiring.
+Okay, and then all of it there. All right, well, I guess you know, I'm doing okay.
+Thank you.
+Probably means though I did not get the job at William Sonoma.
+That's okay. Um, it would have been a good type of contract, for a few of these things, you know, a couple of those kind of contracts in a few different ways.
+And just because it sounds like, you know, it might go longer, it doesn't mean past you.
+So that's kind of a cool part of it too. And that might be enough work to make stuff come together. I guess if I was doing up like that. I'd like to do that. Yeah.
+Work for three months at a different contract and then.
+Work at my van, traveling around in the desert, taking pictures.
+Speaking of, yeah, I want to get my camera working. What does that mean? I want to get that battery. You're the D4S. And I want to take some more pictures and video with you through this fall. It's a great season for it. We should definitely go out now. to let it dry for.
+A couple of days. Wow.
+It can't dry out and then camping in it.
+As I continue on but I think it needs to just kind of be like shaking a lot or something like that, you know, kind of like an old broom and stuff. But it seems like a little too.
+Dusty from driving around right now. And I think it needs to be just sort of resettled too. Maybe I can call one of those spots and have them to resettle my.
+Canopy? I think it'd be too expensive for the furniture.
+Financial interest. I probably have to focus on.
+Getting a job.
+I was in the water.
+That's great.
+That's weird. weird.
+I just replaced the filter yesterday and I washed the bin out.
+Seem to have a kind of slangness in it that isn't love.
+California.
+Happ of.
+Water. We're going to try that.
+It seems fine.
+Good way to get microplastics, right?
+Yeah.
+Got a protein shape.
+With me.
+I might be in a position I don't want to buy a new water filter. I should look at that one that was the tip on that agenda a few weeks ago. What was that?
+Oh yeah.
+Thank you.
+Whether it's psycho or not, like there's something up with that.
+Yeah.
+Anyway, I guess I'm like rejecting or something. Yeah, so I won't really drink out of that.
+Wow.
+Really strange.
+Thank you.
+Okay.
+Thank you.
+Alright.
+Still recording, but I'm up to you swallow. Vitamin are still. My life is day vitamins are complete.
+Seem like there's something up with that water in a way that maybe there's like a soap or.
+Some part of the filter chemical that.
+Got into the plastic of the container, that there's something kind of like.
+Nasty about it, not just in like a taste weird way, but like my throat goes like, like chokes up kind of way. Like weird, sort of like, oh, whoa, not doing that anymore. Like that's not going to my throat. , you know, I'm going to be here.
+Water filters and microplastics and other health concerns around filtering water. But I'd like to get a zero water or equivalent water filter bin, which is sad that I will get to really use this one to its full degree, but...
+I think it'll be worth it to in place once a year.
+Yeah.
+I was trying to figure out setting up a gray phone or a fuzz phone or a secure phone or encrypted phone. I guess any category of that is similar. I had wanted to try and do something where...
+I have an iPhone with no Apple ID and no iCloud account and set up encrypted local iTunes backups on a PC and then just use the basic apps that come on it without access to.
+Apple Pay or any other stuff and use I guess the Windows or still iOS 18 version to do some secure stuff but it's like.
+Why?
+Maybe tail scales cool or like using a VPN or maybe tails like that Linux distra secure.
+Browse a tour or browse scripted or.
+Brows outside of Chrome, something like that.
+Who knows? Anyway, I need to get past this and move on. I've got my vitamins on. I don't really have the water in but I'm pounding with this.
+Protein shake 26 grams.
+You can't.
+Okay.
+Yeah.
+Thank you.
+Yeah.
+All right, 26 screens. Ghan.
+I've been noticing my body weight is increasing. It's okay. I haven't tolerated, but I'm also a little surprised that it's getting closer to 170 again. Once I'm used to go away, good at low weight.
+Which ain't, we're going to close I am right now.
+Like three weeks ago, I was 155, you know, as I just mean I was dehydrated? Yes, I think so. But that's kind of strange, as it is anywhere, right? So, you know, the 165 is all right that I think I'm not really working out enough. So I'm trying to...
+Make sure of my.
+Training as the development.
+Three times a week. You know, maybe if I do like three hours a week, I'm doing pretty good at it. I think I should probably do that with a tour of the catalog.
+What you know recording.
+3 hours of audio a week for a journal. That's pretty good for recording. Three hours of podcasts and stuff, that's pretty good. You know, so maybe it should kind of like be in the flow, doing that sort of stuff more. And even doing this kind of stream of conscious pieces fine. And so like if I was functionally doing it with my camera, that'd be fine too, it seems like, you know.
+What would that be? I stand here, I talk, I address. The other idea is I have like a whisper model that would be close to my actual voice. The Google model is probably the best technology outcome for that currently. Oh, I should go on and pick a iPhone case out. And that might make me feel a little more...
+Fresh with what I'm doing. And I might try and Photoshop that new background today. A solarized effect that I was looking at. That kind of a similar apple logo, but instead of flat, it's sort of like a relief of light embossed on the edge, as if there was like a key light far away that was cast down, when you looked overhead and saw the...
+So that's kind of a cool look. There's a graphic that I'm going to try and pull it from, but I don't think its fidelity is crisp enough for me to use.
+So that might be where I run into bigger issue.
+But if it's out there I might use it, it's also what I don't have to do. I should probably just work on.
+Accomplishing applications and getting renders done or getting effective renders done. I was thinking that too and you like open up my over here either for photography or for outdoors or whatever it was and.
+You know, record off some stuff. I also pull up my book of notes over here, content.
+And it outlined some format and some context of the way I want to have documents put together.
+I can use that again.
+And write out a calendar of photos for the year, you know, 12.
+Photos to look at as like a wallpaper or feature.
+Uh-huh.
+Another category of photo essay like things in the room format for how to break down an essay of like an experience in a location, a spiritual trouble, a technical operation of working with a camera.
+Integration of the spiritual lessons and accomplishment of the technical need or reflection of the integration.
+That's part of the essay.
+I walked out on a cold morning with my camera trying to.
+Understand.
+And my lack of focus, it took some pictures and brought things into focus. But some things were still left out of focus. I realized.
+So I would talk a bit after I think I should do a and then.
+This happened because this happened, sort of story element of my writing, and I should also follow some beats writing from screenplay systems to write out a couple of things. I should also follow some successful newsletter outlines and build out some things for that. Beyond that, I was trying to...
+Simplify my categories, correct and broaden my categories, so that we have four top-end funnels that mostly use the types of content or photos I've already made.
+In four internet categories of content that are niche but usefully broad.
+Thanks.
+Thank you.
+Then I should produce the best state of the art simplified class of media and content for that in a way that is.
+I agree and repeatable.
+Mostly using audio that I already have recorded or clips.
+And probably simple stems that I re-record. Talked about the same of the types.
+Content is a role of things.
+If I edit my photos, that's good. If I get into video editing, that's good if I get into training. That's good. If I get those things integrated in a way that allows me to get a job, that's good. If I'm able to use GPT to set up some simple, not harmful media.
+For my company, then that's great, but my focus for how do I get web design clients to pay me cannot be right about sagebrush photos from 2014.
+Like that can't be the intersection of the content there so I gotta really like watch that I have to like copy paste stuff out from the past to really just build out my portfolio for what has to be going forward for the future for kind of the state-of-the-art part of it and we'll see if it can be a thought leader you know down the road on all this stuff.
+
+
+
+￼
+￼
+￼
+
+
+
+
+-
+￼
+
+
+Setting up a secure iPhone detailed approach:
+1. Start with a Fresh, Unused iPhone
+Purchase a new iPhone (preferably using anonymous payment methods) to avoid any pre-installed tracking software or tampering.
+Avoid using personal information when setting up the phone. A fake name, random address, and burner email address should be used.
+2. Use a Strong Passcode
+Avoid using Face ID or Touch ID, as biometric data can be forcibly used. Opt for a strong, alphanumeric passcode (at least 8-12 characters).
+3. Disable Tracking and Location Services
+Go to Settings > Privacy > Location Services and disable it entirely, or manually turn off access for all apps.
+In Settings > Privacy > Analytics & Improvements, disable sharing iPhone analytics, improve Siri dictation, and any other data-sharing features.
+4. Turn Off Siri and Voice Activation
+Siri could be a potential listening device. Disable Siri entirely by going to Settings > Siri & Search and turning off all Siri options.
+5. Avoid iCloud Synchronization
+Do not use iCloud to sync data such as contacts, messages, and files. Data synced to iCloud can be vulnerable to access by others.
+6. Disable Bluetooth, Wi-Fi, and NFC When Not in Use
+Keep Bluetooth and Wi-Fi off except when absolutely necessary, and consider using a physical hardware switch to disconnect the microphone and camera, if possible.
+Disable AirDrop and limit sharing features.
+7. Install a VPN
+Use a high-security VPN that doesn’t log data. This helps encrypt your traffic and hides your location from prying eyes.
+8. Install Security-Focused Apps
+Use Signal for encrypted communications (both messaging and calls). Signal offers disappearing messages, which adds another layer of security.
+Use ProtonMail or Tutanota for secure email communication.
+9. Use Encrypted Storage
+Store sensitive data in encrypted apps such as VeraCrypt or Cryptomator. Avoid keeping any sensitive data in default apps like Notes or Photos.
+10. Disable Automatic Backups
+Ensure automatic backups are disabled by going to Settings > iCloud > Backup. Backup data can often be accessed more easily by third parties.
+11. Update Software Regularly
+Always ensure the iPhone has the latest security patches. Apple’s frequent updates often address critical vulnerabilities.
+12. Secure Communication Practices
+Use one-time email addresses and burner phone numbers for any necessary registrations.
+Always use two-factor authentication (2FA) where possible, but avoid SMS-based 2FA. Opt for app-based 2FA (like Authy) instead.
+13. Disable “Find My iPhone”
+This feature could potentially be used to track your movements. Turn it off in Settings > Apple ID > Find My.
+14. Enable Airplane Mode When Not in Use
+To avoid network-based tracking, keep the phone on Airplane Mode when you don’t need cellular or Wi-Fi connectivity.
+15. Physically Protect the Device
+Avoid leaving the phone unattended, and consider Faraday bags to block signals when you need complete radio silence.
+16. Use Burner Devices and SIM Cards
+Consider using a burner SIM card or even multiple phones to prevent tracking of your main number. Only use SIMs purchased anonymously.
+By following these steps, a spy or privacy-conscious individual could maintain better control over their iPhone’s security and privacy, significantly reducing the risk of surveillance or data breaches.
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

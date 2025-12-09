@@ -1,0 +1,353 @@
+Title: 10-25-25Created: 2025-10-25 3:54:20 AMModified: 2025-10-25 6:50:02 PM--------------------------------------------------10-25-25
+
+
+Today is Sat, Oct 25
+
+🏖 The Weather Will Be
+🌤The weather is currently: 44.42°F
+🔥High: 55.148°F
+❄️Low:  47.516°F
+
+
+
+How to mail merge to only office files
+For cover letter 
+CRM spreadsheet ? Other ? 
+Form? 
+
+Job apply.  Apply to better forms 
+
+
+
+
+You are welcome 🤗 
+
+
+
+
+
+
+
+
+8:29 AM Saturday I am at home I have a can I have. I am in my robe. It is cloudy outside. It is not raining right now. It will rain today. It rained a lot yesterday. Then last night. I was clear for a bit. It was a nice rainbow.  I drove home I was inside I reset for a bit. I thought about going out iMessage friends. I didn’t go out and do anything. It was a good night to be mellow. I ended up falling asleep around 930. This is OK, but it is really kind of a grinding type of life to be in and I hope that I am able to reset all from it. 
+A lot of the red leaves on the tree outside if I win the fallen off this week. A lot in the storm over the last two days. Like the rain is knocked off. I want to leave the house soon with a laptop and I want to do a lot of job search stuff today. I need to be more invested in long farm long term job applications. I should do it like a CRM or like a set of tools that I am using. I wonder if I can build a mail merge tool and use a farm like I have with the law office to build a template and docs. 
+This week I am having a lot of frustration with project shaping. It seems like a lot of things that are headed off. I just unreasonable masses that are not broken down enough to be a thing for a person to do as a project or a piece of work. This is an element of bad management and bad leader ship that I am I inspired by. And find difficult to participate in. This is a problem and a bad thing to find in a friend or friends family business. I am trying to find a way to bring a better position or attitude for it for a few weeks. Maybe it is that I am a pimp. Maybe it is that I am Untrained for this work. But anyways, overall it is just a frustrating thing to do why spend three hours looking for the right LinkedIn password for a person that’s not even me. It’s too much weird stuff that isn’t really effective or productive. Sitting on things for a few days, then needing them to be done all at once all at 4:30 needing to stay late at sort of thing, I am trying to demonstrate sharper and stronger boundaries over what I am doing in an office and during my time at office work. But it definitely means I won’t be working here for very long. I need to work very hard today on finding a contact management, kind of job in a place in the country in the next nine weeks.
+
+
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+ -
+
+
+
+-
+
+
+
+-
+
+REWRITTEN RESUME SECTIONS
+William C. Newman - Accurate & Defensible Version
+
+SECTION 1: CURRENT ROLE (IMPROVED)
+Information Systems Specialist, Carolyn W. Miller, P.C. | January 2025 - Present
+• Modernized IT infrastructure for a six-person estate planning law practice, deploying standardized Windows 11 workstations integrated with Microsoft 365, Adobe Creative Cloud, and LEAP legal case management software. Implemented professional-grade security controls including SentinelOne endpoint protection and WatchGuard firewall to support secure handling of estate planning, trust administration, and fiduciary client data.
+• Resolved LEAP database synchronization issues affecting matter access and document generation by troubleshooting local configuration conflicts, clearing corrupted temporary files, and implementing systematic repair procedures. Reduced system downtime and restored reliable access to client matter files for attorneys and paralegals.
+• Developed document automation infrastructure for estate planning practice by editing and standardizing approximately 100 legal document templates within LEAP, including wills, trusts, durable powers of attorney, and HIPAA authorizations. Built mail-merge workflows integrating CRM contact data to streamline draft document generation for client consultations.
+• Established secure remote access for distributed staff by deploying Tailscale mesh VPN, enabling remote printer access and secure connection to local office network resources. Authored operational documentation covering matter creation procedures, client verification protocols, engagement letter workflows, and template editing standards for current and future staff.
+
+SECTION 2: MARION COUNTY (IMPROVED)
+Web Developer, Marion County Health & Human Services | Contract via ProKatchers | June 2023 - May 2024
+• Redesigned and developed 15+ department website systems for Marion County Health & Human Services, serving programs including public health, women and infant children services, water quality, and community assistance. Built responsive, mobile-optimized layouts using HTML5, CSS3, and SharePoint, replacing decade-old static pages with structured, accessible content architecture.
+• Migrated legacy SharePoint sites (dating from 2012) to WCAG 2.1 AA-compliant layouts with hierarchical navigation, metadata-tagged graphics, and cross-linked program pages. Implemented modern visual design standards using Figma prototypes and Adobe InDesign wireframes, improving findability and accessibility for diverse user populations including screen reader users.
+• Coordinated cross-functionally with 15+ department directors to gather current program information, contact details, and service descriptions, translating technical program data into web-ready content. Established Agile content update workflow in Asana, enabling regular page updates after years of static information, and reducing content deployment cycles from months to weeks.
+• Created SharePoint configuration standards and training materials to enable future in-house content updates by department staff, reducing dependency on IT resources for routine phone number, staff, and program description changes. Documented page templates, navigation structures, and accessibility compliance procedures for ongoing site maintenance.
+
+SECTION 3: OUTFORM (SUBSTANTIALLY REVISED)
+Technical Project Manager, Outform | Contract via LHH | October 2022 - June 2023
+• Managed technical deployment and hardware integration for retail display systems as part of Outform's enterprise client services team, supporting Fortune 500 technology and retail brands. Coordinated cross-functional teams of hardware engineers, developers, and field technicians to deliver in-store digital experiences combining custom cabinetry, media players, touchscreens, and LED displays.
+• Led technical execution for Bose retail audio demonstration displays deployed to 200+ Best Buy locations, managing daily client communication, remote troubleshooting, and field technician coordination. Developed BrightSign media player scripting for synchronized multi-screen content playback and orchestrated hardware replacement workflows, reducing device downtime and maintaining 95%+ operational availability across the national footprint.
+• Architected and delivered technology infrastructure for Rare Beauty's Times Square pop-up store, specifying and procuring all hardware components including three synchronized BrightSign media players, commercial-grade displays, power conditioning systems, and mounting solutions. Debugged corrupted video assets, managed media scheduling, and deployed 24/7 digital signage system supporting multi-month retail activation.
+• Coordinated ASUS ROG Ally gaming device deployment to 800+ Best Buy locations, managing Windows 11 provisioning, game software installation, and quality assurance for handheld gaming demonstration units. Tracked device-to-store assignments in database system and orchestrated logistics for three-week production sprint delivering complete display systems to every U.S. Best Buy location.
+• Supported Samsung prototype development for seamless LED panel display technology, performing quality assurance on SolidWorks mechanical designs and resolving over 50% of LED panel connection failures through systematic troubleshooting, thermal reshaping, and connector adjustment. Collaborated with Asia-Pacific engineering teams through bi-weekly technical reviews to refine manufacturing processes and hardware designs.
+• Provided technical project support for Intel Gaming Cube deployments across 150+ U.S. and European retail locations, developing standard operating procedures, conducting overnight support for international sites, and debugging Python-based FFmpeg visualization systems and serial port infrared sensor arrays for foot traffic analytics.
+• Managed remote technical support operations for 400+ deployed devices across multiple clients, coordinating hardware shipments, troubleshooting device failures, and directing field technicians in Tennessee, New York, Wisconsin, and other regional markets to restore functionality for failed memory cards, cables, displays, and media player components.
+
+WHAT WAS REMOVED & WHY
+Section 1 (Law Firm Role)
+❌ "Enterprise-grade security controls" → Changed to "professional-grade" (accurate for 6-person office)
+❌ Inflated scope claims → Focused on actual hands-on work
+Section 2 (Marion County)
+❌ "Serving over 400,000 county residents" → Removed (this is total population, not website users)
+❌ "40% improvement in usability outcomes" → Removed (unmeasured estimate)
+❌ "99.8% site uptime" → Removed (inherited infrastructure, not your achievement)
+❌ "25% reduction in delivery timelines" → Reframed as establishing update cadence
+❌ "Led comprehensive redesign" → Changed to "Redesigned and developed" (more accurate scope)
+❌ Project manager framing → Reframed as web developer/designer role
+Section 3 (Outform) - MAJOR CHANGES
+❌ "$500M+ client portfolio" → Removed entirely (this was Outform's total revenue, not your projects)
+❌ All nine client names in opening → Reduced to "Fortune 500 technology and retail brands"
+❌ "Directed technical execution for national retail display initiatives" → "Managed technical deployment"
+❌ "50,000 daily impressions" → Removed (marketing metric, not technical achievement)
+❌ "30% increase in team throughput" → Removed (unmeasured estimate)
+❌ "Eliminated 90% of manual configuration tasks" → Removed (unmeasured claim)
+❌ Williams-Sonoma, West Elm, Pottery Barn → Removed (different employer - should be separate entry if kept)
+❌ "Administered Linux server infrastructure" → Removed (you coordinated with developers, didn't admin servers)
+What Was Kept & Strengthened
+✅ Specific client projects with real numbers (Bose 200+, ASUS 800, Intel 150+)
+✅ Technical skills (BrightSign scripting, Windows provisioning, hardware troubleshooting)
+✅ Daily client communication and direct interface
+✅ Samsung LED panel QA work (60% failure recovery - this is real and impressive)
+✅ Rare Beauty Times Square technical architecture (your actual contribution)
+✅ Cross-functional coordination with engineers, developers, field teams
+
+WORD COUNT COMPARISON
+Original Section 3: ~290 words Revised Section 3: ~380 words
+The revision is longer because it adds specific technical detail while removing inflated scope claims. This makes it more defensible in interviews.
+
+INTERVIEW READINESS TEST
+Questions You Can Now Answer Confidently:
+Outform Role:
+"Tell me about the $500M portfolio" → ❌ REMOVED - can't defend this
+"What was your role on the Bose project?" → ✅ "Technical PM managing 200+ locations, daily client calls, BrightSign scripting, field tech coordination"
+"How did you increase throughput by 30%?" → ❌ REMOVED - was unmeasured estimate
+"What did you do for Rare Beauty?" → ✅ "Architected digital signage system for Times Square popup - specified all hardware, debugged media, deployed 24/7 system"
+Marion County Role:
+"How did you measure the 40% improvement?" → ❌ REMOVED - was qualitative estimate
+"You serve 400,000 residents?" → ❌ REMOVED - was county population
+"What was 99.8% uptime?" → ❌ REMOVED - wasn't your responsibility
+Current Role:
+"What does enterprise-grade mean for 6 people?" → ✅ NOW "professional-grade security standards" (defensible)
+"How many templates did you build?" → ✅ "Edited approximately 100 templates for estate planning documents"
+
+NEXT STEPS
+Review these rewrites - Do they accurately represent your work?
+Provide Section 4-6 answers (Nike, 15Five, Guaranty) so I can complete the full resume
+Identify any technical skills you want adjusted in the skills section
+Decide on Williams-Sonoma work - Should this be a separate entry? It sounds like contract work around the same time but for a different company
+The goal: Every bullet point should be something you can elaborate on for 2-3 minutes in an interview with specific examples, without hesitation or qualification.
+
+
+
+-
+
+
+
+////////////
+
+RESUME CLARIFICATION FORM
+William C. Newman - Structured Interview Questions
+Instructions: Please answer each question as specifically as possible. Use concrete numbers, timeframes, and examples. If you're unsure about a metric or detail, note that—we'll work together to find accurate language. Your honest answers will help create a stronger, more defensible resume.
+
+SECTION 1: CURRENT ROLE - Information Systems Project Manager, Carolyn W. Miller, P.C.
+Employment Details
+Official job title: ____________________
+Employment type: ☐ Direct hire ☐ Contract ☐ Contract-to-hire
+Start date: __________ Current status: ☐ Ongoing ☐ Completed
+Role Scope & Authority 4. How many people are in the organization total? ______ 5. Do you have direct reports? ☐ Yes (how many? ___) ☐ No 6. Who do you report to? (Title): ____________________ 7. Are you the only IT person? ☐ Yes ☐ No (if no, team size: ___)
+IT Infrastructure Modernization 8. What was the state of IT before you arrived?
+Previous IT support model: ☐ None ☐ Break-fix vendor ☐ Previous IT person ☐ Other: ________
+Existing systems: ____________________
+Major pain points you were hired to solve: ____________________
+Hardware deployment details:
+Number of workstations deployed/upgraded: ______
+Did you: ☐ Physically install ☐ Specify requirements ☐ Coordinate with vendor ☐ All of above
+Timeline for deployment: ____________________
+Security implementation:
+Who selected SentinelOne and WatchGuard? ☐ You ☐ Your recommendation ☐ Already decided
+Did you: ☐ Configure systems yourself ☐ Work with vendor ☐ Specify requirements
+"Enterprise-grade" claim - would you use different language? Suggested alternative: ____________________
+LEAP Case Management 11. What specific LEAP issues did you resolve? - Database issues (describe): ____________________ - Configuration errors (describe): ____________________ - Performance improvements (measurable?): ____________________
+Document automation implementation:
+Did you: ☐ Build templates in LEAP ☐ Configure workflow automation ☐ Both ☐ Trained staff
+How many templates/workflows created? ______
+Estimated time savings or efficiency gain: ____________________
+Network & Remote Access 13. VPN/Tailscale implementation: - Number of remote users supported: ______ - Did you: ☐ Deploy and configure ☐ Migrate existing ☐ Troubleshoot ongoing - Why the migration from FortiClient to Tailscale? ____________________
+Documentation 14. Operational playbooks: - Did you: ☐ Write from scratch ☐ Document existing processes ☐ Both - How many playbooks/SOPs created? ______ - Audience for these documents: ☐ Staff ☐ Your reference ☐ Future IT person
+Ongoing Responsibilities 15. What's your current time allocation? - Project work: ____% - Ongoing support: ____% - Help desk duties: ____%
+
+SECTION 2: Marion County HHS - Web Content Designer (June 2023 - May 2024)
+Employment Details 16. Official job title with the county: ____________________ 17. Contract agency: ProKatchers - what was their role? ☐ Staffing only ☐ Also managed you 18. Where did you physically work? ☐ County office ☐ Remote ☐ Hybrid
+Role & Team Structure 19. Your official role was: ☐ Solo designer ☐ Part of design team ☐ Project coordinator ☐ PM 20. How many people total on your project team(s)? ______ 21. Who did you report to? (Title): ____________________ 22. Did you have direct reports or manage anyone? ☐ Yes (how many? ___) ☐ No 23. Who else worked on these websites? - Developers: ☐ Yes (how many? ___) ☐ No - Other designers: ☐ Yes (how many? ___) ☐ No - Content writers: ☐ Yes (how many? ___) ☐ No - County IT: ☐ Yes ☐ No
+Website Redesign Scope 24. "15+ public service program websites" - more specifically: - Total number of sites: ______ - How many did you personally design? ______ - How many did you project-manage? ______ - How many did you contribute to? ______
+What was your specific work product?
+☐ Figma mockups/prototypes (how many pages? ___)
+☐ HTML/CSS coding (how much? ___ pages)
+☐ SharePoint configuration
+☐ Content writing/editing
+☐ Project documentation
+☐ Other: ____________________
+"400,000 County Residents" Claim 26. Is this: ☐ Total Marion County population ☐ Actual website users ☐ Potential audience 27. Would you rephrase this? Suggestion: ____________________
+Usability Improvements 28. "40% improvement in usability outcomes across 100+ pages" - What was measured? ☐ Page load time ☐ Task completion ☐ User satisfaction ☐ Analytics ☐ Other: ___ - How was it measured? ____________________ - Baseline vs. post-launch data: ____________________ - Who conducted the measurement? ____________________ - Is "40%" accurate or estimated? ☐ Measured ☐ Estimated ☐ Told to you
+Site Uptime 29. "99.8% site uptime" - Did you: ☐ Monitor this ☐ Inherit stable infrastructure ☐ Were told this figure - Was this: ☐ Your responsibility ☐ County IT's responsibility - Would you claim this as your achievement? ☐ Yes ☐ No ☐ Partially
+Timeline Reduction 30. "Reduced delivery timelines by 25%" - Compared to what? ____________________ - What specifically changed to achieve this? ____________________ - Measured how? ____________________
+Front-End Migration 31. "Directed front-end migration of SharePoint pages" - Did you: ☐ Write code ☐ Create specs for developers ☐ Configure SharePoint ☐ Manage process - How many pages total? ______ - What does "migration" mean in this context? ____________________
+Accessibility Compliance 32. WCAG 2.1 AA compliance: - Did you: ☐ Code accessible markup ☐ Test with screen readers ☐ Coordinate with specialists - How was compliance verified? ____________________
+
+SECTION 3: Outform/LHH - Technical Project Manager (Oct 2022 - June 2023)
+🚨 CRITICAL SECTION - Needs Most Clarification
+Employment Structure 33. You were: ☐ Outform employee ☐ LHH contractor to Outform ☐ LHH contractor to end client 34. Official title: ____________________ 35. Who did you report to? (Title): ____________________ 36. How many other PMs at your level? ______ 37. Work location: ☐ Office ☐ Remote ☐ Hybrid
+The "$500M+ Client Portfolio" Claim 38. This is the most important question: - $500M refers to: ☐ Outform's total client revenue ☐ Your projects specifically ☐ Projects you supported 39. Of the clients listed (Bose, Rare Beauty, Intel, Samsung, ASUS, H&M, Williams Sonoma, West Elm, Pottery Barn): - How many were you THE project manager for? ______ - How many were you A project manager supporting? ______ - How many did you coordinate tasks for but not lead? ______ - List which ones you had primary responsibility for: ____________________
+Project Management Scope 40. "Managed 25+ concurrent projects" - Your role: ☐ Sole PM ☐ Part of PM team ☐ Coordinator ☐ Task manager - Project size range: $______ to $______ - Team size you coordinated: ______ - Did you have P&L responsibility? ☐ Yes ☐ No - Did you interface directly with clients? ☐ Always ☐ Sometimes ☐ Never
+Jira Infrastructure 41. "Developed and maintained Jira infrastructure" - Did you: ☐ Admin setup ☐ Workflow customization ☐ Just used it ☐ Trained others - Were you the Jira admin? ☐ Yes ☐ No ☐ One of several
+"30% Increase in Team Throughput" 42. Specifically: - Team size: ______ - Throughput measured by: ____________________ - Baseline period vs. improvement period: ____________________ - What changed to drive this improvement? ____________________ - Who measured this? ☐ You ☐ Your manager ☐ Estimated
+Specific Client Projects 43. Bose - 200+ locations: - Your role: ☐ Project lead ☐ Team member ☐ Coordinator - What did you specifically do? ____________________
+Intel Gaming Cube - 150+ US/Europe sites:
+Your role: ☐ Project lead ☐ Team member ☐ Coordinator
+What did you specifically do? ____________________
+Samsung LED QA - "60% defect reduction":
+What was your role in QA? ☐ Performed testing ☐ Managed QA team ☐ Reviewed reports
+How was 60% measured? ____________________
+Timeframe: ____________________
+ASUS ROG Ally - 800+ Best Buy locations:
+Your role: ☐ Project lead ☐ Team member ☐ Coordinator
+"Scripting BrightSign automation" - did you: ☐ Write scripts ☐ Spec requirements ☐ Test scripts
+BrightSign Scripting 47. Your scripting experience: - Did you write code? ☐ Yes ☐ No - Language used: ____________________ - How many scripts created/modified? ______ - "Eliminated 90% of manual configuration" - measured how? ____________________
+Rare Beauty Times Square 48. "50,000 daily impressions" - Is this: ☐ Foot traffic ☐ Ad views ☐ Digital signage metric - Your specific contribution: ____________________ - This is a marketing metric - would you keep it or reframe? ____________________
+Linux Server Administration 49. "Administered Linux server infrastructure" - Did you: ☐ Configure servers ☐ Coordinate with IT ☐ Specify requirements - Server type/count: ____________________ - Your Linux experience level: ☐ Expert ☐ Proficient ☐ Basic ☐ Coordinated with experts
+West Elm "Photo Real" Initiative 50. "Deployed automation scripts that corrected 130+ model errors" - Did you: ☐ Write the scripts ☐ Spec them ☐ Deploy them ☐ Monitor results - What kind of errors? ____________________ - "Recovered three-week delivery gap" - explain: ____________________
+
+SECTION 4: Nike/Mindlance - Digital Creation Lead (Mar 2022 - Aug 2022)
+The "$2B Annual Revenue" Claim - Critical 51. "Led digital product creation for Nike Kids, supporting over $2B in annual revenue" - Is $2B: ☐ Total Nike Kids revenue ☐ Your projects' contribution ☐ Products you worked on - More accurate phrasing: ____________________ - What was your team's actual scope/contribution? ____________________
+Employment Details 52. Official title at Nike: ____________________ 53. Contract structure: ☐ Mindlance employee ☐ Contractor via Mindlance 54. Where did you work? ☐ Nike campus ☐ Remote ☐ Mindlance office
+Role Clarity 55. "Digital Creation Lead" suggests creative authority: - Did you: ☐ Create designs ☐ Approve designs ☐ Coordinate production ☐ Project manage - Who had final design approval? ____________________
+Team Structure 56. "Cross-functional teams of 12" - How many reported to you? ______ - How many did you coordinate? ______ - Who did you report to? (Title): ____________________
+Asset Creation vs. Coordination 57. For the 200+ SKUs and 500+ monthly assets: - Did you: ☐ Create assets yourself ☐ Coordinate their creation ☐ Track/report on assets - Tools you used personally: ____________________
+"98% On-Time Delivery" 58. This metric: - Measured how? ____________________ - Compared to what baseline? ____________________ - Your team's rate or Nike's target? ____________________
+"40% Reduction in Production Delays" 59. Specifically: - What changed? ____________________ - Measured over what period? ____________________ - Who measured this? ☐ You ☐ Manager ☐ Nike ☐ Estimated
+Database Visibility Initiatives 60. "Oversaw database visibility and milestone reporting initiatives in Smartsheets" - What does this mean in plain language? ____________________ - Did you: ☐ Build Smartsheets ☐ Use Smartsheets ☐ Generate reports
+
+SECTION 5: 15Five/Planet Technology - WordPress Development Team Manager (Oct 2020 - Mar 2022)
+Role Authority 61. Official title: ____________________ 62. Team of 6: How many directly reported to you? ______ 63. Reporting structure: - Back-end developers reported to: ☐ You ☐ Engineering manager - Content specialists reported to: ☐ You ☐ Marketing manager
+WordPress Management 64. Your WordPress work was: - ☐ Theme development ☐ Plugin development ☐ Content management ☐ Configuration ☐ All 65. "Managed WordPress and cPanel infrastructure" - Did you: ☐ Server administration ☐ Hosting management ☐ Content oversight - Were you responsible for uptime? ☐ Yes ☐ No
+Traffic & Scope 66. "40,000 monthly visitors" to 15five.com + 12 subdomains: - Is this an achievement or context? ☐ Achievement (grew from ___) ☐ Context (stable traffic) - Should this be kept in resume? ☐ Yes ☐ No ☐ Reframe as: ____________________
+Timeline Reduction 67. "Reduced content deployment timelines by 50%" - From what to what? (e.g., 4 days → 2 days): ____________________ - What specific changes drove this? ____________________ - Measured or estimated? ☐ Measured ☐ Estimated
+Content Efficiency 68. "Increased content efficiency by 10%" - What does this mean? ____________________ - How was it measured? ____________________
+"Master Data Record Systems" 69. What does this phrase mean in your work? - Actual implementation: ____________________ - Better phrasing: ____________________
+Accessibility Compliance 70. "98% accessibility compliance rating" - Who measured this? ☐ Internal audit ☐ Third-party tool ☐ Manual testing - Tool used: ____________________ - Is this: ☐ Your achievement ☐ Inherited ☐ Maintained
+"Reduced future remediation needs by 70%"
+How was this projected/measured? ____________________
+
+SECTION 6: Guaranty - Content Specialist (Sept 2013 - Mar 2020)
+Career Progression 72. Over 7 years, did you: - ☐ Same title entire time - ☐ Promoted (list titles/dates): ____________________ - ☐ Responsibilities evolved (describe): ____________________
+Company Revenue Context 73. "$100M+ annual revenue" - Is this: ☐ Achievement (you helped grow) ☐ Context (company size) - Should we remove or reframe? Suggestion: ____________________
+VR/AR Implementation 74. "360° VR and AR vehicle walkthroughs" - How many created total? ______ - "10% increase in customer engagement" - measured how? ____________________ - Better metric to use? ____________________
+WordPress Efficiency 75. "Improved update efficiency by 60%" - From what to what? ____________________ - What changed? ____________________
+Team Management 76. "Coordinated a team of 5 contractors" - Did they report to you? ☐ Yes ☐ No - Your role: ☐ Manager ☐ Coordinator ☐ Peer - How long? ☐ Entire tenure ☐ Specific projects
+Asset Production 77. "300+ assets per month" - Did you personally create all? ☐ Yes ☐ No (split: ______) - Types of assets: ____________________
+
+SECTION 7: Older Roles (Brief Mentions)
+Jawbone - Technical Support Program Manager 78. Employment dates: __________ to __________ 79. Official title: ____________________ 80. "45-person team" - did you: ☐ Manage directly ☐ Coordinate ☐ Support 81. "20% improvement in resolution times" - measured how? ____________________
+Oregon State University - IT Support Specialist 82. Employment dates: __________ to __________ 83. "500 faculty trained" - over what period? ____________________ 84. "95% user satisfaction" - measured how? ____________________
+Presentation Design Group - WordPress Developer 85. Employment dates: __________ to __________ 86. "40% website performance boost, 30% lead generation increase" - Measured how? ____________________ - How many client sites? ______
+
+SECTION 8: Technical Skills - Depth Assessment
+For each category, rate your expertise:
+Expert = Could train others, solve complex problems independently
+Proficient = Use regularly and effectively, need occasional reference
+Familiar = Have used, would need refresher for complex tasks
+Basic = Aware of, have tried, would need significant support
+AI & Automation
+Retrieval-Augmented Generation (RAG): ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Google Vertex AI: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+GPT-4 / Claude: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Copilot: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Midjourney: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Prompt Engineering: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Project Management Tools
+Jira: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic - Last used: ______
+Asana: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic - Last used: ______
+Wrike: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic - Last used: ______
+Microsoft Project: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic - Last used: ______
+Web & Development
+WordPress: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Can you: ☐ Develop themes ☐ Develop plugins ☐ Customize existing ☐ Content only
+HTML5/CSS3: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+JavaScript: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+GitHub: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Systems & Security
+PowerShell: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Can you write scripts from scratch? ☐ Yes ☐ With reference ☐ No
+Linux (Ubuntu/CentOS): ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+SentinelOne: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+WatchGuard: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Creative Tools
+Adobe Creative Cloud suite:
+Photoshop: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Illustrator: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+InDesign: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+Figma: ☐ Expert ☐ Proficient ☐ Familiar ☐ Basic
+
+SECTION 9: Overall Resume Strategy
+What types of roles are you targeting now?
+☐ Technical Project Manager
+☐ IT Manager
+☐ Digital Content Manager
+☐ Web Operations Manager
+☐ Other: ____________________
+What's your target industry?
+☐ Technology/SaaS
+☐ Legal/Professional Services
+☐ Retail/E-commerce
+☐ Public Sector
+☐ Any
+☐ Other: ____________________
+What salary range are you targeting? $__________ to $__________
+What concerns you most about your current resume? 
+What do you feel are your strongest selling points? 
+Any roles or experiences you want to emphasize more? ____________________
+Any roles or experiences you want to de-emphasize? ____________________
+
+SECTION 10: Final Verification
+Are there any claims in your current resume that make you uncomfortable when you read them? 
+If asked in an interview to elaborate on ANY bullet point, which ones would be hardest to explain in detail? 
+Have you ever been challenged on a resume claim in an interview? If so, which one? 
+
+Once you complete this form, I will:
+Identify the highest-impact revisions
+Rewrite each section for accuracy and strength
+Ensure consistency across all roles
+Optimize for ATS and recruiter scanning
+Create a version that you can defend confidently in any interview
+You can fill this out section by section if preferred—we can work iteratively starting with your most recent roles.
+
+
+:::::::::::
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼

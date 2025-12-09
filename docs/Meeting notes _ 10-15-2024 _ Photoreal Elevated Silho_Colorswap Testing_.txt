@@ -1,0 +1,717 @@
+Title: Meeting notes [ 10-15-2024 ] Photoreal Elevated Silho/Colorswap Testing…Created: 2024-10-15 5:26:33 PMModified: 2024-10-15 5:26:33 PM--------------------------------------------------Meeting notes [ 10-15-2024 ] Photoreal Elevated Silho/Colorswap Testing Sync / 2:00
+	
+ 
+Owned by William Newman
+
+just a moment ago
+23 min read
+Analytics
+
+
+
+ 
+Summary of 10/15 Meeting
+
+📝 "West Elm is priority" so the focus is to finalize swatches, rendering, and approvals to meet the 12/9 delivery date. 💡 The team is working on multiple projects simultaneously including PBK/PBT, Rejuvenation, and WSH, and needs to prioritize tasks and adjust timelines to ensure deadlines are met. 🌟 Communication and collaboration are crucial for the successful completion of these projects.
+ 
+outline 
+
+West Elm Project Status and Next Steps
+
+West Elm Spring Deliverables:
+a. 80 carryover swatches received, 13 spring swatches approved
+b. Final swatches due 10/25
+c. Final delivery of elevated color swap for spring and carryover due 12/9
+d. Client will launch without color swap if needed
+Work Orders:
+a. Work order A does not include all swatches
+b. 23,000 swatches ready for processing
+c. Additional work order to be sent out this week
+Rendering Progress:
+a. Spring textures approved, rendering can begin
+b. Jessica has started rendering and will send 20 for approval
+c. Goal is to render all current swatches by the end of the week
+d. Feedback expected early next week
+Swatch Approvals:
+a. Client needs to review swatches within one day of receipt
+b. Aubrey will send a list of approved swatches
+c. Rendering can begin as soon as swatches are approved
+Timeline for Remaining Swatches:
+a. Final texture date for all swatches: 10/25
+b. Last work order expected by 10/30
+c. Cutoff for receiving work orders to be determined
+Backlog:
+a. Backlog to be addressed after spring deliverables are complete
+b. Jessica will work with the team to determine a timeline for the backlog next month
+PBK/PBT Project Status and Next Steps
+
+Project Timeline:
+a. Timeline for the project is pending and due next Monday
+b. Project originally requested for August delivery, but scope was not provided
+c. Client wants to see the test sooner rather than later
+Filmic 2 Changes:
+a. Filmic 2 changes have been received
+Testing:
+a. This week's testing will continue through the week
+b. Testing is more extensive due to the number of assets and views
+Prioritization:
+a. Teams to be prioritized over PBK
+b. Both PBK and PBT will use the same assets
+Rejuvenation Project Status
+
+Project Status:
+a. Dates for testing sent to Manny
+b. Testing only for frame fill and lighting updates
+Technical Issue:
+a. Ticket sent to Ryan regarding scene functionality in render tech
+b. Ryan is addressing the issue and expects to have it resolved by the end of the week
+Timeline Adjustment:
+a. Manny's dates will be shifted by one week due to the technical issue
+WSH Project Status and Next Steps
+
+Project Priority:
+a. West Elm and WSH Home are top priorities
+b. WSH textures are needed to prevent a launch delay
+Elevated Silo Renders:
+a. 13 textures need confirmation for the final list
+b. Approximately 300 elevated silo renders are needed
+Textures:
+a. 9 textures received and need review, 3 are new for spring
+b. Stephanie is confirming the remaining swatches
+c. Work order will be sent for the 2 default textures now, and the remaining 13 once Stephanie confirms
+Scene Updates:
+a. Scene updates will be handled by Manny
+b. The same process used for Rejuvenation will be applied to WSH
+Timeline:
+a. WSH scene update to be prioritized over Rejuvenation
+b. Rejuvenation can be pushed back to November
+Filament Converter and Other Updates
+
+WSH Filament Converter Update:
+a. Update for Filmic 2 for WSH to be completed by next meeting
+Casegoods Swapper:
+a. AJ has a separate casegoods swapper
+Filament Converter Node Setup:
+a. Current setup uses nodes within the scene
+WSH Frame Refills:
+a. WSH is using a different shooting style for elevated silo renders, requiring confirmation from the client
+b. Client needs to confirm frame refill angles by the end of the week
+ 
+ 
+ 
+ 
+============
+Summary of Meeting Notes & Action Items
+
+📝 "We need those swatches, renderings, and approvals done by December 9th." The speaker is reviewing tasks and deadlines with the team, starting with the high-priority West Elm project.
+💡 "This one's a bit of a beast—18 assets in 4 views each, on white, wall, and floor—so it's more work than our usual tests" The team is facing a larger workload than usual on the PBK/PBT project.
+📅 "Let's discuss whether the WSH scene update takes priority over Rejuvenation." The team is adjusting timelines and prioritizing projects, considering the workload for each team member.
+💻 "Chris, can you check if AJ's casegood swapper is using the latest Filmic converter?" The team needs to ensure they are using the latest tools and software.
+🚧 "Ryan, can you confirm if the Filament converter part of the elevated render tool lets users choose where to pull the nodes from?" There are potential technical roadblocks and the team needs to troubleshoot them before moving forward.
+Action Items from Meeting Notes
+
+West Elm
+📅 Confirm the final texture date for all swatches with West Elm
+📅 Determine a cutoff date for receiving work orders from West Elm
+📅 Jessica will render all 80 West Elm swatches by the end of the week.
+📅 Jessica will send 20 West Elm swatches for approval right away.
+📅 Ask West Elm for another batch of swatches before 10/25
+📅 Marco will check the remaining West Elm swatches every Friday for any errors.
+📅 Marco will send a work order for the West Elm swatches that are fixed.
+📅 Discuss a timeline with Jessica for the West Elm backlog, aiming to start sometime in November.
+PBK/PBT
+📅 Finalize the PBK/PBT timeline by Monday, October 22nd.
+📅 Follow up on Thursday regarding the PBK/PBT testing that's already underway.
+🔍 Review the PBK assets and compare the margins to PBT.
+🔍 Decide if finishes need to be updated for PBK/PBT.
+Rejuvenation
+📅 Shift Manny's Rejuvenation test dates back one week.
+📅 Ryan needs to check the Rejuvenation ticket by Wednesday and confirm if the scene is working in the render tech.
+WSH
+📅 Stephanie needs to confirm the final list of 13 textures for the WSH Home elevated silo renders by the end of the week.
+🔍 Confirm with Stephanie that she has all the necessary paint swatches for WSH.
+📅 Send a work order to the textures team for the WSH Home list of 13 textures once it's confirmed.
+📅 Send a work order now for the 2 default WSH textures.
+📦 Send Manny everything he needs for the WSH scene updates.
+💬 Discuss with Manny if the WSH scene update should be prioritized over the Rejuvenation update.
+❔ Confirm with the WSH team if they want frame refills for the elevated silo renders.
+❔ Confirm with the WSH team if they want the elevated silo renders shot from the left with an angled back.
+Technical Updates & Questions
+🎨 Eric will turn around the two default textures for WSH as soon as he receives the scene and material details.
+📦 Send Eric the scene and material details for the two default WSH textures.
+📦 Eric will send Manny the link to the Rejuvenation shader setup for photoreal.
+📅 Eric will update Filmic 2 for WSH by next meeting.
+📅 Pauline will complete the converter update that Manny requested today.
+❔ Chris will check if AJ's casegood swapper is using the latest Filmic converter.
+❔ Ryan will confirm if the Filament converter part of the elevated render tool lets users choose where to pull the nodes from.
+❔ Confirm if the Filament converter is pulling the whole scene or just the nodes.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+📅 The team needs to finalize the West Elm swatches, rendering, and approvals to meet the 12/9 final delivery date. Currently, the team has received 80 carryover swatches from West Elm, and 13 spring swatches have been approved. The team needs to determine which swatches from work orders A and B can be rendered now. Jessica will render all 80 West Elm swatches by the end of the week and send 20 for approval. The final 20k swatches are expected by 10/25, and the team will ask for another batch before then to keep rendering moving forward. West Elm has stressed that they need to review swatches within a day of receiving them. The final texture date for all swatches needs to be confirmed with West Elm, and the team will determine a cutoff date for receiving work orders. Marco will check the remaining swatches every Friday for errors and send over a work order of those that are fixed. There is also a backlog of West Elm swatches to be addressed, and the team will work with Jessica to determine a timeline for starting this, sometime in November.
+🔍 The team is also working on projects for PBK/PBT, Rejuvenation, and WSH. For PBK/PBT, a timeline needs to be finalized by Monday, 10/22. The team will follow up on this Thursday regarding the PBK/PBT testing that's currently in progress. This is a larger than usual test due to 18 assets in 4 views each, on white, wall, and floor. It was determined that Teams would be prioritized first, and Nina has sent the final number of assets. The team needs to review the PBK assets for margins and compare them to the PBT assets. It also needs to be decided whether finishes need to be updated for PBK/PBT. For the Rejuvenation project, Manny will shift his test dates back by one week. Ryan needs to look at the Rejuvenation ticket by Wednesday to determine if the scene is working in the render tech so Manny can proceed.
+🏡 The final project being worked on is for WSH. Stephanie needs to confirm the final list of 13 textures for the WSH Home elevated silo renders by the end of the week. The team also needs to confirm with Stephanie that she has all the necessary paint swatches. Once the list of 13 textures is confirmed, a work order will be sent to the textures team. A work order for the 2 default textures for WSH will be sent now. All the information Manny needs for the scene updates will be sent to him. The team will discuss with Manny if the WSH scene update should be prioritized over the Rejuvenation update. The WSH team needs to confirm whether they want frame refills for the elevated silo renders shot from the left with an angled back, and examples for each asset type will be sent for review. Confirmation on this is needed by the end of the week.
+💻 There are several technical questions and updates that need to be addressed. Eric will turn around the two default textures for WSH as soon as he receives the scene and material details, which will be sent to him. Eric will also send Manny the link to the Rejuvenation shader setup for photoreal and update Filmic 2 for WSH by next meeting. Pauline will complete the converter update that Manny requested today. Chris will confirm if AJ's casegood swapper is using the latest Filmic converter. Ryan will confirm if the Filament converter part of the elevated render tool allows users to specify where to pull the nodes from. The team needs to confirm if the Filament converter is pulling the whole scene or just the nodes.
+ 
+ 
+ 
+ 
+ 
+All right, let's get organized and figure out our priorities. First things first: West Elm. We need those swatches, renderings, and approvals done by December 9th. The good news is we already have 80 carryover swatches from West Elm, and 13 spring swatches have been approved. Jessica will be a rockstar and render all 80 West Elm swatches by the end of the week, with 20 going out for approval right away. We're expecting the final 20k swatches by October 25th, and to keep things moving, we'll ask West Elm for another batch before then. Just a heads up, they've emphasized that they need to review swatches within a day, so we need to be ready to roll. We still need to confirm the final texture date for all swatches with West Elm and figure out a cutoff date for receiving work orders. Marco will check the remaining swatches every Friday for any errors and send a work order for the fixed ones. On top of all that, we have a backlog of West Elm swatches that we need to tackle. We'll chat with Jessica about a timeline for that, aiming for sometime in November.
+Next up, we've got PBK/PBT, Rejuvenation, and WSH. For PBK/PBT, we need that timeline locked in by Monday, October 22nd. We'll circle back on Thursday about the PBK/PBT testing that's already underway. This one's a bit of a beast—18 assets in 4 views each, on white, wall, and floor—so it's more work than our usual tests. We've decided to prioritize Teams first, and Nina has sent over the final asset count. Let's take a look at those PBK assets and see how the margins compare to PBT. We also need to decide if we're updating finishes for PBK/PBT.
+Moving on to Rejuvenation, we'll shift Manny's test dates back a week. Ryan, we need you to check that Rejuvenation ticket by Wednesday and let us know if the scene is working in the render tech so Manny can get started.
+Last but not least, WSH. Stephanie, can you please confirm that final list of 13 textures for the WSH Home elevated silo renders by the end of the week? And double-check that you have all the necessary paint swatches. Once we have that list, we'll get a work order sent to the textures team. We'll send a separate work order for the 2 default WSH textures now. Manny, we'll send you everything you need for those scene updates. Let's discuss whether the WSH scene update takes priority over Rejuvenation. WSH team, we need you to confirm if you want frame refills for those elevated silo renders. We're talking shooting them from the left with an angled back. I've sent examples for each asset type, so let me know if those work or send a link to your site for reference. We need confirmation on this by the end of the week.
+Now for the tech stuff. Eric, as soon as you get the scene and material details, go ahead and turn around those two default textures for WSH. I'll send those over to you. Also, could you send Manny the link to the Rejuvenation shader setup for photoreal and have that Filmic 2 update for WSH done by next meeting? Pauline, please wrap up that converter update that Manny requested today. Chris, can you check if AJ's casegood swapper is using the latest Filmic converter? Ryan, can you confirm if the Filament converter part of the elevated render tool lets users choose where to pull the nodes from? We need to know if the Filament converter is pulling the whole scene or just the nodes.
+ 
+ 
+ 
+ 
+ 
+ 
+////
+ 
+for the most part. All right, so let's just start off. Cat, I know last time we talked, we talked about like priorities and stuff, kind of what's going on. I personally am at a little bit of a kind of a hard time understanding kind of what we're going to be tackling, kind of how. So,
+ 
+okay. So, West Elm is priority.
+ 
+West. Yeah. And where that stands right now, it's still the texture thing. We have some
+ 
+just met with them. Right now, we received 80 carryover swatches. 13 of them 13 spring swatches are approved.
+ 
+13 spring.
+ 
+Um and then 10:25 is when they'll send over the final swatches.
+ 
+They're looking for a 129 final delivery date of elevated color swap, but depending on if we receive all the swatches by 10:25 like approval basically and everything. They're fine with launching without the color swap if it's needed.
+ 
+129 final elevated color swap. That's spring and the carryover.
+ 
+That's spring carryover. We're going to set up separate timelines. They want to prioritize spring only.
+ 
+Elevated color swap. The backlog and weight.
+ 
+Okay. And that's spring. Um I know we have one work order, but you said it's not everything, right?
+ 
+And we need the textures for So
+ 
+yeah, the spring textures are all approved.
+ 
+So we can send or we can at least
+ 
+you can start rendering
+ 
+for that if the work order. So the work order should be figured out. Um let me check real quick. Um if not we need to follow up.
+ 
+Yeah, I see we had one that Luke sent a so I can definitely pass through that. work order A doesn't have all the swatches of fruit. I think
+ 
+start at least out.
+ 
+There's looks like the there's 23K that they can process.
+ 
+Let me ask Luke and Marco if they're going to process those. Those are the new textures and we can start rendering now.
+ 
+Okay. Um is the B2B different? Same kind of thing.
+ 
+Uh that What's on the B2B? Is that upholstery? I haven't really passed through.
+ 
+What textures are on those? What is that?
+ 
+Oh, yeah.
+ 
+64.
+ 
+Are any of those the new spring textures. If they are, you can start rendering those.
+ 
+A lot of them look like old
+ 
+older ones. Then you have to wait until we receive them all. You've received 80.
+ 
+I don't know if any of the 80 are on this list.
+ 
+Okay. Now, um would you want me to go through the spring elevated and send you what is on them so that we can like go back to them?
+ 
+No. Cuz the they're planning to have everything done by the 25th.
+ 
+That's everything to us. though. So, we still need like a couple weeks time to go through everything and send for approvals, right? And we're just going to be rolling, rendering, and approving.
+ 
+They've um they've stressed the fact that they need to review within like a day.
+ 
+So, that seems to be the priority. They did some for spring and they were able to get feedback right after.
+ 
+All right. So, we have these two work orders. We have work order A, work order B. Um action item for myself is to pass through these and see what we can start rendering now and plan that out. Um, and then it sounds like we have another 20k that can probably get sent out in a work order sometime this week.
+ 
+I'm asking if we can process more. I need them to check the errors to see if any of those we can fix or if there's anything blocking more to get sent over. Okay.
+ 
+Um,
+ 
+do you want it by end of week?
+ 
+If we can.
+ 
+Yeah. that end week 12:18 or 10:18, sorry. Um, also just to keep us aligned with how kind of some of the other meetings are going, I'm setting up um confluence page with meeting notes. So, going forward, I'll start uh publishing meeting minutes and sending them out email just kind of more visibility into, you know, my own notes. Um, but yeah, I'm setting that up. now. So, it's an action item for myself and then by next Thursday I'll have that all good to go so that we can all
+ 
+start. Cool. Um, so West Spring, I'll pass through that. We got the other work order hopefully by the end of this week. Um, 129 final delivery and that's priority one. Okay.
+ 
+Um, so 10:25 for final swatches. That means that the last of the SKS that can get processed maybe sometime last week for another work order. I'm sure because after those textures will there be another work order?
+ 
+Yeah,
+ 
+there is 80k sitting in theirs.
+ 
+Okay. So 25 final texture date maybe sometime mid by like the 30th we get the last if they fix the errors. The errors I think are all on westm side except for the ones that were um approved textures that we were waiting on approval on.
+ 
+We'll just hold off for that for the final.
+ 
+I could just ask Marco to check every Friday.
+ 
+Okay.
+ 
+And send over a work order at this point.
+ 
+We're going to have to cut it though at some point, right? So like
+ 
+let me ask like we need a big one.
+ 
+What's the What's the cut off date to receive a work order by?
+ 
+Let's see what the models. 129 is
+ 
+that's even before their D1
+ 
+is it?
+ 
+Well, oh I guess now it kind of lines up with D1 final delivery actually. It's a week after. Um last day I think it's past date. was it
+ 
+9:27 we pushed back for color swap for D1. I mean what's last 10 10 would be D2s technically. Let me ask if any more errors are needed for D1
+ 
+11:15
+ 
+we need to get fixed.
+ 
+Yeah, technically we would be out of scope, but I mean we'll still push for it and then priority. Um
+ 
+I think regardless you got to wait for tech approval.
+ 
+That's going to be tough.
+ 
+No, we'll just do what we did for main. Once it's approved, you start rendering.
+ 
+You just need the list. Every time we approve something, Aubrey will send the list over once. approved.
+ 
+Customer approved.
+ 
+Okay. Um
+ 
+uh Jessica's rendering, right?
+ 
+That's
+ 
+um the 80 that we have now. I think last we talked, Chissa, you said you might be able to start on it this week.
+ 
+I already set 20 for approval.
+ 
+Awesome.
+ 
+I'm planning on getting them all done this week.
+ 
+Sweet.
+ 
+I only saw 74 unique textures in there. Um but I'll give it one more pass. Okay, 74. You saw you sent 20 in for approvals and the rest by the end of this week.
+ 
+And then feedback might break it into early next week.
+ 
+Yeah, I'm sure. Makes sense. And then it sounds like we'll be getting more anyway as
+ 
+What's the rate? Is it um 20 textures in a couple days to send over? like 20 a day.
+ 
+Oh, 20 a day.
+ 
+Mhm.
+ 
+Okay.
+ 
+Yeah, it's like 80
+ 
+because we got a head start with the previous swatches,
+ 
+right?
+ 
+So, these new swatches, I'm just um looking at our old renders and color correcting
+ 
+based on so it's going a little faster than just doing it from scratch.
+ 
+Okay.
+ 
+That means that everything she does have now by the end of this week will be sent. So, if we can get another batch before the 25th, that would help us roll.
+ 
+We asked them to roll send it over to us as they have they will be so we can start sending them over as quickly as we can.
+ 
+Um, cool. So, um, that's about it. The rest of those UVB fixes for Vanessa, I just met with Tam and Jesus today. They said they're still good for what was plotted out for the next couple weeks to finish all those. It's like 480. Um they said they're still on track. So I'll keep following that as well. Um but next month is going to be just really rendering approvals just rolling.
+ 
+We're just going to keep going.
+ 
+Yeah.
+ 
+Um all right. So that's West Film. Does anybody else have anything for West?
+ 
+You can probably line up the backlog until after like the D1 spring. It's probably
+ 
+so after 129
+ 
+maybe we can start.
+ 
+Yeah,
+ 
+we'll probably roll something sooner than that.
+ 
+Yeah, if you want to look into it with Jessica since it's pretty big.
+ 
+So item figure out rolling backlog Jessica sometime before around the 12 days. So, sometime next month hopefully. Okay. Um that this Thursday. Um anything else for West?
+ 
+Good. Good.
+ 
+Cool. Um so, next we were talking about PDK, PDT, the case. Good stuff. I feel like we kind of met around that for the most part yesterday, right? So,
+ 
+you're still pending a timeline from me by next month. This coming Monday.
+ 
+This coming Monday. And you were still waiting on the filmic 2 changes?
+ 
+No, we just got it. Chris just sent it to me.
+ 
+Sweet. Awesome. Um, and you're still with all year for this week, right?
+ 
+Yeah.
+ 
+And that looks like it's still going to be this whole week, right?
+ 
+Yeah.
+ 
+Okay. So, we'll just follow back up on that uh this Thursday meeting.
+ 
+I just need timeline hopefully by Monday.
+ 
+Yeah, that one's just a bigger test than normal because it's 18 assets. four views
+ 
+for on white and wall and floor. So, it's double the work order. So, it's like 288 renders. Typically, the um the normal testing is what like three assets, small, medium, large. But because this has 18 mixed um I just have to organize, see which ones I could just test for frame fill at least. Um so, it's a little bigger than normal, but I'll figure it out by the next time we wait. How many new assets are there that were not on the original or were not a part of um Nina's original test.
+ 
+You have a whole other brand coming in.
+ 
+Oh, okay. Um Okay. So, it's like probably double.
+ 
+Mhm.
+ 
+What's um like the worst um the latest you would need those? Okay. Is this still a Q4 thing?
+ 
+Yeah.
+ 
+I didn't commit because they weren't willing to give me scope.
+ 
+I told them no commitment on when we can launch these. So, This is still something which we're looking into. We can't even do
+ 
+um they want to see it sooner than later. Technically, they wanted it in August.
+ 
+If this is um two um PBK and PBT and can it have two different due dates
+ 
+test? Okay. Like hit one at a time.
+ 
+I'd say do teams first.
+ 
+Okay.
+ 
+And they're both the same. So roughly
+ 
+Nina sent over the new Go ahead and double check the amount. She sent them over.
+ 
+When did she?
+ 
+This morning, I think she should have. She finished it up today. Those
+ 
+um All right. But you said you could probably have an idea for the timeline by next meeting.
+ 
+Yeah, I just uh was overtaken by the bathroom today.
+ 
+Totally understand. Um Okay, cool. PBK, PBT, anything else?
+ 
+West bathroom. Sound like I was in the bathroom. by the
+ 
+confidence s*** that you're writing in a meeting. Shim was in the bathroom all day.
+ 
+Um, okay. Uh,
+ 
+wait, I guess If we're if we're focus if we're doing PBT first um so the first set of this whole work order these assets were the ones that I was already running. Um
+ 
+I don't think there were any margin callouts so I don't think that'll be an issue that you have to deal with but there were lighting call outs. So obviously that'll still be a a thing that we need to do.
+ 
+The margins are probably about the same because they're all like square shaped rectangles and nothing crazy.
+ 
+Yeah. Yeah. I I haven't looked at the PBK stuff, but yeah, it'll probably be similar.
+ 
+And then as far as like updating finishes and all that, we're still We don't know.
+ 
+Yeah, we need to see it in full, too.
+ 
+Yeah. Okay. All righty. And let's move on to rejuvenation now. So, rejuvenation, I seen that Manny sent you dates for for his test.
+ 
+Yeah, that's just for fill and make sure there's nothing needed for the lighting to be updated.
+ 
+Okay.
+ 
+Other than that, that's all we're doing.
+ 
+Uh there is something holding that. Uh about a week ago, I um sent out a ticket to Ryan so I can make sure that the scene works in the render tech. Uh he hasn't closed the ticket, so I have to sync up back with him to see if he actually pulled it through or else I can't really start
+ 
+Yeah, he usually Hey Ryan, did you catch Manny's uh Manny's question?
+ 
+Well, um
+ 
+we're not here. Just give us a second. All right. Sorry about
+ 
+that called when someone attacks your computer.
+ 
+Oh, raids.
+ 
+Oh, the other weird like
+ 
+Yeah, D. Das got
+ 
+Hello, Ryan. Are you there?
+ 
+Yeah.
+ 
+Okay. Thank you so much. Sorry about that. Um, did you catch Manny's question?
+ 
+Um, not quite. It's kind of hard.
+ 
+Oh, here. Let me
+ 
+So, I don't know u if you were able to uh look into the ticket that was uh sent to you last week. about the rejuvenation photo.
+ 
+Oh, um yeah, the um I was in the middle of that thing. I think the shadow part, but um I think the job itself is still failing, so I need to take a look at it some more. Um sorry, I just distracted with other things.
+ 
+No worries. Um do you have an idea of when you could take a look at it just so we can we might need to adjust our dates uh for Manny? Uh, based off of that,
+ 
+I'm sure you I'm sure you got priorities.
+ 
+I didn't send rejuvenation the date yet, so I got
+ 
+uh Do you have an idea, Brian, when you can get to it? I'm sure.
+ 
+Uh, I can I can try to get it done by like super good.
+ 
+Does that work?
+ 
+Yeah, that's fine.
+ 
+Just shift his dates based on shift week.
+ 
+Yeah,
+ 
+that works.
+ 
+Okay. Thanks, Ryan.
+ 
+Sorry about that.
+ 
+It's all good. I'm sure Okay. Sorry. All righty. So, anything else for rejuvenation while we're on that? Good. All right. And next off, we have WSH. Okay. What else do we need? Don't know why I did that. Rolling right there. Um, I set up tickets for WSH. I don't know if you seen
+ 
+I don't think I did. Did you tag me in anything? I did.
+ 
+That's probably why.
+ 
+Um, so WSH, how is this kind of landing for so
+ 
+priority
+ 
+Westme and home? home are probably the two priorities because it's going to block their launch if we don't do their their textures. So for home it's elevated sillow. It's only 13 textures. We're just double confirming the final list of textures uh because they requested everything in air table this week. Um so for them it is a I think it's around a little under 300 elevated solo renders that are going to be needed. Um nine of the textures we should have received just needs to download and review. Three of them are new for spring. Um but Stephanie might have everything. So I'm check having her double check the list that she has the remaining texture or swatch swatches of paint.
+ 
+And this is their test or is this their spring?
+ 
+This is their spring.
+ 
+So it's going to come with their new spring assets too
+ 
+only for elevated silo. We're not committed to doing elevated color swap because it's too too many textures to do on top of PV and um scene updates and stuff like that.
+ 
+Scene updates we will start working on with Manny. I think I sent Manny everything.
+ 
+We're going to do the same thing as rejuvenation.
+ 
+Are we testing with photoreal textures?
+ 
+Yes. So that's the work order I need to pass over. I need Stephanie to confirm that these are the final textures, the ones I received an email. So once she confirms that, then I can send over textures team 13 textures.
+ 
+Okay.
+ 
+And then the two that we wanted to use as like defaults or should we just pick from that list? We can stick with the two.
+ 
+Yeah, those are probably easier. Or else you're going to be using like a leather black.
+ 
+Yeah,
+ 
+that's a bad test.
+ 
+Yeah, that one. So, actually, I'll send the work order over for just the two defaults now.
+ 
+And then I'll add the remaining 13 to it once Stephanie reviews.
+ 
+Okay. And we're going to want this um this scene update probably before rejuvenation scene update or it sounds like rejuvenation is going to be ready before WSH even though WH is priority.
+ 
+More of a question for Manny in terms of timeline. Do we want to adjust rejuvenation to put home first or
+ 
+you mentioned that rejuvenation you didn't even
+ 
+I can they didn't want to like do all this until next year, right?
+ 
+Yeah.
+ 
+So we can definitely push it back as much as you need.
+ 
+I wouldn't mean
+ 
+as much as you need.
+ 
+Yeah. Yeah. I just wouldn't like sometime in November probably to send over if we can. We can do rolling delivery if we need to. So if a few sent start reviewing.
+ 
+Sure.
+ 
+Because they know they're only checking it for frame fill
+ 
+and that nothing just looks egregious
+ 
+for rejuvenation.
+ 
+Yeah.
+ 
+For WSH, you're going to need the actual photo textures to be ready before you even do the scene setup.
+ 
+Yeah.
+ 
+Okay. So,
+ 
+I'll send those over.
+ 
+So, rejuvenation. Depends on how fast we can knock the 13 out, but
+ 
+just two textures for the test.
+ 
+Oh, just two for the test. Okay.
+ 
+Two textures for the test, 13 actual textures for the launch.
+ 
+Um is how does uh can you guys turn those two default textures around?
+ 
+Oh, that'll be me.
+ 
+Yeah. Um I should be able to take care of those as soon as possible.
+ 
+Okay.
+ 
+Just let me know which which two and um as long as I have the right scene, I can take care of the update.
+ 
+Okay. So, it sounds like we want to swap WSH and start that for Manny before.
+ 
+Yeah, we can push out rejuvenation timeline.
+ 
+Yep.
+ 
+WSH you can just use the same rejuvenation shader setup for photore.
+ 
+Okay. Oh, would you mind shooting me the link to the material? Yeah. Cool. Thank you.
+ 
+Um, can you can Eric have that? Uh, by next meeting?
+ 
+Yeah, I don't have any meetings after. Well, I have one more meeting.
+ 
+Yeah, sure.
+ 
+One more meeting and then we're end of day.
+ 
+Well, when do you guys want the um test by test renders?
+ 
+We don't really have a timeline yet because I was waiting for you. We haven't built out anything.
+ 
+We literally just started putting it together yesterday.
+ 
+If we want to line up with spring node, it would be helpful to at least get Manny started by next week. just so we can get that's
+ 
+Yeah, I can I can I'll try to get them in by the end of the day tomorrow if that's fine.
+ 
+Yeah, that works with you.
+ 
+Cool.
+ 
+Yeah, Pauline and um and Manny also asked me to make one update to the converter for some that shouldn't take more than a day or two. I want to have it done today, but as soon as I went back to my desk, I picked up a bunch of other stuff. So, I think I told Mandy I'll have it done in like an hour.
+ 
+That just means a week.
+ 
+Yeah.
+ 
+Um
+ 
+Chris, well I need a um for the case good one. Um AJ has his own case good swapper. Um well I need to think about that using the latest filming converter.
+ 
+We you can specify where it's pulling the nodes from, right? Is that is that the main thing that we need to make sure is correct?
+ 
+The composing node tree looks
+ 
+I don't know how you're swap or what?
+ 
+I mean, it's the same as the elevated
+ 
+Okay. Um, is it just is it pulling the whole scene or is it just pulling the nodes?
+ 
+Um, I guess it's a question for Ryan. Um, for the uh what is it? The filament converter part of the elevated render tool. Um, you you can specify in your local settings where to pull the nodes from the filament converter node setup from. Is that right? Um, if you you know that part that I'm talking about Yes. Yeah, this is I mean I know I know we did have some functionality to be able to import the nodes, but I don't know if we're currently using that in the uh in the current filmic process.
+ 
+Oh, okay.
+ 
+I think right now this uses whatever's in the scene right now.
+ 
+Oh, okay. So then Okay, then it's fine.
+ 
+Yeah, it should be a should be the same. Yeah. Um, for the two textures, do you need it in a work order? Does it? Oh, I sent you the names. Okay,
+ 
+that's fine. I just need to know the names and I just need the names, the the scene, and the material. I'll be fine.
+ 
+The scene is
+ 
+I'll send this. Sounds good.
+ 
+And uh, for the update for filming too for WSH, um, is that something you could maybe have by the next meeting?
+ 
+Yeah, definitely by the next meeting.
+ 
+Okay, cool.
+ 
+Um, from Williams home, I'm missing the frame. refills. So, I looked on their site yesterday, we there's some since we're doing elevated solo for them, I noticed that the way that they're shooting is they're showing it
+ 
+Oh, right.
+ 
+that way, left instead of right, including the back is spaced like angled right and not like the back by itself. So, we I need them to confirm this is how they want these elevated sillows done. Um, and I sent them examples of what I pulled for each of these asset types. They just need to confirm those are correct or just send me a link to their site and I can pull any references from Annie. So, they've they responded to the the email. They tagged the right person that needs to review. So, hopefully I had to ask by end of week to get that.
+ 
+And that's the second part of the test. So, they have a little bit of time because we have to get the lighting proof first.
+ 
+Okay. And and it's still four views. It's just we're just changing the angles on them.
+ 
+Okay.
+ 
+Yeah, they they look like some of them had five, but I just offered four.
+ 
+Yeah, that's a lot easier.
+ 
+Didn't mention anything on it. And we don't have to wait for that for any initials.
+ 
+No, the initial one he can just use whatever we have set up. Just it's just reviewing.
+ 
+Righty. Um, last edge leaves PV. How does PV kind of stand without
+
+
+
+
+
+
+

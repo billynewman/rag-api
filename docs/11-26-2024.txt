@@ -1,0 +1,374 @@
+Title: 11-26-2024Created: 2024-11-26 3:45:49 AMModified: 2024-11-27 2:20:37 PM--------------------------------------------------11-26-2024
+
+
+all of this is a distraction from applying to art director jobs in seattle and LA. I need to focus on the adult money outcome. 
+content is fake fun. 
+Yes I need the podcasts and blog posts. I can do a small amount of good edits to this part of my site and complete a 2025 update. 
+
+however. I need to spare significant time to apply and write letters for networking to job locations for wphoto contract 1099 and other. 
+I should review this. I need to train on jira. and other software. but again. 
+
+no distraction/// how to get direct traction. for CEO billy. 
+
+
+
+
+[ I am currently at prince coffee at 7:15 in the eveing . i made these notes. I worked on my web site. billy.photo. 
+I have edited text. I am writing this on the thinkpad. Tryting to run linux out on the go. pass word manager and clipboad are hickups. but getting better with proton pass and learning the clipboard manager in linux mx. need to set up hotkeys for JP1 JP2 prompts. 
+
+Looking at the bio page. and the about billy page. I see many flaws. I need to change the bio to about. overall its way better. 
+
+no links work right on the about page.  again correct draft problem with external links going to dead ends 
+then change billy.photo to redirect to bnp.com/about
+internal links and landing pages.
+maybe 1 page with a scroll and hotlinks . just a stack of photos and 1 sentence. hot link from bio/ no external. 
+nike hhs asus rare beauty apple william sonoma chevy newmar landscape portrait wedding scholarship outdoor 
+360 landing page/  the best 2 or 3 and a link?  Lightning store rename. ? 
+/copy page to page
+work bio section rewrite and clarify 
+personal rewrite and clarify
+select images for linkedin. 1 image at least from each. 
+Kms section write and link to photo showcase
+record video intro and upload direct to site player. 
+get screenshots in notes today. 
+work career landing page - photos on it. with links. 
+build less landing pages. 
+
+Summary:
+📸 I'm a photographer, author, and podcaster working to rebuild my professional portfolio and online presence across multiple platforms.
+
+💻 I'm exploring using Anthropic's Claude AI to help with text editing, document creation, and potentially accelerating my writing process.
+
+🌲 I'm considering writing books about photography, focusing on themes like wilderness experiences, creative processes, gear, and editing techniques.
+
+📝 I'm in the process of revising my professional bio, being mindful of avoiding exaggerations and presenting an authentic representation of my career.
+💼 I'm strategically planning two potential career paths: pursuing 1099 media work and seeking W2 web/content management positions.
+🖥️ I'm working on website upgrades, including creating landing pages, rebuilding site sections, and implementing dark/white mode designs.
+💾 I'm addressing data storage and backup challenges, looking to consolidate and secure my photo and video archives.
+🎥 I'm interested in creating content like video tutorials, podcast segments, and introductory biographical videos.
+🔗 I'm focusing on technical website improvements, including anchor links and reorganizing text for billingmanphoto.com and wphoto.co.
+🚀 I'm committed to professional growth, positioning myself as a dynamic, multi-skilled creative professional.
+
+
+Action Items:
+1 🖼️ Duplicate photo portfolio pages for landing sites
+2 📝 Edit writing paragraphs to organize sentences effectively
+3 🚗 Prepare for car insurance
+4 📘 Develop book concept about photography, creativity, and gear
+5 🌐 Rebuild website with new landing pages
+6 💡 Create funding page
+7 📸 Add photos from Apple Outform project
+8 🖥️ Retrieve Google Project and ACES project photos
+9 💾 Purchase M2 storage SSD (512GB for $60 or 1TB for $100)
+10 🔧 Upgrade PC with M2 mini and SSD
+11 💽 Back up data from 8TB to 4TB hard drive
+12 📦 Consolidate photo and video storage into single zone
+13 🎥 Record interior test video
+14 🎙️ Create podcast content segments
+15 📹 Record video introductions/bio takes
+16 🎬 Extract 10-minute segments from "Get Out There" podcast
+17 🌐 Figure out how to create anchor links
+18 🔍 Reorganize text for billingmanphoto.com
+19 🌐 Reorganize text for wphoto.co
+20 📝 Troubleshoot website plugin issues
+21 💸 Create donation landing page for Redwood Center
+22 🖼️ Add gray screen photograph to website
+23 📷 Find and select three photographs in Lightroom
+24 📸 Locate photographs in WordPress
+25 🎂 Plan visit to see mom for birthday
+26 📊 Review and update professional credentials
+27 💼 Research 1099 consulting opportunities
+28 🔍 Explore W2 web/content manager positions
+29 📈 Develop strategy for selling potential list of 17,000-20,000 items
+30 🌐 Implement Apple-style website design
+31 📝 Refine professional bio
+32 🎥 Practice video recording techniques
+33 🔗 Improve website navigation
+34 📸 Organize and catalog existing photography projects
+35 💾 Evaluate current photo storage system
+36 🖥️ Check and resolve potential data backup risks
+37 📝 Write draft chapters for photography book
+38 🎙️ Plan podcast content structure
+39 🌐 Update personal website portfolio
+40 📊 Create content categorization system
+41 🔍 Research photography gear and editing techniques
+42 💼 Network for potential work opportunities
+43 🖼️ Curate selection of best photographs
+44 📝 Draft book outline about creative process
+45 🌐 Optimize website for mobile viewing
+46 💡 Develop personal branding strategy
+47 📸 Document workflow for photography projects
+48 🎥 Plan workshop content
+49 💾 Implement comprehensive data backup strategy
+50 🚀 Create professional development roadmap
+
+
+🌅 Professional Identity and Creative Journey
+Thesis: My professional identity is a multifaceted tapestry of creativity, spanning photography, writing, podcasting, and filmmaking.
+As a photographer based in Oregon, my career trajectory took an unexpected turn during the pandemic, transforming from a part-time visual storyteller to a diverse media professional. I'm not just confined to a single medium, but rather a creative worker who weaves stories through various artistic channels – capturing moments, sharing experiences, and exploring the intersection of creativity and technology.
+
+
+🚀 Technological Exploration and Writing Partnership
+Thesis: Emerging AI technologies like Claude are revolutionizing my approach to writing and content creation.
+I've been experimenting with Anthropic's Claude AI as a writing partner, discovering its potential to streamline document creation and enhance natural language processing. The AI's ability to generate more precise, fact-focused content suggests a breakthrough in my writing workflow, offering a more efficient approach to rapidly developing written materials.
+
+
+📚 Book Project and Creative Vision
+Thesis: My evolving book concept reflects a deep exploration of photography as a creative medium and life experience.
+I'm conceptualizing a book that goes beyond traditional photography guides, aiming to capture the essence of visual storytelling. The project will likely encompass multiple themes: the creative process of photography, gear and equipment insights, editing techniques, and personal experiences of traveling and capturing moments. My vision is to create a comprehensive work that explores photography not just as a technical skill, but as a form of artistic expression and personal journey.
+
+
+💼 Career Strategy and Professional Development
+Thesis: I'm strategically navigating my professional landscape by exploring diverse work opportunities and personal branding.
+My current focus involves two primary career paths: pursuing 1099 media consulting work and seeking W2 positions as a web or content manager. I'm actively working to position myself as a dynamic professional, carefully crafting my biographical narrative to reflect my capabilities without exaggeration. The goal is to establish a credible, authentic professional identity that showcases my skills and potential.
+
+
+🖥️ Digital Infrastructure and Online Presence
+Thesis: Rebuilding and optimizing my digital platforms is crucial to presenting my professional narrative.
+I'm undertaking a comprehensive website redesign, focusing on creating effective landing pages, implementing modern design elements like dark and white modes, and reorganizing content for billingmanphoto.com and wphoto.co. This digital renovation involves technical challenges like creating anchor links, consolidating photo archives, and ensuring a seamless, professional online representation.
+
+
+💾 Technical Challenges and Personal Management
+Thesis: Addressing technical infrastructure and data management is a critical aspect of my professional workflow.
+Data storage and backup have become a significant focus. I'm investigating options like purchasing M2 storage SSDs, consolidating photo and video archives, and implementing robust backup strategies. This process involves not just technical solutions, but also a methodical approach to organizing and protecting my creative assets.
+
+
+🎥 Content Creation and Storytelling Strategies
+Thesis: Expanding my creative output through multiple media formats is key to my professional growth.
+I'm exploring various content creation avenues, including video tutorials, podcast segments, and introductory biographical videos. The goal is to develop versatile storytelling methods that showcase my skills across different platforms, from live streams to edited podcast extracts.
+
+
+🌟 Personal Reflection and Future Vision
+Thesis: My professional journey is defined by continuous learning, adaptation, and authentic self-representation.
+While navigating these various projects and challenges, I remain committed to maintaining authenticity. Each step – whether it's refining my website, exploring new work opportunities, or developing creative projects – is part of a broader journey of personal and professional growth. I'm focused on creating meaningful work that reflects my true capabilities and creative vision.
+
+
+
+
+
+📸 Professional Identity Overview
+Key Idea: Multifaceted creative professional
+a. Photographer in Oregon
+b. Career disrupted by pandemic
+c. Diverse roles: photographer, author, podcaster, filmmaker
+d. Self-description: creative worker developing multiple media projects
+
+
+💻 AI Writing Collaboration
+Key Idea: Exploring AI as a writing tool
+a. Using Anthropic's Claude AI for document creation
+b. Seeking improved natural language processing
+c. Potential breakthrough in writing efficiency
+d. Noting AI's ability to generate more concise, fact-focused content
+
+
+📚 Book Project Conceptualization
+Key Idea: Developing comprehensive photography book
+a. Exploring themes of creativity and photography
+b. Potential book sections:
+
+
+Wilderness and outdoor experiences
+Photography techniques
+Gear and equipment
+Creative process
+Editing processes
+c. Uncertainty about final book structure
+d. Desire to create meaningful, authentic content
+
+
+💼 Career Strategic Planning
+Key Idea: Two-pronged professional approach
+a. 1099 media consulting opportunities
+b. W2 web/content manager positions
+c. Goals:
+
+
+Establish professional credibility
+Diversify income streams
+Create sustainable career path
+d. Addressing potential IRS concerns
+e. Positioning self as a full-capable professional
+
+
+🖥️ Digital Infrastructure Development
+Key Idea: Website and online presence optimization
+a. Website redesign priorities:
+
+
+Landing pages
+Portfolio showcase
+Dark/white mode implementation
+b. Technical challenges:
+Anchor link creation
+Text reorganization
+Plugin troubleshooting
+c. Platform targets:
+billingmanphoto.com
+wphoto.co
+
+
+💾 Data Management and Technical Infrastructure
+Key Idea: Comprehensive data storage strategy
+a. Hardware upgrades:
+
+
+M2 storage SSD options
+Hard drive backup considerations
+b. Photo and video archive consolidation
+c. Data backup risk mitigation
+d. Storage system optimization
+
+
+🎥 Content Creation Strategy
+Key Idea: Multimedia content development
+a. Video content plans:
+
+
+Tutorial recordings
+Interior tests
+Biographical introductions
+b. Podcast strategy:
+Extracting segments from "Get Out There"
+Creating shorter content pieces
+c. Workshop and live stream potential
+
+
+📝 Professional Branding
+Key Idea: Crafting authentic professional narrative
+a. Bio refinement
+
+
+Avoiding exaggeration
+Highlighting authentic experiences
+b. Personal storytelling approach
+c. Positioning as dynamic, multi-skilled professional
+
+
+🌐 Online Portfolio Development
+Key Idea: Comprehensive digital presence
+a. Photo collection organization
+
+
+Lightroom selection
+WordPress integration
+b. Website design improvements
+c. Content categorization
+d. Mobile optimization
+
+
+💡 Personal Growth and Future Vision
+Key Idea: Continuous professional development
+a. Ongoing skill enhancement
+b. Strategic career exploration
+c. Commitment to authentic self-representation
+d. Adaptability in creative industries
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+What's going on? This is recording 344. It's 1152 in the morning or afternoon. This is November 26, 2004. I haven't really put on that website then a bit yesterday, but I still did not accomplish the landing pages, which is down. This is Tuesday. I got some stuff on that website then a bit yesterday, but I still did not accomplish the landing pages. Or really, like, Portfolios, development work that I would need to do.
+The photo portfolio is found. I need to duplicate the pages for landing pages and I need to.
+Edit paragraphs of writing so that the sentences are organized effectively and are meaningful toward.
+The truth of my creative career and what I've worked on and what I like about it and what I'm trying to express as a higher goal. So like I'm a R. V. I'm a photographer, part-time in Oregon until the pandemic and then I was unemployed. It's like I'm a photographer and author and a podcaster and I'm making films. I'm making stuff and I'm a worker.
+Prepare for car insurance.
+In some way.
+That was interesting.
+Yeah.
+I've been trying to use anthropic AI as Claude AI to do some text editing and document creation stuff that has better natural language and code creation stuff I have heard from others. I'm also kind of seeing the notes that it created were less verbose a little bit more specific and direct to the facts I was trying to get out of the prompt. That was good that might mean it's a better writing partner, that might mean it's a breakthrough point for me to do a lot of writing quickly if I can.
+A topic of my own and relative points that mirror the construction and arc of the beginning, middle, and flow of those chapters based on a good book of good writing. I wanted to then go through this and identify the elements paragraph by paragraph to rebuild the points. Say like this wilderness survival book I have near me, about gear and working with it, I should take those points for hunting gear and tree and tree. that that's a fast enough way to make that. It really probably is a great way to.
+Soon, I hope I can do it that way. Mostly photo-ish related, but really just like media of photos to capture something in relation to.
+The wilderness and outdoor experience, photography, and working with camera gear, but probably something like photography editing, then another one of working with photo gear.
+So what was it before? I think it was like a.
+Doing a book, something like the David Duching in.
+Within the frame, why are the photograph stuff? What are photographs?
+So how to think about like images as creativity, another book on how to think of like gear and camera editing. I think this is kind of silly that I don't want those books. I should make a book about.
+What I have yeah probably something about like.
+A collection of each of those kind of things, traveling and what photography is and means, as creativity, gear and equipment used, editing processes that are involved, I think things like that are probably a good path for it, but really it's like, I'm left unsure, I should just spend that time.
+If it's so unfocused, it's so derivative of writing, like when you just write a book to fill the space of four books.
+That's difficult. I should be writing what I feel though. I should be like writing down the direction I want to go. Maybe that's kind of like this process is. I mean, really close to it, you know? Like even this, I see like problems through my bio that I'm writing up with the gaps or...
+But do that call.
+Exaggerations.
+My saying head coach when I was an assistant coach.
+I'm going to a photo, so I'll try and like tune it down. But I'm trying to kind of talk myself up of like, hey, I'm a young person, but I'm a full person. I'm looking at like the vice president's a couple years different in my age. So I should get my stuff together, and just kind of come on the scene as a person, you know. I'm right to not be a person that's just getting audited by the IRS and is, and is,
+That don't seem great to me. So I need to look in another direction for how to pick that.
+Which seems pretty clear. It's like I like work hard pay your bills or the thing, but I really need to like focus on changing that so I'm trying to do a couple short things like.
+Tolerate my W photo. I'm going to ask people paying money for work as a 1099.
+Manager and I'm going to ask people for work as a W2.
+Web manager or content manager. I think that's just kind of the two directions of it sort of a thing. So maybe I can figure that out like I can probably look at some stuff like that How to look around for consulting in 1099.
+Media work and then how to look around for 32 work along with that sort of the thing.
+I have that list of 20,000.
+Maybe 17,000.
+You know what gases?
+That's a lot.
+I should try and sell them.
+Yes.
+Something good. I don't know. I'm not just like spam bullshit. So I get one big thing on the website. I'm going to try and rebuild a bunch of that. Today, I've active it in dark mode, parts of it in like widespread white mode. Apple style. Is the goal? More landing pages is the goal. So something like a funding page.
+It's not going to be like a door a social page or something. It's not going to be locations of.
+Into the link categories perhaps so there's going to be out like that portfolio on it. I've got a couple of those photos from Apple Outform. Mikey, I still need to get the stuff from the Google Project that I didn't capture. And the ACES project that I didn't capture from that time period, which I can go through. I put a few of those photos and notes today. And a video, and I can screenshot a couple things from it to.
+You're here.
+Looking at.
+Upgrades I can do to do to this leave in the PC I was just trying to go through it and I can get an M2 storage SSD for 512 for 60 bucks a terabyte for 100 bucks.
+So perhaps instead of an SSD card purchase I'll buy an M2 mini and SSD to go into the lever that I have set up as the um, I guess, if it's having problems I need to get it running if not on the max if it's having problems, I need to get it running on the you can back over.
+The 8 terabyte to the 4 terabyte. If that is sketchy at all, then I have to.
+Buy a hard drive today also. All right, I don't know, maybe that's like excessive, you know. And you like figure out how and where my data is backed up and if it is, I think it's a risky library right now for photos. The photo system is kind of funky, so I need to get all of the photographs and videos stored over into one zone. And I think that this is...
+That sucks. Thursday, I don't know, you know, it's like...
+Fuck with that.
+That's going to end.
+Yeah, I just didn't like sit on camera and do some videos. One of them was to like do an interior test of like that. Can I just kind of follow along with someone else's tutorial or maybe less complicated like podcast chatter? I just kind of newer it. If I can do that I can do like a couple hours of stuff, you know, like sitting a couple of stuff with live streams or something like that. But that would be that. But that would be kind of silly like that would that. But that would that would be that would that would be that would that would be like that would that would be like that would be like that would be like that would be.
+Pieces from the Get Out There podcast to be, you know, 10 minute bits or so for the building even further podcast. If I can do that for Night's Gal, the Get Out There, and for these videos that I'm trying to record, you know, I've been able to do it, it's way harder.
+If I can get like a couple workshops on that be cool. If I can get the video even for the intro bio type cool. I want to try and do a couple takes it out of like, hey, as a girl and I'm Billy Neut, I'm a photographer, to see more on my work. This, or this, or this, or this.
+Yeah.
+I'm close to getting somewhere with my bio.
+I need to figure out how to make anchor links.
+I need to figure out how to.
+Term.
+I need to figure out how a reorganized text for billingman photo.com and for W photo.co and for the information I have about me and a photographer so that it's more important and more high level and so that it seems to be just a problem with the X-Men-Men that's doing it or it seems to be like a problem with some plugin that's doing it or it seems to be like a problem with some plugging or something like that.
+So hopefully it's just that easy, probably is not.
+If I can recover it, I can add it in. Otherwise it might be too difficult. So I should just make a leningen page or unlink it to the time being and just link to the Redwood Center for a donation.
+Uh-huh.
+I have the landing page on my site go to a photograph, a gray screen photograph or something like that. So I can do it super quick. I'll do that. If not, I'll just put one of the photographs in the my site page.
+You're not going to.
+Maintaining stuff as a dragon.
+Oh, and then I need to put the photographs in myself there. I need to find three of them in Light Room. And I need to find a few of them in the photos from.
+WordPress.
+And I'll find it all yesterday.
+And then all I'll be told you to see my mom for a birthday to friends do.
+That's cool.

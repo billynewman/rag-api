@@ -1,0 +1,2 @@
+Title: Outlook Plugin ManagementCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------Outlook Plugin Management
+Investigating Outlook 365 vs Classic version differences in add-in management capabilities. **Date:** 2025-02-09 **Priority:** Medium #outlook #plugins #email 

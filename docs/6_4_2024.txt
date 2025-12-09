@@ -1,0 +1,235 @@
+Title: 6/4/2024Created: 2024-06-04 1:49:09 PMModified: 2024-06-05 10:30:07 AM--------------------------------------------------6/4/2024
+
+
+Today is Tue, Jun 04
+
+🏖 The Weather Will Be
+🌤The weather is currently: 62.06°F
+🔥High: 65.264°F
+❄️Low:  50.828°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+CITI COSTCO CARD Payment Due Date
+
+
+
+Key Idea Identification
+Morning routine and breakfast.
+Downloading a new version of MX Linux.
+Plan to test the Linux version and configure it.
+Consideration of using ventoy tool.
+Thoughts on improving lifestyle and car maintenance.
+Plans for summer smoothies and cleaning up.
+Messaging Dr. Alex.
+Working on resume revision.
+Challenges with resume format and tools.
+Final thoughts on the resume process.
+Paragraph Summaries and Expanded Details
+Morning Routine and Breakfast
+a. Finished breakfast: pint-sick biscuit, hash browns, eggs.
+b. Returning to the house after breakfast.
+c. Upcoming tasks: download on the computer.
+Downloading MX Linux
+a. New version of MX Linux with Gnome 35 recently released.
+b. Intention to download and try it.
+c. Plan to use SD card for booting.
+Testing and Configuring Linux Version
+a. Boot into Linux and work on Netflix setup.
+b. Consider persistent thumb drive or disk setup.
+c. Potential visit to a coffee shop for configuration.
+Using Ventoy Tool
+a. Interest in understanding Ventoy for persistent USB keys.
+b. Explore the tool's capabilities.
+c. Evaluate its usefulness for daily tasks.
+Improving Lifestyle and Car Maintenance
+a. Need to drive and engage in life activities.
+b. Desire for a clearer approach to daily tasks.
+c. Thoughts on getting a new Vitamix bowl for summer smoothies.
+Cleaning and Organizing
+a. Plan to organize and get rid of unnecessary items.
+b. Complications with small items and dishes.
+c. Consideration of using paper plates.
+Messaging Dr. Alex
+a. Sent a message to Dr. Alex.
+b. Dr. Alex responded positively.
+c. Plans to figure things out together.
+Working on Resume Revision
+a. Current focus: resume rewrite session.
+b. Mixed feelings about the content quality.
+c. Importance of resume format.
+Challenges with Resume Format and Tools
+a. Satisfied yet struggling with format assembly.
+b. Using InDesign and Pages for resume.
+c. Evaluating font systems and screen layout.
+Final Thoughts on Resume Process
+a. Multiple versions of the resume on screen.
+b. Efforts to tighten line width and maintain two-page format.
+c. Decisions about word choices and material inclusion.
+d. Aim to use true and relevant content for a second piece.
+Logical Arrangement
+Morning Routine and Breakfast
+Downloading MX Linux
+Testing and Configuring Linux Version
+Using Ventoy Tool
+Improving Lifestyle and Car Maintenance
+Cleaning and Organizing
+Messaging Dr. Alex
+Working on Resume Revision
+Challenges with Resume Format and Tools
+Final Thoughts on Resume Process
+Clarity and Engagement
+Morning Routine and Breakfast
+📌 I just finished breakfast: a pint-sick biscuit, hash browns, and eggs. I'm walking back to the house now. I had a download going on the computer.
+Downloading MX Linux
+📌 A new version of MX Linux with Gnome 35 just came out. Three other people have downloaded it, so I'm going to download it too. I plan to put it on an SD card and boot into it.
+Testing and Configuring Linux Version
+📌 I’ll boot into the new Linux version and work on setting up Netflix. I might configure a persistent thumb drive or disk. Maybe I'll walk to a coffee shop and work there.
+Using Ventoy Tool
+📌 I'm thinking about understanding Ventoy, a tool for making USB keys persistent. It might be useful for my daily tasks.
+Improving Lifestyle and Car Maintenance
+📌 I need to get my car and drive around more. I also need a clearer approach to my daily life. I’m considering getting a new Vitamix bowl for summer smoothies.
+Cleaning and Organizing
+📌 I want to organize and get rid of some stuff I have. Complications with small items and dishes are weighing on me. I’m considering using paper plates to simplify things.
+Messaging Dr. Alex
+📌 I messaged Dr. Alex, and he responded positively. We plan to figure things out together.
+Working on Resume Revision
+📌 I'm working on rewriting my resume. Some parts are good, some are not. The format is important, but it's challenging to assemble.
+Challenges with Resume Format and Tools
+📌 I'm happy with the format but find it hard to assemble. I'm using InDesign and Pages, evaluating font systems and screen layouts.
+Final Thoughts on Resume Process
+📌 I have multiple versions of my resume on the screen. I’m trying to tighten the line width and keep it to two pages. I’m deciding on word choices and material inclusion. My goal is to use true and relevant content for a second piece.
+
+
+
+
+
+
+
+
+Summary:
+📝 I just had breakfast and am heading back to the house. 💻 I started downloading a new version of MX Linux with Gnome 35. 🔄 I plan to boot into this version from an SD card. ☕️ I'll go to a coffee shop to work on configuring Netflix. 🔧 I'm interested in exploring the Ventoy tool for persistent USB keys. 🚗 I need to drive my car and engage in more activities. 🥗 I'm thinking about getting a new Vitamix bowl for summer smoothies. 🧹 I need to organize and get rid of unnecessary items. 📱 I messaged Dr. Alex and plan to follow up with him. 📝 I'm working on revising my resume but finding it challenging.
+Action Items:
+🍽 Finish breakfast.
+🏠 Walk back to the house.
+💻 Continue downloading MX Linux with Gnome 35.
+💾 Download the Linux version onto an SD card.
+⚙️ Boot into the new Linux version.
+📺 Configure Netflix on the new Linux version.
+🏃‍♂️ Walk to a coffee shop.
+💻 Work on configuring Netflix at the coffee shop.
+💾 Set up a persistent thumb drive or disk.
+🛠 Explore Ventoy for making USB keys persistent.
+🚗 Drive the car to get out and engage in activities.
+🧠 Develop a clearer approach to daily tasks.
+🍹 Consider getting a new Vitamix bowl.
+🥗 Plan for summer smoothies.
+📦 Organize and get rid of unnecessary items.
+🥣 Sort through small items and dishes.
+📝 Message Dr. Alex.
+📧 Follow up with Dr. Alex.
+📝 Revise the resume.
+✒️ Evaluate the content quality of the resume.
+🖋 Focus on the resume format.
+🖥 Use InDesign for resume formatting.
+🖥 Use Pages for resume formatting.
+🖋 Choose appropriate font systems.
+🖥 Arrange the resume layout on screen.
+✂️ Tighten the line width in the resume.
+📄 Aim for a two-page resume format.
+📑 Decide on word choices for the resume.
+📝 Include relevant material in the resume.
+🖋 Use true and accurate content in the resume.
+📄 Draft additional material for a second piece.
+💻 Continue assembling resume sections.
+🖋 Review the current resume draft.
+📄 Make necessary edits to the resume content.
+🖥 Evaluate the overall format of the resume.
+🖋 Finalize the font system for the resume.
+📄 Review and adjust the line width.
+📄 Ensure the resume stays within two pages.
+🖋 Finalize word choices for clarity.
+🖋 Incorporate true and relevant content.
+📄 Complete the second piece of material.
+🖥 Arrange and format the second piece.
+📄 Review the second piece for accuracy.
+🖋 Edit the second piece as needed.
+🖥 Finalize the second piece format.
+📄 Ensure consistency between the resume and the second piece.
+🖋 Review all content for clarity.
+📄 Make final adjustments to both documents.
+🖋 Confirm that all content is accurate and true.
+📄 Save and organize final versions of the documents.
+
+
+
+
+
+🌅 Morning Routine and Breakfast: I just finished breakfast: a pint-sick biscuit, hash browns, and eggs. I'm walking back to the house now. I had a download going on the computer.
+💾 Downloading MX Linux: A new version of MX Linux with Gnome 35 just came out. Three other people have downloaded it, so I'm going to download it too. I plan to put it on an SD card and boot into it.
+💻 Testing and Configuring Linux: I’ll boot into the new Linux version and work on setting up Netflix. I might configure a persistent thumb drive or disk. Maybe I'll walk to a coffee shop and work there.
+🔧 Exploring Ventoy Tool: I'm thinking about understanding Ventoy, a tool for making USB keys persistent. It might be useful for my daily tasks.
+🚗 Improving Lifestyle and Car Maintenance: I need to get my car and drive around more. I also need a clearer approach to my daily life. I’m considering getting a new Vitamix bowl for summer smoothies.
+🧹 Cleaning and Organizing: I want to organize and get rid of some stuff I have. Complications with small items and dishes are weighing on me. I’m considering using paper plates to simplify things.
+📱 Messaging Dr. Alex: I messaged Dr. Alex, and he responded positively. We plan to figure things out together.
+📝 Working on Resume Revision: I'm working on rewriting my resume. Some parts are good, some are not. The format is important, but it's challenging to assemble.
+🖋 Challenges with Resume Format: I'm happy with the format but find it hard to assemble. I'm using InDesign and Pages, evaluating font systems and screen layouts.
+📄 Finalizing Resume Process: I have multiple versions of my resume on the screen. I’m trying to tighten the line width and keep it to two pages. I’m deciding on word choices and material inclusion. My goal is to use true and relevant content for a second piece.
+
+
+
+Tuesday Morning Reflections
+
+I just finished a hearty breakfast of a biscuit, hash browns, and eggs. Now, I'm heading back to the house, where I left a download running on the computer. It's another version of MX Linux, this time with GNOME 35, which I think was just released a few days ago. Three other people have already downloaded it, so I'm joining in and downloading it too. Once it's done, I'll throw it onto an SD card and boot into it for a bit.
+
+Maybe I'll take a walk to a coffee shop and work on my Netflix configuration. I'm hoping to set up a persistent thumb drive or disk with the new Linux version. I'm also thinking about exploring Ventoy, the tool for making USB keys persistent. That could be a good project for the day.
+
+I need to get out more and live a fuller life. Maybe it's time to get my car in shape and drive somewhere. I should also consider getting a new Vitamix bowl, especially with summer smoothies in mind. Fresh salads sound great too, so I need to get some out of the box. I'm also trying to declutter a bit—it's amazing how small complications can weigh you down. For instance, I've switched to paper plates to simplify things.
+There's a lot I need to figure out urgently. I've been bogged down by trivial matters and overthinking. But that's fine. I just messaged Dr. Alex, and he responded positively. We'll figure things out soon.
+
+Lately, I've been working on rewriting my resume. It's a mix of good and bad, some parts are clear, others not so much. The format is decent, but assembling it in InDesign has been a challenge. I have versions of my resume all over my screen, with various drafts and notes. It's interesting to see how it evolves, but I still aim to keep it to a manageable two pages.
+
+If I can refine the content, I'll feel more accomplished. It's incredible how just putting words together can feel like such an achievement. I want to use as much of this material as possible, especially if it's true and relevant. Hopefully, with enough editing, I'll have some leftover pieces for another project.
+Each one of you, thank you for being a part of this journey. We’re all winners in our own ways.
+Thank you.
+
+
+
+
+
+Morning Routine and Breakfast
+Tuesday morning, recording 238. I just finished a pint-sick biscuit, hash browns, and eggs. Now, I'm walking back to the house. I had a download going on the computer.
+Downloading MX Linux
+I’m downloading a new version of MX Linux with Gnome 35. It just came out a couple of days ago, and three other people have downloaded it. I'm going to try it too. I plan to put it on an SD card and boot into it for a bit.
+Testing and Configuring Linux
+Maybe I'll head to a coffee shop and work on configuring Netflix on this new Linux version. I might set up a persistent thumb drive or disk with it.
+Exploring Ventoy Tool
+I'm thinking about trying to understand Ventoy, a tool to make USB keys persistent. It might be useful for my needs today.
+Improving Lifestyle and Car Maintenance
+I need to get my car out and drive. I want to engage in more activities and have a more structured approach to my day. I’m also considering buying a new Vitamix bowl for summer smoothies.
+Cleaning and Organizing
+I’m trying to organize and get rid of some stuff. Small complications, like dishes, are weighing on me. Switching to paper plates might simplify things.
+Messaging Dr. Alex
+I messaged Dr. Alex. He responded positively, saying, "Hey, yeah, thanks." We'll figure things out together.
+Working on Resume Revision
+I’m working on my resume, trying to rewrite it. Some parts are good, some not so much. The format is important, but assembling it in InDesign or Pages is challenging. Both tools have font systems that could work fine.
+Challenges with Resume Format
+I have multiple versions of my resume open on one of my screens. I’m tightening the line width and aiming to keep it as a two-pager. I’m deciding on word choices and trying to use as many relevant words and pieces as possible.
+Finalizing Resume Process
+I hope to have enough material left over for a second piece. I need to ensure the resume is mostly true and accurately reflects my experiences. Each and every detail should be considered, and I’ll add material as needed to complete it.
+
+
+
+
+
+Recording 238 Tuesday morning.  I just finished a pint-sick biscuit.  Hash browns and eggs.  I'm trying to walk back over to the house now. I had a download going on the computer.  Another version of MX Linux with Gnome 35 on it.  I think it just came out a couple of days ago. Three other people have downloaded it.  So I'm going to try and download it.  I'm going to throw it onto an SD card. Boot into it for a little bit.  Maybe I can walk up to a coffee shop and work on my Netflix for a little bit.  See if I can configure it. Maybe set up a persistent thumb drive or disk with it.  I'm thinking about trying to understand the vent toys.  That tool to make the USB keys persistent.  Maybe that'll be good enough for the day.  I need to get my car in and drive. Get out and have a life.  I need to get a much more clear approach.  I need to think about a new Vitamix bowl. I'm thinking about summer smoothies.  I'm trying to get some salad out of the box. That sounds outright.  I'm trying to get rid of some stuff that I have.  It's small. Complications are seeming to weigh. Some kind of dishes.  Shipped over the paper plates. Some kind of like, I don't know, who knows what it is.  But I need to figure that stuff out really bad and right away.  I think it's been way too many silly things.  Sort of over-faked things. Or like, over-serious considerations and stuff.  That's cool. I'm just going to message over to Dr. Alex.  And he got back to me to say, "Hey, yeah, thanks." And get a hold of me some time.  And we'll figure that out.  But, uh...  [inaudible]  It's not good enough.  [inaudible]  [inaudible]  I'm working on my resume. I'm trying to rewrite. I'm doing a writing session of it.  Some of it's good. Some of it's bad. Some of it's queer. Some of it's bad. Some of it doesn't matter.  It's like, uh...  The format's...  Good.  The format doesn't matter.  The format I'm happy with. The format I'm also having a difficult time assembling.  And InDesign. I have pages. They're both okay.  They both...  Have font systems that will work fine.  I have the GNOME Brospin, I have one two three four versions  of my resume up on one of my screens here.  Alpha one two three four five six seven dots one two three four five six dots  Interesting, yeah, so it's probably six or seven dots of the thing. I'll try and tighten the line width here  And see if I can do this is one two three four  Five six seven eight  So I guess we're still looking at like a two-pager on this one  so if I can  Really get in and draft down  Decisions  About the words then I can consider that  Material done that this exists from mostly just assemblages really incredible  As it is so I think I should use as many of these words and pieces as I can especially if it's  True to any degree. I'm going to try and add that material in and  Hopefully I'll have like enough material left over from that editing that I'll have some pieces I can put into  a second piece  [silence]  [silence]  [silence]  [silence]  [silence]  [silence]  [silence]  [silence]  Each and every one of you, we're the winners.  Thank you.  Thank you.  [ Silence ]

@@ -1,0 +1,2 @@
+Title: Linux Cosmic Desktop Installation PlanCreated: 2025-04-15 9:11:50 AMModified: 2025-04-15 9:11:50 AM--------------------------------------------------Linux Cosmic Desktop Installation Plan
+Plan to install Cosmic Desktop on large drive partition as primary boot system for Linux Cosmic Alpha 6. Will allow experimentation with features, settings, and interoperability. Presents opportunity to use Linux while accessing preferred web services. #Linux #CosmicDesktop #Alpha6 #installation #operating_system #experimentation #bootSystem 

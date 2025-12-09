@@ -1,0 +1,2 @@
+Title: Remote Work ArchitectureCreated: 2025-04-18 9:34:08 PMModified: 2025-04-18 9:34:08 PM--------------------------------------------------Remote Work Architecture
+Assessing VPN/DNS needs for Mexico City-based paralegal accessing internal documents through OneDrive. **Date:** 2025-01-22 **Priority:** Medium #remote-work #infrastructure #security 

@@ -1,0 +1,90 @@
+Title: 10-12-25Created: 2025-10-12 8:41:23 AMModified: 2025-10-12 7:38:35 PM--------------------------------------------------10-12-25
+
+
+Today is Sun, Oct 12
+
+🏖 The Weather Will Be
+🌤The weather is currently: 50.162°F
+🔥High: 54.536°F
+❄️Low:  46.148°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+
+13. 🖼️ Build Tech/Web-Focused Portfolio n
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos.   
+
+
+
+
+
+
+
+-
+
+
+
+
+-
+
+
+-
+
+
+-
+
+
+-
+
+merge ONLYOFFICE content controls with a spreadsheet or database, you need to prepare your data source (like a CSV file) and load it into your main document. Then, insert merge fields where you want the data to appear, and use the mail merge feature to combine the content controls with the data from your source.
+ helpcenter.onlyoffice.com
+ Microsoft
+
+Merging Content Controls with CSV or Database in ONLYOFFICE
+Overview of Mail Merge
+Mail merge in ONLYOFFICE allows you to create personalized documents by combining a main document with data from a spreadsheet or database. This is useful for generating letters, contracts, or forms that require specific information from a data source.
+Steps to Merge Content Controls
+Prepare Your Data Source
+Ensure your data is in an .xlsx format or a compatible database.
+Store the data on your ONLYOFFICE portal or a local drive.
+Load the Data Source
+Open your main document in ONLYOFFICE.
+Use the Mail Merge feature to load your data source. Click on the "Insert Merge Field" button to select the fields you want to include.
+Insert Content Controls
+Place the cursor where you want to insert a content control.
+Select the appropriate merge fields from your data source. This can include text fields, combo boxes, or checkboxes.
+Preview and Finalize
+Use the "Preview results" option to see how the merged document will look with actual data.
+Make any necessary adjustments to the layout or fields.
+Complete the Merge
+Choose to save the merged document as a PDF or DOCX, or send it via email directly from ONLYOFFICE.
+Important Considerations
+Ensure that the data source is correctly formatted and accessible.
+The maximum number of records for a mail merge is typically limited to 100.
+Use the filtering and sorting options in the Mail Merge settings to manage your data effectively.
+By following these steps, you can successfully merge content controls in ONLYOFFICE with data from a CSV or database, creating fillable forms or personalized documents.
+-
+
+
+
+////////////
+
+
+

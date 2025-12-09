@@ -1,0 +1,2 @@
+Title: Zettelkasten Implementation ProjectCreated: 2025-04-16 11:45:02 AMModified: 2025-04-16 11:45:02 AM--------------------------------------------------Zettelkasten Implementation Project
+Developing note-taking system with Apple script to transform voice recordings into atomic notes for import into Notion or Obsidian. Goal: create interconnected "atomic cloud" of past year's conversations with thematic connections. #Zettelkasten #note_taking #knowledge_management #Apple_script #atomic_notes 

@@ -1,0 +1,23 @@
+Title: I don't use all of them but the ones I use the most are Dataview, Book…Created: 2024-01-30 9:30:16 AMModified: 2024-01-30 9:32:18 AM--------------------------------------------------I don't use all of them but the ones I use the most are Dataview, Book Search, Code Block Enhancr, Heatmap Calender, Iconize, and ReaditLater
+
+
+
+
+Query for open tasks 
+
+
+```dataview
+TABLE WITHOUT ID
+    file.link AS "Note",
+    task.text AS "Task",
+    date(file.name) AS "Date"
+FROM "daily notes"
+FLATTEN file.tasks as task
+WHERE task AND !task.completed AND contains(task.text, "#work")
+SORT date(file.name) DESC
+```
+
+Query for open tasks 
+￼
+￼
+￼

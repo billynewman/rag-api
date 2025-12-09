@@ -89,6 +89,18 @@ venv/bin/uvicorn main:app --reload
 
 The API will be available at `http://localhost:8000`
 
+### Running on a Different Port
+
+If port 8000 is in use, you can run the API on a different port:
+
+```bash
+# Using the helper script
+./run.sh 8080
+
+# Or using environment variable
+RAG_PORT=8080 venv/bin/python3 main.py
+```
+
 ### Interactive CLI Chat
 
 ```bash
@@ -154,7 +166,7 @@ Add to `~/.config/zed/settings.json`:
 pipx install open-webui
 
 # Run
-OPENAI_API_BASE_URLS='http://localhost:8000/v1' OPENAI_API_KEYS='dummy' open-webui serve --port 3000
+OPENAI_API_BASE_URLS='http://localhost:8080/v1' OPENAI_API_KEYS='dummy' open-webui serve --port 3000
 ```
 
 Then open `http://localhost:3000`

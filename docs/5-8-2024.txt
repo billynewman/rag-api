@@ -1,0 +1,129 @@
+Title: 5-8-2024Created: 2024-05-08 8:11:45 AMModified: 2024-05-08 12:49:18 PM--------------------------------------------------5-8-2024
+
+
+
+Today is Wed, May 08
+
+🏖 The Weather Will Be
+🌤The weather is currently: 44.42°F
+🔥High: 66.542°F
+❄️Low:  38.786°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Podcast chapters in HyperCatcher
+Complete grandmas secret photos
+Clean up house
+threshold  candle repurchase
+Configure Jellyfin library
+Resume and apply to 100 real jobs this week.
+Futureme.org
+Complete taxes
+Change car insurance
+Drive out of house
+Soon to watch battery replacement
+Envoy SSD enclosure
+
+
+-
+
+Robo
+Strike in between 
+
+Phoenix / Zeus 
+
+Cold storage multi 
+Sparrow
+—-
+Paper wallet ? 
+Bitcoiner.guide 
+Border wallets 
+
+
+
+-
+
+
+
+
+-
+
+-
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+
+-
+
+
+-

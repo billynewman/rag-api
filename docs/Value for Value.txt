@@ -1,0 +1,15 @@
+Title: Value for ValueCreated: 2022-10-13 7:49:15 AMModified: 2022-10-13 7:49:15 AM--------------------------------------------------Value for Value
+“Stay Awhile” is a value-for-value rock album that is published digitally using the Podcasting 2.0 value infrastructure.
+In the current paradigm of music publication, artists submit to streaming services to “monetize” their music, and the payout amounts to fractions of a cent per stream. Their music is purposfully under-valued by these corporations so they can pay artists as little as possible. It is our view that, through the power of the internet, the small and independent artist finally has access to terrible, one-sided airplay deals which used to be reserved for superstars. If the streaming corporations have their way, nothing will change.
+
+The Podcast Index and its Podcasting 2.0 standard was launched in the fall of 2020 to “preserve, protect and extend the open, independent podcasting ecosystem” and to “re-tool podcasting to a platform of value exchange that includes developers with podcasters and listeners.” A side benefit is that this standard is useful for much more than podcasting. Films, audiobooks and now music may be “value-enabled” and published indepdently using the same system.
+
+As Able and the Wolf, we wanted to take this extraordinary vision and expand it to the world of music publishing. Everything the Podcast Index has achieved for podcasting can be brought to musicians and artists as well. Together we can collaborate within a censorship-resistant protocol that combines publishing digital media assets online via an RSS feed with real-time micropayments over the Bitcoin Lightning network.
+
+Currently, “Stay Awhile” can be listened to in any podcasting app free of charge. The value proposition here is a “Play to Pay” concept. We invite you to listen to the tracks, and if you find value in the project, you can return that value to us directly in the form of streaming Satoshis, boosting, or even attaching a message to your boost in the form of a “boostagram.” For a full list of apps that support the value tag on your platform of choice, check out our “Where to Listen” page.
+
+When you stream and boost value to “Stay Awhile,” you are not only supporting Able and the Wolf directly. You are also supporting the greater ecosystem that works behind the scenes to bring you this album. A portion of your boost is given to the artist who created the cover art for the track you are boosting, and another portion is also sent to the developers of the podcasting app you use and to the Podcast Index itself.
+
+Our vision for the future is to encourage more musicians to publish their works under this digital “value-for-value” model. We also envision app developers will soon be building solutions for a great music-oriented user experience in apps specifically designed for music listening, leveraging the <podcast:medium> tag to discover RSS feeds that contain music and serve them to their users.
+
+

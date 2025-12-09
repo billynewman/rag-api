@@ -1,0 +1,31 @@
+Title: Html blue bannerCreated: 2023-08-13 2:26:32 PMModified: 2023-08-13 3:49:21 PM--------------------------------------------------Html blue banner
+
+
+
+<div style="text-align: center; background-color: #00aeef; padding: 5px 5px 5px 5px;">
+   <h2 style="color: white; font-weight: bold;">Banner</h2>
+</div>
+
+
+
+
+—-
+
+
+<div style="display: flex; justify-content: center; align-items: center; background-color: #00aeef; height: 30px; padding: 5px;">
+   <h2 style="color: white; font-weight: bold;">Banner</h2>
+</div>
+—
+
+
+<div style="display: flex; justify-content: center; align-items: center; height: 30px; background-color: #00aeef; padding: 5px;">
+   <h2 style="color: white; font-weight: bold;">Banner</h2>
+</div>
+
+
+
+Color banner
+
+<div style="height: 10px; background: linear-gradient(to right, #00taef, #46a941, #fff200); padding: 0 5px;"></div>
+
+

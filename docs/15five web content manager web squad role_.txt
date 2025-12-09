@@ -1,0 +1,30 @@
+Title: 15five web content manager web squad role.Created: 2022-10-25 1:15:20 PMModified: 2022-10-25 1:16:41 PM--------------------------------------------------15five web content manager web squad role.
+
+Slack message from Greg - 10-6-22
+
+￼
+
+Greg Hewitt
+  6:53 PM
+One last thing here. Hopefully all goes smoothly with the website next week, but I wanted to leave some instructions on the website issue escalation process if something big comes up. (Small, less disruptive bugs or content changes do not need to run through this process. This is if the site goes down, or we have a security issue, etc). I appreciate all of your help if this comes up.
+6:54
+Website Escalation Process
+
+Task Force
+-Ivan/Lindsay (marketing team leads)
+-Billy (Website PM/admin)
+-Dengun (web dev agency)
+-James Sanders (DevOps leader)
+-Mike G/Sheena (Mops)
+
+If there’s an issue, whoever discovers it should tag the rest of the task force in the website-squad channel.
+
+If there’s a major issue, like the website going down, also post in Dream Team and CC Julia.
+
+@Billy Newman
+ should help run point directing team members to troubleshoot and solve the issue, with support from marketing team lead (Ivan or Lindsay). Regular updates on progress should be posted in website-squad.
+
+		For a DNS or security issue: Billy should work with DevOps (James Sanders)
+		For a hosting issue: Billy should work with WP Engine support
+		For a code/theme issue: Dengun
+		For a martech issue: MOps

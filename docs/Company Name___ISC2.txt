@@ -1,0 +1,26 @@
+Title: Company Name: 	ISC2Created: 2025-01-13 5:30:26 PMModified: 2025-01-13 5:30:26 PM--------------------------------------------------Company Name: 	ISC2
+ 	 
+Company Website: 	https://nlx.jobsyn.org/a58640b50637407c80063357c0251ecf166
+ 
+Description: 	
+Overview
+
+Your Future. Secured. ISC2 is a force for good. As the world's leading nonprofit member organization for cybersecurity professionals, our core values - Integrity, Advocacy, Commitment, Diversity, Equity & Inclusion and Excellence - drive everything we do in support of our vision of a safe and secure cyber world. Our globally recognized, award-winning portfolio of certifications provide an independent and globally recognized endorsement of cybersecurity knowledge, skills and experience for all career levels. Our charitable arm, the Center for Cyber Safety and Education, enables ISC2 and our members to serve the public by educating the most vulnerable about cyber risks and empowering access to enter and thrive in the cyber profession. Learn more at ISC2 online and connect with us on Twitter, Facebook and LinkedIn. When you join ISC2, you'll demonstrate your commitment to an inclusive and equitable environment. Your support of the unique perspectives and experiences shared by our global cybersecurity workforce and profession will be recognized. We invite you to take an active role in helping us create a true sense of belonging across our organization - an environment of authenticity, trust, empowerment and connectedness that empowers all of our successes. Learn more.
+
+Position Summary
+
+As a Front-end Web Content Developer, you will help ISC2 inspire a safe and secure cyber world by ensuring our websites and Intranet successfully meet the needs of our employees, association of cybersecurity professionals, as well as helping to recruit even more qualified professionals into our industry. The Web Content Developer is responsible for helping with maintaining, updating content, front-end HTML coding, and modifying all our web properties, focused on our SharePoint intranet, and Cvent event applications. From daily content updates, layout to function and ensuring all web properties follow modern web standards. This position will also eventually work within our Sitecore CMS updating and maintaining our web content as requested from our business partners. Attention to detail and efficiency are key. This is a position with technical and professional growth potential.
+
+Responsibilities
+
+Perfor m daily updating of web properties (content management) following documented operational processes and schedules using SharePoint, Cvent, and Sitecore CMS.
+
+Work in partnership with internal stakeholders to implement intranet and event web content, understand and support their strategies, tactics, and web needs.
+
+Identify problems uncovered by member feedback and internal testing and correcting when appropriate while evaluating code to ensure it is properly structured and meets industry standards.
+
+Utilize strong understanding of User Interfaces, cross-platform/cross-browser compatibility, and general up-to-date web functions and standards.
+
+Create, update, and maintain web pages and web-based applications with expertise and hands on experience through modern CMS Web Applications and programming languages including HTML5, CSS.
+
+

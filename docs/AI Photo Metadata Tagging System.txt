@@ -1,0 +1,680 @@
+Title: AI Photo Metadata Tagging SystemCreated: 2025-11-23 12:56:35 AMModified: 2025-11-23 12:57:18 AM--------------------------------------------------AI Photo Metadata Tagging System
+Professional Developer Specification for William Newman | wphoto.co
+
+Executive Summary
+After analyzing existing solutions (ImageIndexer/LLMII and STAG) and William's professional photography workflow needs, I recommend building upon ImageIndexer (LLMII) as the foundation with significant enhancements tailored for professional photography workflows.
+Why ImageIndexer/LLMII as the base:
+Already solves the core technical challenges (local AI, metadata writing, GUI)
+Uses vision-language models (VLMs) for better contextual understanding
+Handles RAW files from all major camera manufacturers
+Proven GPU acceleration (Metal, CUDA, Vulkan)
+Active development and good architecture
+GPLv3 license allows derivative works
+What we'll enhance:
+Professional photography-specific metadata structure
+IPTC Core schema compliance for stock licensing
+Batch workflow optimization for William's high-volume needs
+Commercial photography presets and templates
+Integration points for stock library submission
+Advanced keyword taxonomy for photography business
+
+Project Analysis: LLMII vs STAG vs Custom Build
+ImageIndexer (LLMII) - RECOMMENDED BASE
+Strengths:
+Uses vision-language models via KoboldCpp for generating both captions and keywords, processes locally without cloud services, supports all major RAW camera formats, includes GPU acceleration for Apple Metal, Nvidia CUDA, and AMD Vulkan, and can stop/start without reprocessing files
+Writes to standard MWG (Metadata Working Group) fields
+Sophisticated retry logic and error handling
+Cross-platform (Windows, macOS, Linux)
+Configurable AI parameters (temperature, sampling)
+Limitations for Professional Use:
+Generic keyword generation (not photography-specific taxonomy)
+No IPTC Core schema support for stock licensing
+Limited batch management for large commercial libraries
+No copyright/rights management fields
+No integration with stock photo platforms
+STAG
+Strengths:
+Uses a convolutional neural network from recognize-anything model, creates XMP sidecar files without altering original images, supports hierarchical tags with custom prefixes, and includes darktable compatibility
+Very lightweight (no GPU required)
+Simpler architecture
+Limitations:
+Object recognition only (no captions or context)
+Less sophisticated than VLM approaches
+Limited metadata fields
+No configurable AI behavior
+Recommendation: Enhanced LLMII Architecture
+Build on LLMII's solid foundation while adding professional photography features William needs for his commercial work with Travel Oregon, Airbnb, stock licensing, and wedding photography.
+
+Project Scope: Professional Photo Metadata Assistant
+Project Name: PhotoMeta Pro (working title)
+Core Value Proposition
+A professional-grade, locally-run AI assistant that generates publication-ready IPTC metadata for photographers' images, enabling faster stock submission, better library organization, and compliance with industry standards—all while maintaining complete privacy and control.
+
+Detailed Technical Specification
+1. System Architecture
+┌─────────────────────────────────────────────────────────────┐
+│                     PhotoMeta Pro UI Layer                  │
+│  (PyQt6 - Enhanced Professional Interface)                  │
+└─────────────────────┬───────────────────────────────────────┘
+                      │
+┌─────────────────────┴───────────────────────────────────────┐
+│              Application Logic & Orchestration              │
+│  - Project Management                                       │
+│  - Batch Processing Engine                                  │
+│  - Metadata Template System                                 │
+│  - Professional Presets                                     │
+└─────────────────────┬───────────────────────────────────────┘
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+┌───────▼──────┐ ┌────▼─────┐ ┌────▼────────────┐
+│   AI Engine  │ │ Metadata │ │  File Handler   │
+│   Layer      │ │ Writer   │ │  & Validator    │
+│              │ │          │ │                 │
+│ - KoboldCpp │ │- ExifTool│ │ - LibRaw (RAW)  │
+│ - VLM Models │ │- IPTC    │ │ - Format detect │
+│ - OpenAI API │ │- XMP     │ │ - Backup system │
+│   (optional) │ │- Sidecar │ │                 │
+└──────────────┘ └──────────┘ └─────────────────┘
+2. User Interface Design
+Main Window Layout
+╔═══════════════════════════════════════════════════════════════╗
+║  PhotoMeta Pro                                    [_][□][X]   ║
+╠═══════════════════════════════════════════════════════════════╣
+║  File | Edit | Presets | Batch | Tools | Help                ║
+╠═══════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  ┌─ Project Setup ─────────────────────────────────────────┐ ║
+║  │                                                          │ ║
+║  │  Source Folder: [C:\Photos\2025\Travel_Oregon    ] [📁] │ ║
+║  │  Output Format: ● Embed in files  ○ XMP Sidecar        │ ║
+║  │  Preset:        [Commercial Travel Photography  ▼]      │ ║
+║  │                                                          │ ║
+║  └──────────────────────────────────────────────────────────┘ ║
+║                                                                ║
+║  ┌─ Processing Options ───────────────────────────────────┐  ║
+║  │                                                          │ ║
+║  │  AI Model:    [LLaVA 1.6 Mistral 7B (Recommended) ▼]   │ ║
+║  │  Generation:  ☑ Keywords  ☑ Title  ☑ Description       │ ║
+║  │  Mode:        ● Full Analysis  ○ Quick Tags             │ ║
+║  │                                                          │ ║
+║  │  Metadata Template:                                     │ ║
+║  │  Creator:     [William Newman                    ]      │ ║
+║  │  Copyright:   [© 2025 William Newman/wphoto.co  ]      │ ║
+║  │  Usage Rights:[Contact for licensing             ]      │ ║
+║  │  Location:    [Oregon, USA                       ]      │ ║
+║  │                                                          │ ║
+║  └──────────────────────────────────────────────────────────┘ ║
+║                                                                ║
+║  ┌─ Files to Process ──────────────────────────────────────┐ ║
+║  │                                                          │ ║
+║  │  Found: 247 images (156 new, 91 previously tagged)     │ ║
+║  │  ☑ Skip previously tagged by PhotoMeta Pro             │ ║
+║  │  ☑ Create backup before modifying                      │ ║
+║  │                                                          │ ║
+║  │  [    Start Processing    ]  [ Review Queue ]          │ ║
+║  │                                                          │ ║
+║  └──────────────────────────────────────────────────────────┘ ║
+║                                                                ║
+║  ┌─ Progress & Log ────────────────────────────────────────┐ ║
+║  │                                                          │ ║
+║  │  Processing: IMG_5847.CR3                               │ ║
+║  │  [████████████████████░░░░░░░░░░] 68% (168/247)        │ ║
+║  │                                                          │ ║
+║  │  12:34:56 - IMG_5847.CR3 - Generated 15 keywords       │ ║
+║  │  12:34:52 - IMG_5846.CR3 - Generated 12 keywords       │ ║
+║  │  12:34:48 - IMG_5845.CR3 - Generated 18 keywords       │ ║
+║  │                                                          │ ║
+║  │  [  Pause  ]  [  Stop  ]  [ Export Log ]               │ ║
+║  │                                                          │ ║
+║  └──────────────────────────────────────────────────────────┘ ║
+║                                                                ║
+║  Status: Processing | Est. Time Remaining: 8m 23s | GPU: 65% ║
+╚═══════════════════════════════════════════════════════════════╝
+Image Review Window
+╔═══════════════════════════════════════════════════════════════╗
+║  Review & Refine - IMG_5847.CR3                   [_][□][X]   ║
+╠═══════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  ┌─────────────────────────┐  ┌────────────────────────────┐ ║
+║  │                         │  │ Generated Metadata         │ ║
+║  │                         │  │                            │ ║
+║  │                         │  │ Title:                     │ ║
+║  │    [IMAGE PREVIEW]      │  │ [Sunrise Over Mount Hood  │ ║
+║  │     1920x1080px         │  │  from Lost Lake]           │ ║
+║  │                         │  │                            │ ║
+║  │                         │  │ Description:               │ ║
+║  │                         │  │ [Vibrant sunrise with      │ ║
+║  │                         │  │  golden light illuminating │ ║
+║  │  [◄ Prev] [Next ►]     │  │  Mount Hood's snow-covered │ ║
+║  │                         │  │  peak, reflected in the    │ ║
+║  └─────────────────────────┘  │  calm waters of Lost Lake  │ ║
+║                                │  in Oregon's Cascade Range]│ ║
+║  Camera: Canon EOS R5          │                            │ ║
+║  Lens: RF 24-70mm f/2.8        │ Keywords (18):             │ ║
+║  ISO 100 | f/8 | 1/250s        │ ☑ Mount Hood              │ ║
+║  Date: 2025-06-15 06:23        │ ☑ sunrise                 │ ║
+║                                │ ☑ Oregon                   │ ║
+║                                │ ☑ Cascade Range            │ ║
+║                                │ ☑ Lost Lake                │ ║
+║  ┌─ IPTC Metadata ──────────┐ │ ☑ mountain                │ ║
+║  │                          │ │ ☑ reflection               │ ║
+║  │ Creator: William Newman  │ │ ☑ landscape                │ ║
+║  │ Copyright: © 2025...     │ │ ☑ nature                   │ ║
+║  │ Location: Oregon, USA    │ │ ☑ golden hour              │ ║
+║  │ Category: Travel         │ │ ☑ scenic                   │ ║
+║  │ Urgency: Normal          │ │ □ volcano (suggested)      │ ║
+║  │                          │ │ □ wilderness (suggested)   │ ║
+║  │        [Edit IPTC]       │ │                            │ ║
+║  └──────────────────────────┘ │ [+ Add Keyword]            │ ║
+║                                │                            │ ║
+║                                │ [Regenerate] [Apply] [Skip]│ ║
+║                                └────────────────────────────┘ ║
+║                                                                ║
+╚═══════════════════════════════════════════════════════════════╝
+3. Professional Presets System
+Create photography-specific presets that configure AI prompts, metadata templates, and keyword taxonomies:
+Preset Configuration Structure
+{
+  "preset_name": "Commercial Travel Photography",
+  "preset_id": "com_travel_001",
+  "description": "Optimized for travel photography for tourism boards and publications",
+  
+  "ai_configuration": {
+    "system_instruction": "You are an expert travel photographer and stock photo editor...",
+    "keyword_focus": ["location", "landmarks", "activities", "season", "time_of_day"],
+    "caption_style": "descriptive_editorial",
+    "temperature": 0.3,
+    "keywords_target": 15,
+    "description_length": "medium"
+  },
+  
+  "iptc_template": {
+    "creator": "William Newman",
+    "credit": "Billy Newman Photo",
+    "source": "billynewmanphoto.com",
+    "copyright_notice": "© {{year}} William Newman. All rights reserved.",
+    "usage_terms": "Contact photographer for licensing",
+    "categories": ["Travel", "Landscape", "Tourism"],
+    "location_shown": {
+      "country": "USA",
+      "state": "Oregon"
+    }
+  },
+  
+  "keyword_taxonomy": {
+    "required_fields": ["location", "subject", "composition"],
+    "controlled_vocabulary": "travel_photography_standard",
+    "hierarchy_depth": 3,
+    "include_synonyms": true
+  },
+  
+  "processing_options": {
+    "embed_gps_if_available": true,
+    "generate_title": true,
+    "generate_caption": true,
+    "max_keywords": 50,
+    "min_keywords": 10
+  }
+}
+Built-in Presets for William's Business
+1. Commercial/Advertising Photography
+Focus: Brand-safe keywords, usage rights clear, client/brand tags
+Caption style: Professional, objective, detailed
+IPTC: Full rights management, licensing terms, client info
+Keywords: Product-focused, technical specifications, intended use
+2. Wedding Photography
+Focus: Emotional moments, venue, event timeline
+Caption style: Romantic, story-driven, personal
+IPTC: Copyright protection, personal use only
+Keywords: Wedding-specific taxonomy, emotion-based, venue details
+3. Landscape/Travel Photography (Stock)
+Focus: Location, season, time of day, landmarks
+Caption style: Editorial, descriptive, geographic
+IPTC: Stock-ready, model/property release status, licensing tiers
+Keywords: Stock photo taxonomy, searchable location hierarchy
+4. Portrait Photography
+Focus: Subject characteristics, mood, setting
+Caption style: Concise, subject-focused
+IPTC: Model release status, usage restrictions
+Keywords: Portrait-specific, demographic (when appropriate), mood
+5. Product/Commercial Photography
+Focus: Product details, technical specs, use case
+Caption style: Technical, marketing-ready
+IPTC: Client ownership, usage terms, brand guidelines
+Keywords: Product taxonomy, e-commerce optimized
+6. Editorial/Photojournalism
+Focus: Who, what, when, where, why
+Caption style: Journalistic, factual, context-rich
+IPTC: Full caption with 5Ws, credit line, editorial use only
+Keywords: News taxonomy, event-based, timely
+4. Enhanced IPTC Metadata Schema
+Implement full IPTC Core + Extensions for professional photography:
+class IPTCMetadataSchema:
+    """
+    Complete IPTC schema implementation for professional photography
+    Based on IPTC Photo Metadata Standard 2024
+    """
+    
+    # IPTC Core - Administrative
+    creator: str  # Photographer name
+    creator_jobtitle: str  # Professional title
+    credit_line: str  # Credit/attribution
+    source: str  # Organization/source
+    copyright_notice: str  # Copyright statement
+    rights_usage_terms: str  # Licensing terms
+    web_statement: str  # URL to licensing terms
+    
+    # IPTC Core - Descriptive
+    headline: str  # Brief title (64 chars max)
+    description: str  # Full caption (2000 chars)
+    keywords: List[str]  # Subject tags
+    subject_code: List[str]  # IPTC subject codes
+    
+    # IPTC Core - Image Context
+    date_created: datetime  # When photo taken
+    city: str  # Location - city
+    state_province: str  # Location - state
+    country_name: str  # Location - country
+    country_code: str  # ISO country code
+    location: str  # Specific location/venue
+    
+    # IPTC Extension - Content Description
+    additional_model_info: str  # Model details
+    artwork_or_object: List[Dict]  # Depicted artwork
+    cv_term: List[Dict]  # Controlled vocabulary terms
+    model_age: List[int]  # Model ages
+    organisation_in_image: List[str]  # Org depicted
+    person_shown: List[str]  # People in image
+    
+    # IPTC Extension - Rights
+    licensor: List[Dict]  # Licensing entity
+    minor_model_age_disclosure: str  # Model age status
+    model_release_status: str  # Controlled vocabulary
+    model_release_id: List[str]  # Release IDs
+    property_release_status: str  # Property release
+    property_release_id: List[str]  # Release IDs
+    
+    # IPTC Extension - Image Context
+    event: str  # Event depicted
+    organisation_featured: List[str]  # Orgs featured
+    
+    # Custom for William's Workflow
+    stock_category: str  # Stock photo category
+    shoot_id: str  # Link to CRM project
+    client_name: str  # Client for commercial work
+    usage_approved: bool  # Portfolio use approved
+    submission_status: str  # Stock submission tracking
+5. AI Model Integration & Optimization
+Primary AI Engine: Vision-Language Models
+Recommended Models (in order of preference):
+LLaVA 1.6 Mistral 7B (Primary - Best balance)
+Parameters: 7 billion
+VRAM: ~6GB at 4-bit quantization
+Performance: Excellent caption quality
+Speed: ~2-3 seconds per image on 8GB GPU
+Strengths: Contextual understanding, detailed descriptions
+LLaVA 1.5 7B (Fallback)
+Parameters: 7 billion
+VRAM: ~5GB at 4-bit quantization
+Performance: Good, slightly older
+Speed: ~2 seconds per image
+MobileVLM (Low-resource alternative)
+Parameters: 3 billion
+VRAM: ~3GB
+Performance: Faster but less detailed
+Speed: <1 second per image
+OpenAI GPT-4 Vision API (Optional enhancement)
+Cloud-based, requires API key
+Best quality but costs per image
+Use for critical commercial work
+AI Prompt Engineering for Photography
+System Instruction Template:
+You are an expert professional photographer and stock photo editor with deep knowledge of IPTC metadata standards, photography taxonomy, and image licensing requirements.
+
+Your task is to analyze photographs and generate professional-grade metadata including:
+1. A concise, searchable title (5-10 words)
+2. A detailed description following editorial standards (50-200 words)
+3. A comprehensive list of relevant keywords (10-50 tags)
+
+Guidelines:
+- Use photography industry standard terminology
+- Include technical composition terms when relevant
+- Specify locations hierarchically (city, state, country)
+- Describe lighting conditions and time of day
+- Note the primary subject and secondary elements
+- Use stock photography taxonomy for searchability
+- Be objective and factual, avoid subjective interpretation
+- Include both specific and general keywords
+- Consider how photographers and clients search for images
+
+Output Format:
+Return ONLY valid JSON with this structure:
+{
+  "title": "Brief descriptive title",
+  "description": "Detailed editorial caption following journalistic standards...",
+  "keywords": ["keyword1", "keyword2", ...],
+  "technical_notes": "Composition, lighting, or technical observations"
+}
+Photography-Specific Prompt Variations by Genre:
+PROMPT_TEMPLATES = {
+    "commercial_travel": """
+    Focus on location, landmarks, activities, and tourism appeal.
+    Include specific place names, regional characteristics, and seasonal elements.
+    Keywords should be searchable by tourism boards and travel publications.
+    """,
+    
+    "wedding": """
+    Identify key moments (ceremony, reception, portraits, details).
+    Note emotional content, venue type, and wedding traditions.
+    Include keywords for wedding planning and inspiration searches.
+    """,
+    
+    "landscape_stock": """
+    Emphasize geographic location, natural features, weather conditions.
+    Include both broad categories and specific details.
+    Use stock photography taxonomy for commercial licensing.
+    Technical details about lighting and composition are important.
+    """,
+    
+    "product_commercial": """
+    Describe the product type, features, use case, and context.
+    Include brand-safe, marketing-ready language.
+    Focus on product benefits and target audience applications.
+    """,
+    
+    "editorial_news": """
+    Apply photojournalistic standards: Who, What, When, Where, Why.
+    Be factual, objective, and provide context.
+    Include relevant event details and newsworthiness factors.
+    """
+}
+GPU Optimization Strategy
+class GPUOptimizer:
+    """
+    Manage GPU resources for 8GB VRAM constraint
+    """
+    
+    def __init__(self, gpu_memory_gb=8):
+        self.max_memory = gpu_memory_gb * 1024 * 1024 * 1024  # bytes
+        self.safety_margin = 0.85  # Use 85% max to prevent OOM
+        self.available_memory = self.max_memory * self.safety_margin
+        
+    def select_optimal_model(self):
+        """Choose model based on available VRAM"""
+        if self.available_memory >= 6 * 1024**3:
+            return "llava-1.6-mistral-7b-4bit"
+        elif self.available_memory >= 4 * 1024**3:
+            return "llava-1.5-7b-4bit"
+        else:
+            return "mobilevlm-3b-4bit"
+    
+    def calculate_batch_size(self, image_size_avg_mb=8):
+        """
+        Calculate safe batch size
+        Sequential processing recommended for VLMs
+        """
+        return 1  # VLMs process one image at a time efficiently
+    
+    def optimize_image_dimensions(self, width, height, max_dimension=896):
+        """
+        Resize images to optimal dimensions for model
+        Smaller dimensions = faster processing, lower VRAM
+        """
+        if max(width, height) > max_dimension:
+            scale = max_dimension / max(width, height)
+            return int(width * scale), int(height * scale)
+        return width, height
+6. File Format Support & Handling
+Supported Formats
+RAW Formats (via LibRaw):
+Canon: .CR2, .CR3
+Nikon: .NEF, .NRW
+Sony: .ARW, .SRF, .SR2
+Fuji: .RAF
+Olympus: .ORF
+Panasonic: .RW2
+Pentax: .PEF, .DNG
+Leica: .DNG, .RWL
+All other LibRaw supported formats
+Standard Formats:
+JPEG (.jpg, .jpeg)
+TIFF (.tif, .tiff)
+PNG (.png)
+HEIF/HEIC (.heif, .heic)
+DNG (Adobe Digital Negative)
+File Processing Pipeline
+class FileProcessor:
+    """
+    Intelligent file handling with RAW support
+    """
+    
+    def process_image(self, file_path: Path) -> ProcessedImage:
+        """
+        1. Detect file format
+        2. Extract existing metadata
+        3. Generate preview for AI processing
+        4. Prepare for metadata writing
+        """
+        
+        # Detect format
+        file_type = self.detect_format(file_path)
+        
+        # Handle RAW files
+        if file_type in RAW_FORMATS:
+            # Extract embedded JPEG preview (faster) or
+            # Generate preview from RAW data
+            preview_image = self.extract_raw_preview(file_path)
+            original_metadata = self.read_raw_metadata(file_path)
+        else:
+            preview_image = Image.open(file_path)
+            original_metadata = self.read_standard_metadata(file_path)
+        
+        # Optimize preview for AI processing
+        processed_preview = self.optimize_for_ai(preview_image)
+        
+        return ProcessedImage(
+            original_path=file_path,
+            preview=processed_preview,
+            existing_metadata=original_metadata,
+            file_type=file_type
+        )
+    
+    def write_metadata(self, file_path: Path, metadata: IPTCMetadata, 
+                      mode: str = "embed"):
+        """
+        Write metadata using ExifTool
+        mode: "embed" or "sidecar"
+        """
+        if mode == "embed":
+            # Write directly to file (creates backup first)
+            self.embed_metadata(file_path, metadata)
+        else:
+            # Create XMP sidecar file
+            sidecar_path = file_path.with_suffix(file_path.suffix + '.xmp')
+            self.create_sidecar(sidecar_path, metadata)
+    
+    def create_backup(self, file_path: Path):
+        """
+        Create _original backup before modifying
+        """
+        backup_path = file_path.with_name(
+            f"{file_path.stem}_original{file_path.suffix}"
+        )
+        shutil.copy2(file_path, backup_path)
+7. Batch Processing Engine
+class BatchProcessor:
+    """
+    Efficient batch processing with progress tracking
+    """
+    
+    def __init__(self, config: ProcessingConfig):
+        self.config = config
+        self.queue: List[Path] = []
+        self.processed: List[ProcessingResult] = []
+        self.failed: List[Tuple[Path, Exception]] = []
+        self.stats = ProcessingStats()
+        
+    def scan_directory(self, root_path: Path, recursive: bool = True):
+        """
+        Scan directory for processable images
+        Skip already processed if configured
+        """
+        for file_path in self.iter_image_files(root_path, recursive):
+            # Check if already processed
+            if self.config.skip_processed:
+                if self.is_already_tagged(file_path):
+                    self.stats.skipped += 1
+                    continue
+            
+            self.queue.append(file_path)
+        
+        self.stats.total = len(self.queue)
+        return self.queue
+    
+    def is_already_tagged(self, file_path: Path) -> bool:
+        """
+        Check if file has PhotoMeta Pro identifier
+        """
+        metadata = self.read_metadata(file_path)
+        return metadata.get('XMP:Identifier') == 'PhotoMetaPro'
+    
+    async def process_batch(self, progress_callback=None):
+        """
+        Process entire batch with progress updates
+        """
+        for idx, file_path in enumerate(self.queue):
+            try:
+                # Update progress
+                if progress_callback:
+                    progress_callback(idx, self.stats.total, file_path)
+                
+                # Process single image
+                result = await self.process_single_image(file_path)
+                self.processed.append(result)
+                self.stats.succeeded += 1
+                
+            except Exception as e:
+                self.failed.append((file_path, e))
+                self.stats.failed += 1
+                logging.error(f"Failed to process {file_path}: {e}")
+                
+            # Yield to prevent UI freezing
+            await asyncio.sleep(0)
+        
+        return self.generate_report()
+    
+    async def process_single_image(self, file_path: Path) -> ProcessingResult:
+        """
+        Complete processing pipeline for one image
+        """
+        # 1. Load and prepare image
+        processed_img = self.file_processor.process_image(file_path)
+        
+        # 2. Generate AI metadata
+        ai_metadata = await self.ai_engine.analyze_image(
+            processed_img.preview,
+            preset=self.config.preset
+        )
+        
+        # 3. Merge with template
+        final_metadata = self.merge_with_template(
+            ai_metadata,
+            self.config.template,
+            processed_img.existing_metadata
+        )
+        
+        # 4. Write metadata
+        if self.config.create_backup:
+            self.file_processor.create_backup(file_path)
+        
+        self.file_processor.write_metadata(
+            file_path,
+            final_metadata,
+            mode=self.config.output_mode
+        )
+        
+        return ProcessingResult(
+            file_path=file_path,
+            success=True,
+            metadata=final_metadata,
+            processing_time=time.time() - start_time
+        )
+8. Keyword Taxonomy & Enhancement
+Professional Photography Keyword Structure
+class KeywordTaxonomy:
+    """
+    Hierarchical keyword taxonomy for professional photography
+    """
+    
+    # Stock photography standard categories
+    CATEGORIES = {
+        "subject": [
+            "people", "animals", "nature", "objects", "architecture",
+            "transportation", "food", "abstract", "backgrounds"
+        ],
+        "composition": [
+            "portrait", "landscape_orientation", "closeup", "wide_angle",
+            "aerial", "panoramic", "macro", "detail"
+        ],
+        "lighting": [
+            "natural_light", "golden_hour", "blue_hour", "sunset", "sunrise",
+            "overcast", "dramatic_light", "backlit", "studio_lighting"
+        ],
+        "color": [
+            "vibrant", "muted", "monochrome", "black_and_white",
+            "warm_tones", "cool_tones", "high_contrast"
+        ],
+        "mood": [
+            "peaceful", "energetic", "dramatic", "serene", "moody",
+            "joyful", "contemplative", "dynamic"
+        ],
+        "season": [
+            "spring", "summer", "autumn", "fall", "winter"
+        ],
+        "time_of_day": [
+            "morning", "midday", "afternoon", "evening", "night",
+            "twilight", "dusk", "dawn"
+        ]
+    }
+    
+    # Location hierarchy (example for Oregon)
+    LOCATION_HIERARCHY = {
+        "country": "USA",
+        "state": "Oregon",
+        "regions": [
+            "Portland Metro",
+            "Willamette Valley",
+            "Oregon Coast",
+            "Central Oregon",
+            "Eastern Oregon",
+            "Southern Oregon"
+        ],
+        "landmarks": {
+            "Portland Metro": [
+                "Mount Hood", "Columbia River Gorge", "Multnomah Falls",
+                "Powell's Books", "Portland Japanese Garden"
+            ],
+            "Oregon Coast": [
+                "Cannon Beach", "Haystack Rock", "Thor's Well",
+                "Cape Kiwanda", "Crater Lake"
+            ]
+            # ... more
+        }
+    }
+    
+    def enhance_keywords(self, ai_keywords: List[str], 
+                        image_metadata: Dict) -> List[str]:
+        """
+        Enhance AI-generated keywords with taxonomy
+        """
+        enhanced = set(ai_keywords)
+        
+        # Add hierarchical location keywords
+        if location := self.extract_location(image_metadata):
+            enhanced.update(self.expand_location(location))
+        
+        # Add technical keywords from EXIF
+        enhanced.update(self.technical_keywords(image_metadata))
+        
+        # Add seasonal/temporal keywords

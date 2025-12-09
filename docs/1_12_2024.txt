@@ -1,0 +1,141 @@
+Title: 1/12/2024Created: 2024-01-12 2:21:55 PMModified: 2024-09-13 7:42:28 PM--------------------------------------------------1/12/2024
+
+Today is Fri, Jan 12
+
+🏖 The Weather Will Be
+🌤The weather is currently: 26.888°F
+🔥High: 39.578°F
+❄️Low:  23.162°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+Get outside
+HHS meeting w/ Mellissa on Teams
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Night Out
+Bed Time @ 6:30 AM
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+Marion County PAY DATE @ 10:00 AM
+1 Image @ 12:10 PM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Order sweat block
+Move Photo's iPhone
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Buy supplements
+HHS build homepage
+Set up raspberry pi or live as start 9 with hard driver attached.
+HHS build programs
+Chair upstairs
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+Download a shell app for Shortcuts
+Tissue recovery - trigger point massage
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Morning page Jan 2 2024
+Read the war of art
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+
+
+
+
+——-
+
+Journal Entry - January 12, 2024:
+
+1. Date and Time:
+   - I'm documenting my morning pages on January 12, 2024, at 7:04 a.m.
+
+2. Well-being:
+   - Feeling well and contemplating various thoughts.
+
+3. Thoughts on Work and Technology:
+   - Reflecting on work and job-related considerations, particularly in the realm of technology and large language models like GPT.
+
+4. Exploration of Running Models Locally:
+   - Explored the idea of running large language models at home on personal hardware and the potential benefits.
+
+5. Raspberry Pi Projects:
+   - Mention of running a Raspberry Pi as a home server and experimenting with games on another Raspberry Pi model.
+
+6. Interest in Large Language Model Packages:
+   - Intrigued by the possibility of obtaining and running large language model packages locally for coding and database projects.
+
+7. Concerns about Public Usage:
+   - Contemplating the nature of editing, storing, and using large language models, questioning whether a CSV file format would be suitable.
+
+8. Existing Technological Setups:
+   - Describing current technological setups, including a Telegram bot and a query system at home.
+
+9. Job Opportunities:
+   - Mention of an interview with companies in Greece, exploring remote work opportunities to address financial responsibilities like bills and taxes.
+
+10. Financial Responsibilities:
+    - Acknowledging the need to pay bills, including gas and taxes, and expressing the intention to review and audit expenses for the month.
+
+Action Items Identified:
+1. Research ways to effectively run large language models at home.
+2. Set up Raspberry Pi as a home server successfully.
+3. Explore running games on the Raspberry Pi for entertainment.
+4. Investigate obtaining and implementing large language model packages for coding and database projects.
+5. Understand the process of editing and storing large language models, possibly in CSV format.
+6. Continue using existing technological setups, such as the Telegram bot and home query system.
+7. Prepare for the interview with companies in Greece.
+8. Evaluate remote job opportunities, especially those from American companies.
+9. Prioritize and pay outstanding bills, including gas and taxes.
+10. Conduct a thorough audit of monthly expenses to gain a clearer understanding of costs.
+
+Summary:
+The journal entry on January 12, 2024, reflects the author's contemplation on work, technology, and the exploration of running large language models locally. The entry delves into Raspberry Pi projects, interest in large language model packages, and concerns about public usage. Job opportunities and financial responsibilities, including bills and taxes, are also highlighted, with a commitment to audit and understand monthly expenses. The entry encapsulates a mix of personal reflections, technological exploration, and pragmatic considerations.
+
+
+——-
+￼
+
+I recording my morning pages for January 12, 2024, the time is 704 a.m.  I am feeling well, I am thinking about work, I am thinking about jobs, most of  the thing about technology and the thing about jet GPT, thinking about large language  models.  I spent a time reading about ways to run large language models at home on your own  hardware locally.  This sounds interesting, but also to what end of my doing it, it's fun to hack around  on things.  But is it giving me something?  I wonder.  Maybe I can better train a model with props to give me more of what I want.  I do like the idea, but I also know that I am a technology as ten years old.  I don't want to buy anything to run GPT.  I am running a little Raspberry Pi, but I am trying to set it up as a home server.  I have a talk to way to draw or something.  I want to try and run another of those Raspberry Pi's games.  I play small games on that model.  I was looking at old model, a large language model, package down there, and down there,  and models, and run locally.  That's kind of cool.  Definitely a interesting for coding projects.  Other database projects.  I'm sure a lot of what I would want.  I need is fine to be used publicly or on the OpenAI system.  What is it like, edit it?  CSV file or something?  It's weird for sure.  Have my own would be nice.  Just computer based.  That's not everywhere.  I guess I have that telegram bot.  I have a query of system at home.  I have an interview with some companies that are in Greece today.  I am 6pm there.  Not every fun.  I think they do vacation planning.  I have a American job for me to work remotely.  I need to pay my bills.  I need to pay the gas bill.  I need to pay my tax bill.  [SEAL MOIRS]  [SEAL MOIRS]  I need to pay more of myself out of Bill.  I need to audit my bills and see what they cost these months.  I have my entire gas internet on top of it.  [SEAL MOIRS]  [SEAL MOIRS]  [SEAL MOIRS]

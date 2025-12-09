@@ -1,0 +1,26 @@
+Title: Notes from rare beauty meetingCreated: 2023-01-26 12:02:59 PMModified: 2023-01-26 1:58:08 PM--------------------------------------------------Notes from rare beauty meeting
+
+At this time I have just got off a call with Christina the project manager for a rare beauty, and we talked about the technical aspects of how to complete this project. 
+
+The three TVs will be stacked and mounted vertically on a faux wall. 
+
+Piping behind will provide the structure of the photo wall is built around. 
+
+Currently there is no access panel for us to use to Get to or troubleshoot the technical equipment once there is an issue. 
+
+We are finding out if there is a power drop behind the wall when there is, we will run a power strip connected to the power strip will be the three televisions power. 
+
+Also, we will have three LS 424 bright sign media players connected to HDMI cables that go to the TV. 
+
+these three brightsign players are USB powered, and the USB cable should plug into a USB power hub.
+
+ If not, they should run down to a central power strip with a wall wart. 
+
+
+Look for spot to make access panel in wall. Find out if the store cycles power over night.
+Find location to install media player control box. 
+
+
+
+
+

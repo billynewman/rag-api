@@ -1,0 +1,1778 @@
+Title: Meeting Note [ 10-15-2024 / 2:30pm ] Review Projects in Q4 Portfolio…Created: 2024-10-15 5:33:57 PMModified: 2024-10-15 5:33:57 PM--------------------------------------------------Meeting Note [ 10-15-2024 / 2:30pm ] Review Projects in Q4 Portfolio - Feyon Brenda Casey Arjuna Cat Revel
+
+ 
+Owned by William Newman
+
+Last updated: just a moment ago
+64 min read
+Analytics
+
+
+
+
+
+ 
+Summary: 📝 "We need to go deep right now. You need to look at the scope that I'm aware of. How does that compare with our usual scope?" We must analyze the scope of Q4 projects against usual workloads. 🔎 💡 "If you don't resource it, you don't find the work that will definitely not get [done]." Allocate resources efficiently and prioritize tasks for successful project completion. 🎯 🌟 "The more you guys add that the more it's easy for us to start tracking what we're blocking you guys on." Transparency and communication are vital to identify and address project roadblocks. 🚦
+Outline of Q4 Flight Plan Meeting Notes
+
+Capacity Planning and Resource Allocation
+a. Evaluate the scope of work for Q4 2024, comparing it to previous seasons to determine if they are in line or if there is a percentage increase/decrease.
+b. Assess if there are enough resources to cover the work; sound the alarm if work exceeds resource capacity by 50%.
+c. Explore the potential for bringing in additional help to manage peak workloads.
+d. Shift resources as needed, prioritizing projects based on urgency and impact.
+Project Prioritization
+a. Prioritize the yield improvement project, as it's critical for the pipeline's overall efficiency.
+b. Focus on PBK holiday 2024, PBT holiday 2024, and anything related to PK and PT.
+c. Ensure consistent labeling of epics with the correct quarter (Q3 or Q4) for accurate tracking and reporting.
+d. Include missing items, like PK projects and UK bed sizes, in the plan.
+Workflow Enhancement
+a. Divide projects into "new season" and "carryover/core" for better tracking and management.
+b. Link issues to visualize dependencies and identify potential blockers.
+c. Automate processes to minimize manual intervention and streamline workflows.
+d. Implement a reporting system that provides transparency and real-time project status updates.
+AR Project Management
+a. Address the backlog of AR projects, allocating necessary resources to prevent further delays.
+b. Break down AR tasks into smaller, manageable units and assign them to individuals, even if they're part of one larger project.
+c. Ensure AR tasks have clear activity tracking and ownership.
+Upholstery Management
+a. Monitor the upholstery workflow closely and consider implementing a quality control (QC) tool to improve efficiency.
+b. Ensure clear communication between teams regarding upholstery needs and deadlines.
+c. Explore the feasibility of creating generic covers for sofas and chairs to expedite production.
+Texture Management
+a. Update timelines for projects impacted by texture delays.
+b. Proactively identify and address any gaps in texture creation.
+c. Standardize the terminology for texture types, using "photoreal" consistently.
+d. Transition regular textures to photoreal textures for WSH.
+Content Production and Delivery
+a. Map out content creation dependencies, ensuring that rendering and production tasks are aligned.
+b. Establish clear communication channels for tracking creative and production requests.
+c. Set up presets and tools for production content to accelerate the process.
+Production Tools
+a. Focus on developing and supporting production tools to enhance efficiency and streamline workflows.
+b. Address any outstanding production script fix requests.
+c. Continue optimizing existing tools and workflows for improved performance.
+Rejuvenation Lighting Tool
+a. Schedule a separate session to discuss the Rejuvenation lighting tool workflow and determine the level of support needed for Q4.
+b. Unbundle the different deliverables associated with Rejuvenation lighting (360s and batch color swap) for clearer tracking and decision-making.
+Miscellaneous Improvements
+a. Strive for a 95% first-pass yield for casegoods across all brands.
+b. Integrate batch content into a universal renderer for streamlined processing.
+c. Implement a photoreal texture testing process to ensure high-quality output.
+ 
+ 
+ 
+ 
+ 
+Action Items:
+📅 Evaluate and compare the scope of Q4 2024 work with the typical workload for similar periods.
+🔍 Assess current resource allocation to determine if there are sufficient resources to manage the projected workload.
+⚠️ If the workload exceeds resource capacity by 50%, "ring the alarm bell" and develop a plan to address the potential shortfall.
+👥 Explore options for bringing in additional support to handle peak workloads during Q4.
+🔄 Shift resources between teams as necessary to ensure project completion, particularly if requests come in that require pulling assets from various projects.
+⬆️ Prioritize the yield improvement project as a critical initiative to enhance pipeline efficiency.
+📌 Focus on completing projects for PBK holiday 2024, PBT holiday 2024, and any tasks related to PK and PT.
+🏷️ Consistently label epics with the correct quarter, Q3 or Q4, to maintain accuracy in project tracking and reporting.
+➕ Include missing items in the project plan, such as PK projects and UK bed sizes.
+🗂️ Divide projects into categories like "new season" and "carryover/core" for improved tracking and management.
+🔗 Link issues in the project management system to visualize task dependencies and proactively identify potential bottlenecks.
+🤖 Automate processes, including job triggering in the rendering pipeline, to minimize manual intervention and streamline workflows.
+📈 Implement a reporting system that offers transparency into project statuses, resource allocation, and potential roadblocks.
+🏃‍♀️ Address the backlog of AR projects and dedicate sufficient resources to prevent further delays.
+✂️ Break down AR tasks, even those considered one large project, into smaller, manageable units for individual assignments.
+🧑‍💻 Assign clear ownership and responsibility for all AR tasks, tracking activity and progress.
+👀 Closely monitor the upholstery workflow and assess its efficiency.
+🛠️ Consider implementing a Quality Control (QC) tool to improve upholstery production and quality assurance.
+💬 Ensure clear and consistent communication channels between teams regarding upholstery requirements and project deadlines.
+🤔 Explore the feasibility of creating generic covers for frequently used items like sofas and chairs to optimize production.
+🔄 Update timelines for all projects that have been impacted by delays in texture creation.
+🕵️‍♀️ Proactively identify and address any gaps or potential delays in the texture creation pipeline.
+🔤 Standardize terminology for texture types across all projects, using "photoreal" consistently to avoid confusion.
+🖼️ Transition existing regular textures to photoreal textures for the WSH project.
+🗺️ Create a detailed map of content creation dependencies, ensuring rendering, and production tasks are aligned and sequenced appropriately.
+🤝 Establish well-defined communication channels for efficient tracking of creative and production asset requests.
+⚙️ Set up presets and tools for production content to expedite the process and maintain consistency.
+🧰 Prioritize the development and support of production tools that can enhance team efficiency and streamline workflows.
+📝 Address any outstanding requests for production script fixes.
+⏫ Continue optimizing existing tools and workflows, seeking improvements for better performance and smoother operations.
+📅 Schedule a meeting dedicated to discussing the Rejuvenation lighting tool workflow.
+💡 Determine the level of support required for the Rejuvenation lighting tool in Q4, considering its potential role in upcoming projects.
+📑 Unbundle the different deliverables associated with Rejuvenation lighting (360s and batch color swap) to facilitate clearer project tracking and decision-making.
+💯 Aim for achieving a 95% first-pass yield for casegoods production across all brands to minimize rework and improve efficiency.
+🌐 Integrate batch content into a universal renderer to streamline the processing and management of various content types.
+🧪 Implement a robust photoreal texture testing process to ensure consistent high-quality output and minimize potential issues in later stages.
+✅ Add "West Elm" to the Q4 2024 list.
+✅ Add "bed visualizer" to the Q4 2024 list.
+✅ Add "photo tracking" to the Q4 2024 list.
+✅ Add "UK bed sizes" to the Q4 2024 list.
+✅ Add "bedding visualizer for PB Made in West" to future planning.
+✅ Add a "total amount" to each epic.
+💬 Write a comment to Elizabeth about the status of AR Texture Conversion, specifically CON-1439.
+👤 Tag Manny on CON-20 because "I've been asking for it."
+🔗 Link up CON-1506 to the board.
+🔗 Link a task for Orion to CON-27.
+🔄 Ensure all stories connected to engineering projects have a tag to help track what's blocking content delivery.
+❓ Ask for clarification on what to do when "there's an engineer to get us blocking something".
+🕵️‍♀️ Investigate why CON-31 "has the tag" but is "not showing up" in the report.
+👔 Add in the legal in for CON-31.
+ 
+ 
+ 
+ 
+🚧 Project Planning and Scope Management The team needs to carefully evaluate the scope of upcoming Q4 projects to determine if their current resources are adequate. "The first thing that you guys should do beyond worrying about, oh, I might have to shift resources and too much. You need to go deep right now. You need to look at the scope that I'm aware of. How does that compare with our usual scope? Is that in line? Yes or no? Is it 50% higher? Is it 50% lower?". They also need to make sure they add all of the projects to their planning system. "What about the West? ... Yes. You can just open the right now ... cuz the RV fixes that we're going through um kind of doing that now but it'll be done or actually less than a month.".
+
+🗃️ Project Tracking and Visibility The team needs to improve their systems for project tracking to provide better visibility into potential issues and delays. One member of the team noted that, "if it gets to a point where things are not moving then that's when you go what the what the heck you know like I had this blocked you know it's showing up in the report this has been prioritized make it prioritized right but if we're working the way we should be working then that should just be like part of the natural rhythm". To help with this, the team discussed using tags to make sure they are tracking all of the necessary information. "Yeah, it could be that they don't have an ethic or that they have the label but not the epic. I'll have to Does interesting ... It's probably that the story has the tag.".
+
+⛓️ Workflow Automation and Optimization Automating workflows, such as the rendering pipeline, can greatly reduce manual effort and improve efficiency. "is really and started this quarter is really it's like how do we leverage universal render right you don't want the wait for somebody to manually trigger jobs the idea of the pipe is that when all the pieces are ready the job gets right without delay". The team also needs to make sure they are using consistent terminology when referencing certain deliverables and workflows. "these are photoreal let's use the word photoreal in there So that it's very easy to establish otherwise you have it for RJ but you don't have it for the main update ... so on just do photo real photo real".
+
+🗣️ Communication and Collaboration Effective communication and transparency between the production and creative teams are crucial for addressing roadblocks and maintaining project momentum. One member of the team stated that, "The more you guys add that the more it's easy for us to start tracking what we're blocking you guys on.". This includes setting up processes for feedback. "Establish Feedback Workflow from RenderTech to WOA (Modeling feedback from RenderTech)".
+
+📝 Resource Allocation and Prioritization Effective resource allocation is critical for managing workloads and ensuring project completion. "If you don't resource it, you don't find the work that will definitely not get [done].". One team member suggested that if they don't have enough resources, they could, "bring in some other people that can help us take off that peak".
+This outline only reflects information found in the sources you provided.
+ 
+ 
+ 
+ 
+ 
+This meeting discussed prioritizing workflow improvements for Q4. The team used a list as an example to figure out where to put their focus and how to avoid delays. They discussed the upholstery guild and the possibility of using a QC tool to streamline the process.
+
+The team considered the different perspectives of the production and creative teams and explored potential dependencies. They wondered if the creative team needs rendered content before starting their review. To easily track connections between projects, the team decided to link issues. The timeline view can then visually map out where epics connect.
+
+To ensure clarity, the team decided to use the term “photoreal” consistently across all content types to avoid confusion about the type of imagery being referred to. The team discussed relying on automation for content creation to avoid delays. They discussed the need to map out which generic covers would work for various items like sofas and chairs to determine the scope of work.
+
+The team discussed setting up presets for covers to speed up the production process. They also addressed unassigned tasks related to Blender add-ons and batch tools used for projects like the rejuvenation land builder and the West bed configurator.
+
+The team talked about prioritizing improvements for content types like rejuvenation lighting, based on projected Q4 needs. They debated integrating the existing manual rejuvenation lighting workflow into render tech. To avoid confusion, they decided to separate out initiatives, even if they seem related. They also discussed moving toward a 95% first pass yield and integrating batch content into a universal renderer.
+
+The team wanted to create a system that provided visibility into all content types and improvements and allowed for easy removal of duplicates. They emphasized bubbling up important issues and prioritizing tasks accordingly to ensure transparency and efficient workflow. They aimed to establish a system where everything is connected, allowing for reports and updates without manual intervention. The conversation also included a brief mention of addressing issues with tags and the inclusion of the “West” project in the workflow.
+
+The team stressed the importance of capacity analysis to determine the scope of assets in the picture and how it compares to the usual workload. They suggested considering if adjustments to staffing levels are necessary.
+ 
+ 
+ 
+ 
+ 
+ 
+/////
+
+Um, a majority of this or almost August are all the different seasonal epics holiday finish up. Uh, spring that will be in the middle of Q4 and then summer as well as starting that up in Q4. Um, I put in dates for uh the seasonal ones at least based off of the milestones that we have placed. stage in the season and across all the different brands. Um, and I've assigned them to um so all the people who are typically in charge of those um particular seasonal um ethics or work to those grants as well. Um
+ 
+what sorry one quick question.
+ 
+Yeah.
+ 
+Um so these these top five or six right um they were if you look at the start date um Right. Shouldn't Okay. Yeah. Yeah. Yeah. Right. Okay. So, they should be in progress, right?
+ 
+Yeah. Well, AR has been like a it's like a separate project that that we're working on. And um right now, I like the last update I got Taylor. We only have really one person on the production side, right,
+ 
+working on them.
+ 
+Um and we've still been focusing on uh finishing up kids or finishing out like kind of the uh backup for kids and teens and the PB main.
+ 
+Um um uh work has the progress for that has been a little slower because a lot of our resources um have gone to other projects
+ 
+right
+ 
+um these milestones are pulled from the seasonal milestones because like
+ 
+no no it's good to have that that's the expected start date and so they have not in fact started yet right
+ 
+PB kids and holiday start like all these should be high so these should be high this is actually content that's being used in the app so I would are high. Okay.
+ 
+If Taylor needs to prioritize, I would also say we should probably have that if we're still if we're running behind, we should probably split this up between core and new season.
+ 
+Okay?
+ 
+Otherwise, we're always kind of behind on new season
+ 
+and never catch that up. Also, we have the first yield project
+ 
+that's still on
+ 
+that is like should be a priority because we're never going to up.
+ 
+Yeah.
+ 
+Until that project is done,
+ 
+right? So that's critical path.
+ 
+And so in in the end, I want to see those things come together.
+ 
+Otherwise, this becomes just a list.
+ 
+Yeah.
+ 
+It should help us to put that picture together
+ 
+of like how are we going to tackle it, right?
+ 
+But from these ones, these guys have a lot of interaction.
+ 
+So I would like to say these are high my priority. to get the backlog and to get the new season out.
+ 
+So that's that's only PBK holiday 2024 AR renderings. PBT holiday 2024 renderings.
+ 
+Anything PK PT. So you guys can put those all to high.
+ 
+But I would say the um as this is an automated pipeline, your highest should be the yield improvement. And that should be really managed tightly because if we don't focus on that, we're never going to get this pipe to run
+ 
+right like that highest right there.
+ 
+Because the blocker now is going to be Cat's team.
+ 
+Oh yeah.
+ 
+Yeah. We can't see that quickly, right? So your pipe is stuck with her. Unless you unblock the pipe
+ 
+y
+ 
+for getting your y up.
+ 
+Yeah.
+ 
+Right.
+ 
+So that's the way to think about it.
+ 
+Cool.
+ 
+Y
+ 
+yeah auto delivery%
+ 
+Taylor should be thinking through this and she should make sure that the pipe is running.
+ 
+Yeah. I talked to her today about it
+ 
+that yield project and sort of like if she needs help from somewhere else
+ 
+like engineering or whatever then
+ 
+we should
+ 
+deal with that.
+ 
+Yeah, I think there there was one ticket that in particular that's already um been uh actually has that it was the one with the use
+ 
+we don't have to talk details
+ 
+the expectation of like
+ 
+first of all we should use this list is a good example, but to say like, okay, how do we prioritize this now, right? Um, where do we put the focus? Otherwise, we're going to be like late every season again if we don't address the first B.
+ 
+And we should keep an eye on the upholstery, right, upholstery guild as well. Um, and hopefully QC tool can eventually help with this
+ 
+as well. So,
+ 
+yes.
+ 
+Um, So this is AR but depending on what what is open I would say it's like you make this sort of like maybe divvy it up between new season and carry over or core however you want to name it.
+ 
+Um but if that makes things more complex and you keep it but you need to come up with a plan to really get rid of that backlog.
+ 
+Yeah. later this week most
+ 
+the ones that are in progress. Can you just open one real quick? Just curious about the
+ 
+what's under the hood. Oh, sorry. Just that little arrow at the left.
+ 
+That that one I just removed from the It's that was Q3. I I think I accidentally added Q3, but
+ 
+Oh, yeah, that's fine.
+ 
+Yeah, it's okay. Yeah,
+ 
+you can still click out.
+ 
+I guess that RJ asset generation. I just wanted to see one that because So those ones they're they're still to-do. So there's no we haven't broken them down into stories and stuff yet, right? Um those AR
+ 
+they are.
+ 
+Oh yeah. Yeah. Um yeah, we haven't like I guess we're not sure if they should be broken down into stories. It's really it's kind of like
+ 
+one big thing.
+ 
+Okay.
+ 
+Well, yes and no. Right. The ongoing thing because but we still need to look into issues on
+ 
+um the issues and then um for these goods
+ 
+we still need to see them not flowing through. So there is activity that needs to happen. and somebody needs to take care of them, right? Yeah.
+ 
+Yeah.
+ 
+Yeah. I can work together.
+ 
+If you did want to separate core from new too, that would be a way to do it.
+ 
+Yeah.
+ 
+Yeah.
+ 
+To track it separately in that way.
+ 
+Yeah. But also think about that needs to happen because if you don't resource it, you don't find a work that will definitely not get right.
+ 
+We have like a do we have like a do you see like a content portion of some of this that is dependent on those renderings being done first. Do we have that mapped out?
+ 
+Oh, so uh
+ 
+so now for some you have production content.
+ 
+Yeah, I think I think we is the So we have like uh you have ethics for production and then we have for creative and it's a creative on the creative side the creative team is um tracking yeah
+ 
+yeah tracking requests by drop the production side is mainly because we have um specific people assigned to specific like work orders for
+ 
+and then that's where um yeah they'll have these actual so the stories are are different between the production and creative side
+ 
+but the but the epics hire each other or do they not I don't know, maybe not.
+ 
+But the update,
+ 
+uh, do you need to wait for things to be rendered before the creative team can start to review them? Is there any dependencies that we should be mapping? I'm just curious.
+ 
+Yeah.
+ 
+Yeah.
+ 
+Yeah. We need something,
+ 
+right?
+ 
+Oh, but there's also I think he's
+ 
+I'm sure you're going to say it much better than me.
+ 
+First of all, there's acid like let's say it's a new season, right?
+ 
+Um, new season coming Let's say holiday 2024. First the new assets need to be created. If we talked about right you need to have an approved asset or one
+ 
+then there is destination that needs to happen as well.
+ 
+So those jobs happen and they're they're used like as part of the pipeline but it will say like okay this one approved okie dokie issued the destination job. Now we get a decimator file and then it will see oh decimation done texture exist okay issue now the job for the AR right for the USDZ and the G so those things are like there's dependencies the asset there's the texture they are texture
+ 
+before you get to
+ 
+okay so we want to see the dependencies between a different as well. Okay.
+ 
+Yeah, it will help you. I think I mean all of us. It will help all of us because we'll be able to see, you know, if someone if if stuff starts to fall behind, you can see the dependencies that are mapped. You can understand what the blockers are. We may need to push things or kind of like understand where things are going to be pushed based on where the dependencies are. Yeah.
+ 
+Um so that that kind of stuff will be
+ 
+okay.
+ 
+Okay.
+ 
+And it's real easy. You just make you just link the issues.
+ 
+Yeah.
+ 
+Right. this block. So, um it's like one step and then if you look into the uh you scroll all the way to the right
+ 
+because this oh this is a list if you go to the timeline view sorry um you know that it will start mapping here too. So you'll see where epics start to connect to each other
+ 
+uh in a real easy way uh just by adding that
+ 
+okay
+ 
+that shooting sorry
+ 
+you know how to do things
+ 
+yeah
+ 
+okay yeah I can go back So is there a okay let's go back to the list there's a lot right um let's see yeah the the seasonal like we we do know like there's like a core group of people who are working on each of these and I think like the times where it's like okay we we might have to ship resources is if like a request comes in from the brand you know pull up some of these assets. Um, so here is here's the thing. What you guys should know right now looking at this list, right?
+ 
+The first thing that you guys should do beyond worrying about, oh, I might have to shift resources and too much. You need to go deep right now. You need to look at the scope that I'm aware of. How does that compare with our usual scope?
+ 
+Is that in line? Yes or no? Is it 50% higher? Is it 50% lower?
+ 
+That's the first check that you need to do. If it's in line, you know, you have enough resources. You guys can do your usual magic
+ 
+and shift them and we're fine, right? If you're 50% higher, you need to ring the alarm bell and say like, "Oh my god, this is 50% higher. How are we going to tackle that?
+ 
+It's at risk immediately.
+ 
+That's that's that is the first thing that we need to accomplish from this list
+ 
+is like we have the complete list. We sort of know how much to to be done.
+ 
+How does it compare? Do we have the resources for it?
+ 
+Like if not you said like okay normally on average we do X this is Y,
+ 
+right? your staff for that next thing, right? And then we we go figure out how to deal with
+ 
+hopefully we can Yeah. And hopefully we can size the ethics with the total amount
+ 
+and that on the asset side and on the texture side,
+ 
+right?
+ 
+Um because that's like rendering like we can do more machines etc.
+ 
+It's probably less but asset and texture is the most critical
+ 
+right now. And Um based on that we probably can look at rendering as well but I think we have a little more flex there. Yeah.
+ 
+Could could you add that total amount field
+ 
+to uh to each of the asset?
+ 
+Oh no no just just under fields.
+ 
+Oh
+ 
+yeah.
+ 
+It may not you may have to go manage custom. Yeah. Sorry.
+ 
+We can do that.
+ 
+I can do it later. Yeah.
+ 
+But it would just give you a view here of what the size of each applic like
+ 
+yeah. Yeah. Yeah.
+ 
+Because that's the first check because if we don't establish that like now
+ 
+there's no way we can address it,
+ 
+right? We can't be halfway in three months and like we can't do this or like when we start before it's too late, right? By the time we come up with a solution or like pass.
+ 
+Yeah.
+ 
+So that's the first thing. that we need to do. Does check if scope is in line. Um what other years or they're asking us?
+ 
+I guess we actually do have um yeah is that is coming up. Um we're going to be meeting um the Tamite, but uh yeah, we actually do have an issue coming up. PB is going to be much larger than typical summer. So,
+ 
+but um yeah, also
+ 
+presented across the brand usual versus now
+ 
+and can we do it with the current resources or what does it mean
+ 
+or what can we do? What can we do?
+ 
+So,
+ 
+yeah, I'll have that ready for you tomorrow in our meeting as well. So,
+ 
+do
+ 
+I just have textures? Okay. So, if you go down the list, I'm assuming it's a long list.
+ 
+It's a long list of seasonal if you look through it because you will be able to sniff out gaps. What's out gaps? You might just want to look at the list
+ 
+of what's here for T4 for seminal. I look at it every Friday.
+ 
+So, No, I look at the view for creative.
+ 
+Yeah, but can you take a look at this list because this will be the source of food that we run off. So,
+ 
+yeah,
+ 
+this has Yeah. So, it's like it's like holiday finishing holiday for some of the brands and summer
+ 
+and that those are the three seasons you're doing before.
+ 
+Yeah.
+ 
+Yeah.
+ 
+So, that's all in
+ 
+holiday. I think you'd only be doing it for What? Stone
+ 
+holiday shouldn't be Q4.
+ 
+It should have been Q3.
+ 
+Yeah, you brought it in because like Yeah, it's Q4 like November. There's still some
+ 
+Oh, the lake. Okay. So then
+ 
+I think it's West. Yeah,
+ 
+but all the other branch should be spring.
+ 
+Yes. as long as the seasonal um but there is some like nonseasonal in here I guess we can spend time on those we do have some the photo stuff so this one was the this was the original timeline that Eric had for for West but because we've been delayed with the textures uh we do need to update the timeline we talked I think four initiatives for Puerto Rico.
+ 
+Yeah.
+ 
+Do you have four initiatives?
+ 
+Yes. That's what's uh there's initiatives but then we have we put in a ethics. So aics are separate for this separate out into the different like do we have for
+ 
+Yeah. created to the bottom. home um um the rejuvenation one where we're focusing on getting the scene ready and then um Eric did bring up that we were starting to look at the pages and cheese nitpicky
+ 
+but it will save you guys from me bugging you 500 times these are photoreal let's use the word photoreal in there So that it's very easy to establish otherwise you have it for RJ but you don't have it for the main update.
+ 
+Okay
+ 
+so on just do photo real photo real
+ 
+okay
+ 
+because also depending on how you're going to move this out you want to read it will become very confusing like oh am I even looking at elevator so all like just use photore be very consistent Okay.
+ 
+Otherwise, I'm going to ask you.
+ 
+Okay. Yeah. Let me show you.
+ 
+Make sure you have that consistency for the other.
+ 
+Okay.
+ 
+Um And then we have universed planning for the other. So RJ is finishing up the set. Nothing beyond. So that's that's meaning we're doing it with the color corrected swatches
+ 
+and then we have cold coming. Yeah, at home I have the swatches just confirming the final list of 13 for those pictures.
+ 
+So, we should look at that and see if you can resource have like a high level one here.
+ 
+Yeah, because right now I'm getting asked to prioritize.
+ 
+So, I don't think we have bandwidth to do all of that.
+ 
+So, so we need to figure out
+ 
+a different view for
+ 
+we can.
+ 
+Yeah. Let me Yeah, we can call that and say it's on. Yeah.
+ 
+Yeah. And if they're all called photoreal, you can search for photore. But it's easy. It's easy to create different timelines. Really easy to Yeah, we can make a photo real.
+ 
+This is this will be the grand kind of
+ 
+everything for 2024. And then we can we can easily make movies for just photo real. It's easy.
+ 
+Yeah. Yeah. Basically, it's like Yeah. West P main home um that that we focus on. Right.
+ 
+We need West Elm because it affects our launch. Snow home also affects their launch.
+ 
+Um
+ 
+is just a scene. That's
+ 
+that's fine.
+ 
+Yeah.
+ 
+Um and then
+ 
+kids and teen case test
+ 
+next year.
+ 
+The test
+ 
+the test we need to do the P4 and the PB main one is where we're blocked. It doesn't seem that there's bandwidth to do that one. So just look at the look at the numbers.
+ 
+So we still want to try to fit PD. You guys need to tell me and show me what we can and what we cannot do.
+ 
+Yeah. Marcelo was asking for timeline. It's really dependent on texture.
+ 
+Yeah. So you texture look at the that's why I have been messaging rebel and like okay what's your high level view? and what can we not do?
+ 
+The Q4 is just at least at minimum build out all the textures but the rendering can be ongoing.
+ 
+So
+ 
+right
+ 
+those scenarios we should explore.
+ 
+Okay.
+ 
+Okay. So
+ 
+and also if I really want to do it is there a way to do it right? Can you bring in some other people
+ 
+that can help us take off that peak? Right. So that's different we should explore.
+ 
+Okay. So explore the option of like okay see if we can try to do it all those three brands in Q4. Um if not like what's like the best case scenario basically.
+ 
+Yeah. Or what are our options? Okay. It's like okay we can do this but not this.
+ 
+Right. We thought that or we can do all of this but then for this piece we need to bring in like two other resources that can do very basic yada yada yada.
+ 
+Okay, that's the sort of thing that we
+ 
+and so far we we do not have quest home doesn't need to be done
+ 
+effects launch. Yeah.
+ 
+Okay. Eric,
+ 
+I gave Eric the same. We just had to go meet that mine is the only one that didn't really How long will it take
+ 
+to do the textures?
+ 
+Okay.
+ 
+Okay.
+ 
+And then I still need to provide scope on the rendering, but it's going to be really big.
+ 
+It's going to be really big.
+ 
+So, it's now Is this uh is this one yours or
+ 
+testing? You should
+ 
+you can scroll to the right to see this.
+ 
+Oh, I think this Yeah, this is one that I think Brenda had made and assigned to me. Um I I have stuff organized in a different spot, but um
+ 
+should we just pull those?
+ 
+Um yeah, I I can maybe link them up here.
+ 
+Yeah, I think one of the is really and started this quarter is really it's like how do we leverage universal render right you don't want the wait for somebody to manually trigger jobs the idea of the pipe
+ 
+is that when all the pieces are ready the job gets
+ 
+right without delay
+ 
+right
+ 
+so if there's for some reason we can't rely on that for certain content types
+ 
+and let's about what the issues are and then let's find out how to resolve it and sign those horses right but it's really about adoption um first testing it's like okay is it working like initially when I started working with Ryan it's like oh but component creation things are correct etc but it had been resolved for months
+ 
+earlier right so So then he evaluated it's like okay that seems to work but we need to make sure that across all the content types we start really relying on the hype auto issuing the jobs that we need um so that content gets created without delay right we just focus on the stuff that's bad stuff that's failed through rendering or like they're calling out and rooing Okay.
+ 
+Yeah, I need to move some stuff into there.
+ 
+Okay.
+ 
+Texture conversion
+ 
+that's I think so.
+ 
+Is this still part of Q3 or
+ 
+I need to check in. I think it's might have moved
+ 
+into Q4. is you click on 71% which I don't It's assigned to Elizabeth though.
+ 
+Is that the wrong person?
+ 
+Oh yeah, she does. We have two people who work on AR.
+ 
+I can.
+ 
+Yeah, just write a comment to her right there. Just say hi. You know,
+ 
+sorry. I know it's like
+ 
+good now.
+ 
+You can
+ 
+otherwise you might forget. Yeah.
+ 
+What's up with this? Supposed to be done by Q3.
+ 
+Don't see any activity. clean up database. This has
+ 
+Yeah, that is to integrate everything that is on asset status into uh um assets library.
+ 
+That one they're continuing work on is going to be a large project slotted to be done in Q4.
+ 
+Okay.
+ 
+Oh, actually
+ 
+yeah, he has to do the ingestion after we clean up. So that's the final piece.
+ 
+Yeah. That's a bit
+ 
+jazz.
+ 
+Yeah. No, she's she receives initial training and then got moved off and then come back for more training.
+ 
+Okay. That is the new one.
+ 
+We have two. There was the first sample and now I'm doing the frame fills and all the other asset. I asked Eric to build it out because I didn't have anywhere to track it. Okay.
+ 
+Yeah. Most of that's going to be me and Manny. Okay. Oh, this one is ongoing as well. Um, so had overhauled the uh the original dimensions workflow. Right now we're doing a larger test of the community holiday um for orders to see his initial test results were were coming out good. So now he's just doing the larger test. And then we're going to confirm how this looks.
+ 
+Yeah. Confirm how that looks and then let's let's discuss again um whether this has a future. Yes or no? Oh, wait. Was this the one that I think I mentioned there were a couple training?
+ 
+Elizabeth training.
+ 
+Oh, yeah. This is the option.
+ 
+Their names aren't there. aiming to finish up at the end of this end of this month for
+ 
+and and from that it's like like if they do well they're going to stay on it.
+ 
+Yeah. If they do do well on that then then they'll go on to to further training in there. But
+ 
+yeah, if not then I think those are the ones that are start the 90day incor. Oh, the outdoor covers.
+ 
+Are we waiting on Luke to review these?
+ 
+No.
+ 
+Yeah, he's showing um viewing this week.
+ 
+Okay.
+ 
+He needs to get the scope from them because they have to do the mapping of which ones will work as generic covers
+ 
+sofas chairs and stuff like that.
+ 
+Okay.
+ 
+So technically it's just done for at least
+ 
+I mean we need to add
+ 
+yeah
+ 
+and then yes that's Yeah. And then what's the remaining work done?
+ 
+I think I also linked a ticket to some or it might be in the improvements, but um basically want to set some presets up, a tool for that long as long as it gets approved for the covers um to speed up that process for production.
+ 
+Okay. This is also setting up.
+ 
+Yeah, Eric mentioned he set it up.
+ 
+But did hasn't did he tag anybody in
+ 
+Manny? Have to tag me
+ 
+because I've been asking for it.
+ 
+Yeah.
+ 
+Yeah. It looks like it's still some stuff that's unassigned.
+ 
+Yeah.
+ 
+So, he needs to just finish it out.
+ 
+All right. here.
+ 
+Oh, yeah. I guess this is where Tim was organizing. Yeah.
+ 
+Making sure he's
+ 
+Yeah,
+ 
+I think there's
+ 
+already an open one. Yeah, he's totally
+ 
+Yeah. So, this one I had made. It's um mainly a re that is handling. It's just all of our Blender add-ons and um uh some of the batch tools that we um that we do like the rejuvenation land builder or like recently we have had update for um the west bed configurator. Um so uh yeah, I have a regist feedback workflow.
+ 
+Oh yeah. So um it's been an issue with the the render tech feedback workflow. Um not having the ability for creative to basically say like, oh, this is the part that has the issue like be able to basically draw like it used to be our feedback workflow was QC could actually say like highlight you know the specific part. Um it makes it really hard to figure out like where the issue is a lot of the times if it you know if it's there's not an arrow basically pointing pointing it out
+ 
+and it also makes it harder when we're sending the feedback back to modeling.
+ 
+Yeah.
+ 
+Um that oh hey this is where the issue is. Um because a lot of times then we you know we're just trying to highlight it for them to say like oh no here it is. Um or or lighting team is is doing that. Um and uh and just having a better actually feedback loop basically where rather than it just being like we get the the vend the feedback in vendor tech and then we're just like messaging the modeler um being able to have that task actually you know assigned directly to the modelers ideally in work automation where modeling is working. Um that that this is getting a you know an update that the geo is getting an up basically. Um, so that's that's what that test is for basically.
+ 
+And Brian's heading.
+ 
+Yeah.
+ 
+Oh, yeah. So, this is one I I just added it here because I wanted to talk about it. basically what we're going to do with with these cities, what the plan is. Um, for example, um, rejuvenation lighting. I saw that there is some seasonal rejuvenation lighting work coming or upcoming. So, it looks like this is a content type that we'll need to continue to support in Q4 at least. Um, and um, I'm just wondering, I guess, how much work we should be putting into doing these improvements. For example, the rejuvenation lighting tool, it's still a local batch tool that we're just, you know, kind of manually running generating the blimp files issuing through barkeep. It's it's a workflow that's largely automated but is still having to be handheld. It's not running through render tech. Um and so I guess the question is you know we can we can work on integrating this workflow into render tech unless you know we're we're not going to be supporting um the rejuven rejuvenation uh lighting um color swap work in the future. Um so uh yeah That's why
+ 
+let's do a separate session on this because
+ 
+I'm not very familiar with what we're actually delivering and how it sorted out um on this lighting tool thing.
+ 
+Yeah.
+ 
+Yeah.
+ 
+Okay.
+ 
+So, it's under 360 the GB model. Okay.
+ 
+No, no, it's not a It's renders.
+ 
+It's a flat render.
+ 
+It's a flat render.
+ 
+It's also not 360 composer. Oh, 360.
+ 
+Well, okay. So, I I grouped it in there. I guess technically there's 360s and there's batch color swap. They're two different um deliverables. And I I just grouped them together in here because they're all done by Jessica in addition to elevated. So, basically, I'm trying to figure out can we what's the time for these these workflows that Jessica's taking on, you know, this additional work when we're trying to move.
+ 
+Let's establish them not like Jessica is doing those, but it's separate initiative. Okay.
+ 
+I don't bundle them because I guess yeah, it gets really confusing that way
+ 
+because we might say like one out of the three is not supposed to happen. Just separate them. Separate them out. Okay. Done. Um what is the MI workflow improvements?
+ 
+Um yeah. So these are all of the improvements that we have I guess for that we're targeting for Q4. Um 95% first pass yield. Um let's see. Um yeah, integrating the batch content into universal render. Um and then the photoreal texture testing because we need to move off of the standard production textures basically.
+ 
+Um yeah, this is a ticket I recently put together for Q4 and I just mentioned it Jonathan to link all the the relevant tickets, but we don't have that set up yet.
+ 
+Oh yeah, I was going to say I think I think you already had some tickets for pass.
+ 
+Okay. Duplicates.
+ 
+Yeah, I guess for the duplicates because if you go up to the parent ticket for me, it's easier to have all of our different content types under one section that I can quickly find. But I'm completely fine with moving to a different system as long as I have a way to like,
+ 
+you know, see Yeah. basically have this visibility into, okay, these are all of our content types. These are all of the improvements we're making for each one, basically.
+ 
+Yeah. I don't mean it's okay. have duplicates. It just means if we know there's duplicates, we can remove one easily and just decide.
+ 
+But this becomes a Q4 one.
+ 
+I see.
+ 
+It's like work isn't fully done,
+ 
+right?
+ 
+There's more to be done.
+ 
+It's fine.
+ 
+Yeah,
+ 
+I think we can just you can just link them here or even just
+ 
+real quick. So, So, okay. Somehow you got through the whole list. Good job. Um,
+ 
+well, most of it was like the regular season,
+ 
+right? Right. Skipped all the
+ 
+If we look at if we go on the filters, um, and, uh, by the way, I think if you re if you reload, I added like brands and seasons and stuff as filters, but it doesn't matter. Um, if you look at labels and just select key3. I'm just curious about something. Okay. So, all this is supposed to be done in Q3, right? A lot of it is still a lot of
+ 
+Okay. Some of them are just mislabeled, but that's okay. I just
+ 
+probably because there's work done.
+ 
+Okay. So, just an additional label, but it runs into Q4,
+ 
+right?
+ 
+That's fine. I mean, what what I'm noticing here though is that nothing in Q3 besid is two three are actually four in progress
+ 
+or even in progress. Is that like
+ 
+double labelled?
+ 
+Maybe someone just mislabeled it. I don't know.
+ 
+Oh, that's texture creation cuz we're literally just barely starting spring
+ 
+for a lot of
+ 
+it's October is when spring really picks up across all the brands
+ 
+because at this point for Q3 and some of these may may be misleading. We just clean that up, right? But we'd expect everything to be like review done, right? Like at this point,
+ 
+well, these some of these are not Q3. These are
+ 
+Right.
+ 
+Yeah. Some of these are like starting in Q3.
+ 
+Yeah. But they extend into Q4.
+ 
+It's better to have it as Q4. I mean, you can have both labels. It's fine. But um
+ 
+but anyway, I'm just
+ 
+like if it was in Q4, then it ends in
+ 
+Q3 and Q4. But ideally, I was splitting them out.
+ 
+Yeah.
+ 
+It's just helpful because you want to I I would say almost like Yeah. If you have it delivered in Q3 or Q4
+ 
+cuz then cuz like I would like I would like to know what are we supposed to be what are we supposed to have done in Q3, right? We can use that label and we can just have it view here and it be like okay here's what we had scheduled to be done in Q3 and you could say okay like hopefully it's not looking like this, right? It's like most of it done. Most of it's in review, most of it's delivered. Um, and then, you know, as we go through Q4 and then what are we going to have to move to Q4, you know, um, this is all brand new. I totally understand is ending in Q4. So, yeah, I guess that's the rule we should
+ 
+just have it be Q4. Yeah,
+ 
+I can because as we get to the end of Q4, we can then look at Q4 and see what do we need to, oh, good, we've got all this stuff already done, or oh, s***, we like have like a ton of stuff. that is due now that we expected to be done in Q4 and it's not. Um
+ 
+Okay. Yeah, I can I can relate. Oh, yeah.
+ 
+It's fine. I I didn't want to point it out as like I just want to I just want to see
+ 
+Yeah.
+ 
+You know, I want to be able to utilize it in that way. I want to be able to say, "Okay, Q3, how are we doing?" Right.
+ 
+This was not the fullest.
+ 
+This is not the fullest. Yeah.
+ 
+This is or I missed it.
+ 
+But getting visualizing,
+ 
+yeah, there's stuff that's missing. We didn't stop. Maybe we scrolled through it, but
+ 
+Yeah, we're telling us.
+ 
+If you can just search, you can just search just put in bed or something.
+ 
+It's not seasonal for like for PT it is.
+ 
+Yeah,
+ 
+for PK it's new, but it's still production work, right? That needs to happen.
+ 
+Also, if you
+ 
+PT,
+ 
+you have all the PT stuff. PK
+ 
+there should be seven. Looks like you can you can just select it down and up. Yeah.
+ 
+Yeah. So you don't have the PK. So yeah.
+ 
+Yeah. As of Friday, I didn't see anything.
+ 
+Yeah. So you need to add PK expecting P.
+ 
+It already did. I for a while.
+ 
+Okay.
+ 
+Yeah. Yeah.
+ 
+And there is the bed template as well as the content the bedding content itself. I have the bed template covered already somewhere else on on WRP. So you can see just the core content carry over first.
+ 
+Yeah. techn carryover. Yeah, just
+ 
+carry over spring and then we'll go to summer.
+ 
+Summer will be in the first season.
+ 
+I'll ask to reach out to you then.
+ 
+She has all the work orders.
+ 
+And I already I told her that summer will be the first season because I asked for my
+ 
+Yeah, you're not waiting for work orders to come in, right?
+ 
+Yeah. I mean, all the like all the epics for each season, it's like little be in because um because there's a word where an accent isn't automatically in I just make sure that she has for kids and then moving forward I can make it where every time there's a kids season in awesome thing on this list was uh structure for modeling improvements. This is this is right in this
+ 
+um oh oh this I yeah so um the the main one I have on here so for Q3 there was a bunch of improve basically you know Renado or or Rebel will will say like you know we need this add-on or we need something Um, so for Q4, the main one that I have on here right now, and we'll need to carry over anything from Q3 that we we can't end up or we can't close out by the end of the month. But the main one I have on here is the elevated silo draft RB job from work order automation. So we did we put together um a tool that uh or or a version of the elevated render tool where Tam and Renado can issue top down views um as part of their draft rendering process. And we want it to now hook up to work automation so it auto triggers those jobs. when they're sending drops basically.
+ 
+You know who's working on this one yet?
+ 
+Um so right now uh AR had done the initial work and then um uh Ryan and Jing Jing I think will need to um to merge in those changes into um uh into I guess the git uh get flat version. Um Um, but I don't think we we haven't started that process yet. I think Ari has tagged Ryan. Um, but we we haven't like I think it's a lower priority thing for Ryan right now.
+ 
+Stop saying that.
+ 
+I just want to have this somehow this thingy should connect with Universal or with Ryan, right? And that we have for him
+ 
+so that we can make that connection.
+ 
+Yeah. You can have our tickets show up under uh content delivery and things like that too. So,
+ 
+but yeah, you can just make a connection in the story to say it's like it's blocked by
+ 
+it's blocked by definitely
+ 
+whatever it is.
+ 
+Yeah.
+ 
+Right.
+ 
+Yeah. Can you can you click into it? I'm just curious because I think it it should link to some tickets but it might be missing some.
+ 
+I think I have a filter too.
+ 
+That's the main Okay. So, That was the initial work. Yeah.
+ 
+Okay. So, yeah, we'll we'll link in um a task Orion as well.
+ 
+Great. Yeah, I think I have like a filter already for things that are blocked on uh from content delivery to any of the engineering projects. So, that that's good. You can track the more you guys add that the more it's easy for us to start tracking what we're blocking you guys on.
+ 
+Yeah, I know even Zuhir has asked about that a lot. Like, you know, I want to know exactly what's being talk that delivery.
+ 
+It's one of the most important things when we go into Jira is to get those connections that like stops staying up because every time I talk to anyone in this room, anyone in production, it usually is like, "Oh, I don't know what priority is on." Oh, they're really busy.
+ 
+And and the thing is just like bubble it up. Then we can prioritize.
+ 
+Okay. I guess just on that point, um I did bubble it up because if If we look we scroll down a little bit. Um I mean just yesterday I I just tagged everyone involved and said like these are the the steps we need to move forward with. Um but but yeah I I will I'll look in like we can look at it without you having to cheese us or you having to cheese or like oh what the heck are they working on right? We want to create automatically that transparency so we know like oh
+ 
+okay let's look at Ryan is on this now next there. Oh
+ 
+yes.
+ 
+And then if Paul starts to sort of
+ 
+Yep.
+ 
+That's the goal.
+ 
+Yep.
+ 
+Yeah. It's to make it obvious. Everything like all the connect everything that connects everything. You know, we can create reports. We can bubble these things up and it should just be like natural and not require like yours or anyone else's manual intervention. Of course, if it gets to a point where things are not moving then that's when you go what the what the heck you know like I had this blocked you know it's showing up in the report this has been prioritized make it prioritized right but if we're working the way we should be working then that should just be like part of the natural rhythm
+ 
+okay these things are blocking we know that they're higher priority we can prioritize them without you guys having to kick anybody
+ 
+I guess like what's the best like if you know there's an engineer to get us blocking something
+ 
+yeah you can tell me
+ 
+okay Yeah.
+ 
+Okay.
+ 
+Yeah. Yeah. You know how to reach me.
+ 
+Yeah. Okay.
+ 
+Yeah.
+ 
+Yeah. I
+ 
+I could look at
+ 
+Yeah, it could be that they don't have an ethic or that they have the label but not the epic. I'll have to Does interesting.
+ 
+Oh,
+ 
+does it not have the label?
+ 
+It's probably that the story has the tag.
+ 
+Yeah, the story I made has a tag. Yeah, it does have the tag. Yeah, maybe the epic doesn't
+ 
+or it's showing up twice or something.
+ 
+I see. Okay.
+ 
+Yeah.
+ 
+Okay. Well, that's Yeah.
+ 
+Then there's the furnished um overhaul, but um
+ 
+going to a a We need you to add the legal in.
+ 
+Yeah, I pressed the 20 Q4 2024.
+ 
+What about the West?
+ 
+I didn't see that in here either.
+ 
+Yes. You can just open the right now
+ 
+cuz the RV fixes that we're going through um kind of doing that now but it'll be done or actually less than a month.
+ 
+Yeah. In terms of work on
+ 
+Yeah. It should be called burn furnished update timeline keep is our station. I mean,
+ 
+should be right.
+ 
+Might have to refresh it. Just refresh. See if it turns out. I'll have to figure out what's happening. still not showing up.
+ 
+You set
+ 
+Yeah. West Elms UV um updates that need to be made.
+ 
+It's all the ones that
+ 
+Oh, yeah. Okay.
+ 
+I don't know if that's a ticket. Yeah, we've been we've been going over it. Was there something else you said?
+ 
+No, just what she said.
+ 
+So this um
+ 
+yeah I think so um we wanted to try to get this in in Q4 as well but um this is kind of lowered we kind of lowered the priority on this a little bit as always. other things popped up like the West Elm RV fixes popped up. Um so we were aiming for you know end of January for this but we might push it out a little bit longer. Um it's not an issue in terms of like any processes stopping um because we're actually just duplicating and making the burnish files at the same time as doing the update. But what this is doing is updating the original the original leather asset um and so that we can move away from the burnish asset so it's the same exact um so the leather ones will now be the furnished ones.
+ 
+This is this is basically going back into refreshing
+ 
+like other one
+ 
+room planner beds for West them for UK market in terms of sizing.
+ 
+All right, right.
+ 
+You want the missing sizes too, right?
+ 
+These are UK sizes. What?
+ 
+Oh, that's the list you sent, right?
+ 
+I could see if we built the beds and then there was other stuff in there.
+ 
+Um,
+ 
+but I know UK sizes for beds are different from us.
+ 
+Like it's not a standard queen.
+ 
+It's almost
+ 
+the dimensions are different.
+ 
+The the It's not all the beds. It's small subset. Um
+ 
+I forgot how many but because when I first asked you like what is the full set of beds we have and having to redo them all but much smaller subset but they have different size sizing
+ 
+and different
+ 
+SK the same
+ 
+that wouldn't let us get them from Okay.
+ 
+I don't know if that let us separate the months though.
+ 
+No, we'd have to create a separate OM because you're going to invest with the G be larger or small.
+ 
+So then you would bring it through air tables 2025
+ 
+but we should maybe try to collect the data
+ 
+if it looks exactly the same as what the US version just as dimension.
+ 
+Yeah. slightly different.
+ 
+I have no idea.
+ 
+The sizes sound very English, you know, king and queen,
+ 
+right?
+ 
+But uh
+ 
+you just do like normal work order just UK version.
+ 
+Yeah.
+ 
+Put UK bin
+ 
+like to keep track of which ones they are.
+ 
+Oh, there's an emperor size bed. There's a super king, a king, a double, a three quarter queen.
+ 
+Okay.
+ 
+A single and a small single quarter queen Elizabeth.
+ 
+Yeah, exactly.
+ 
+Interesting.
+ 
+And there's an emperor.
+ 
+So, yeah, we should we should add that as well. So, we have a couple of things, a couple of gaps that we fix.
+ 
+Go see where at with that cuz it was kind of going pretty fast. So, but we'll see.
+ 
+Yeah, they had well they had some priority ones that they're trying to get by this week.
+ 
+Okay.
+ 
+Okay. So, yeah, we got to fix some mislabeled add in
+ 
+the bed visualizer
+ 
+and then yeah, the photo tracking. Oh, the UK bed sizes will probably should have it in Jira just so we have it.
+ 
+What? um bedding visualizer for PB Made in West.
+ 
+Mhm.
+ 
+It's not cute for Okay.
+ 
+We can't do it.
+ 
+No, I don't think so.
+ 
+No. What I want to do on the uh implementation side is make sure that we can do it like we set it up for all the brands then we do the cue the content later. It might be a Q12.
+ 
+Put some epics.
+ 
+Yeah.
+ 
+Yeah.
+ 
+Cool. Great.
+ 
+Thanks for driving.
+ 
+It's not fun being in the hot seat, but he's barking at you. You can't have 300 epics.
+ 
+So, I think for assets in picture really important that we do that first capacity analysis the scope compared to what we usually do um and then like if it's how much higher lower steam and then if much higher lower maybe much higher like
+ 
+how what are our options right
+ 
+I guess I guess spring is looking a little tense because home has larger spring routine to rescope than we anticipated. GR was late with their spring and that's yeah that's part of the equation
+ 
+I think it's main that's causing an issue
+ 
+um everyone is moving to D1 for PV main for street
+ 
+but it's the normal scope size
+ 
+but the problem is the other brands are larger than normal
+ 
+I think that's what the issue is we have a meeting set up with and to come up with a plan because we we kind of talked a little bit already about um like who who might be available and and all that. So,
+ 
+yeah, figuring out a plan.
+ 
+Yeah. So, just build that story tomorrow.
+ 
+All right. Thank you., a majority of this or almost August are all the different seasonal epics holiday finish up. Uh, spring that will be in the middle of Q4 and then summer as well as starting that up in Q4. Um, I put in dates for uh the seasonal ones at least based off of the milestones that we have placed. stage in the season and across all the different brands. Um, and I've assigned them to um so all the people who are typically in charge of those um particular seasonal um ethics or work to those grants as well. Um
+ 
+what sorry one quick question.
+Yeah.
+Um so these these top five or six right um they were if you look at the start date um Right. Shouldn't Okay. Yeah. Yeah. Yeah. Right. Okay. So, they should be in progress, right?
+Yeah. Well, AR has been like a it's like a separate project that that we're working on. And um right now, I like the last update I got Taylor. We only have really one person on the production side, right,
+working on them.
+Um and we've still been focusing on uh finishing up kids or finishing out like kind of the uh backup for kids and teens and the PB main.
+Um um uh work has the progress for that has been a little slower because a lot of our resources um have gone to other projects
+right
+um these milestones are pulled from the seasonal milestones because like
+no no it's good to have that that's the expected start date and so they have not in fact started yet right
+PB kids and holiday start like all these should be high so these should be high this is actually content that's being used in the app so I would are high. Okay.
+If Taylor needs to prioritize, I would also say we should probably have that if we're still if we're running behind, we should probably split this up between core and new season.
+Okay?
+Otherwise, we're always kind of behind on new season
+and never catch that up. Also, we have the first yield project
+that's still on
+that is like should be a priority because we're never going to up.
+Yeah.
+Until that project is done,
+right? So that's critical path.
+And so in in the end, I want to see those things come together.
+Otherwise, this becomes just a list.
+Yeah.
+It should help us to put that picture together
+of like how are we going to tackle it, right?
+But from these ones, these guys have a lot of interaction.
+So I would like to say these are high my priority. to get the backlog and to get the new season out.
+So that's that's only PBK holiday 2024 AR renderings. PBT holiday 2024 renderings.
+Anything PK PT. So you guys can put those all to high.
+But I would say the um as this is an automated pipeline, your highest should be the yield improvement. And that should be really managed tightly because if we don't focus on that, we're never going to get this pipe to run
+right like that highest right there.
+Because the blocker now is going to be Cat's team.
+Oh yeah.
+Yeah. We can't see that quickly, right? So your pipe is stuck with her. Unless you unblock the pipe
+y
+for getting your y up.
+Yeah.
+Right.
+So that's the way to think about it.
+Cool.
+Y
+yeah auto delivery%
+Taylor should be thinking through this and she should make sure that the pipe is running.
+Yeah. I talked to her today about it
+that yield project and sort of like if she needs help from somewhere else
+like engineering or whatever then
+we should
+deal with that.
+Yeah, I think there there was one ticket that in particular that's already um been uh actually has that it was the one with the use
+we don't have to talk details
+the expectation of like
+first of all we should use this list is a good example, but to say like, okay, how do we prioritize this now, right? Um, where do we put the focus? Otherwise, we're going to be like late every season again if we don't address the first B.
+And we should keep an eye on the upholstery, right, upholstery guild as well. Um, and hopefully QC tool can eventually help with this
+as well. So,
+yes.
+Um, So this is AR but depending on what what is open I would say it's like you make this sort of like maybe divvy it up between new season and carry over or core however you want to name it.
+Um but if that makes things more complex and you keep it but you need to come up with a plan to really get rid of that backlog.
+Yeah. later this week most
+the ones that are in progress. Can you just open one real quick? Just curious about the
+what's under the hood. Oh, sorry. Just that little arrow at the left.
+That that one I just removed from the It's that was Q3. I I think I accidentally added Q3, but
+Oh, yeah, that's fine.
+Yeah, it's okay. Yeah,
+you can still click out.
+I guess that RJ asset generation. I just wanted to see one that because So those ones they're they're still to-do. So there's no we haven't broken them down into stories and stuff yet, right? Um those AR
+they are.
+Oh yeah. Yeah. Um yeah, we haven't like I guess we're not sure if they should be broken down into stories. It's really it's kind of like
+one big thing.
+Okay.
+Well, yes and no. Right. The ongoing thing because but we still need to look into issues on
+um the issues and then um for these goods
+we still need to see them not flowing through. So there is activity that needs to happen. and somebody needs to take care of them, right? Yeah.
+Yeah.
+Yeah. I can work together.
+If you did want to separate core from new too, that would be a way to do it.
+Yeah.
+Yeah.
+To track it separately in that way.
+Yeah. But also think about that needs to happen because if you don't resource it, you don't find a work that will definitely not get right.
+We have like a do we have like a do you see like a content portion of some of this that is dependent on those renderings being done first. Do we have that mapped out?
+Oh, so uh
+so now for some you have production content.
+Yeah, I think I think we is the So we have like uh you have ethics for production and then we have for creative and it's a creative on the creative side the creative team is um tracking yeah
+yeah tracking requests by drop the production side is mainly because we have um specific people assigned to specific like work orders for
+and then that's where um yeah they'll have these actual so the stories are are different between the production and creative side
+but the but the epics hire each other or do they not I don't know, maybe not.
+But the update,
+uh, do you need to wait for things to be rendered before the creative team can start to review them? Is there any dependencies that we should be mapping? I'm just curious.
+Yeah.
+Yeah.
+Yeah. We need something,
+right?
+Oh, but there's also I think he's
+I'm sure you're going to say it much better than me.
+First of all, there's acid like let's say it's a new season, right?
+Um, new season coming Let's say holiday 2024. First the new assets need to be created. If we talked about right you need to have an approved asset or one
+then there is destination that needs to happen as well.
+So those jobs happen and they're they're used like as part of the pipeline but it will say like okay this one approved okie dokie issued the destination job. Now we get a decimator file and then it will see oh decimation done texture exist okay issue now the job for the AR right for the USDZ and the G so those things are like there's dependencies the asset there's the texture they are texture
+before you get to
+okay so we want to see the dependencies between a different as well. Okay.
+Yeah, it will help you. I think I mean all of us. It will help all of us because we'll be able to see, you know, if someone if if stuff starts to fall behind, you can see the dependencies that are mapped. You can understand what the blockers are. We may need to push things or kind of like understand where things are going to be pushed based on where the dependencies are. Yeah.
+Um so that that kind of stuff will be
+okay.
+Okay.
+And it's real easy. You just make you just link the issues.
+Yeah.
+Right. this block. So, um it's like one step and then if you look into the uh you scroll all the way to the right
+because this oh this is a list if you go to the timeline view sorry um you know that it will start mapping here too. So you'll see where epics start to connect to each other
+uh in a real easy way uh just by adding that
+okay
+that shooting sorry
+you know how to do things
+yeah
+okay yeah I can go back So is there a okay let's go back to the list there's a lot right um let's see yeah the the seasonal like we we do know like there's like a core group of people who are working on each of these and I think like the times where it's like okay we we might have to ship resources is if like a request comes in from the brand you know pull up some of these assets. Um, so here is here's the thing. What you guys should know right now looking at this list, right?
+The first thing that you guys should do beyond worrying about, oh, I might have to shift resources and too much. You need to go deep right now. You need to look at the scope that I'm aware of. How does that compare with our usual scope?
+Is that in line? Yes or no? Is it 50% higher? Is it 50% lower?
+That's the first check that you need to do. If it's in line, you know, you have enough resources. You guys can do your usual magic
+and shift them and we're fine, right? If you're 50% higher, you need to ring the alarm bell and say like, "Oh my god, this is 50% higher. How are we going to tackle that?
+It's at risk immediately.
+That's that's that is the first thing that we need to accomplish from this list
+is like we have the complete list. We sort of know how much to to be done.
+How does it compare? Do we have the resources for it?
+Like if not you said like okay normally on average we do X this is Y,
+right? your staff for that next thing, right? And then we we go figure out how to deal with
+hopefully we can Yeah. And hopefully we can size the ethics with the total amount
+and that on the asset side and on the texture side,
+right?
+Um because that's like rendering like we can do more machines etc.
+It's probably less but asset and texture is the most critical
+right now. And Um based on that we probably can look at rendering as well but I think we have a little more flex there. Yeah.
+Could could you add that total amount field
+to uh to each of the asset?
+Oh no no just just under fields.
+Oh
+yeah.
+It may not you may have to go manage custom. Yeah. Sorry.
+We can do that.
+I can do it later. Yeah.
+But it would just give you a view here of what the size of each applic like
+yeah. Yeah. Yeah.
+Because that's the first check because if we don't establish that like now
+there's no way we can address it,
+right? We can't be halfway in three months and like we can't do this or like when we start before it's too late, right? By the time we come up with a solution or like pass.
+Yeah.
+So that's the first thing. that we need to do. Does check if scope is in line. Um what other years or they're asking us?
+I guess we actually do have um yeah is that is coming up. Um we're going to be meeting um the Tamite, but uh yeah, we actually do have an issue coming up. PB is going to be much larger than typical summer. So,
+but um yeah, also
+presented across the brand usual versus now
+and can we do it with the current resources or what does it mean
+or what can we do? What can we do?
+So,
+yeah, I'll have that ready for you tomorrow in our meeting as well. So,
+do
+I just have textures? Okay. So, if you go down the list, I'm assuming it's a long list.
+It's a long list of seasonal if you look through it because you will be able to sniff out gaps. What's out gaps? You might just want to look at the list
+of what's here for T4 for seminal. I look at it every Friday.
+So, No, I look at the view for creative.
+Yeah, but can you take a look at this list because this will be the source of food that we run off. So,
+yeah,
+this has Yeah. So, it's like it's like holiday finishing holiday for some of the brands and summer
+and that those are the three seasons you're doing before.
+Yeah.
+Yeah.
+So, that's all in
+holiday. I think you'd only be doing it for What? Stone
+holiday shouldn't be Q4.
+It should have been Q3.
+Yeah, you brought it in because like Yeah, it's Q4 like November. There's still some
+Oh, the lake. Okay. So then
+I think it's West. Yeah,
+but all the other branch should be spring.
+Yes. as long as the seasonal um but there is some like nonseasonal in here I guess we can spend time on those we do have some the photo stuff so this one was the this was the original timeline that Eric had for for West but because we've been delayed with the textures uh we do need to update the timeline we talked I think four initiatives for Puerto Rico.
+Yeah.
+Do you have four initiatives?
+Yes. That's what's uh there's initiatives but then we have we put in a ethics. So aics are separate for this separate out into the different like do we have for
+Yeah. created to the bottom. home um um the rejuvenation one where we're focusing on getting the scene ready and then um Eric did bring up that we were starting to look at the pages and cheese nitpicky
+but it will save you guys from me bugging you 500 times these are photoreal let's use the word photoreal in there So that it's very easy to establish otherwise you have it for RJ but you don't have it for the main update.
+Okay
+so on just do photo real photo real
+okay
+because also depending on how you're going to move this out you want to read it will become very confusing like oh am I even looking at elevator so all like just use photore be very consistent Okay.
+Otherwise, I'm going to ask you.
+Okay. Yeah. Let me show you.
+Make sure you have that consistency for the other.
+Okay.
+Um And then we have universed planning for the other. So RJ is finishing up the set. Nothing beyond. So that's that's meaning we're doing it with the color corrected swatches
+and then we have cold coming. Yeah, at home I have the swatches just confirming the final list of 13 for those pictures.
+So, we should look at that and see if you can resource have like a high level one here.
+Yeah, because right now I'm getting asked to prioritize.
+So, I don't think we have bandwidth to do all of that.
+So, so we need to figure out
+a different view for
+we can.
+Yeah. Let me Yeah, we can call that and say it's on. Yeah.
+Yeah. And if they're all called photoreal, you can search for photore. But it's easy. It's easy to create different timelines. Really easy to Yeah, we can make a photo real.
+This is this will be the grand kind of
+everything for 2024. And then we can we can easily make movies for just photo real. It's easy.
+Yeah. Yeah. Basically, it's like Yeah. West P main home um that that we focus on. Right.
+We need West Elm because it affects our launch. Snow home also affects their launch.
+Um
+is just a scene. That's
+that's fine.
+Yeah.
+Um and then
+kids and teen case test
+next year.
+The test
+the test we need to do the P4 and the PB main one is where we're blocked. It doesn't seem that there's bandwidth to do that one. So just look at the look at the numbers.
+So we still want to try to fit PD. You guys need to tell me and show me what we can and what we cannot do.
+Yeah. Marcelo was asking for timeline. It's really dependent on texture.
+Yeah. So you texture look at the that's why I have been messaging rebel and like okay what's your high level view? and what can we not do?
+The Q4 is just at least at minimum build out all the textures but the rendering can be ongoing.
+So
+right
+those scenarios we should explore.
+Okay.
+Okay. So
+and also if I really want to do it is there a way to do it right? Can you bring in some other people
+that can help us take off that peak? Right. So that's different we should explore.
+Okay. So explore the option of like okay see if we can try to do it all those three brands in Q4. Um if not like what's like the best case scenario basically.
+Yeah. Or what are our options? Okay. It's like okay we can do this but not this.
+Right. We thought that or we can do all of this but then for this piece we need to bring in like two other resources that can do very basic yada yada yada.
+Okay, that's the sort of thing that we
+and so far we we do not have quest home doesn't need to be done
+effects launch. Yeah.
+Okay. Eric,
+I gave Eric the same. We just had to go meet that mine is the only one that didn't really How long will it take
+to do the textures?
+Okay.
+Okay.
+And then I still need to provide scope on the rendering, but it's going to be really big.
+It's going to be really big.
+So, it's now Is this uh is this one yours or
+testing? You should
+you can scroll to the right to see this.
+Oh, I think this Yeah, this is one that I think Brenda had made and assigned to me. Um I I have stuff organized in a different spot, but um
+should we just pull those?
+Um yeah, I I can maybe link them up here.
+Yeah, I think one of the is really and started this quarter is really it's like how do we leverage universal render right you don't want the wait for somebody to manually trigger jobs the idea of the pipe
+is that when all the pieces are ready the job gets
+right without delay
+right
+so if there's for some reason we can't rely on that for certain content types
+and let's about what the issues are and then let's find out how to resolve it and sign those horses right but it's really about adoption um first testing it's like okay is it working like initially when I started working with Ryan it's like oh but component creation things are correct etc but it had been resolved for months
+earlier right so So then he evaluated it's like okay that seems to work but we need to make sure that across all the content types we start really relying on the hype auto issuing the jobs that we need um so that content gets created without delay right we just focus on the stuff that's bad stuff that's failed through rendering or like they're calling out and rooing Okay.
+Yeah, I need to move some stuff into there.
+Okay.
+Texture conversion
+that's I think so.
+Is this still part of Q3 or
+I need to check in. I think it's might have moved
+into Q4. is you click on 71% which I don't It's assigned to Elizabeth though.
+Is that the wrong person?
+Oh yeah, she does. We have two people who work on AR.
+I can.
+Yeah, just write a comment to her right there. Just say hi. You know,
+sorry. I know it's like
+good now.
+You can
+otherwise you might forget. Yeah.
+What's up with this? Supposed to be done by Q3.
+Don't see any activity. clean up database. This has
+Yeah, that is to integrate everything that is on asset status into uh um assets library.
+That one they're continuing work on is going to be a large project slotted to be done in Q4.
+Okay.
+Oh, actually
+yeah, he has to do the ingestion after we clean up. So that's the final piece.
+Yeah. That's a bit
+jazz.
+Yeah. No, she's she receives initial training and then got moved off and then come back for more training.
+Okay. That is the new one.
+We have two. There was the first sample and now I'm doing the frame fills and all the other asset. I asked Eric to build it out because I didn't have anywhere to track it. Okay.
+Yeah. Most of that's going to be me and Manny. Okay. Oh, this one is ongoing as well. Um, so had overhauled the uh the original dimensions workflow. Right now we're doing a larger test of the community holiday um for orders to see his initial test results were were coming out good. So now he's just doing the larger test. And then we're going to confirm how this looks.
+Yeah. Confirm how that looks and then let's let's discuss again um whether this has a future. Yes or no? Oh, wait. Was this the one that I think I mentioned there were a couple training?
+Elizabeth training.
+Oh, yeah. This is the option.
+Their names aren't there. aiming to finish up at the end of this end of this month for
+and and from that it's like like if they do well they're going to stay on it.
+Yeah. If they do do well on that then then they'll go on to to further training in there. But
+yeah, if not then I think those are the ones that are start the 90day incor. Oh, the outdoor covers.
+Are we waiting on Luke to review these?
+No.
+Yeah, he's showing um viewing this week.
+Okay.
+He needs to get the scope from them because they have to do the mapping of which ones will work as generic covers
+sofas chairs and stuff like that.
+Okay.
+So technically it's just done for at least
+I mean we need to add
+yeah
+and then yes that's Yeah. And then what's the remaining work done?
+I think I also linked a ticket to some or it might be in the improvements, but um basically want to set some presets up, a tool for that long as long as it gets approved for the covers um to speed up that process for production.
+Okay. This is also setting up.
+Yeah, Eric mentioned he set it up.
+But did hasn't did he tag anybody in
+Manny? Have to tag me
+because I've been asking for it.
+Yeah.
+Yeah. It looks like it's still some stuff that's unassigned.
+Yeah.
+So, he needs to just finish it out.
+All right. here.
+Oh, yeah. I guess this is where Tim was organizing. Yeah.
+Making sure he's
+Yeah,
+I think there's
+already an open one. Yeah, he's totally
+Yeah. So, this one I had made. It's um mainly a re that is handling. It's just all of our Blender add-ons and um uh some of the batch tools that we um that we do like the rejuvenation land builder or like recently we have had update for um the west bed configurator. Um so uh yeah, I have a regist feedback workflow.
+Oh yeah. So um it's been an issue with the the render tech feedback workflow. Um not having the ability for creative to basically say like, oh, this is the part that has the issue like be able to basically draw like it used to be our feedback workflow was QC could actually say like highlight you know the specific part. Um it makes it really hard to figure out like where the issue is a lot of the times if it you know if it's there's not an arrow basically pointing pointing it out
+and it also makes it harder when we're sending the feedback back to modeling.
+Yeah.
+Um that oh hey this is where the issue is. Um because a lot of times then we you know we're just trying to highlight it for them to say like oh no here it is. Um or or lighting team is is doing that. Um and uh and just having a better actually feedback loop basically where rather than it just being like we get the the vend the feedback in vendor tech and then we're just like messaging the modeler um being able to have that task actually you know assigned directly to the modelers ideally in work automation where modeling is working. Um that that this is getting a you know an update that the geo is getting an up basically. Um, so that's that's what that test is for basically.
+And Brian's heading.
+Yeah.
+Oh, yeah. So, this is one I I just added it here because I wanted to talk about it. basically what we're going to do with with these cities, what the plan is. Um, for example, um, rejuvenation lighting. I saw that there is some seasonal rejuvenation lighting work coming or upcoming. So, it looks like this is a content type that we'll need to continue to support in Q4 at least. Um, and um, I'm just wondering, I guess, how much work we should be putting into doing these improvements. For example, the rejuvenation lighting tool, it's still a local batch tool that we're just, you know, kind of manually running generating the blimp files issuing through barkeep. It's it's a workflow that's largely automated but is still having to be handheld. It's not running through render tech. Um and so I guess the question is you know we can we can work on integrating this workflow into render tech unless you know we're we're not going to be supporting um the rejuven rejuvenation uh lighting um color swap work in the future. Um so uh yeah That's why
+let's do a separate session on this because
+I'm not very familiar with what we're actually delivering and how it sorted out um on this lighting tool thing.
+Yeah.
+Yeah.
+Okay.
+So, it's under 360 the GB model. Okay.
+No, no, it's not a It's renders.
+It's a flat render.
+It's a flat render.
+It's also not 360 composer. Oh, 360.
+Well, okay. So, I I grouped it in there. I guess technically there's 360s and there's batch color swap. They're two different um deliverables. And I I just grouped them together in here because they're all done by Jessica in addition to elevated. So, basically, I'm trying to figure out can we what's the time for these these workflows that Jessica's taking on, you know, this additional work when we're trying to move.
+Let's establish them not like Jessica is doing those, but it's separate initiative. Okay.
+I don't bundle them because I guess yeah, it gets really confusing that way
+because we might say like one out of the three is not supposed to happen. Just separate them. Separate them out. Okay. Done. Um what is the MI workflow improvements?
+Um yeah. So these are all of the improvements that we have I guess for that we're targeting for Q4. Um 95% first pass yield. Um let's see. Um yeah, integrating the batch content into universal render. Um and then the photoreal texture testing because we need to move off of the standard production textures basically.
+Um yeah, this is a ticket I recently put together for Q4 and I just mentioned it Jonathan to link all the the relevant tickets, but we don't have that set up yet.
+Oh yeah, I was going to say I think I think you already had some tickets for pass.
+Okay. Duplicates.
+Yeah, I guess for the duplicates because if you go up to the parent ticket for me, it's easier to have all of our different content types under one section that I can quickly find. But I'm completely fine with moving to a different system as long as I have a way to like,
+you know, see Yeah. basically have this visibility into, okay, these are all of our content types. These are all of the improvements we're making for each one, basically.
+Yeah. I don't mean it's okay. have duplicates. It just means if we know there's duplicates, we can remove one easily and just decide.
+But this becomes a Q4 one.
+I see.
+It's like work isn't fully done,
+right?
+There's more to be done.
+It's fine.
+Yeah,
+I think we can just you can just link them here or even just
+real quick. So, So, okay. Somehow you got through the whole list. Good job. Um,
+well, most of it was like the regular season,
+right? Right. Skipped all the
+If we look at if we go on the filters, um, and, uh, by the way, I think if you re if you reload, I added like brands and seasons and stuff as filters, but it doesn't matter. Um, if you look at labels and just select key3. I'm just curious about something. Okay. So, all this is supposed to be done in Q3, right? A lot of it is still a lot of
+Okay. Some of them are just mislabeled, but that's okay. I just
+probably because there's work done.
+Okay. So, just an additional label, but it runs into Q4,
+right?
+That's fine. I mean, what what I'm noticing here though is that nothing in Q3 besid is two three are actually four in progress
+or even in progress. Is that like
+double labelled?
+Maybe someone just mislabeled it. I don't know.
+Oh, that's texture creation cuz we're literally just barely starting spring
+for a lot of
+it's October is when spring really picks up across all the brands
+because at this point for Q3 and some of these may may be misleading. We just clean that up, right? But we'd expect everything to be like review done, right? Like at this point,
+well, these some of these are not Q3. These are
+Right.
+Yeah. Some of these are like starting in Q3.
+Yeah. But they extend into Q4.
+It's better to have it as Q4. I mean, you can have both labels. It's fine. But um
+but anyway, I'm just
+like if it was in Q4, then it ends in
+Q3 and Q4. But ideally, I was splitting them out.
+Yeah.
+It's just helpful because you want to I I would say almost like Yeah. If you have it delivered in Q3 or Q4
+cuz then cuz like I would like I would like to know what are we supposed to be what are we supposed to have done in Q3, right? We can use that label and we can just have it view here and it be like okay here's what we had scheduled to be done in Q3 and you could say okay like hopefully it's not looking like this, right? It's like most of it done. Most of it's in review, most of it's delivered. Um, and then, you know, as we go through Q4 and then what are we going to have to move to Q4, you know, um, this is all brand new. I totally understand is ending in Q4. So, yeah, I guess that's the rule we should
+just have it be Q4. Yeah,
+I can because as we get to the end of Q4, we can then look at Q4 and see what do we need to, oh, good, we've got all this stuff already done, or oh, s***, we like have like a ton of stuff. that is due now that we expected to be done in Q4 and it's not. Um
+Okay. Yeah, I can I can relate. Oh, yeah.
+It's fine. I I didn't want to point it out as like I just want to I just want to see
+Yeah.
+You know, I want to be able to utilize it in that way. I want to be able to say, "Okay, Q3, how are we doing?" Right.
+This was not the fullest.
+This is not the fullest. Yeah.
+This is or I missed it.
+But getting visualizing,
+yeah, there's stuff that's missing. We didn't stop. Maybe we scrolled through it, but
+Yeah, we're telling us.
+If you can just search, you can just search just put in bed or something.
+It's not seasonal for like for PT it is.
+Yeah,
+for PK it's new, but it's still production work, right? That needs to happen.
+Also, if you
+PT,
+you have all the PT stuff. PK
+there should be seven. Looks like you can you can just select it down and up. Yeah.
+Yeah. So you don't have the PK. So yeah.
+Yeah. As of Friday, I didn't see anything.
+Yeah. So you need to add PK expecting P.
+It already did. I for a while.
+Okay.
+Yeah. Yeah.
+And there is the bed template as well as the content the bedding content itself. I have the bed template covered already somewhere else on on WRP. So you can see just the core content carry over first.
+Yeah. techn carryover. Yeah, just
+carry over spring and then we'll go to summer.
+Summer will be in the first season.
+I'll ask to reach out to you then.
+She has all the work orders.
+And I already I told her that summer will be the first season because I asked for my
+Yeah, you're not waiting for work orders to come in, right?
+Yeah. I mean, all the like all the epics for each season, it's like little be in because um because there's a word where an accent isn't automatically in I just make sure that she has for kids and then moving forward I can make it where every time there's a kids season in awesome thing on this list was uh structure for modeling improvements. This is this is right in this
+um oh oh this I yeah so um the the main one I have on here so for Q3 there was a bunch of improve basically you know Renado or or Rebel will will say like you know we need this add-on or we need something Um, so for Q4, the main one that I have on here right now, and we'll need to carry over anything from Q3 that we we can't end up or we can't close out by the end of the month. But the main one I have on here is the elevated silo draft RB job from work order automation. So we did we put together um a tool that uh or or a version of the elevated render tool where Tam and Renado can issue top down views um as part of their draft rendering process. And we want it to now hook up to work automation so it auto triggers those jobs. when they're sending drops basically.
+You know who's working on this one yet?
+Um so right now uh AR had done the initial work and then um uh Ryan and Jing Jing I think will need to um to merge in those changes into um uh into I guess the git uh get flat version. Um Um, but I don't think we we haven't started that process yet. I think Ari has tagged Ryan. Um, but we we haven't like I think it's a lower priority thing for Ryan right now.
+Stop saying that.
+I just want to have this somehow this thingy should connect with Universal or with Ryan, right? And that we have for him
+so that we can make that connection.
+Yeah. You can have our tickets show up under uh content delivery and things like that too. So,
+but yeah, you can just make a connection in the story to say it's like it's blocked by
+it's blocked by definitely
+whatever it is.
+Yeah.
+Right.
+Yeah. Can you can you click into it? I'm just curious because I think it it should link to some tickets but it might be missing some.
+I think I have a filter too.
+That's the main Okay. So, That was the initial work. Yeah.
+Okay. So, yeah, we'll we'll link in um a task Orion as well.
+Great. Yeah, I think I have like a filter already for things that are blocked on uh from content delivery to any of the engineering projects. So, that that's good. You can track the more you guys add that the more it's easy for us to start tracking what we're blocking you guys on.
+Yeah, I know even Zuhir has asked about that a lot. Like, you know, I want to know exactly what's being talk that delivery.
+It's one of the most important things when we go into Jira is to get those connections that like stops staying up because every time I talk to anyone in this room, anyone in production, it usually is like, "Oh, I don't know what priority is on." Oh, they're really busy.
+And and the thing is just like bubble it up. Then we can prioritize.
+Okay. I guess just on that point, um I did bubble it up because if If we look we scroll down a little bit. Um I mean just yesterday I I just tagged everyone involved and said like these are the the steps we need to move forward with. Um but but yeah I I will I'll look in like we can look at it without you having to cheese us or you having to cheese or like oh what the heck are they working on right? We want to create automatically that transparency so we know like oh
+okay let's look at Ryan is on this now next there. Oh
+yes.
+And then if Paul starts to sort of
+Yep.
+That's the goal.
+Yep.
+Yeah. It's to make it obvious. Everything like all the connect everything that connects everything. You know, we can create reports. We can bubble these things up and it should just be like natural and not require like yours or anyone else's manual intervention. Of course, if it gets to a point where things are not moving then that's when you go what the what the heck you know like I had this blocked you know it's showing up in the report this has been prioritized make it prioritized right but if we're working the way we should be working then that should just be like part of the natural rhythm
+okay these things are blocking we know that they're higher priority we can prioritize them without you guys having to kick anybody
+I guess like what's the best like if you know there's an engineer to get us blocking something
+yeah you can tell me
+okay Yeah.
+Okay.
+Yeah. Yeah. You know how to reach me.
+Yeah. Okay.
+Yeah.
+Yeah. I
+I could look at
+Yeah, it could be that they don't have an ethic or that they have the label but not the epic. I'll have to Does interesting.
+Oh,
+does it not have the label?
+It's probably that the story has the tag.
+Yeah, the story I made has a tag. Yeah, it does have the tag. Yeah, maybe the epic doesn't
+or it's showing up twice or something.
+I see. Okay.
+Yeah.
+Okay. Well, that's Yeah.
+Then there's the furnished um overhaul, but um
+going to a a We need you to add the legal in.
+Yeah, I pressed the 20 Q4 2024.
+What about the West?
+I didn't see that in here either.
+Yes. You can just open the right now
+cuz the RV fixes that we're going through um kind of doing that now but it'll be done or actually less than a month.
+Yeah. In terms of work on
+Yeah. It should be called burn furnished update timeline keep is our station. I mean,
+should be right.
+Might have to refresh it. Just refresh. See if it turns out. I'll have to figure out what's happening. still not showing up.
+You set
+Yeah. West Elms UV um updates that need to be made.
+It's all the ones that
+Oh, yeah. Okay.
+I don't know if that's a ticket. Yeah, we've been we've been going over it. Was there something else you said?
+No, just what she said.
+So this um
+yeah I think so um we wanted to try to get this in in Q4 as well but um this is kind of lowered we kind of lowered the priority on this a little bit as always. other things popped up like the West Elm RV fixes popped up. Um so we were aiming for you know end of January for this but we might push it out a little bit longer. Um it's not an issue in terms of like any processes stopping um because we're actually just duplicating and making the burnish files at the same time as doing the update. But what this is doing is updating the original the original leather asset um and so that we can move away from the burnish asset so it's the same exact um so the leather ones will now be the furnished ones.
+This is this is basically going back into refreshing
+like other one
+room planner beds for West them for UK market in terms of sizing.
+All right, right.
+You want the missing sizes too, right?
+These are UK sizes. What?
+Oh, that's the list you sent, right?
+I could see if we built the beds and then there was other stuff in there.
+Um,
+but I know UK sizes for beds are different from us.
+Like it's not a standard queen.
+It's almost
+the dimensions are different.
+The the It's not all the beds. It's small subset. Um
+I forgot how many but because when I first asked you like what is the full set of beds we have and having to redo them all but much smaller subset but they have different size sizing
+and different
+SK the same
+that wouldn't let us get them from Okay.
+I don't know if that let us separate the months though.
+No, we'd have to create a separate OM because you're going to invest with the G be larger or small.
+So then you would bring it through air tables 2025
+but we should maybe try to collect the data
+if it looks exactly the same as what the US version just as dimension.
+Yeah. slightly different.
+I have no idea.
+The sizes sound very English, you know, king and queen,
+right?
+But uh
+you just do like normal work order just UK version.
+Yeah.
+Put UK bin
+like to keep track of which ones they are.
+Oh, there's an emperor size bed. There's a super king, a king, a double, a three quarter queen.
+Okay.
+A single and a small single quarter queen Elizabeth.
+Yeah, exactly.
+Interesting.
+And there's an emperor.
+So, yeah, we should we should add that as well. So, we have a couple of things, a couple of gaps that we fix.
+Go see where at with that cuz it was kind of going pretty fast. So, but we'll see.
+Yeah, they had well they had some priority ones that they're trying to get by this week.
+Okay.
+Okay. So, yeah, we got to fix some mislabeled add in
+the bed visualizer
+and then yeah, the photo tracking. Oh, the UK bed sizes will probably should have it in Jira just so we have it.
+What? um bedding visualizer for PB Made in West.
+Mhm.
+It's not cute for Okay.
+We can't do it.
+No, I don't think so.
+No. What I want to do on the uh implementation side is make sure that we can do it like we set it up for all the brands then we do the cue the content later. It might be a Q12.
+Put some epics.
+Yeah.
+Yeah.
+Cool. Great.
+Thanks for driving.
+It's not fun being in the hot seat, but he's barking at you. You can't have 300 epics.
+So, I think for assets in picture really important that we do that first capacity analysis the scope compared to what we usually do um and then like if it's how much higher lower steam and then if much higher lower maybe much higher like
+how what are our options right
+I guess I guess spring is looking a little tense because home has larger spring routine to rescope than we anticipated. GR was late with their spring and that's yeah that's part of the equation
+I think it's main that's causing an issue
+um everyone is moving to D1 for PV main for street
+but it's the normal scope size
+but the problem is the other brands are larger than normal
+I think that's what the issue is we have a meeting set up with and to come up with a plan because we we kind of talked a little bit already about um like who who might be available and and all that. So,
+yeah, figuring out a plan.
+Yeah. So, just build that story tomorrow.
+All right. Thank you.

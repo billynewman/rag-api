@@ -1,0 +1,159 @@
+Title: 8-22-25Created: 2025-08-22 5:28:36 AMModified: 2025-08-23 12:15:00 AM--------------------------------------------------8-22-25
+
+
+Today is Fri, Aug 22
+
+🏖 The Weather Will Be
+🌤The weather is currently: 56.516°F
+🔥High: 100.292°F
+❄️Low:  60.242°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+wipe and clean faders of dust for xtouch
+Organize photo keywords
+Configure HubSpot
+Export Zed docs
+Send resume/bio
+Clean Lightroom metadata
+Take nature break
+
+Fast house cleanup
+Job applications
+Pdf docs and forms ? Edit layouts
+
+. 📝 Write New Client Questionnaire Template
+14. 💼 Apply to Jobs Daily on Craigslist / LinkedIn / Indeed
+13. 🖼️ Build Tech/Web-Focused Portfolio
+. 🖼️ Build Wedding Portfolio Separate from General Work
+clients
+. 💼 Organize Client Journey Document Templates
+9. 🎯 Create a Simple Marketing Funnel
+. ✍️ Write Better Cover Letter
+3. 📸 Plan and Execute Wedding Shot Coverage
+Job Search Execution
+Wedding Photography Delivery
+House Organization Overhaul
+Vehicle Maintenance Prep
+Ffmpeg or hand break re render batch s script
+
+
+
+
+5:33 AM. I am home. I am on my Mac book pro 16 and I am working on tiff images from yesterday. Reviewing them for noise. A lot of color noise. I will try and edit this with a pass and sharpen and export for proof review. Some photos still need color tint and hue correction. 
+
+
+
+
+9:56 AM, I am out on a walk. It is sunny, I am on 19th before prince coffee, thinking about a latte and a walk, idea, want to go back home and get the truck go to Washington Park be out for a bit and drive around. I want to go out later. I went to go take pictures later what to substitute for stuff later at night Skip stuff later. I think it would be for somebody through town would be cool.
+
+
+
+12:14 AM on the 23rd. Late night. At Fox social. talking with Ren√© and Andrew and Robert.6:01 back at home 90 degrees on the thermostat. Need to Gou out
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+nwgmeters@xerox.com
+
+
+
+Subject: Clarification on Invoice IN4947503 and Color Printing Charges
+Dear Xerox Support Team,
+My name is William C. Newman, and I am reviewing invoice IN4947503, which shows a $289 charge for color printing during the last quarter. Our office primarily prints text documents, so I am concerned about what is generating these color print charges.
+Could you help clarify what might be causing this? For example, is it possible that a color element or link within a document is being counted as color printing? Additionally, could you advise on how we can set the default settings to grayscale or black-and-white printing to ensure our usage stays within the terms of our contract?
+The $289 fee represents a significant expense for our office, and we would like to better understand what is triggering the color charges and how to prevent them moving forward.
+Thank you for your assistance, and I look forward to your guidance.
+Best regards, William C. Newman
+
+
+/
+
+HP desktop business computer per month:
+
+**Assumptions:**
+
+*   **Average Power Consumption:** I'll assume an average HP desktop business computer (including the monitor) consumes approximately **150 watts (0.15 kW)**. This can vary based on the specific model and usage.
+*   **Operating Hours per Day:** I'll assume the computer runs for **10 hours per day**.
+*   **Working Days per Month:** I'll assume the computer is used for **22 working days per month**.
+*   **Average Electricity Cost:** I'll use an average electricity cost of **$0.15 per kilowatt-hour (kWh)**. This can vary significantly by location.
+
+**Calculation:**
+
+1.  **Daily Energy Consumption:**
+    0.15 kW (computer power) * 10 hours/day = 1.5 kWh per day
+
+2.  **Monthly Energy Consumption:**
+    1.5 kWh/day * 22 days/month = 33 kWh per month
+
+3.  **Monthly Electricity Cost:**
+    33 kWh/month * $0.15/kWh = **$4.95 per month**
+
+So, the estimated electricity cost of running one average HP desktop business computer under these assumptions is about **$4.95 per month**. Please note that actual costs may vary depending on the specific computer, actual usage hours, and your local electricity rates.
+
+-
+
+
+
+
+-
+
+
+
+-
+
+It’s 8:22 in the morning. I’ve got a fresh cup of coffee in hand, sitting at my battle station surrounded by glowing screens. I take a sip, glance at my MacBook Pro, and pull up some TIFF files I rendered yesterday. For the most part, I’m happy with them. A few will need to go back into Photoshop for another round of edits, but overall, the color work looks solid. There are still a few hue adjustments I’d like to make, but nothing major. That’ll be good.
+This morning feels like a mix of progress and planning. My system is up, and I’ve been jotting down a few notes, trying to push forward on some writing. At the same time, I’ve been working on the images.wnp.app site—the photo library project I set up. It runs on what I believe is a PHP SQL package called Piwigo. Basically, it’s photo library software for online galleries. Honestly, it feels a little dated and clunky. It works, but it’s not exactly sleek.
+If I wanted a portfolio that showcased just a handful of images in a clean, modern way, this probably wouldn’t be the best solution. But for quick image access or even backup, it might do the trick. The idea is that after a shoot, I could upload all the finished photos into a folder that automatically pushes them online. That way, I’d have easy cloud access. Originally, I thought this site could become a platform for photojournalism—something where I’d upload my images from around Portland or wherever I happened to be shooting that day. The plan was to copyright the images and make them available for purchase. Essentially, a digital storefront for my photo business.
+It’s a good idea in theory. But here I am, two weeks deep into editing these photos, and the pace feels slow. I love going through the shots, but I know this isn’t the most efficient way to run things. Part of me understands why I do this—I want the images to be better, sharper, more polished. I want the final product to feel intentional, like something worth paying for. The reality, though, is that profitability in photography often comes from speed. Deliver something like what I did with Pacific Dream: fast, simple, and good enough. Not a timeless classic—just something clean and professional that gets out the door quickly.
+Looking at some of these images, I’m struck by how much work they need. A lot of them are fine, but others? The color noise is bad in spots. The luminance noise, thankfully, is mostly under control, and some shots actually look crisp and sharp again after editing. But a few are beyond saving—blurry, poorly exposed, or just uninspired. Those are getting cut. Then there are the borderline cases, the ones that would require too much time in Photoshop to even look decent. You know the kind—shots that make you think, I’ll fix it later, but deep down you know you can’t really fix that type of problem.
+Photoshop can do a lot, but it has limits. Certain flaws—awkward compositions, big background distractions, weird object protrusions—can’t be fully erased without leaving traces. You can clone and patch, but at some point, the edits look artificial. I’ve noticed that even now, in 2025, with AI-powered generative fill and diffusion models, some edits still feel off. It’s funny—Photoshop from 2015 had content-aware fill that feels just as good as some of today’s modern tools. The names are flashier now, but the magic isn’t all that different.
+Anyway, I need to get out of the house. Move around. Go for a drive. I don’t want to spend the whole morning sluggish and stuck in front of these screens. There’s work waiting for me at the law office today, and more to do later this week. I keep thinking about how to be more effective—how to stop creating problems for myself by moving too slow. Sometimes I wonder if people see me as unreliable, like I can’t deliver the right work on time. Maybe that’s true. It bothers me, because I know I can do better.
+Earlier this morning, around 6:40, I was in a different headspace. I recorded a voice note, part of an ongoing practice of documenting ideas and processes for future reference. I called it a Zettelkasten note—one of those stream-of-consciousness planning entries that help me stay accountable and creative. Two hours later, here I am, still not done with the first photo edit of the day.
+I glance back at the screen. There’s a photo of a cake-cutting scene in front of me. The colors look accurate: cake, lemonade, table, even the fake foliage in front. The brick wall in the background feels true to life. Skin tones are a little tricky—slightly pink in one area, slightly yellow in another. That’s probably the mix of sunlight coming through an open window and green leaves outside. The image isn’t perfect—slightly out of focus in parts—but it tells the story.
+I scroll through more shots of the cake. Some look great—sharp, detailed, vibrant. Others will need attention. Teeth whitening is a big one. That means local adjustments: brighten the smiles, sharpen the eyes, maybe boost the highlights on faces. Little refinements to make the image pop.
+The sky outside is bright blue, and the forecast says it’s going to hit 100 degrees. I need to wrap this up and step outside before the heat sets in. There’s work to do—on the photos, on the business, and on myself.
+
+
+-
+
+
+
+//////////
+
+
+This is a recording made at 822 a.m. I have made a cup of coffee. I'm sitting at my battle station of computer screens here. I'm taking a gulp of coffee. I'm looking at my MacBook Pro and I've got up some photos of the TIF files that I've been working on to render out yesterday. And I am pleased with these for the most part. There's a few of them that I think I have to redo and Photoshop, but for the most part these should be fine and they're pretty good color edits, but I need to make some hue adjustments on some things too. So I'm like that, it'll be good. But I'm sitting here at the desk. I got my system up. I have been working on a couple notes. Some of that writing is okay. I'm hoping to try and do some more stuff. I'm working on the images.wmp.app site for the photo library built with that. I think it's a PHP SQL script or software package called PYGO PIWOGO and it's like a photo library software for online galleries. It seems pretty dated and it seems like it doesn't run very well. Probably seems like I could do a lot more if I were trying to be effective with a short amount of photos and show them in a very nice way. I think this is a good way for me to do fast image access or maybe something like image backup. Like once I finish a shoot I would deliver a lot of the photos over to a folder that would auto upload them to a shoot online like shoot something like that. So I'd have cloud access to these images. The original idea was to go around and do something like photojournalism around Portland or around other places or you know whatever I'm shooting through the day. I'll grab all those images and then I'll deliver them to this site as copyrighted images that are available to be purchased. That'll be like my work product of my photo business. . . . . . . . These are some good ideas. Other business ideas have taken too long on these photos. I'm enjoying looking at all of them but I am aware that it's... I mean two weeks is kind of like what it takes when I'm not really in the flow of doing a lot of shoots you know and I do understand I guess kind of why I'm making these decisions because I want them to be a little better a little nicer. I want it to be this kind of like rope as a product but I also understand why that's really the only way to make it profitable. It's to kind of deliver something like what I did at Pacific Dream. You know a faster more basic product that is nice in its way of its kind for its time but isn't a classic image. These photos I can find though I'm looking at some pictures of some guys. Some of the color noise is really bad. A lot of the grain luminance noise is really well taken care of. A lot of photos are actually back to like being really crisp and pretty sharp in ways where they're really almost out of focus looking before. Some photos are too far gone and they'll just have to be edited out because they weren't very good and then some photos will probably get cut because they're gonna take too much weird effort in Photoshop. You know like it was a pretty bad photo to start with and I'm like I'll fix it in Photoshop but I can't really fix that type of problem in Photoshop you know. There's certain like types of problems you can clone out in Photoshop you know. At least that you won't see like if they're extended outside of the body they're kind of difficult to remove because somewhere on that they're gonna there's gonna be some dividing line where the protrusion threshold is and that line is they're really captured in the most natural looking way with the tools that I have available to me. But I'm still very happy with the 2015 version of Photoshop seems to be just as good of a content aware fill as what I'm doing in 2025 with much slower more modern AI generative software you know. I was looking at like the generative fill piece and it's like I mean maybe creative fill or something is different but it runs a diffusion model like AI and it renders some pixels out to go in there but I wonder like well what did all these old computers do back with you know Photoshop 14 or whatever. I don't get it. Really. . . [MUSIC] [MUSIC] [MUSIC] I need to get out of the house and I need to be walking around and driving. I need to do that this morning. I need to not be a sluggish person. I'm really looking forward to trying to do some stuff that is effective with the law office work that I bring today and with the work that I bring through at the end of the week. I need to make these things more effective in my life. I need to be a better fixer. I think I just really cause problems and I'm slow with a lot of things and I think I am generally perceived as someone who isn't really very trustworthy to get good pieces of work done. Too bad that that might be the case. I wonder if it is, you know. [MUSIC] Pretty sharp. [MUSIC] But I really do seem to drop the ball at work a lot. [MUSIC] Let's take a little sample of a subtle cast and note that produced from AI earlier today. Documentation through voice recording practice. Recording 83 represents an ongoing practice of documenting, planning sessions, creator processes and business development. Through voice recordings, this documentation method captures stream of consciousness planning while creating reference material for future review and action. The recording practice supports both accountability and creative development date 2025, a 21 priority low documentation, recording, planning, practice. That is a Zettlecast note made at 6.40 in the morning today. I was up early, I made notes. That was almost two hours ago. What have I done since then? I haven't even edited a photo. All right, I guess that means I gotta go roll out and edit photos and stuff. I feel like I'm editing photos. I'm looking at this photo. It's a cake. The cake is color accurate. The lemonade is accurate. The table is accurate. The fake foliage at the front of the table is accurate. The color at the brick in the back is accurate. The skin tone is a little bit pinky and a part, a little bit yellowy and a part. It's kind of from the open window and the leaves on the tree that are green for the sunshine. None of the ladies face and it's a little out of focus and stuff, but they're cutting cake. [MUSIC PLAYING] . . [MUSIC PLAYING] [MUSIC PLAYING] [MUSIC PLAYING] [MUSIC PLAYING] [Music] I'm looking at these photos of a cake cutting, and they look pretty good. I know that one of the spatula deal going in, color accurate, cake, crumbs, arm, little purple. [Music] I need to go through and do a bunch of Photoshop work on teeth, specifically whitening teeth. So local adjustments for that. Local adjustments for sharpening and whitening, brightening up faces. [Music] [Music] [Music] [Music] [Music] [Music] [Music] [Music] I don't think I have any other stuff today to talk about in the media. [Music] The sky's blue, it's going to be 100 degrees, I need to be outside before it gets hot. 
+
+
+))))))))
+
+
+
+
+
+
+
+This is new recording 84. It's 1026 in the morning. It's August 22nd. In this recording, I'm trying to focus on different prompt ideas that I need to ask. The first one's about books. In writing a book, I need to build a transcript. I need to read over a draft and I need to add augmented notes. What is the best format of a way to add these notes on top of text that already exists? Probably with drafting more notes out of an original document. That means I have the original draft document. Then I will read it and then write a new component that I'm inspired by to add in that writing to the old draft. I'm trying to figure out if there's a set of interview-style questions I can ask myself through an AI to better provide the context that I'll need to put together a book and the after part. Does that make sense? First, I have a preliminary draft of a chapter. I need to add personal anecdotes to this chapter. I'm going to try and generate new material by recording an audio transcript. I need prompt that can tell me the best things I can try to bring up to bring out good writing. What are the details when I'm reading back through a preliminary transcript to provide the best type of writing output at the end? Place details or location details or personal experience details? What are questions around that that are likely ones I should ask myself about those things? What is a good format for me to use? I'm trying to use something kind of like... It's going to be a book about photography stuff, so it's going to be a thing that's like a general question that a person would have, I think. It might be, but it'd be like something like a person would ask. Then it would be a personal response to the way I frame my thinking about that. Then it would be a kind of textbook response of the information required step by step to sort of achieve that. We're going to try and put together a photo book. We're going to look at a picture. It's going to express a question, "How do I take photos in a backlit, natural light, sunset situation?" Then it's going to say, "Here's a photo when I was doing that and I had to do these things. Here's the best practices for that." This anecdote experience of being on a hike and looking at a film camera and using this lens and being tired from walking around. Then below that, it'll be curious how to do that with the camera. Point it this way, expose it this way, use exposure compensation this way. Remember in lightroom to do the noise adjustment and sharpening adjustment. You'll get different kinds of lens flare. If you ratchet down your f-stop to f-16, you'll get a star pattern where you won't get that if you have it wide open at f/1, 8. Then you have a context thing like how to do that and then sort of things to pay attention to as a checklist of what to go over when you're taking the photographs. So I can have some kind of document like that to put out as my photographer's value. I need to put myself more in a position of doing thought-leader education stuff. It's not just about the value of my anecdotes. Memoir is Tales From The Road by Billy Notes and Journalings. It can't be that. It's probably we'll just essentially do that as content, but it has to be like how you win as a photographer in 2026. The 13 step guide is probably what it's got to be and then inside it's just going to be like here's how I used to dilly a dally around west of Oregon with my camera. Here's some stuff that you can do too. So it's probably going to be that type of unfocused thing. The first couple books that I write, perhaps, but maybe it doesn't have to be. That's where I'm trying to figure out within this as a prompt discussion. How do I organize my writing? That is across many audio interviews that are not transcripts. I need to pull out the best pieces from them that I'll part as Elcaste notes, part of the things that happen to AI. I sum up those photo pieces into a good format and how to use AI to set up a certain kind of writing style. What is a model context server? What is a rag or retrieval augmented generation system? How can I use this to train or set up or adapt a certain kind of format of writing style to be expressed onto a larger block of pre-written writing? So you know, I have like a broad transcript of an interview back and forth where there are details and content. From that notes will be made. From that a transcript of a book will be made expressing the ideas in an organized, clear manner. How can I have the organized, clear manner of writing follow a certain kind of writing style that is more book level appropriate? How can I add in certain qualifiers or key ideas? Like for tone? How do I keep it from going into cliche areas or trying to say like something silly and not impactful? But that's what I'm hoping to try and do this. So that's kind of one of the first prompts is how to do the book stuff. The other one, how do I get, how do I troubleshoot that digital storm desktop PC? I can pull up the BIOS but I can't actually get the BIOS screen up and it won't boot to a hard drive. It's in a better start than it was a few months ago. I think I need to use a certain kind of keyboard to get BIOS access before the firmware boots up and run a Mac keyboard. I think I have to do a more standard keyboard. I hope I can get into the BIOS. I set a boot device but I need to figure out how to do that and what the next steps I should do to troubleshoot that I'd like to ask a system. And I need to review and make sure I have the right library of those TIF files. The TIF edits with the noise render do look very good. I'm going to try and bring that all back in and have that work. I think I've copied it over a couple times now and so I'm really taking up a lot of space. The backup's good but I should really back up now like the most important part. Those TIFs are huge but like five times bigger so that's annoying. So I'm going to have to figure that out. I think I can get it. Puego is an image library tool. I guess I'm trying to be condensed by AI that it's mature. It's been around for 20 years or something. I guess it's mature. It just doesn't have a new theme in like 15 years and five years. I think like five years ago they finally got a bootstrap theme so they kind of look a little funky. But for like a stock library kind of site, I think it could be okay. I'm going to try and see if I can put a theme in there and do a little bit of CSS customization to keep it flat. And put up like some licensing information. So it just kind of says like hey this is like a William Newman photo and then like all of the IPTC licensing information and EXIF information is and copyright information is established and they're both working names. And my site location I guess yeah. And it'll probably just be like each of those three sites I guess. So that's kind of what I'm hoping for is that and then the idea would be any photo that's kind of good is going into this system that'll really never be seen but is you know sort of my process to put up a bunch of galleries that are all right. And I guess it'd be like a bunch of the working gallery stuff. If it really works great I could use it for something but really honestly I think what I'm going to do is you know if I can get the photos edited right I'll get them over to maybe Apple photos or something like that. So I'd like to stop using the though what you call it the Apple photos iCloud stuff. I have that option I wonder trying to see if I can get NextCloud to work on Bluehost but I'm not really very confident in that. And I'm really hoping that that can work out okay. I'm really not confident that I'll be able to figure out how to get Bluehost to install that PHP script and I have like user control access over it. I guess you have to go into the file system and then like deploy it into a certain spot and then like set up a user that has domain control over it. So it's like four different things I would like to do. I can kind of get there if I follow like step by step instructions with the deal. But I'm also like a little bit out of my depth and then furthermore it's really not even like a good system once I do get it working you know. Like even Dropbox is kind of like limited in iOS so I should really just and I should use Apple stuff you know. Simplify, stop, make it nicer. Don't do weird stuff that's dumb. That's going to be a really dumb, poor thing to do. Everything you're seeing is just that. You don't need to write or install your own free software. Most of this free software doesn't really need to exist. You need to find out ways to deploy useful material and content as a service you know. It's the way you can. So I guess that means like use that free software WordPress, Poligo, get that photo plugin in the lightroom. Do IPTC, beta copyright information at least you know and then we'll have at least a copyright. It won't be like I guess totally perfectly textually worded. I really don't know how to do that actually. I'll try and see if there's a tool for that. [no audio] [no audio] [no audio] [no audio] [BLANK_AUDIO] 

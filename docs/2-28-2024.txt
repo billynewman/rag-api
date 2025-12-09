@@ -1,0 +1,571 @@
+Title: 2-28-2024Created: 2024-02-28 5:23:50 AMModified: 2024-02-28 11:33:00 AM--------------------------------------------------2-28-2024
+
+Render transcript
+Voice
+Add Prompts 
+Gpt 
+——
+
+
+Today is Wed, Feb 28
+
+🏖 The Weather Will Be
+🌤The weather is currently: 49.496°F
+🔥High: 51.746°F
+❄️Low:  45.896°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+Get outside
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Errands / ToDo / Tasks
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Bed Time
+6:45 AM
+
+——-
+
+Use related Emoji symbols as bullet points. create a 3 sentence summary of this text with emojis and a list of things like action items, tasks, todos, 'I need to's' and 'consider" with emoji points.  do this for the next set of text sections I upload. ]
+
+Write the output in the format of the following example of text - 
+
+“
+**Summary:**
+🕢📅 Morning of January 19, 2024, 7:35 AM. Plumber scheduled 9-11 AM to fix kitchen sink. 🚿 Need to prepare, shower, take out trash, and clean apartment. ❄️ Cold, snowy, icy; expecting warmer weather but still dealing with slush and refreezing. 📋 Reflecting on unsuccessful interviews, considering refining resume for high-level positions, and exploring higher-paying job opportunities.
+
+**Action Items:**
+1. 🛠️ Await plumber between 9-11 AM.
+2. 🚿 Shower and get ready for the day.”
+——
+
+
+**Summary:**
+📅 Recording morning pages at 3:19 AM on February 28, 2024. 💤 Went to bed early, around 10 PM, woke up early, possibly around 5 or 6 AM. 🤔 Reflecting on the significance of the date, recalling memories from a leap year, and reminiscing about a first kiss at Cougar hot springs in 2009.
+
+**Consider:**
+1. 📆 Pay bills and rent today.
+2. 🌙 Evaluate energy levels for another session later.
+3. 🌟 Appreciate current life, work, and living situation.
+4. 💔 Reflect on past relationships and consider deeper connections.
+5. 💬 Explore addressing and appreciating current circumstances.
+6. 💼 Consider sustainability in current lifestyle and work.
+7. 🌄 Reflect on personal growth and goals for the future.
+
+
+**Summary:**
+🔄 Reflecting on the need to move on from past experiences and explore new options. 🤔 Desiring a well-fit connection and not restricting possibilities. 🌟 Frustration about societal expectations and longing for carefree interactions. 💔 Struggling with personal growth, biologically influenced reactions, and the complexity of relationships. 🏋️ Acknowledging the need for self-care, including testosterone therapy, and monitoring activities for a balanced life.
+
+**Consider:**
+1. 🔄 Evaluate and release attachments to past experiences.
+2. 🚀 Explore new opportunities and connections.
+3. 💖 Seek genuine, light interactions without societal pressures.
+4. 🔄 Reassess expectations for personal growth and relationships.
+5. 🩹 Prioritize self-care and continue monitoring health activities.
+6. 🏋️ Plan and ensure an adequate workout routine for today.
+
+
+**Summary:**
+🏋️ Completed two full workout sessions and two smaller lifting sets. 🍽️ Acknowledging the need for increased food intake, especially protein, to meet fitness goals. 🥩 Planning to incorporate more meal prep with chicken and steak, exploring meal kit options. 💰 Reflecting on spending habits, emphasizing no-cost days, and considering occasional treats like breakfast out. 🏡 Expressing contentment with the apartment and aiming to set up the redwood board today.
+
+**Action Items:**
+1. 🏋️ Continue regular workout routine with heavier weight training.
+2. 🍽️ Plan and prepare four well-balanced meals today, focusing on protein intake.
+3. 💸 Reflect on spending habits and aim for more no-cost days.
+4. 🍳 Consider treating yourself to a breakfast out.
+5. 🛋️ Set up the redwood board in the apartment for improved layout.
+
+
+
+**Summary:**
+🎸 Planning to set up a vertical display for a redwood board and a mirror in the bedroom. 🏡 Considering reshuffling furniture to create a designated guitar practice area. 🛋️ Contemplating rearrangement of dresser units, gun case, shoe rack, and white bins. 👟 Evaluating comfort and utility of shoes, possibly selling or donating some. 🏠 Reflecting on the purpose of the gun case and exploring alternative locations within the home.
+
+**Action Items:**
+1. 🖼️ Set up the redwood board vertically next to the desk or in the bedroom for picture display.
+2. 🎸 Find a better spot for the guitars to create a designated practice area.
+3. 🪑 Rearrange bedroom furniture, considering the dresser units, gun case, shoe rack, and white bins.
+4. 👢 Evaluate comfort and usage of shoes, considering selling or donating some.
+5. 🧐 Explore alternative uses or locations for the gun case, possibly in the living room or basement.
+
+
+
+**Summary:**
+🤔 Reflecting on past decisions to keep or sell items, contemplating changes in lifestyle. 📸 Expressing a desire to rekindle creativity and discipline in photography. 🌱 Embracing personal growth and envisioning making the best work as one ages. 🕰️ Contemplating time spent on various activities, wondering about others' journaling habits and daily word output. 🗓️ Noting the passage of time since losing the job and expressing a need for positive developments in the coming months.
+
+**Consider:**
+1. 🌟 Rekindle creativity in photography with focus and discipline.
+2. 🕰️ Reflect on personal growth and envision the best work as you age.
+3. 🤔 Explore others' habits regarding journaling and daily word output.
+4. 🗓️ Plan and organize the material created in daily transcripts for future reference.
+5. 📖 Consider alternative methods for dealing with complex sections of journal work.
+6. 📆 Set goals for positive developments and growth in the next few months.
+
+
+
+**Summary:**
+🎙️ Exploring the use of GPT-4 for synthesizing material, improving speed and efficiency in rendering larger sections of text. 📚 Aiming for high-quality summaries, transcripts, and outlines for self-hosted media. 📸 Planning to maintain regular episodes for the Billy Newman Photo Podcast and create short photo content pieces. 📱 Considering recording content on walks or hikes and experimenting with different recording formats. 🗒️ Contemplating the approach to creating content, shifting from clumsy five-minute takes to more thoughtful second drafts. 🎙️ Focusing on a conversational, human experience in podcasting, emphasizing personal voice and connection with the audience. 📋 Planning to develop a structured outline with four pillars for recording sessions and promoting content through WordPress maintenance and podcast feed creation.
+
+**Action Items:**
+1. 🖥️ Experiment with GPT-4 for synthesizing material and improving efficiency.
+2. 🎙️ Plan and outline content for the Billy Newman Photo Podcast and short photo pieces.
+3. 📱 Explore different recording formats, possibly recording content during walks or hikes.
+4. 📝 Develop a structured outline with four pillars for more organized recording sessions.
+5. 📢 Promote content through WordPress maintenance, post updates, and creating new podcast feeds.
+6. 🌌 Focus on creating 12 effective podcasts for the night sky series.
+
+
+**Summary:**
+📚 Planning a creative push to record chunks of podcast content for the year, aiming for a two-session approach. 🎙️ Considering using old podcast clips as foundational text for book content, transcribing and synthesizing in GPT. 🖼️ Exploring the idea of flooding digital publishing with conversational, readable text and photographs in a book format. 🌄 Proposing books about specific photo topics like high desert camping, film photography techniques, and working with images. 📹 Recognizing the value of recording oneself on camera, planning to create more one-on-one video clips discussing daily experiences. 📸 Reflecting on the importance of preserving clips from years ago, finding joy in revisiting old content about setting up film cameras and other photo-related topics.
+
+**Action Items:**
+1. 🎙️ Plan and execute two creative sessions to record podcast chunks for the year.
+2. 📚 Explore the use of old podcast clips as foundational text for book content.
+3. 🖼️ Develop a strategy for flooding digital publishing with conversational text and photographs.
+4. 📹 Create more one-on-one video clips discussing daily experiences.
+5. 📸 Preserve and revisit valuable clips from years ago, considering them for future content and projects.
+6. 📚 Begin outlining and planning books on specific photo topics, incorporating synthesized text and photographs.
+
+
+**Summary:**
+❄️ Reflecting on the winter season and its impact on daily life, finding a balance between positive and challenging days. 📝 Focusing on self-care and breaking up work into smaller segments for better results. 📲 Recognizing the need for more direct output and considering utilizing Instagram stories for a consistent daily narrative. 🎥 Planning to shoot more throughout the day, setting reminders to capture video clips, and exploring techniques for efficient content creation.
+
+**Action Items:**
+1. 📝 Continue focusing on self-care and breaking up work into smaller, manageable segments.
+2. 📲 Utilize Instagram stories for a consistent daily narrative, exploring themed content.
+3. 🎥 Set reminders to capture video clips during active locations to enhance editing control.
+4. 🔄 Schedule pre-scheduled shots for the month on Instagram, allowing for small augmentations.
+5. 📱 Explore techniques to streamline content creation, considering reminders and efficient workflows for capturing and editing media.
+
+
+**Summary:**
+📱 Considering changes to social media interactions and focusing on new things, planning to trim and eliminate connections that feel tied to the past.
+🔄 Intending to create a new Instagram account, potentially wphoto.co, to connect with a different group of people.
+📷 Exploring options for sharing content, such as stories, highlights, or pre-scheduled photographs.
+🔗 Recognizing that social media visibility is limited, and planning to use stories actively and potentially pre-scheduled content to maintain engagement.
+🚫 Preferring not to post reels on the main Instagram page, saving it for the new wphoto.co account for more active content.
+
+**Action Items:**
+1. 🔄 Create a new Instagram account, potentially wphoto.co, for connecting with a different group.
+2. 📷 Experiment with different types of content sharing on Instagram, focusing on stories and highlights.
+3. 📆 Pre-schedule content, including photographs, to maintain an active presence on social media.
+4. 🚫 Avoid posting reels on the main Instagram page, reserving it for the new wphoto.co account.
+
+
+**Summary:**
+📷 Reconsidering the effort involved in maintaining a consistent social media pattern, especially with coffee cup photos.
+📱 Reflecting on the challenges and comparisons involved in social media, emphasizing the desire to focus more on creating and editing photos and videos.
+🤔 Evaluating the potential of the wphoto.co brand and considering its role in personal branding, acknowledging the challenges and costs associated with domain names.
+💻 Weighing the technical debt and complexities of managing a personal website, acknowledging the uniqueness of such pursuits.
+🎮 Expressing the desire to engage in leisure activities like playing Xbox more, recognizing the stress and panic associated with current activities.
+
+**Action Items:**
+1. 📷 Prioritize creating and editing photos and videos over maintaining a consistent social media pattern.
+2. 🤔 Reevaluate the wphoto.co brand's role in personal branding and consider alternatives.
+3. 💻 Assess the technical debt associated with website management and consider simplifying or streamlining the process.
+4. 🎮 Make time for leisure activities like playing Xbox to alleviate stress and panic.
+
+
+————
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors and context errors in the sentences and break  the text into paragraphs. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read and is well organized paragraphs of ideas in a conversational tone and is good writing but is in the same voice used by the writer . Use emojis at the start a paragraph that represents the theme or topic.]
+
+Write the output in the format of the following example of text - 
+“
+🌅 It's 7:35 in the morning on this chilly Friday, January 19th. I'm attempting to jot down some notes before hopping into the shower. Between 9 and 11 today, a plumber is scheduled to arrive to help me with my kitchen sink. First things first, I need to pull myself together, take a shower, and tackle a few chores, including taking out the trash and tidying up the apartment.
+
+❄️ The weather outside remains cold, with lingering snow and icy streets. Despite expectations of a warmer day, there was still some sleet yesterday. The temperature has hovered just above freezing, resulting in slushy conditions during the day and icy patches at night.”
+———
+
+
+
+🌅 It's 3:19 a.m. on this quiet February 28, 2024. Today marks the end of the month, and I have a checklist waiting for me – bills and rent to pay. It seems I hit the hay early last night, dozing off after 9 o'clock. Wrapped in my PJs, I found myself in bed around 10 o'clock. Early to rise yesterday too, around 6 a.m. or maybe 5 a.m. – can't quite recall. The early hours, like now at 3 a.m., usually see me drifting back to sleep effortlessly, but not this time. So here I am, recording some thoughts.
+
+😴 Despite the early wake-up call, my notes have been surprisingly productive. If the energy persists, I might attempt another session later. As I reflect, it strikes me that it's the 28th of February, with tomorrow being the rare 29th, a leap year. I recall a memorable time on the 28th and 29th – a visit to the hot springs after a gymnastics meet in Eugene. It was February 2009, and there, amidst friends, I shared my first kiss with Sarah, just a year or two before meeting Marina in 2010.
+
+💏 Fast forward to the present – it's been a year since my last kiss, a reflection on a part of life I used, appreciated, and hopefully cherished despite its flaws. I'm convinced about addressing past and present concerns, hoping to appreciate what I have now. I'm content with my current pursuits; this apartment is a testament to the hard work I've invested. Sustainability is on my mind, trying to navigate the expensive modern lifestyle. The upcoming marketplace awaits, and I'm hopeful that my skills will shine through.
+
+💋 Flashback to the hot springs – Cougar hot springs on Highway 126, a sweet and hot memory. Looking back, I wish for more passion, deeper connections, especially during my prom date and college conversations. Even now, with good people around me, I sense the need for a more profound connection. It's a journey, and I'm determined to find what truly fulfills my needs.
+
+
+
+🚀 It's crucial to cut things off early and explore new experiences. So, I'll stick with what I have but won't limit myself – I need to expand and explore other options. The things I desire may not be within reach right now, so it's essential to keep moving forward and not restrict my possibilities. It's all okay, and I'll be fine.
+
+💖 One thing I keep reminding myself is that this is the sweet spot of life, and I want to embrace it. I'm frustrated that others seem to effortlessly enjoy themselves, not worrying about being liked. I aim to be genuine, have fun with various people, and hope to bring positivity into my interactions. While I tried hard to save my marriage, I now deserve to meet new people, grow, and enjoy life's sweetness.
+
+🌟 Looking forward to new experiences, whether it's going out, dinners, events, or travel with someone different. The excitement of discovering that spark keeps me going. I value the small moments of joy I've had and am grateful for the potential for more. If a connection feels unhealthy or uncomfortable, I'm cautious, but I've enjoyed spending time with people even if it wasn't a perfect fit.
+
+💑 Understanding my own biological hesitations is a challenge. Sometimes I seek a girlfriend but find myself reluctant to engage intimately, while other times, I'm not actively seeking but avoiding connections altogether. It's confusing, especially considering I should be in the prime of my life. Biologically, I acknowledge potential impacts and complications in dealing with them. I'm working on it through testosterone therapy and monitoring my behavior but being cautious about its effects on my life.
+
+🏋️‍♂️ Reflecting on my day, I don't think I worked out enough yesterday. It's a part of my journey to take care of myself physically and emotionally.
+
+
+
+🏋️‍♂️ Yesterday's workout was decent, with two full sessions and two smaller lifting sets. However, to maintain my heavier weight training regimen, I realize I need to step it up today. Additionally, I need to focus on increasing my food intake. Yesterday's nutrition was subpar; while I hit 60 grams of protein, I fell short of my 100-gram target. Acknowledging that four meals a day is the key, I find it challenging to switch to this routine, especially with the substantial protein intake required, mainly from chicken.
+
+🍽️ Meal supplements and coffee habits might be affecting my appetite, but I recognize the necessity of consuming more mass of food daily, especially in the form of chicken. Today, I'm determined to fit in four meals, do some meal prep, and strive to reach my 200-gram protein goal, which roughly translates to around 3,000 or 4,000 calories per day.
+
+💪 Reflecting on my self-development journey, I feel optimistic about the progress I've made. Results seem imminent, provided I stay consistent with my workout routine and address my nutritional challenges. The food intake remains the biggest hurdle, and I'm considering incorporating meal prep with steak and chicken to overcome it. There are also meal kit options available through the SNAP program in March, providing additional choices for varied and nutritious meals.
+
+💰 Yesterday, I successfully stuck to a spending fast. No coffee runs, no eating out, and no unnecessary purchases. It felt good, and I'm contemplating continuing such spending-conscious days for financial benefits. Today, there's a temptation to go out for a drink or a breakfast treat like hash browns and eggs. It's a balancing act between treating myself and staying within budget. 
+
+🏠 Appreciating my nice apartment, I plan to organize and set up things better today. A specific goal is to lay out that redwood board, adding a personal touch to my living space. It's the little things that make a difference.
+
+
+
+🪚 Considering some adjustments to my bedroom setup, I'd like to lean a redwood board vertically either next to my desk or here in my bedroom. The idea is to clip a picture to it for a unique display. Similarly, I'm contemplating doing the same with a standing mirror. Additionally, I'm planning to find a better spot for my guitars, aiming to create a mini practice studio within the bedroom.
+
+🎸 Once I've cleared out the last of the storage bins, possibly relocating them to the closet, I intend to rearrange some furniture in the bedroom. The dresser racks, white bins, shoe rack, gun case, and standing hanger rack are on my list. I'm considering moving the gun case to a corner or against the wall, shifting the clothes rack to its current spot. The three dresser units might find a new home by the door, and the shoe rack and weights could be repositioned accordingly. The white bins might work well by the window, creating a neat and organized space.
+
+👟 Assessing the shoe situation, I'm contemplating whether to keep, sell, or wear out some pairs. Comfort and usability, especially for long walks, are top considerations. I'm inclined to keep my boots for extended walks and as a reliable option for summer. The three white bins could find a spot under the window along with the shoes.
+
+🏡 Focusing on the gap between the bed and windows, I want to keep it open and avoid adding furniture there. While the gun case is currently unused, I'm exploring options for its relocation. It might move to the living room, basement, or serve a different purpose in the future. Since it doesn't hold anything specific, I'm cautious about displaying it prominently in the house and prefer a more practical use for it.
+
+
+
+📝 Reflecting on various aspects of my life, there's a desire to reassess and shift things around. Items that aren't frequently used or don't bring joy might find new purposes or locations. Even decisions from a year or more ago seem like a different era, and it's intriguing how life's chapters assemble.
+
+📸 Recently, there's been a rekindling of interest in photography, a skill set that I felt had somewhat waned in the past couple of years. Reconnecting with that spark of inspiration and maintaining discipline is crucial. The goal is to evolve creatively, staying attuned to current trends rather than falling into a style from the past.
+
+🤔 Reflecting on how others allocate their time intrigues me. How much time do people spend on computers, in chats, emailing, or doing other activities? It's a fascinating exploration, and I ponder how much time individuals invest in self-improvement. Working on one's lifestyle is common, but dedicating time to personal development seems distinctive.
+
+📓 I'm curious about the prevalence of journaling. How many people spend time documenting their thoughts and experiences, and to what extent? Yesterday, I considered the effort required to generate 10,000 words in a day, a substantial output that, regardless of clarity or cohesion, offers valuable material.
+
+⏳ As I approach two months since losing my job, I recognize the need to get back into the rhythm of life. The hope is to review the words accumulated in daily transcripts, extract notes and lists of interests, and use them as a foundation for future endeavors. While reading through extensive journal entries might be challenging, the text-to-speech option has proven to be a helpful tool in navigating and responding to the vast amount of written content.
+
+✍️ Despite the reluctance to delve into lengthy journal entries, the process of synthesis and editing reveals valuable insights. The journey of introspection continues, and the written record serves as a guide to personal growth and understanding.
+
+
+
+🎙️ Reflecting on the myriad reasons for reshuffling things in my living space, I find myself contemplating the evolution of my life over the years. Looking at old possessions and considering selling them, I'm reminded of how much has changed. Late-night musings on guns and reminiscing about 2021 underscore the significant shifts in life. It's curious how time weaves experiences into a narrative, and I'm striving to stay focused amid these reflections.
+
+📷 The discipline and focus I once had, especially in photography, have seen a bit of a dip lately. However, I'm determined to revive that spark and inspiration. Photography is not just a skill set but a form of expression that requires constant honing. I want to avoid getting stuck in a style of 20 years ago and continue evolving by exploring new art and creative ventures. The hope is to create some of my best work as I grow older and delve into new aspects of life.
+
+⌨️ As I ponder my activities, I find myself questioning how much time others spend on similar pursuits. The daily routine of creating transcripts, generating large amounts of text, and exploring potential enhancements with GPT-4 prompts makes me wonder about others' engagement in comparable activities. I'm keen on increasing speed and efficiency, especially in rendering larger text sections, to streamline podcast summaries and transcripts.
+
+📚 The endeavor to produce quality content for the Billy Newman Photo Podcast is at the forefront of my goals. Besides, the idea of recording short, spontaneous content on my phone—whether during walks or in the studio—is brewing. Yet, I'm contemplating more effective ways to generate content, perhaps by outlining topics and then speaking freely, allowing for a more natural and engaging conversation.
+
+🎤 Exploring the podcasting realm, I envision creating episodes that capture the essence of the human experience rather than delving into dry spec sheets. Striving to maintain authenticity and a conversational tone, I consider breaking down my content into four anchor points or pillars, providing structure while preserving the personal touch.
+
+🖥️ Practical tasks include WordPress maintenance, blog updates, and the creation of additional podcast feeds. Navigating through directories to add feeds and promoting various sites are on the agenda. A particular focus lies on the Billy Newman photo podcast, while the night sky podcast is poised for 12 quality episodes.
+
+🚀 The journey involves juggling reflections on the past, present aspirations, and the ever-evolving landscape of creativity and content creation. The path ahead, marked by discipline, focus, and adaptability, promises growth and new possibilities in the realms of photography and podcasting.
+
+
+
+📚 Exploring the concept of a creative push, envisioning recording 12 podcast chunks in two sessions to have content for the entire year. The idea is to categorize them based on content type and mix them with existing material, creating a robust monthly podcast schedule. 
+
+🎙️ Reflecting on utilizing old podcast clips for book projects, contemplating transcribing audio clips discussing experiences related to specific locations. The plan is to synthesize this content using GPT, producing informational outlines for book chapters. The goal is to flood digital publishing platforms with conversational, readable text surrounding a collection of photographs, creating engaging photo books.
+
+🌄 Imagining books focused on various themes like high desert camping or film photography techniques, embedding transcribed podcast snippets and new writing sessions. The approach involves combining visual content with narrative, offering readers a unique blend of storytelling and imagery.
+
+📹 Recognizing the value of recorded self-reflection, expressing the desire to record more one-on-one sessions on camera. Similar to the current transcription audio format, these recordings would capture thoughts, actions, and reflections on a day-to-day basis. The intention is to preserve these moments and create a personal archive of experiences.
+
+📷 Drawing inspiration from old clips discussing film camera setup and handling, finding joy in revisiting these recordings from years ago. The motivation to continue shooting such content stems from the idea that these snippets capture a genuine and authentic portrayal of oneself, forming a valuable record of personal growth and experiences.
+
+
+
+❄️ Reflecting on the current winter season and the peculiarities it brings to life. Acknowledging the positive aspects, such as a light yet motivating job, but also recognizing the need for conscious attention in handling daily tasks. Striving to maintain a balance between feelings and actions, focusing on positive self-care routines.
+
+🔄 Breaking down work into small, manageable segments to efficiently tackle larger tasks. Emphasizing the importance of direct output and minimizing unnecessary steps in various activities. Expressing the desire to streamline processes, even for simple tasks like posting an Instagram photo.
+
+📱 Discussing the challenges of timely content creation, particularly for platforms like Instagram. Recognizing the importance of consistent and timely posts while expressing a desire to utilize tools like Instagram Stories for a more comprehensive daily narrative.
+
+🗓️ Contemplating the idea of having a structured daily content plan, considering themes like "coffee trail" or "editing day." Aiming to pre-schedule posts for the month to have a laid-out plan while allowing room for spontaneous content creation.
+
+🔔 Considering the use of reminders to prompt capturing video clips in active locations, ensuring a continuous flow of behind-the-scenes content. Planning to run the camera for a few minutes in various settings to gather versatile media for future editing.
+
+📷 Addressing the friction in using the Instagram business app and recognizing the deliberate design choices behind it. Despite challenges, expressing determination to overcome obstacles and maintain a consistent and engaging online presence.
+
+
+
+🔄 Exploring the possibility of changing social media interaction patterns, considering strategies like leaving Instagram open on the reels page or creating a separate account, wphoto.co, for a focused and intentional experience.
+
+🔍 Reflecting on the need to curate social media connections, considering the removal of individuals who evoke past experiences or hinder personal growth. Expressing a desire to refocus attention on new interests and break free from long-time associations.
+
+👥 Recognizing that people only perceive a limited aspect of one's life through social media, emphasizing the power of curated content in shaping perceptions. Contemplating the use of stories, highlights, or pre-scheduled photographs to control the narrative presented to the audience.
+
+📅 Considering the option of pre-scheduled content for stories or other sections, providing a structured and organized approach to sharing daily updates without overwhelming the main page with frequent posts.
+
+📈 Acknowledging potential limitations in the platform's algorithm in promoting the account to a wider audience and brainstorming strategies to enhance visibility, such as increasing activity in the stories section.
+
+🎞️ Expressing a preference for the wphoto page as a space for more active content, including videos, slide overs, and reels, while maintaining the Billy Newman Instagram for specific types of posts.
+
+💡 Contemplating the idea of utilizing stories as a more dynamic and engaging section, exploring options to make it an active part of the daily social media routine.
+
+
+
+🤔 Reflecting on the challenges and considerations associated with re-engaging in social media content creation, highlighting the comparison, unwanted connections, and the effort required for certain types of posts.
+
+📷 Expressing a renewed appreciation for creating media content, emphasizing a preference for producing meaningful photos and videos over lighthearted or goofy posts like coffee cup pictures.
+
+🌐 Contemplating the development and branding of wphoto.co as a significant effort, acknowledging the need for a clear purpose and function for the brand. Evaluating the expenses associated with domain ownership and the potential impact on personal branding.
+
+✉️ Discussing the domain bili.photo and its utility as an email address and website. Considering the idea of importing the site's content back to bili.photo but recognizing technical challenges and potential complexities.
+
+🤹 Juggling various responsibilities, technical aspects, and personal preferences, acknowledging the uniqueness of maintaining a website and the challenges it presents compared to more common activities.
+
+🎮 Noting the contrast between personal complexities and the seemingly simpler activities in others' lives, mentioning the desire to engage in activities like playing Xbox more frequently. Reflecting on the stress and panic associated with one's current endeavors.
+
+🛑 Concluding the recording and planning to transcribe the content as part of the morning pages for February 28, 2024.
+
+
+
+
+
+——-
+rewrite the next 10 sections of  transcript next. provide output that addresses each contextual point made in the original text but is the same shorter word count as the input text. write as in first person while reducing confusion and verbose writing. Keep the voice of the original writer of this text but create clear sentences formatted in organized in new clear paragraphs  that reflect the same intent. Merge it with a style of Jordan Peterson, Hemingway and hunter s Thompson. 
+———
+
+
+
+
+
+Recording my morning pages at 3:19 a.m on February 28, 2024. Today's the month's last day; bills and rent are due. Went to bed early, fell asleep after 9 o'clock in PJs. Woke up around 6 a.m yesterday, quite early. Today, 3 a.m seems pretty early. Normally, I fall back asleep easily, but decided to jot down some notes. Been productive with these notes; will try another session if I have energy. 
+
+Reflecting on February 28th and 29th, a leap year and an election year. Reminisce about going to the hot springs in Eugene after a gymnastics meet. Met Justin and friends, drove to the hot springs, where I had my first kiss with Sarah in 2009, over a year before meeting Marina in 2010. Almost a year since my last kiss; interesting to contemplate a part of life I cherished, despite its problems.
+
+Recognizing the need to address past experiences, hoping to appreciate the present. Content with the current situation, liking my apartment and the results of my work, though expensive. Hopeful about being skilled and qualified in the upcoming marketplace. Recall the passion of the first kiss at Cougar hot springs; wish I could go back and be more connected and allowed. Realize that my prom date and college conversations never materialized. Recognize the need for a deeper connection, acknowledging that some people around may not meet my needs despite being good and quality individuals.
+
+
+
+Breaking off early and moving on to new experiences seems wise. Keeping what I have but acknowledging the need to expand and explore other options. Recognizing that what I want may not be available, and it's essential to move on until finding a well-fit situation. Accepting that it's okay; I'll be fine.
+
+Reflecting on the sweet spot of life and the frustration of seemingly not being able to enjoy it like others. Desiring the freedom to have fun with different people and hoping to be someone who can do that. Despite trying hard to keep a marriage together, I feel I deserve to meet people, grow, and enjoy life. Looking forward to fun experiences, such as going out, dinners, events, or traveling with different people. Excited about the spark and fun in these moments, but wary of unhealthy or uncomfortable situations.
+
+Acknowledging my own biological reservations and trying to understand or tackle them. Confusion about the desire for a girlfriend but reluctance to engage intimately. Recognizing the complexity of my feelings and the impact on my life. Exploring testosterone therapy and monitoring behavior to address these challenges. Acknowledging the impact on my life and being careful about what's happening. Reflecting on the day; unsure if I worked out enough yesterday.
+
+
+
+Completed two full workout sessions and two smaller lifting sessions, but feel the need for more today to sustain heavier weight training. Realizing the importance of eating more, particularly after not consuming much yesterday. Managed 60 grams of protein but fell short of the goal of 100 grams. Recognizing the need for more accurate nutrition and understanding the challenge of eating four times a day.
+
+Struggling with consuming enough protein, especially from chicken, and often lacking appetite. Considering the impact of protein shakes, coffee habits, and schedule on hunger levels. Acknowledging the necessity of consuming a greater mass of food, focusing on chicken and aiming for four meals today. Targeting a goal of 200 grams of protein and approximately 3,000 to 4,000 calories a day.
+
+Reflecting on personal development efforts and anticipating positive results, particularly with consistent food intake. Recognizing the difficulty in maintaining food intake and considering meal prep with steak and chicken. Mentioning the availability of meal kit options through the SNAP program in March.
+
+Financially successful day yesterday with no spending on coffee, food, or other purchases. Reflecting on the satisfaction of a day with minimal expenses and considering the benefits of having more such days. Contemplating going out for a drink or food today but recognizing the value of saving money.
+
+Acknowledging the comfort and satisfaction of the current living situation. Expressing the intention to set up the apartment better and planning to lay out a redwood board today.
+
+
+
+Considering rearranging furniture in the bedroom, aiming to set up a vertical board for pictures next to the desk. Contemplating a similar arrangement for the standing mirror. Planning to find a better spot for guitars, potentially creating a practice studio in the bedroom. Once the storage bin is moved, intending to reshuffle furniture, including the dresser racks, white bins, shoe rack, gun case, and standing hanger rack.
+
+Thinking of relocating the gun case to a corner or against the wall, while the clothes rack moves to its current spot. Considering the placement of dresser units and the shoe rack, either by the door, against the wall, or possibly in the closet. Evaluating the need to sell or wear through some shoes and prioritizing comfort for long walks. Reflecting on the potential move of the gun case to the living room or basement due to its lack of specific use.
+
+Contemplating the placement of white bins by the window along with shoes. Keeping a gap between the bed and windows open to maintain a spacious feel. Acknowledging the gun case's lack of utility and exploring alternative uses or locations. Hesitant to display the gun case prominently due to its limited use and security concerns in the current location in Portland.
+
+
+
+Considering reshaping and relocating items that are no longer used or liked. Reflecting on the passage of time and how perspectives change, realizing that even a year ago feels like a different life. Acknowledging the shift in focus, particularly in photography, and the desire to maintain a current and relevant style.
+
+Expressing the joy of feeling inspired and disciplined, striving to incorporate both into photography. Recognizing the importance of staying sharp and avoiding falling into outdated styles. Hoping to continue creating some of the best work as growth occurs with age and self-reflection.
+
+Contemplating the time spent on various activities and questioning how others allocate their time. Wondering about the frequency of journaling, the time spent on self-improvement, and the dedication to specific tasks, such as putting together 10,000 words a day.
+
+Reflecting on the sheer output of words in the last two months, acknowledging the passing of time since losing the job in February. Expressing the hope of using the transcripts as a tool for synthesis, extracting notes and lists for future reference. Recognizing the challenge of reading through lengthy journal entries and appreciating the assistance of text-to-speech options.
+
+Acknowledging the difficulty of reading through an 11,000-word journal entry and the time-consuming nature of it. Despite some significant edits, recognizing the value in the process and the overall usability of the material.
+
+
+
+Exploring the use of prompts and anticipating the potential of GPT-4 to synthesize material efficiently for larger text sections. Aiming to increase speed and productivity in rendering summaries, transcripts, and outlines for podcasts and book writing sessions. Emphasizing the importance of producing regular content for the Billy Newman Photo Podcast and considering incorporating small, simple photo content pieces recorded on the phone.
+
+Contemplating the idea of five-minute takes on photo and media-related topics, but recognizing the potential clumsiness in the current approach. Considering the possibility of outlining topics, speaking about them, and refining the material for a more thoughtful second draft. Reflecting on the balance between a conversational approach and providing valuable content for podcasts.
+
+Acknowledging the need for a structured approach, thinking about implementing four anchor points or pillars for a five-minute radio recording session. Planning to break down the outline into sections and identifying promo opportunities for promoting the website and podcasts. Intending to perform maintenance on the WordPress page, update blog posts, and explore creating another podcast feed while adding it to directories.
+
+Focusing on the Billy Newman Photo Podcast and prioritizing the night sky podcast for the creation of 12 effective episodes. Planning to engage in these tasks to maintain a consistent and efficient content creation process.
+
+
+
+Contemplating the efficiency of a two-session creative push to record chunks of podcasts, potentially generating content for the entire year. Considering the idea of transcribing old podcast clips to serve as foundational text for books, utilizing GPT to synthesize information and augmenting it with additional writing. Expressing interest in flooding digital publishing platforms with conversational and readable tones derived from transcribed podcasts and writing sessions.
+
+Exploring the concept of creating photo books enriched with audio clips discussing experiences related to the photographed locations. Imagining a series of books on different subjects, such as high desert camping, film photography techniques, or reflections on working with images. Recognizing the value of recorded self-talk and intending to capture more moments on camera discussing daily experiences and thoughts.
+
+Reflecting on the preciousness of old clips from ten years ago and desiring more of those moments in life. Planning to record one-on-one sessions on camera, similar to the transcription audio, discussing daily activities and thoughts. Reminiscing about past clips discussing setting up a film camera and expressing the enjoyment in continuing such practices.
+
+
+
+Navigating the peculiarities of winter, acknowledging the job's positive impact on motivation and workflow. Reflecting on the need for conscious handling of daily routines. Balancing self-care with the practical actions that yield positive results. Breaking down work into smaller segments for efficient progress and recognizing the challenge in bridging the gap between starting and finishing tasks.
+
+Emphasizing the importance of timely output, particularly in activities like posting on Instagram. Contemplating the idea of scheduling posts for the month and creating a consistent narrative for a day through tools like Instagram stories. Considering the utilization of reminders to capture daily moments, especially when in active locations. Exploring the strategy of running the camera for a brief period in specific locations to accumulate media for future editing, ensuring greater control over the content.
+
+Acknowledging the challenges posed by the Instagram business app's intentional friction, yet finding ways to adapt and streamline the workflow. Seeking ways to enhance efficiency and make the process of capturing and sharing daily moments more seamless.
+
+
+
+When I'm away from home, I might leave my other app open on Instagram or Reels to see how that goes. I'm keen on making some adjustments to my social media interactions. It's time to sift through my accounts, possibly unfollowing individuals who anchor me in the past. I want to focus on fresh perspectives. Having the wphoto.co account on my other phone could be a good move. I'm considering blocking familiar faces to connect with a new circle. Breaking free from long-term associations feels liberating.
+
+People often perceive only a fraction of what's happening in your life through social media. They form their reality based on the snippets you show them. Harnessing stories, highlights, or scheduled photographs might be an effective way to communicate and shape these perceptions. While my main page might not receive much visibility, I'll explore options to boost engagement, especially with stories. Perhaps pre-scheduling content or emphasizing the story section could inject more life into my social media presence. I'll reserve my main page for occasional posts and focus on creating engaging content, like carousels, on the wphoto page. Reels, however, will be exclusive to my inner circle on the Billy Newman Instagram.
+
+
+
+It might be fun to establish a more organized media pattern. Yet, revisiting why I dropped this a few years ago brings clarity. The comparison, the effort to keep up with irrelevant content like coffee cup photos—these no longer appeal to me. I'm passionate about media, capturing photos and videos, and honing my editing skills. This is crucial for both the wphoto page and my personal one. New materials for this year and elements for reallynewinfoto.com are in the works.
+
+The prospect of transforming wphoto.co into a full-fledged brand now seems like a considerable undertaking. Weighing the domain costs, my sporadic efforts over two years, and its purpose for my brand leave me with questions. The appeal of bili.photo is there, but its cost doesn't align with its utility. It's neither my primary email nor my main website. The internal debate about its branding relevance echoes in my thoughts. Wphoto.co appears more versatile, with potential on Instagram and other platforms due to its unconventional structure. Comparatively, bili.photo is somewhat late in becoming a widely recognized identity.
+
+Importing my entire site back to bili.photo could be chaotic, with concerns about RSS feeds and technical debt. It's a lot to manage, and it feels like no one else is navigating these complexities. Others are handling taxes and securing jobs while I grapple with my unique challenges. The world is intriguing, yet after an hour of recording, the impending transcription adds to the complexity. I'll pause here and transcribe this as part of my morning pages for February 28, 2024.
+
+
+
+
+
+
+——
+
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors, grammar and context errors in the sentences and break  the text into new paragraphs where the ideas are ordered and clear. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read like a book and is well organized in a conversational tone and is good writing but is in the same voice used by the writer . 
+——-
+
+
+
+
+I'm documenting my first morning pages at 3:19 a.m. on February 28, 2024. Today marks the end of the month, prompting the need to settle my bills and rent. It appears I hit the sack early last night, dozing off after 9 o'clock, clad in my pajamas and nestled into bed by 10. I recall waking up early yesterday, perhaps around 6 a.m. or 5 a.m. - the details are a bit fuzzy. While 3 a.m. is undeniably early, I usually slip back into slumber effortlessly. However, this time, I found myself wide awake, prompting me to jot down some notes.
+
+These notes have proven to be a productive endeavor. As I contemplate the date, realizing it's the 28th of February, with tomorrow being the rare 29th due to it being a leap year, my mind wanders to memories of the 28th and 29th of February in the past. Specifically, I recall a trip to the hot springs in Eugene after working at a gymnastics meet. I met up with Justin and friends, picked up some companions, and headed to the hot springs. It was during this excursion that I shared my first kiss with Sarah - an event that took place over a year or two before meeting Marina in 2010.
+
+Considering the time elapsed since that first kiss, it's intriguing to reflect on the journey. It's been over a year now since my last kiss, an aspect of life that, despite its challenges, I used, appreciated, and hope I cherished during its tenure. Reflecting on those experiences, I find myself hopeful about addressing past and present observations, striving to appreciate the present, and content with my current lifestyle.
+
+In my current setting, this apartment is a testament to my efforts, offering a satisfying result. I'm enjoying what I'm doing now, even though the sustainability of this lifestyle remains a concern given its substantial costs. As I navigate the evolving marketplace, I maintain hope that my skills and qualifications align with the demands.
+
+Recollections of the 28th and 29th at Cougar Hot Springs on Highway 126 outside of Eugene linger, recalling the sweetness, heat, and fun of that moment. However, looking back, I wish I could have been more passionate, connected, and open. Those experiences, including my prom date and college acquaintances, haven't materialized into something substantial. Presently, as I interact with good and quality people, I acknowledge the need for deeper connections that some may not fulfill, despite their inherent goodness.
+
+
+
+
+It's probably a good idea to cut those off early and explore other experiences. I'll keep what I have but need to expand and move on to different options since what I want isn't currently available. I should be proactive and not limit my choices. It's all right; I'll be fine. I keep reminding myself that this is the sweet spot of life, and I want to be present for it. I find it frustrating that others seem to effortlessly navigate relationships, enjoying interactions without worrying about being liked. I hope to adopt a similar carefree attitude and engage with people in positive and enjoyable ways.
+
+I invested considerable effort in trying to salvage my marriage, and now I feel deserving of meeting new people, growing personally, and enjoying life's sweet moments. I want to do fun activities, go out to dinners, attend events, and explore different locations. Traveling with someone new or meeting someone in various settings sounds exciting. I look forward to the spark of excitement that follows such experiences. I appreciate the small moments of joy I've encountered and enjoy seeking those sparks.
+
+Navigating relationships can be challenging; I've experienced instances that felt unhealthy or uncomfortable. Sometimes, it hasn't been a perfect fit, but I've valued the person and our time together. I've observed my own biological reservations, where I might not feel inclined towards certain interactions. This is something I'm actively thinking about, either addressing or understanding.
+
+In the last five years, which should be the prime of my life, I've found myself turned off in various ways, likely influenced biologically. This complexity may pose challenges for those around me. I'm working on it, including testosterone therapy and monitoring my behavior, to be cautious about its impact on my life. So, that's what's currently happening in my life. On another note, I don't think I worked out enough yesterday.
+
+
+
+I completed enough broken-up sets, managing two full sessions along with two smaller lifting sessions. While this might suffice to elicit some response, I realize I need to intensify my efforts today to keep up with the demands of my heavier weight training sets. Additionally, I must prioritize consuming more calories, as I recognize I didn't eat much yesterday. Although I did meet my protein target with 60 grams, falling short of the 100-gram goal, I acknowledge that 60 grams is a substantial amount compared to many diets.
+
+To refine my nutritional intake, I understand the necessity of eating four times a day. However, I find it challenging to transition to this frequency. Consuming a significant amount of protein, particularly from chicken, proves difficult, potentially influenced by meal supplement protein shakes, my schedule, and coffee habits. Nevertheless, I aim to increase my daily food intake and focus on meals incorporating substantial food mass, like chicken.
+
+Today, I plan to make an effort to consume four meals, initiating meal prep and home cooking. My goal is to get closer to the target of 200 grams of protein, totaling around 3,000 to 4,000 calories a day. It's intriguing to contemplate these nutritional figures and the adjustments needed.
+
+In my pursuit of personal development, several aspects seem promising, especially if I maintain consistent food intake. The challenge lies in deciding on meal prep options, considering steak and chicken. Additionally, I have the option of utilizing meal kit pieces available through the SNAP program, which I will have in March. Currently, I have ribeye, tenderloin, and chicken, ensuring my immediate needs are covered. I plan to consume ribeye and chicken this week and reserve the tenderloin for the following week.
+
+Notably, I managed a day with no expenditures yesterday, refraining from buying coffee or food outside. This was a satisfying feeling, prompting thoughts about incorporating more no-spend days into my routine. Today, I contemplate spending on a drink or breakfast, perhaps indulging in hash browns and eggs at a nearby place, considering an early visit.
+
+Reflecting on my living space, I appreciate my nice apartment but recognize the need to organize and set it up better. Today's goal is to lay out the redwood board, a step towards enhancing the overall arrangement of my living space.
+
+
+
+I probably won't be able to mount it here, but I'd like to position the redwood board vertically, either next to my desk or in my bedroom, where I can clip a picture to it. Similarly, I'm considering doing this with the standing mirror. As for the guitars, I plan to find a better spot for them in the bedroom, possibly setting up a practice studio. I'm contemplating a small stand and a designated space for regular guitar practice.
+
+Once I move out the last storage bin that contains some clothes, or at least shift it to the closet, I intend to rearrange some furniture in the bedroom. The furniture includes the dresser racks (white bins), shoe rack, gun case, and the standing hanger rack. The gun case may move to the corner or against the wall at the end of the bed, and the clothes rack would go where the gun case currently stands. The three dresser units might end up near the door, and the shoe rack and weights could go on the opposite side of the wall or possibly in the closet. I'm considering the placement of the shoe rack, possibly under the window, and the three white bins, which might fit near the window along with the shoes.
+
+Maintaining an open gap between the bed and the windows is essential for aesthetic reasons, and I'd prefer not to place furniture in that space. Regarding the guitar and gun case placement, the space between the windows is under consideration. I'd like to avoid crowding it with additional furniture and material. The gun case, currently empty, might be relocated to the living room or basement for a different purpose. While it's secure, I'm unsure of its use here in Portland and don't want to display it prominently in the house due to its lack of utility.
+
+
+For various reasons, I'm contemplating shifting things around or repurposing them. Items I don't use or like often cross my mind, prompting thoughts about selling or repurposing them. Looking back, even a year ago, I considered selling some things. The concept of time and how it assembles different life phases is intriguing. The discussion about 2021 feeling like a different life than 2019 adds a layer of complexity.
+
+I'm striving to stay focused, particularly with photography. My approach as a creator or photographer has evolved over the past few years, with a noticeable shift in my mindset since my time in Hawaii. Rediscovering that spark or inspiration feels refreshing, along with cultivating discipline and focus. I recognize the importance of staying sharp in a constantly evolving field.
+
+The challenge lies in maintaining a balance between incorporating new influences and avoiding falling into a stylistic rut from the past. I aim to explore new art and creative endeavors, hoping to produce some of the best work of my life as I grow older.
+
+Reflecting on my activities, I ponder how much time others invest in similar pursuits. Questions arise about the time people spend on computers, chatting, emailing, or engaging in creative activities. Comparing my journaling or word output to others sparks curiosity. Notably, compiling 10,000 words in a day or even 5,000 words is a substantial effort, prompting reflections on the sheer output and the uniqueness of this endeavor.
+
+Reviewing the last two months of daily transcripts, I'm surprised that February marks a month since losing my job. The realization prompts a resolve to get back on track and ensure things work out in the coming months. I plan to read through the words I've generated in these transcripts, extracting notes and lists of my interests. While synthesizing and reading through long entries can be challenging, the text-to-speech option has facilitated a more manageable approach. I acknowledge that reading through an 11,000-word journal entry isn't appealing, but breaking it down into smaller, manageable sections becomes a more feasible task, with room for edits and improvements.
+
+
+
+Often, there's a goofy turn of phrase that feels oddly placed. I'm examining how the prompts are used and aiming to leverage GPT-4 for synthesizing material from larger text sections. The goal is to enhance speed and efficiency, specifically for rendering more extensive text portions. This should facilitate the bulk generation and organization of material from other podcasts or book writing sessions, producing optimal summaries, transcripts, and outlines for my self-hosted media projects. I want to excel in delivering classic, self-hosted media and maintain competent productivity.
+
+The focus is on the regular release of the Billy Newman Photo Podcast, accompanied by short, simple photo content pieces recorded on my phone. I'm contemplating recording these during walks or hikes, but the studio setup remains an easy and viable option. The idea is to produce five-minute takes throughout the day and build on them. However, this approach seems somewhat clumsy for optimal output. A more efficient method might involve talking about a topic, outlining it, and then revisiting it with that outline as the basis for a more thoughtful second draft or even a book.
+
+For the podcasts, I'm grappling with the balance between a casual, conversational approach and a more structured, outlined format. The human experience and personality of Billy seem essential for podcasting. Perhaps adopting a four-anchor point or four-pillar structure can provide a foundation for each five-minute section, ensuring a cohesive and engaging narrative. This approach will offer a structured framework and points of reference to lean on when running out of material.
+
+The plan involves breaking down an outline for the five-minute radio recording session, establishing the content pillars for each episode. Additionally, promotional sections need consideration, determining which podcasts to focus on and the strategies for promotion. Immediate steps include WordPress page maintenance, post updates for the blog and podcasts, and exploration of creating and adding a new podcast feed to directories. The top priority is the Billy Newman Photo Podcast, with a commitment to producing 12 quality episodes for the Night Sky podcast.
+
+
+
+
+Certainly, that could be achieved with a two-session creative push—recording around 12 chunks of content at once for each type. This could provide podcasts for the entire year, complemented by other existing content. I'm exploring the possibility of using old podcast clips as foundational text for book ideas. By transcribing these clips and leveraging GPT to synthesize the information, I can create outlines or book texts based on my experiences and thoughts.
+
+The plan involves using audio clips related to a specific photograph's location, transcribing them, and using GPT to generate informative outlines. This text can then serve as the basis for a photo book, supplemented by additional writing. The goal is to flood digital publishing platforms with conversational and readable content extracted from transcribed podcasts or writing sessions. These could be structured into chapters within a book, surrounded by numerous photographs.
+
+This approach allows for the creation of books on various topics, such as high desert camping, film photography techniques, or reflections on working with images. Recognizing the value of recorded self-talk, I plan to record more personal insights, similar to the current transcription audio, and document my daily life on camera. The aim is to have a collection of clips discussing my daily experiences, handling myself, and sharing thoughts—precious snippets that become more valuable over the years.
+
+Reflecting on past clips discussing setting up a film camera and loading film, I find it enjoyable and see it as a reason to continue documenting such moments. Overall, the approach blends personal reflections, podcast content, and visual elements to create engaging and informative digital products for broader audiences.
+
+
+
+Winters are peculiar in their own way, and this one has been notably positive for me, passing by smoothly. The job was light but sufficient to keep me motivated and in the flow of work. However, I realized I was approaching it somewhat unconsciously, prompting me to be more mindful of my actions. In the past couple of days, I've been attentive to this aspect, acknowledging that good and bad days are part of the journey. Despite the challenges, I'm actively engaging in positive actions for self-care, although finding the right balance can be overwhelming.
+
+To streamline my workflow, I'm breaking up tasks into smaller segments, enabling me to make progress on larger projects. Recognizing the need for more direct output, I'm focusing on minimizing the steps between starting and completing tasks. Even seemingly simple actions, like posting an Instagram photo, can be time-consuming, and I aim to improve the timeliness of such activities.
+
+Utilizing available tools, I appreciate Instagram's story feature and contemplate creating a consistent daily story theme. This could include aspects of my daily routine like coffee trails, camera work, and editing sessions. To maintain consistency, I plan to schedule posts for the month, allowing for minor adjustments. This approach ensures that content is laid out, and I can continue shooting for the day while still remembering to capture clips of my daily workflows.
+
+With Instagram not on my phone, I'm exploring ways to remind myself to document moments. Setting reminders, especially when arriving at a location, could prompt me to capture video clips for future use. This proactive approach, running my camera for a brief period in active locations, provides more control over editing, especially when using my camera rather than the Instagram app.
+
+Despite some friction with the business app, I recognize its intentional design and adapt my approach to leverage its features effectively. Overall, I'm focused on enhancing my content creation process and finding a harmonious balance in self-care and productivity during this winter season.
+
+
+
+I'll explore some changes in how I handle social media when I'm out. Maybe I'll keep my other app open on Instagram or up on reels. We'll see what we can do. I'm interested in altering the way I interact on socials. I need to go through my social media again, trim it down, and perhaps start eliminating people who make me feel stuck in the past. I want to focus my attention on new things.
+
+It'll be good to have that account on the other phone. However, most of the time, I'll try to have something else open or available to me—maybe the wphoto.co account that I'd like to create. I'll likely block people I know so that I don't have to worry about that, and then I can connect differently with a new group of people. That might be fun. I'd like to break free from some long-time associations. Some are okay, but I've noticed that people don't really know what's going on—they don't see the full picture. They only get a little bit, and that's enough for them to perceive it as real or just what I'm showing them. It's interesting; there's a sort of questioning but also acceptance.
+
+I think I could handle that fine with stories or highlights or even photographs shared in the stories. I've considered having stories for the day but then including a photograph. Maybe that will work, you know, all kind of pre-scheduled stuff. I don't think they really push my account to a lot of pages, which is okay but not great. We'll try to do some things to help out. Maybe there are some options with the story. I guess having it be a more active section of the day could work. Or, I can pre-schedule another type of content—no, the stories are probably best because I don't really want to post a lot on my main page anymore. I'd like to do that a couple of times a year. Certainly, I'd like to have some more carousels on my page, especially on the w photo page, which will be the active page with content videos, slide-overs, and reels. I don't want to put reels on my Billy Newman Instagram. I think that's just for my close friends.
+
+
+So that might be kind of fun to do. Try and have some stuff set up so that I've got a better media pattern. But I'm also now beginning to re-appreciate why I eliminated this as a category for my thinking back a few years ago. One, it's a lot of comparison, a lot of people I don't like. It's a lot of effort to try and keep up with just taking pictures of coffee cups, which is generally a lot of goofiness that I don't care about.
+
+I like the media; I want to have the photos. I want to keep shooting photos and videos. I'd like to edit photos, videos, and content a lot more. So I have to get very good at this for the W Photo page. I have to get good enough at this just for my own page that it's good or fine. I should have some new materials on there for this year. That should be like what I produce out of the things I make over the year for the books and whatever. Those should all be elements of what I'm doing for the reallynewinfoto.com stuff.
+
+Oh boy, I really do feel like it'll have to take a lot of effort and decision for me to create the WPhoto.co brand as a full product and not just something that's a project for a few years. Looking at the cost of the domain, looking at how little work I've done on it over now two years, looking at why I have the domain and what function it can have for me as a brand.
+
+
+I like the email address; I like bili.photo. But it's also just like, oh, this is expensive, and it's not actually my email or my website, so it doesn't really help me. And I don't really promote this as my brand. So that's kind of like what I run into, and I'm looking at the other branding of Instagram or other stuff where it's like, oh, well, I guess I don't have this available to me. So that's something I'm thinking about.
+
+Like WPhoto.co, I think I can get that as an Instagram. I can probably get that as a few other things because it's sort of like nonsense or it's got, you know, a dot, and it's a weird word letter combo. Bili.photo, it's like a little too late to make that the super common everywhere identity, that's okay. But it is the website, which is fun, and yeah, it's funny.
+
+I could do like a total import of my site back up to bili.photo. That'd be a wild one. I don't know what I'd do about the RSS feeds or something like that, you know. It's like a lot like technical debt that I'd have to manage. It's all just a little bit too much to care for, you know what I mean. It's a lot of little pieces. It's a lot of stuff that no one else does. No one else has like a website; no one else is like managing updates to their WordPress pages.
+
+People are just kind of doing their taxes, getting jobs, and it's like I don't know what complexities in other people's lives. It must be significant, but I also don't know what it is to make people play Xbox more than I get to play Xbox. It's like, nah, shoot. I want to do that; I'm not doing that. And I'm still kind of stressed and panicked or something of what I'm up to. So interesting, interesting world and stuff, but it's been about an hour recording this. This will be even hard to transcribe, so I'm gonna stop here and transcribe this as part of my morning pages for February 28, 2024. 
+
+
+
+——
+
+
+
+I'm recording my first morning pages at 3 19 a.m on February 28, 2024.  Today's the last day of the month.  That means I do have to pay my bills and my rent.  I went to bed early it seems.  I fell asleep after 9 o'clock.  Got drowsy then.  Was in PJs and in bed around 10 o'clock.  I think I woke up early yesterday too.  At least for the first part of it.  Somewhere around 6 a.m or 5 a.m or something.  Yeah 3 a.m is pretty early right now.  I normally fall back asleep pretty easily but this time I was up so I thought I'd record  some notes.  I've been productive with these notes.  That's been good.  I'll try another session after this if I have the energy.  I'm thinking about how it is the 28th of February.  Tomorrow is the 29th of February.  It is a leap year this year.  It is an election year.  I remember the 28th and 29th of February is when I went to the hot springs.  Went down to Eugene after a gymnastics meet that I worked at.  And I arrived in Eugene.  I met with Justin and friends and then we picked up some people and drove out to the  hot springs.  And I kissed Sarah.  That was my first kiss.  That was just a little bit more than a year or two before I met Marina.  I met her in 2010 that was like 2009.  February 2009 to February 2010 is one year plus like six months gets us to pretty close  to the end of summer there.  So yeah like a little over like a year and a half before I met Marina is when I had my  first kiss.  And that's a strange one to think about.  So yeah it's almost been well it's been a year now.  And it's been a year since my last kiss was there.  So yeah it's interesting like a part of life that was there that I used and that I appreciated  and that I hope I cherished while I had it.  Even though I had its problems.  And I really think I'm right about it you know hoping to address what I saw and hoping  to address what I see now.  And I'm also hoping to appreciate what I have now.  I'm liking what I'm doing right now.  I mean this apartment is nice and there's like a good result to the work that I've done.  I hope it's sustainable you know.  I'm trying to do the most sustainable sets of things I can but it's still very expensive  and I don't understand how modern people are doing it.  I'm hopeful that I look skilled and qualified for what I'm doing in the upcoming marketplace.  But yeah I remember first kiss on the 28th and 29th at the hot springs.  The Cougar hot springs on highway 126 up in the mountains outside of Eugene.  And it was sweet to get to kiss somebody.  And it was hot too it was fun.  It was kind of sexy.  So I liked getting to make out but I also think I wish I could go back and be more passionate  and be more connected and be more allowed.  And I think that was my prom date.  I think that was just people I talked to in college even though I've never even materialized  to anything past that.  And I think that now too afterward and you know some of the people that I've met it's  been fine.  But I need to pursue a deeper connection and I think I'm working around people that aren't  going to be able to meet my needs even though they're good people they're quality people.  
+
+And it's good probably to just like break those off early and move on to other experiences.  So we'll see how it goes.  I'll keep this kind of what I have.  I won't totally am but I need to expand.  I need to like move on and meet some other options.  And things I want aren't really there for me so I think I should move on until I find like  a well fit thing.  I should be moving and not restricting options that I've got.  So that's all okay.  I'll be fine.  You know that's the thing I kind of keep trying to think of too is like you know.  Part of it is this is like the sweet spot of life.  So I want to be able to arrive for it.  Right.  And I'm frustrated that you know like it seems like other people get to just like oh I'll  just like you know not worry about other people liking me.  Except who I am and all I get to have fun with different people that I interact with  in good and light ways.  And I hope that's kind of like something I can do or be.  And I tried so hard to keep my marriage together that I don't know why I don't deserve to just  meet people.  Grow part of myself and my life.  Be sweet.  Be nice.  And do some fun stuff.  And go out to places or go to dinners or go to events or go to locations.  It'd be fun to travel somewhere with a different person or go somewhere and meet a different  person.  Hang out and do something.  I'm looking forward to whatever the fun spark of it can be afterward.  I'm glad for that for the small pieces of it that I have had I like that spark and I like  kind of looking for that spark of it.  If it's there and it seems fun then it's great.  If it's unhealthy or if it seems uncomfortable like it has a couple of times then I don't  like that as much.  And other times it's just kind of like not been a great fit but I've liked the person  and I've liked spending time with them.  And I've noticed sort of like my own biological hold up where I don't really want to.  So this is something I'm trying to think of and either tackle or understand.  So yeah either like I'm looking for a girlfriend and then I just don't really want to talk with  them or have sex with them or I'm not looking for a girlfriend and I'm not even talking to  someone or trying to get someone.  So that's confusing to me.  It's like I should be kind of in the prime of my life in the last five years and I've  been like very very turned off in a lot of ways so kind of like biologically I'm sure  I'm probably affected in some way and I'm sure it's complicated for the people to deal with.  I don't know I've been trying to like work on it so you know it's like I'm trying to be  on testosterone therapy and I'm trying to like monitor my activity and behavior and stuff  but I do see it as an effect on my life so trying to be careful with what's going on.  But yeah that's kind of what's going on with me right now.  What did I do?  I don't think I worked out enough yesterday. 
+
+ I did enough like broken up sets.  I definitely did two full sessions and one I'd say two like smaller lifting sessions.  Still probably enough to get some response but I think I need to do more than that today  to keep up with my heavier weight training sets and session.  And I also need to eat more today.  I think I did not eat very much yesterday.  I did keep up with my protein.  I definitely had 60 grams of protein.  I did not believe I had a whole 100.  60 is a lot versus a lot of people's diets so I will take that as a benefit but I do  need to hit my numbers more accurately and to do that I understand I need to eat four  times a day.  Which at this time I do not understand why it's so hard for me.  I should be able to switch over to eating more.  It's hard to eat that much protein or that much chicken specifically and I'm also often  not that hungry.  Perhaps it's like the meal supplement protein shakes that I'm drinking and it's also probably  an effect of my schedule and my coffee drinking habits and whatnot.  But I need to be consuming more mass of food per day and I need that to be material like  chicken.  I think that I can try to fit in four meals today.  Try and start and I'll try and do some meal prep and cook at home and I'll try and get  closer to my 200 gram goal and what's it probably something like 3,000 or 4,000 calories a day  is what is considered in that range.  Interesting to consider that too.  Yeah, so trying to do some development on myself.  I think a fair amount of it has been working well and I think that I'm going to be able  to see some results soon especially if I keep up with the food intake.  I think that's the hardest problem right now and I'll probably have to consider doing meal  prep stuff with steak and chicken which is okay by me.  Also there's those other meal kit pieces that are out there that I can at least purchase  with the SNAP program that I will have in March.  Right now I have ribeye and tenderloin and chicken and I can definitely get through the  next couple of days.  Sometimes at March I'll make those purchases but for right now I have plenty of food to  try and cook up so I'll try and eat the ribeye and the chicken right now and then next week  I'll try and eat that tenderloin which is not a bad week and I think that is okay.  Yesterday I spent no money, I think that's correct.  I spent no dollars out.  I didn't go to coffee, I didn't get food out and I didn't arrive anywhere I guess to make  any purchases so that was kind of a good feeling.  It was nice to have a day like that.  I think if I had more of those days where I had a fast in spending it might benefit me.  I was thinking about going out for a drink today which would be spending, I was thinking  about going out for food which is spending perhaps like a breakfast, like hash browns  and eggs at the place around the corner.  Might be fun if I can get in early.  Yeah trying to do things like that for myself might be good.  I have a nice apartment.  I like this spot.  I need to lay out some things and set it up a little better.  Today I want to try and lay out that redwood board. 
+
+ I probably won't be able to screw it in here but I'd like to lean it up vertically either  next to my desk in a way or here in my bedroom and clip a picture to it vertically.  I also might do that similarly with the mirror that's standing up.  I'm going to try and find a better spot to put the guitars but I like them in the bedroom  here considering a way to try and set up a practice studio.  Some kind of little stand and spot where I play guitar in some fashion regularly.  Once I move out the last of the storage bin here that has some clothes in it or at least  move it to the closet which I might do for one or two of them, I'm going to try and reshuffle  some of the furniture here in the bedroom.  It's really only the dresser racks, the white bins I mean, the shoe rack, the gun case, and  then the standing hanger rack.  So the gun case needs to move into maybe this corner over here or maybe against the wall  at the end of the bed and then the clothes rack will go against the wall there where  the gun case is now.  The three dresser units.  I'm not sure yet, they probably have to go over here by the door instead of the gun case.  Maybe the shoe rack goes over there and the weights.  Kind of like the shoe rack over on that side of the wall though or maybe that in the closet.  It doesn't get a lot of play so it should have a couple good shoes and then it should be  away and then really a lot of these should end up being sold or worn through is also a  fine option too if I'm able to get them used.  I don't know if they're 10,000 step shoes so that's one thing I've been considering is  just generally their comfort and aptitude to be worn.  So that's why I'm wearing my boots for the long walks which is fine and a consideration  I have for summertime too.  The shoe I have on all the time will probably be more comfortable than any of the shoes I  have right now.  So I'll keep that in mind.  I have three white bins, they need to go somewhere and it might be good enough for them to go  over by the window along with the shoes here.  So you can go under the window and then the shoes can go kind of somewhere over here.  There's a space between the windows here.  I was figuring that's going to be where the guitars are or where the gun case ends up being  but I would really like to not have a piece of furniture there.  I'm trying to keep this gap between the bed and the windows open so that it doesn't get  like a narrower space and then the furniture and other material will be like on the other  side.  Overall there's nothing in the gun case and it's not used specifically for anything so  it's possible it could move into the living room or move into the basement or be used for  some other purpose.  I've been able to think of it yet but it's been fine in here for a while.  I don't have anything to put in it and I'm not sure I'd like to put stuff in this case  specifically while I'm here in Portland just with the way it's secure.  Because of that I am not really sure how to use it and I don't want to display it more  prominently in the house here just because it doesn't have much use.  
+
+So for some of those reasons it's like "ah well you know I'd like to shift it around to  be something else or somewhere else."  I'm trying to do that with a lot of things that are like "oh I don't like this or use  it a lot."  Even a year ago I was thinking I should sell this.  What was it two years ago, three years ago?  Is that the place in Corvallis on Hays?  Yeah staying up late looking at guns today.  Yeah we were thinking about 2021 and that that was years ago now and that that was like a  different life and that's not even 2019 you know back when it was like a different life.  So yeah it's strange how that stuff sort of assembled together.  I'm trying to like stay focused.  It's fallen off for me though.  It's certainly like the photography.  My outfit as a creator or photographer has been less a bit different the last couple years.  Haven't felt as good since sometime in Hawaii so I'm getting some of those things back.  Yeah it's nice to feel like some spark or some inspiration at times and it's nice to  have some discipline too and some focus.  So I'm trying to like involve both of those into trying to take pictures and trying to  stay sharp with that.  I think that's like a skill set that can like fall off or become less less tuned with the  work of the market or the public or something.  I don't want to fall off and have like a style of 20 years ago you know.  So I want to try and like look at new art and new creative stuff and try and grow into something  and I'm hoping I can still make some of the best work in my life with the way I grow as  I get older as a man and with the types of things I'm working on and thinking about within  myself.  So interesting yeah.  I'm trying to understand a little bit too just as I think upon it like how much time other  people spend on similar activity categories.  How many people, how much time do people spend on a computer or in chat GPT or emailing people  or making spreadsheets.  Is it like more than me?  Is it less than me?  Or like other stuff like how much time do people spend like working on themselves or being concerned  about trying to make a better character person or a better life or lifestyle for themselves.  People probably seem to work on their lifestyle a lot or they seem to like be like in the  process of what they're doing but it's like a little different than like work on themselves  sort of thing.  So yeah what are like how many people journal?  How many people spend this much time journaling?  Or like like I was looking at yesterday how many people spend time trying to put together  10,000 words in a day or at all or even say like 5,000 words.  That has a lot of material like even if it's unedited and it's not like a very clear point  of view or essay topic.  That's a lot of material and that's interesting that it's put together in that way.  So I was trying to think of that it's like well just like sheer output that's like a lot  more than other people do already.  Like if I'm looking at like the last like I guess now two months of January and February.  Wow it's already been a month February since I've lost my job.  So I need to yeah I need to get a life and I need the stuff to work out in the next couple  months.  So my hope is that I can look at all those words that I've created by doing these transcripts  every day and read through those and synthesize out notes and lists and things to do that  I have as interests.  It's difficult to synthesize back and to read through these lists in the future but this  has been easier and I notice even already it's easier for me to respond to or deal with a  text-to-speech option.  It really seems that writing and reading is a doorstop for me to get through some of these  more complex sections of journal work that I don't think I want to do.  Really very truthfully I do not want to read 11,000 words of a journal entry.  It took the computer more than a half hour to read through it yesterday.  So it was a lot of material.  Most of it was good or generally usable with what seemed something like a dozen significant  edits where things were in strange context or wrong.  
+
+Or often a goofy turn of phrase that seems odd to use.  Trying to look at the prompts and how they are used and then I'm also likely looking  at trying to get GPT-4 to try and synthesize material out of larger sections of text and  I hope this is to increase speed and efficiency specifically for rendering larger sections  of text and I'm hoping that this will allow me to bulk and cue  material from other podcasts or from book writing sessions that I produce to create the best  available summaries and transcripts and outlines for those media materials that I'm trying to  to assemble.  Classic, self-hosted media is on my mind and I want to do a good job with it.  I also want to just do a competent job of productivity.  So I want the Billy Newman Photo Podcast to come out regularly and I want to have small,  simple photo content pieces recorded on my phone like this.  Maybe I can do them today as pieces of content recorded like this as takes.  Maybe I can do them on walks or on a hike if I'm able to get one in.  Considering that it should just be in a studio though, it's not that hard.  I'm generally in a studio right now is all this is.  So I'm hopeful that that's an option for my effort.  Yeah, I'd like to get these five-minute takes that I have about photo stuff or media stuff  through the day and then build those out.  Some of them might be useful.  It just seems like it's a little too clumsy of a way to get output.  It seems like I should just be talking about the topic and subject and take that and outline  that and then maybe redo it with that outline material and talk through it and have that  be the text of a more thoughtful second draft book.  Perhaps that's the book way.  I could sit down and write and likely we'll have to write a 10 bullet point outline and  then begin speaking about it to do a good job solo.  But also I'm trying to think for these podcasts.  It's like it doesn't matter at all.  It should really just be like, hey, what's up?  This is Billy.  I'm recording now.  It's kind of a thing.  But we'll see.  I'm trying to figure out ways to get more content laid out.  Yeah, this kind of voice recorder stuff and just kind of talking to myself on the phone  in a conversational way is what it's supposed to be.  So just doing sections of recording like this are going to be fine.  It really needs to be about the time and not really about the content material.  It doesn't need to be like I read the spec sheet of a camera.  I think that would be a bad experience.  I think like the human experience of Billy is what's good about podcasting and about  broadcasting.  At least it's like a kind of piece like this.  So if I can kind of keep like a I think what I need to learn how to do is like a four anchor  point or was like four pillars.  And I need to like understand that for my five minute section.  And then I can have like content to go to for my four pillars.  And that'll kind of give me like something to like lean on as like where I'm coming from  and going to if I start running out of material.  So I'll try and break this down as an outline into what I want in my five minute radio recording  session.  And then I'll try and also break down like what kind of like promo sections I'm looking  for and what site I'm promoting or what you know how I'm going to do this sort of thing.  So I should jump on my WordPress page today and do some maintenance and then do some post  updates for the blog and for all the podcasts.  And I'll also try and see what it's like to create another podcast feed and try to remember  what it's like to add that feed to the directories.  So try and look around and see how to do that here soon.  So for sure focus on the Billy Newman photo podcast and going to try and look at the other  few to see which ones will be most effective for sure the night sky one should get 12 podcasts  made that are good enough.  
+
+And that can be done in like a two session creative push you know do you know 12 or so  chunks recorded all at once of this type and then do 12 chunks recorded of this type and  pretty much from that have podcasts for the months of the year along with some other old  content or something.  So that's something you know and that could totally be done in the next couple of weeks  for books and stuff.  That's what I was trying to think about was like if there were sections of the old clips  of podcasts that I have that could be transcribed and used as the foundational text for my thoughts  that could go into a book about how to do something or about what something is or my  experience somewhere.  That's how I'm thinking of using it is if I have talked about my experience somewhere in  relation to a location of a photograph I can use that audio clip itself and get that transcript  and then synthesize it in GPT to an informational outline or a text for a book and I can augment  that with additional writing and I can have that text on an area be what I use as text  to generate copy for a type of photo book.  I'm interested in trying to do this work with pictures in photo books that I tried to create  I would like to try and flood my pages with digital publishing products like this I think  would be great if I can get some set of 10,000 words in a conversational readable tone generally  from transcribed podcasts or writing sessions like this broken up into several chapters at  a forward or middle or end point in the book surrounded by many photographs.  This could generally be I get a collection of high desert camping photographs or outboard  desert photographs and clips of podcast audio talking about it and new writing session audio  from it and I make that into the writing that is my book about photos in the outboard desert.  Then I can do this about the high desert or then I can do this about working with film  photography and techniques or thoughts on how to deal with or work with images.  So just as I'm thinking now how precious it is to have recorded myself talking and to have  that content available and I'm knowing that in years I really want that so even if I'm  not posting it I need to be recording myself on camera talking about myself in my day more  often or all the time and I think about the little clips that I have of myself as precious  now from say 10 years ago so I'd like to have more of those in my life so I'm going to try  and record myself one to one on camera more similar to like how I'm doing this like with  a transcription audio now I'd like to have like a couple things like that where I talk  about what I was able to do with myself that day or what I did how I handled myself or like  little clips of content and stuff of things I'm thinking about but I was thinking about  this for like photo stuff I have like some clips from years ago of me talking about like  setting up a film camera putting film in it and getting it ready and wound or something  so I'm thinking about that as fun and I'm thinking about that as a reason that I want to continue  shooting those kind of things and trying to take care of myself and yeah it's interesting  
+
+man winters winters through life are all sort of strange this one's been good and it's been  passing by well in a lot of ways the job was light but good enough to keep me motivated  and in the flow of working the job and going about my business here in Portland I think  I was doing so a little bit too unconsciously so I'm trying to be attentive to the way that  I'm handling that and I think I've been good about that last couple of days I don't know  I have good days and bad days I'm trying to be attentive and I'm definitely doing a lot  of positive things for myself and my life but it's a it's a lot to try and get all the  right pieces of self-care in place but I'm also trying to get beyond the way I feel about  it and just get to the actions that provide me good results so part of that is like breaking  up work into small segments so that I can chip away at large sections and part of it is recognizing  the need for more direct output that's too many steps in between like trying to begin  something and trying to finish something really generally I mean just like for like well like  an Instagram post of a coffee cup it's like that should be fast you'd think but a lot of  time it ends up being very slow and that's something that's not great so I want to have  those things kind of occur for me a little better maybe like a little more timely  I like the Instagram story stuff and I should still perhaps consider doing some things with  it I would like to like a considered like a have a sort of flat day that I get content  for and repeat where it's you know coffee trail or something or camera or editing and  work doing some other stuff and then I can have like a pretty broad story for a day which  is cool so I want to try and use the tools that I have available to me to do more of  that like shoot more through the day and post for tomorrow more and also have shots like  pre-scheduled for the month so that it's all kind of laid out for me so I can make some  small augmentations if I want to I can still continue shooting for the day so that I kind  of remember to like get clips which is the problem that I'm running into now even like  a little bit with Instagram not being on my phone is that I'm not really participating  in getting as many like silly clips of my workflows daily so that's what I really need to remember  perhaps I can set a reminder or something like that of like hey like take a picture of this  get a clip remember to take an Instagram clip here maybe I can set like a reminder when I  arrive in this location that's probably a good idea is hey like take a video clip now you  know I just render camera for a few minutes and that'll be like enough to pull out like  you know one or two little bits of video for some clips so that's like another technique  that I'm trying to do is if I'm in an active location I should just like run my camera for  a minute and gather media and have that available to me to edit into clips longer or shorter  in the future and that way I have like more editing control of it especially when I'm recording  in my camera and not just in the app for Instagram since I'm just opening the app and then trying  to import it in there anyway I think that that might be good for me to do a lot of friction  using the business app I think they do that on purpose that's okay
+
+ I'll try and do some  kind of trick with that when I'm out of the house and like leave my other app just open  on Instagram or up on reels or something like that so you know whatever we'll see we'll see  what we can do but yeah interested in trying to do some changes in the way that like my  interactions and stuff on socials work I need to go through my social media again and kind  of trim it out and maybe start eliminating people that make me feel like the past or make  me feel unchanged and so I want to like sort of see stuff from people but I also kind of  like refocus my attention on new things so yeah it'll be good to have that account on  the other phone but I think I think a lot of the time I'll try and have something else  open or available to me maybe like the wphoto.co account that I'd like to create and then generally  I'll block a bunch of people that I know so that I don't have to worry about that and  then I can connect a different way with a group of people and that might be fun.  I'd like to break free from some stuff that's been sort of like long time associations and  some of them are okay and I'm also noticing that like really like people don't know what's  going on they don't see what's going on so they really only like get like a little bit  and that's enough for them to like see it as real or like just what you're showing them  so it's interesting that can be like it's sort of questioned but it's also like yeah okay  so I think I could do that fine with the stories or with highlights or something or with like  photographs that I want to share in the stories I was thinking about that as an option too  I just have like stories for the day but then have something that's like hey this is like  a photograph maybe that'll work you know like maybe it's all kind of pre-scheduled stuff  so I don't think it I don't think they really like pushing my account to a lot of pages which  is also okay but it's not great you know so we'll try and do some some stuff to help out  maybe there's some options just with the story to I guess have that be like a more active  section of the day or um yeah I can pre-schedule a another type of content maybe um no the  stories are probably best because I don't really want to post a lot on my main page anymore  I'd like to do that a couple times a year certainly I'd like to have some more um carousels  on my page and I really want to do that over on the the uh w photo page that'll be like  the active page with content videos and slide overs and reels and stuff I don't want to put  reels on my billy newman instagram I think that's like just for my like okie doke little  friends 
+
+
+ so that might be kind of fun to do is um try and have some stuff set up so that um I've  got like a better um media pattern but I'm also now beginning to re-appreciate why I  eliminated this as a category for my thinking back a few years ago um one it's like a lot  of comparison it's a lot of people I don't like it's a lot of effort to try and keep up  with just taking pictures of coffee cups which is generally like a lot of goofiness that I  don't care about um I like the media I want to have the photos I want to keep like shooting  photos and videos and I'd like to edit photos and videos and content a lot more so I have  to do this I have to get very good at this for the w photo page I have to get good enough  at this just for my own page that it's good or fine um I should have some new materials  on there for this year and I should have that be like you know like what I produce out of  the things that I make over the year for like you know the books and the whatever for the  old stuff those should all be elements of what I'm doing for the reallynewinfoto.com stuff  oh boy I really do feel like um it'll have to take like a lot of effort and decision for  me to to to create the wphoto.co brand as a full product and not just something that's  a project for a few years looking at like the cost of the domain looking at like how  little work I've done on it over now two years um looking at why I have the domain and what  function it can have for me as a brand um I like the email address I I like bili.photo  but it's also just like oh this is expensive and it's not actually my email or my website  so it doesn't really like help me you know and I don't really promote this as my brand  um and so that's kind of like what I run into and like I'm looking like the other branding  of like instagram or other stuff where it's like oh well I guess I don't have this available  to me so that's something I'm thinking about like wphoto.co I think I can get that as an  instagram I can probably get that as a few other things because it's sort of like nonsense  or it's got you know a dot and it's a weird word letter combo.  bili.photo it's like a little too late to make that you know like the super common everywhere  identity that's okay um but it is the website which is fun and uh yeah it's funny I could  do like a total import of my site back up to bili.photo that'd be a wild one um I don't  know what I'd do about like the RSS feeds or something like that you know it's like a  lot like technical debt that I'd have to manage.  It's all just a little bit too much to care for you know what I mean it's a lot of little  pieces it's a lot of stuff that no one else does you know no one else has like a website  no one else is like managing updates to their wordpress pages people are just kind of like  doing their taxes and they're getting jobs and stuff and it's like I don't know what  complexities in other people's lives it must be significant but I also don't know what it  is to make people play xbox more than I get to play xbox you know it's like nah shoot I  uh I want to do that I'm uh I'm not doing that and I'm still kind of like stressed and  panicked or something of what I'm up to um so interesting interesting world and stuff  but it's been about an hour recording this will be even hard to transcribe so I'm gonna  stop here and transcribe this as part of my morning pages for February 28, 2024.  [BLANK_AUDIO]
+

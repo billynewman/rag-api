@@ -1,0 +1,81 @@
+Title: Bitcoin Digital currency is a decentralized payment network that allows…Created: 2022-02-16 5:17:53 PMModified: 2022-02-17 12:25:21 PM--------------------------------------------------Bitcoin Digital currency is a decentralized payment network that allows you to transact with anybody worldwide without the need of a bank. Bitcoin is a censorship resistant money with a finite supply that can’t be inflated or controlled by any government, institute or corporation. If you would like to learn more about Bitcoin and the blockchain technology behind it this is a good place to start.
+
+Lightning Network
+⚡️The blockchain is slow and expensive to use, this is necessary to keep the network decentralized and safe. This fact however, makes it not suitable for your day to day transactions like buying a cup of coffee. The lightning network is a second layer on top of the Bitcoin blockchain to make Bitcoin faster, cheaper and more private. Learn more here.
+
+
+
+
+INSTRUCTIONS
+Photos (download)
+If you click on ‘Proceed to BTCpay’ the server will create an invoice which you can pay via the Lightning Network, you will need a lightning enabled wallet with an open and funded channel. If you’re not sure which wallet to use or how to pay via Lightning this link will provide you with more info about the subject.
+After the payment is done, you’ll be redirected back here and your download(s) will be available below, under ‘Download’ on the right side of the table. You will also get the downloadlink in your email but it will probably show up in your spam folder.
+
+Physical products
+The transaction is > 5 USD so you will be able to pay on- and offchain. If you click on ‘Proceed to BTCpay’ the server will create an invoice which you can pay via a normal bitcoin transaction or lightning. You can select these options in the top right section of the invoice.
+Thank you for your purchase.
+
+Lightning network
+Although the Lightning network is tested and working as intended it's still experimental technology and you should not put more money in it then you're willing to lose.
+
+
+
+
+LICENSE POLICY
+After purchase you can use this product personally or commercially in any which way you want but you can not claim any copyrights on anybody that uses or displays this product.
+
+
+Thanks for visiting ฿itStock! I build this site primarily for me as a way to store my photo’s in a database and easily access them. I’m a big Bitcoin enthusiast and believe that a decentralized money with a finite supply will have a positive effect on society as a whole. I have a Bitcoin Lightning node which I want to grow in capacity so feel free to open a channel with the shop. If your node is reliable I just might return the favor.
+I have literally thousands of photo’s which I keep adding to the database so come back every once in a while for an update.
+
+
+WordPress
+WordPress is a content management system based on PHP and MySQL that is usually used with the MySQL or MariaDB database servers but can also use the SQLite database engine. Features include a plugin architecture and a template system, referred to inside WordPress as Themes.
+
+
+
+FULL NODE
+￼
+You only own Bitcoin if you hold the private keys and verify incoming transactions with your node. If you use a custodial wallet or keep your Bitcoin on something like an exchange you basically trust a third party to tell you what’s true. Bitcoin is decentralized so there is no need to trust anybody! You just have to run a full node which has a copy of the blockchain and when online and synced can verify what’s true without a central authority. Don’t trust, verify.
+
+
+MEMPOOL
+Whenever you broadcast a transaction to the network it gets added to the mempool. The mempool is basically a bunch of transactions waiting to get added to the next block by a miner. Miners will select transactions based on the fee per byte, miners want to make as much Bitcoin as possible to pay for the electricity they are putting in to mine the next block. You can set your own fee whenever you transact so the mempool is a good place to check what a reasonable price is to get your transaction in a block.
+
+
+BLOCK EXPLORER
+
+￼
+You can use a block explorer to track the state of the blockchain. You can search by transaction ID, block number, address etc. When you use an online block explorer you are trusting a third party to tell you the state of the blockchain, always use your own node to verify incoming transactions.
+
+
+
+This store only accepts Bitcoin payments over the Lightning network. To make a payment on Lightning you’ll need a Lightning enabled Bitcoin wallet with an open and funded channel. If you don’t have such a wallet you can
+
+I use BTCPay Server to facilitate the payments, this allows me to automatically process payments in my store without the need of a third party.
+
+
+WALLETS
+The Lightning network is still in it’s infancy and not very user friendly to a non-technical person. If you would like to try the Lightning Network and not run a routing node there are custodial wallets you could use to get the hang of it. That being said you should learn how to setup a routing node, it’s fun and you can make some Satoshis along the way.
+
+CHANNELS
+Lightning Network is based on a technology called payment channels. Two peers in the network can open a payment channel with each other by making an on chain transaction. All these channels create a web in which the peers in the network can transact threw one and other without needing to trust any of the participants. This way the network can handle thousands of transactions per second near instantly and for very low fees.
+
+BITCOIN
+￼
+Digital currency of a decentralized payment network that allows you to transact with anybody worldwide without the need of a bank. Bitcoin is a censorship resistant money with a finite supply that can’t be inflated or controlled by any government, institute or corporation. If you would like to learn more about Bitcoin and the blockchain technology behind it this is a good place to start.
+
+LIGHTNING NETWORK
+￼
+The blockchain is slow and expensive to use, this is necessary to keep the network decentralized and safe. This fact however, makes it not suitable for your day to day transactions like buying a cup of coffee. The lightning network is a second layer on top of the Bitcoin blockchain to make Bitcoin faster, cheaper and more private. Learn more here.
+
+BTCPAY SERVER
+￼
+If you’re a merchant and you would like to accept Bitcoin and/or lightning payments in your store then BTCPay server is a great way to facilitate your payments, it’s relatively easy to install and you will be able to process payments without the need of a third party. More info can be found here.
+
+
+￼
+DOM TOWER
+฿0.00000100
+125 sold
+Buy this photo framed.

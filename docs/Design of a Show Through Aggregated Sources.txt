@@ -1,0 +1,2 @@
+Title: Design of a Show Through Aggregated SourcesCreated: 2025-04-19 3:57:08 PMModified: 2025-04-19 3:57:08 PM--------------------------------------------------Design of a Show Through Aggregated Sources  
+A podcast can be reverse-engineered using transcripts, rundowns, and topical summaries from other podcasts. This meta-production method leverages what’s already known to produce coherent new content daily. #Date: 2025-04-19 #Priority: Medium #podcastproduction #curation #workflow 

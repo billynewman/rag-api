@@ -1,0 +1,32 @@
+Title: Work Instructions and general rulesCreated: 2022-11-01 3:21:48 PMModified: 2022-11-01 3:23:17 PM--------------------------------------------------
+
+ Work Instructions and general rules
+1. Review and address actionable todos per step
+a Important regarding elevation for RE: Do not snap elevation of undriven segments to the Flyover elevation, since it's outside of the Drive mesh. This will cause wobbly RE/SW geo due to noise in the data (bushes, barriers etc.). Rather use the elevation from where the RE/SW geo is correct and create a new segment connection between the nodes, but make sure to toggle off snapping before applying the changes
+2. Road Edge Step includes editing for roads, Medians and Sidewalks and Carto assignment a Road Edge/Sidewalk warning
+Check if the RE should have Sidewalk coded verified agains the mesh
+1. Make sure to also add SW geo (yellow) if SW is coded to a new RE. Verify with leads if the changes of RE type cover lager extents, since the detection should be mostly correct
+a Do Not remove larger SW extents without asking first
+b. Invalid Cycle (Open ends or invalid geometry)
+• i Check any segments on RE, SW, Median with incorrect orientation/RE attribution/invalid geometry
+connections
+1. For orientation issues Flip with F (All RE should be the same orientation as Driven were before for roads, medians, SW and SW geo)
+ilL Connect any open nodes W- Weld or A to add geometry
+Toggle snapping off if the segment is placed on a Sidewalk or outside of the mesh lil. For geometry issues, use H tool to balance the segments to the right elevation or re-draw the part that is
+incorrectly snapped
+c. Invalid Road Edge Attribution
+These are usually small segments with the incorrect RE type that needs to be fixed
+Curb Cut todos
+Review the mesh and determine if there's a clear curb cut and no SW overlap, then make sure to end the SW at the road edge, or if the sidewalk continues over the curb cut, then allow the SW to overlap the road
+1. Clear curb cut and no SW overlap
+a Connect the SW geo to the node where the color change from Blue to Orange
+1. Go to CW step and make sure the CW is aligned with the mesh and that the ends of the CW is within the SW geometry
+1. If there's just a small part of the CW that is outside of the SW geo, then rather move the CW than re-drawing the SW geometry
+a Make sure to not overlap the CW over the RSM feature
+Sidewalk continues over the curb cut
+Allow the SW coding and SW geo to pass through the curb cutout if the over the curb cutout, review in the mesh.
+CWs are not allowed to completely overlap with the Sidewalk, so make sure to remon the detected crosswalk if there shouldn't be one there
+Multi-level errors, & Multi-level RE warning
+Height tool
+1. Use height tool (Ctri+H)
+Brush to include both sides of the RE from where the issue starts til it ends, make sure start

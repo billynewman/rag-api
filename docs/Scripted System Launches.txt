@@ -1,0 +1,2 @@
+Title: Scripted System LaunchesCreated: 2025-04-17 3:57:51 PMModified: 2025-04-17 3:57:51 PM--------------------------------------------------Scripted System Launches
+Create or borrow scripts to auto-launch grouped apps into predefined window spaces. Saves time and decision fatigue. **Date:** 2025-04-17 

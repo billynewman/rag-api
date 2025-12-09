@@ -1,0 +1,2 @@
+Title: Baseball Example FrameworkCreated: 2025-04-18 9:34:00 PMModified: 2025-04-18 9:34:00 PM--------------------------------------------------Baseball Example Framework
+Using baseball analogy (bases, positions) to illustrate how negative prompts can identify missing information and context in descriptions. **Date:** 2025-02-04 **Priority:** Low #examples #frameworks #teaching 

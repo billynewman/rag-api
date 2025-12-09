@@ -1,0 +1,126 @@
+Title: 5-21-25Created: 2025-05-21 10:50:57 AMModified: 2025-05-21 4:41:18 PM--------------------------------------------------5-21-25
+
+
+Today is Wed, May 21
+
+🏖 The Weather Will Be
+🌤The weather is currently: 60.602°F
+🔥High: 65.84°F
+❄️Low:  48.002°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+🧽 Wipe dust and grease with a hot rag.
+🛋️ Move foot rack.
+30 📓 "Learn about Jupiter notes tutorials"
+
+
+
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+
+
+
+
+_
+
+
+-
+
+
+-
+
+
+-
+
+
+
+-
+
+
+
+
+
+
+//
+
+
+In LEAP (the legal practice management software), when you attach a document to an email, it typically uses your system's default application to open that document type (e.g., Word for .docx, Adobe Reader for .pdf). LEAP itself doesn’t usually control how attachments open directly from an email — that's handled by:
+Your email client (like Outlook),
+Your operating system's file associations (which app opens which file type),
+The LEAP integration with your email client (e.g., LEAP/Outlook Add-in).
+If you want to change how a document opens from an email, try the following:
+✅ 1. Change the default program for the file type
+On Windows:
+Right-click a file (e.g., a .docx).
+Choose Open with > Choose another app.
+Select your preferred app (e.g., WordPad instead of Word), and check Always use this app.
+On Mac:
+Right-click the file.
+Click Get Info.
+Under Open with, choose the app.
+Click Change All.
+✅ 2. Check Outlook behavior (if you're using Outlook)
+Sometimes Outlook's preview pane opens documents in "protected view" or via Office Online.
+You can configure Trust Center Settings in Outlook to adjust how it handles attachments.
+File > Options > Trust Center > Trust Center Settings > File Block Settings.
+✅ 3. Check LEAP Email Integration Settings
+If using LEAP's Outlook add-in, check whether there are specific settings that define how attachments are sent or opened.
+Look under LEAP tab in Outlook or LEAP Settings in the desktop app for integration options.
+Would you like help adjusting settings for a specific document type or email client (e.g., Outlook or Gmail)?
+
+
+///
+
+
+
+
+
+
+
+
+￼
+￼
+
+
+
+
+
+￼
+￼
+￼
+￼

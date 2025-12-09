@@ -1,0 +1,31 @@
+Title: SECTION 3: Outform/LHH - Technical Project Manager (Oct 2022 - June…Created: 2025-10-25 4:04:56 PMModified: 2025-10-25 4:05:17 PM--------------------------------------------------SECTION 3: Outform/LHH - Technical Project Manager (Oct 2022 - June 2023)
+🚨 CRITICAL SECTION - Needs Most Clarification
+Employment Structure 33. You were: ☐ Outform employee ☐ LHH contractor to Outform ☐ LHH contractor to end client 34. Official title: ____________________ 35. Who did you report to? (Title): ____________________ 36. How many other PMs at your level? ______ 37. Work location: ☐ Office ☐ Remote ☐ Hybrid
+The "$500M+ Client Portfolio" Claim 38. This is the most important question: - $500M refers to: ☐ Outform's total client revenue ☐ Your projects specifically ☐ Projects you supported 39. Of the clients listed (Bose, Rare Beauty, Intel, Samsung, ASUS, H&M, Williams Sonoma, West Elm, Pottery Barn): - How many were you THE project manager for? ______ - How many were you A project manager supporting? ______ - How many did you coordinate tasks for but not lead? ______ - List which ones you had primary responsibility for: ____________________
+Project Management Scope 40. "Managed 25+ concurrent projects" - Your role: ☐ Sole PM ☐ Part of PM team ☐ Coordinator ☐ Task manager - Project size range: $______ to $______ - Team size you coordinated: ______ - Did you have P&L responsibility? ☐ Yes ☐ No - Did you interface directly with clients? ☐ Always ☐ Sometimes ☐ Never
+Jira Infrastructure 41. "Developed and maintained Jira infrastructure" - Did you: ☐ Admin setup ☐ Workflow customization ☐ Just used it ☐ Trained others - Were you the Jira admin? ☐ Yes ☐ No ☐ One of several
+"30% Increase in Team Throughput" 42. Specifically: - Team size: ______ - Throughput measured by: ____________________ - Baseline period vs. improvement period: ____________________ - What changed to drive this improvement? ____________________ - Who measured this? ☐ You ☐ Your manager ☐ Estimated
+Specific Client Projects 43. Bose - 200+ locations: - Your role: ☐ Project lead ☐ Team member ☐ Coordinator - What did you specifically do? ____________________
+Intel Gaming Cube - 150+ US/Europe sites:
+Your role: ☐ Project lead ☐ Team member ☐ Coordinator
+What did you specifically do? ____________________
+Samsung LED QA - "60% defect reduction":
+What was your role in QA? ☐ Performed testing ☐ Managed QA team ☐ Reviewed reports
+How was 60% measured? ____________________
+Timeframe: ____________________
+ASUS ROG Ally - 800+ Best Buy locations:
+Your role: ☐ Project lead ☐ Team member ☐ Coordinator
+"Scripting BrightSign automation" - did you: ☐ Write scripts ☐ Spec requirements ☐ Test scripts
+BrightSign Scripting 47. Your scripting experience: - Did you write code? ☐ Yes ☐ No - Language used: ____________________ - How many scripts created/modified? ______ - "Eliminated 90% of manual configuration" - measured how? ____________________
+Rare Beauty Times Square 48. "50,000 daily impressions" - Is this: ☐ Foot traffic ☐ Ad views ☐ Digital signage metric - Your specific contribution: ____________________ - This is a marketing metric - would you keep it or reframe? ____________________
+Linux Server Administration 49. "Administered Linux server infrastructure" - Did you: ☐ Configure servers ☐ Coordinate with IT ☐ Specify requirements - Server type/count: ____________________ - Your Linux experience level: ☐ Expert ☐ Proficient ☐ Basic ☐ Coordinated with experts
+West Elm "Photo Real" Initiative 50. "Deployed automation scripts that corrected 130+ model errors" - Did you: ☐ Write the scripts ☐ Spec them ☐ Deploy them ☐ Monitor results - What kind of errors? ____________________ - "Recovered three-week delivery gap" - explain: ____________________
+SECTION 4: Nike/Mindlance - Digital Creation Lead (Mar 2022 - Aug 2022)
+The "$2B Annual Revenue" Claim - Critical 51. "Led digital product creation for Nike Kids, supporting over $2B in annual revenue" - Is $2B: ☐ Total Nike Kids revenue ☐ Your projects' contribution ☐ Products you worked on - More accurate phrasing: ____________________ - What was your team's actual scope/contribution? ____________________
+Employment Details 52. Official title at Nike: ____________________ 53. Contract structure: ☐ Mindlance employee ☐ Contractor via Mindlance 54. Where did you work? ☐ Nike campus ☐ Remote ☐ Mindlance office
+Role Clarity 55. "Digital Creation Lead" suggests creative authority: - Did you: ☐ Create designs ☐ Approve designs ☐ Coordinate production ☐ Project manage - Who had final design approval? ____________________
+Team Structure 56. "Cross-functional teams of 12" - How many reported to you? ______ - How many did you coordinate? ______ - Who did you report to? (Title): ____________________
+Asset Creation vs. Coordination 57. For the 200+ SKUs and 500+ monthly assets: - Did you: ☐ Create assets yourself ☐ Coordinate their creation ☐ Track/report on assets - Tools you used personally: ____________________
+"98% On-Time Delivery" 58. This metric: - Measured how? ____________________ - Compared to what baseline? ____________________ - Your team's rate or Nike's target? ____________________
+"40% Reduction in Production Delays" 59. Specifically: - What changed? ____________________ - Measured over what period? ____________________ - Who measured this? ☐ You ☐ Manager ☐ Nike ☐ Estimated
+Database Visibility Initiatives 60. "Oversaw database visibility and milestone reporting initiatives in Smartsheets" - What does this mean in plain language? ____________________ - Did you: ☐ Build Smartsheets ☐ Use Smartsheets ☐ Generate reports

@@ -1,0 +1,2 @@
+Title: Raspberry Pi Display ProjectCreated: 2025-04-18 9:34:06 PMModified: 2025-04-18 9:34:06 PM--------------------------------------------------Raspberry Pi Display Project
+Evaluating conversion of TV displays to Raspberry Pi workstations, considering Pop OS for main system. **Date:** 2025-01-22 **Priority:** Low #hardware #raspberry-pi #workspace 

@@ -1,0 +1,2 @@
+Title: Windows 11 Migration SupportCreated: 2025-04-18 9:33:55 PMModified: 2025-04-18 9:33:55 PM--------------------------------------------------Windows 11 Migration Support
+Providing guidance and training for Windows 11 transition, focusing on new features and workflow changes. **Date:** 2025-02-13 **Priority:** High #Windows11 #training #migration 

@@ -1,0 +1,2 @@
+Title: Resume Distribution AutomationCreated: 2025-04-18 9:34:06 PMModified: 2025-04-18 9:34:06 PM--------------------------------------------------Resume Distribution Automation
+Developing AppleScript to handle mass resume distribution with personalized contact details for recruiters. **Date:** 2025-01-22 **Priority:** High #automation #job-search #resume 

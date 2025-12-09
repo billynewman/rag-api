@@ -1,0 +1,2 @@
+Title: AppleScript Automation ProjectCreated: 2025-04-18 9:34:06 PMModified: 2025-04-18 9:34:06 PM--------------------------------------------------AppleScript Automation Project
+Successfully used Z writer to adapt Claude AI outputs into AppleScript, enabling resume attachment automation. Required 3-4 iterations to refine. **Date:** 2025-01-22 **Priority:** Medium #automation #applescript #tools 

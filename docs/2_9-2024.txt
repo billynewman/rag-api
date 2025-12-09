@@ -1,0 +1,311 @@
+Title: 2–9-2024Created: 2024-02-09 7:28:28 AMModified: 2024-02-10 1:25:53 PM--------------------------------------------------2–9-2024
+
+
+Today is Fri, Feb 09
+
+🏖 The Weather Will Be
+🌤The weather is currently: 39.65°F
+🔥High: 46.526°F
+❄️Low:  40.568°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+Get outside
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Night Out
+Bed Time @ 6:30 AM
+
+
+
+
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+Build wphoto @ 12:00 AM
+Logic master pod audio clips @ 12:00 AM
+Cancel orbit 1 @ 12:00 AM
+Tissue recovery - trigger point massage @ 6:55 AM
+Morning pages @ 7:00 AM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+Buy NDR7506 headphone muff
+Snap raid hdd
+Don’t get distracted
+Check relax with rain
+Edit voice notes
+Clear Mac book air files
+Rebuild umbrel
+TP-Link Tapo Matter Supported Smart Plug Mini, Compact Design, 15A/1800W Max, Super Easy Setup, Works with Apple Home, Alexa & G
+Edit video from iPhone in final cut process  4 k workflow
+Go on walk to Japanese garden
+Review William or billy name
+Next dns
+Photo essay format
+Writing session readout loud resume and cover letter
+Set up home pod
+Get kasa smart switch
+Clean house
+Sort bedroom
+Do new laundry
+Iron clothes
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+New reminder with link
+[orbit1.org] Client configuration settings for “billy@orbit1.org”.
+We changed your Progressive rate
+1 Image
+"go to new seasons get cash back and go to us bank to level out account"
+Cancel Christensen scholarship.org site
+Update email address cert on other Macs
+Resume edit
+Meeting
+Podcast record
+Ned Wendy clip watch
+
+
+Summary:
+The author shares their current routine, experiencing a burst of morning energy followed by a crash and a mid-groggy feeling for the rest of the day. They emphasize the importance of regulating their sleep schedule and express a desire to get out of the house more. The author also outlines tasks for the day, including getting their truck running, going for a drive, writing, updating their resume and applying for jobs.
+
+Action Items/Tasks/Todos:
+1. Regulate sleep schedule to avoid crashes and midday grogginess.
+2. Get the truck running and plan a drive.
+3. Engage in writing activities.
+4. Update and maintain the resume documents.
+5. Apply to jobs, especially more challenging applications.
+6. Explore a broader range of job categories for better matches.
+7. Manage expectations for initial phone call interviews to avoid time-wasting.
+8. Focus on other projects requiring attention.
+9. Prioritize understanding the suitability of job opportunities early on.
+10. Continue working on resume documents for further improvement.
+
+Summary:
+The author outlines their plans to configure their Jellyfin server, aiming to integrate media from an Unreal server, set up access on their phone, and organize a diverse library of music, videos, photos, and audiobooks. They also express a desire to create a photo slideshow and consider using a game controller as a Jellyfin remote. Additionally, they highlight the importance of organizing their home lab, including setting up a media server and file server, and express intentions to establish a time machine backup and implement Nextcloud on a 4TB drive.
+
+Action Items/Tasks/Todos:
+1. Configure Jellyfin server for media integration and access on various devices.
+2. Create a diverse library of music, jazz, ASMR, fireplace audio, movies, etc.
+3. Set up a photo slideshow with rotating images.
+4. Consider using a game controller as a Jellyfin remote.
+5. Organize the home lab, including setting up media and file servers.
+6. Establish a time machine backup over the network.
+7. Set up Nextcloud on a 4TB drive.
+8. Ensure data organization and backup before making changes.
+9. Check and square photos before proceeding with any changes.
+10. Consider purchasing an additional drive for data storage needs.
+
+
+Summary:
+The author discusses new projects, contemplating the use of a one terabyte drive for Mac backups and considering time machine synchronization for external drives. They express the need to organize important documents in the cloud in an accessible and orderly manner. Additionally, the author outlines the task of refining their resume, aiming for brevity, clarity, and a one-page format.
+
+Action Items/Tasks/Todos:
+1. Shift one terabyte drive for Mac backups or possibly sync an external drive with time machine.
+2. Organize important documents in the cloud with a clear and accessible structure.
+3. Refine and organize the resume for brevity and clarity.
+4. Copy and paste relevant information from the current resume draft.
+5. Review and model the resume after the author's older resume for a denser and shorter word count.
+6. Focus on using action words at the beginning of short sentences in the resume.
+7. Aim for a one-page resume format.
+8. Consider the effectiveness of short sentences with action words for clarity and impact.
+
+Summary:
+The author reflects on restructuring their resume, focusing on a pattern inspired by project management software like Asana. They plan to draft two versions of their resume for A/B testing, one emphasizing "creative director turned web content editor" and the other starting with "content editor." The text also mentions the importance of addressing physical needs, rebuilding habits, tracking expenses, and working on creative projects like photography and videography.
+
+Action Items/Tasks/Todos:
+1. Implement the structured pattern inspired by project management software in the resume.
+2. Draft two versions of the resume for A/B testing, focusing on different job titles and experiences.
+3. Prioritize addressing physical needs, ensuring healthy sleep, eating, and hydration patterns.
+4. Rebuild and refocus various aspects of life and habits for stability.
+5. Complete tasks related to unemployment, filing for food stamps, and managing investments like Bitcoin.
+6. Practice videography and photography consistently to produce documented outputs at the end of the month.
+7. Explore ways to generate and create new images, returning to a practice that was successful in the past.
+
+
+
+Summary:
+The author expresses a desire to reconnect with their creative self through activities like photography and writing. They acknowledge the need to establish boundaries, especially in terms of sleep and work hours, while reflecting on their current challenges without a job. Action items include cleaning up and documenting the configuration of their home lab, optimizing workspace usage, addressing storage needs, testing video editing capabilities, returning a HomePod, cancelling Orbit One commitments, and organizing household tasks such as ironing clothes, cleaning, and preparing for potential guests.
+
+Action Items/Tasks/Todos:
+1. Clean up and document the configuration of the home lab to achieve a more finished state.
+2. Utilize the main desk more for work and establish a better ongoing use for the MacBook Pro.
+3. Acquire additional hard drives and enclosures for solid-state external drives.
+4. Consider postponing the Mac Pro RAM upgrade based on video editing performance.
+5. Return the HomePod and cancel Orbit One commitments.
+6. Attend to household tasks, including ironing clothes, cleaning sheets, laundry, sweeping, and taking out the trash.
+7. Organize and set up the house for potential guests.
+8. Reflect on time management, identify areas of improvement, and address time-wasting activities.
+9. Test video editing capabilities and assess the need for upgrades accordingly.
+
+
+
+Summary:
+The author outlines a plan to complete various tasks over the next four days, including moving items to the basement, cleaning, and hanging items. They express a desire to explore different neighborhoods and parks, emphasizing the importance of tuning the state of their truck, house, and mind. Action items involve meditation, addressing anti-anxiety elements, increasing exercise, focusing on health habits, working on taxes, writing and editing, recording audio and video tests, and considering job applications, with an awareness of the need to balance personal improvements with practical responsibilities.
+
+Action Items/Tasks/Todos:
+1. Complete tasks in phases over the next four days, allocating three hours a day.
+2. Move items to the basement, clean, and hang six things.
+3. Explore different neighborhoods, visit a park, and walk around downtown.
+4. Tune the state of the truck, house, and mind, including meditation and addressing anti-anxiety elements.
+5. Increase exercise, focusing on both arms and core exercises, and prioritize high-protein habits.
+6. Enhance habits like sleep, water intake, and social interaction while decreasing alcohol consumption.
+7. Time-block activities more effectively, considering job applications and a potential move to Nashville.
+8. Work on taxes, engage in reading, writing, editing, and record audio and video podcast tests.
+9. Consider going out for breakfast or making coffee at home, balancing effectiveness and outdoor time.
+10. Reflect on staying in the moment, maintain a productive morning routine, and consider a haircut and job interviews to elevate personal well-being.
+
+
+Summary:
+The author reflects on their desire for self-expression through long hair and acknowledges certain self-perceptions that might influence their interactions with others. Despite being single and living in Portland, they recognize the importance of engaging with people and embracing a more open and positive mindset. The author plans to focus on improving stability, including managing finances, completing taxes, and applying for jobs, while also considering their personal growth over the past year.
+
+Action Items/Tasks/Todos:
+1. Reflect on self-expression and embrace a positive mindset regarding interactions with others.
+2. Acknowledge the progress made in various aspects of life over the past year.
+3. Prioritize stability by managing finances, completing taxes, and determining income from unemployment and food stamps.
+4. Directly apply for jobs and work on making documents more uniform.
+5. Consider personal spending habits, budgeting, and determine financial goals for the future.
+6. Continue to focus on creative work and improving the output for the job search.
+7. Maintain healthy habits, such as journaling, dressing nicely, and living in Portland.
+8. Embrace the opportunities for personal and professional growth.
+
+——
+
+
+It's now 5:14 am on February 9th, 2024. I'm in my bedroom. Yeah, 5:15 in the morning right now. I'm already more than a week into February, and yeah, feeling good today. Trying to get up and get moving early. I've been having a strong wave of energy around now, like 5 in the morning, and then a hard crash where I want to take a nap around 7 am. Then I sleep hard until 10 am. Then wake up and feel kind of mid-groggy for a lot of the day. That happened to me before. I want to make sure that I watch that kind of sleep schedule thing.
+
+I think I need to get out of the house more, doing this wave of stuff. I think work from home is fine, but I think that this kind of work from home can be sort of more disregulated when I'm not on a more clear schedule. I want to be kind of careful about that. I'd like to get out today and do something. I need to get my truck running. And I need to take off on a drive for a section of time today. And then I need to do some writing. And I need to get some applications out really. I have this automated thing that I need to get an updated resume and site. And that I need to have my resume documents going out with updated information.
+
+I need to be applying to more difficult applications. The easy apply thing is good. I need to open that up to all work in certain categories. Or more stuff. And see if I can get better match-ups. I notice a lot of the match-ups I get are just out of scope with my experience. It's easily understood. So it's fine. And for these first-round phone call interviews, I really shouldn't get too serious about it. But they are like a thing you put on your schedule for the day. And then it's like, "Oh yeah, you don't even know me or want to talk to me or want to call me back." So I need to understand that faster, sooner, in a less time-wasting way. But there's a couple of other projects that I need to be working on with that kind of attention. So yeah, I need to do some more with my resume docs.
+
+
+
+I need to do more to configure my Jellyfin server. I think if I get that going correctly with just a couple of pieces of media on the Unreal server and have that set up on my phone, and access on the other section of the local network, then I'll be close to having what I want there. With a music library I can access while I'm walking around through Tailscale and the home server. And a library of music, jazz, ASMR, or fireplace audio, or movies or whatever on a little Beaty server piece that plays at home here, out of my speaker. And that means I don't have to have Amazon Music for this section probably. If I can get the songs and stuff, which I have to do as a project itself. Or I can... I think I can get at least some music pretty easily. I can probably get a couple of playlists of stuff today and just have that repeat itself for a while. That's probably good enough. I can probably get four or five albums and get a really good playlist for myself sorted out. And have that ready to go pretty quickly. I should be able to put that in just a music folder that I can click between.
+
+I should also try and set up my music, photo, video, audiobook library in Jellyfin there. So I can serve those media pieces. And I want to get a photo slideshow going. So I just have a photograph of mine. One of a hundred. Just in rotation. At all times. If it's not the fireplace then it should be... That. Or some other piece, you know. So, um... Oh yeah, and then the audio can still be FinAmp. From the phone. But the fireplace can just be on the TV. Or photos on the TV. So it doesn't have to interrupt the Jellyfin stream just to be photos. Interesting. Good option.
+
+I need to get a remote or a game control. I could get a game control and just use it as a Jellyfin remote for a while. That might be a fun way to do it. And yeah, I need to iron my clothes. And I need to pack stuff. But then I'd have more of my house stuff together. So my home lab would be coming together. Get the media server, get the file server. If I can get the wide file server ready, I can have the time machine backup over the network going. And that's what I'm trying to do there. So that would be good. What does that mean? If I get the machine backup and if I get my Nextcloud set up on that drive. Or if I understand how to add the external drive to what's visible to the umbral. Then I'll try and get it set up with the 4TB drive. If I can get all that data sorted. That's just going to be the 1TB, so that's about 4TB safe. Because I need to finish the whole data thing so that my documents are locked and loaded before I mess with any of that stuff on that other drive. And I really need to make sure my photos are square before anything gets messed with on that drive. I probably just need to make the purchase of another drive.
+
+
+Hey, new projects. I have one terabyte I think I should shift over to it so that maybe that whole 1TB is doing backups for the Macs. That's probably a good use of it for now. Maybe I can back up a data drive to it. I haven't done that yet. I could try to time machine sync an external drive, like the Mac SSD or something like that. I can time machine sync it, so if I change my docs over there or something. That's an idea. But it's kind of tough for video files. I don't know. I'll think about that. Maybe I'll use SyncThing for that. Maybe time machine is still a good use, since I'm on Mac. Not totally sure.
+
+I need to get a set of docs together for my cloud. Just like some important docs that I regularly use that I can file correctly or orderly, so that I have some important paperwork pieces documented and accessible to me. And then some other documents or certificates or signatures that I use. Or I think I need to get access to again. I'd like it to be in some kind of organization that helps me instead of just oddly stacked into an archive box somewhere. Not here. Clean is fine. But clean is like nothing there. So it's like how do I get a few of those things collected again. Where I can get access to them easily and sort of in a known way. Continue to find them when I need to. I've noticed that a couple of times with some of these projects. It's hard to get to the files again if I need to find them. So it's too bad that they're organized in a way where they end up having to be reorganized in the project much later on down the road. And then it's confusing. Just like whatever happens to the file now that they're like recategorized in some new library. It doesn't matter. I'm not even using the image.
+
+I need to write my resume. I'm 700 words away from having a document that's done the way that I need. And I have 2000 words on a page. Most of them are just like kind of nonsense. I don't know. I need to copy and paste like whatever nonsense I can over to a new thing. But I've got to be careful with these drafts. It's like I'm making a draft. It's just like, "Well, you just copied weird chunks of garbage from your other resume." And then now it's just sort of like more like chopped sentences that don't seem to express a point or story. They say like diligently whatever. So I got rid of most of those words. And I'm going back to probably a model that's pretty close to my oldest resume. I'm trying to go out to. I want to look dense. So yeah, a lot of bouncing. But yeah, trying to go dense and shorter word count. One page. And I can always go back. I mean, I'm just trying to make a draft right now. So I'm going to try and go through and sort of sort of like my older resume. Make it an action word and sort of like a stub sentence. I want the sentence to be short so that it can. I don't know. Why would I want that? A short sentence with an action word at the beginning so that there's no fluff or confusion or added adjectives aren't directly. Like managed, directed, oversaw. And then the next word is like some technical word or process and then the next word is like some technical program or application that's used.
+
+
+So it's like directed technology in project management software like Asana. And right. So it's like. Like. That kind of structure. So if I can follow that pattern. And then do that. I don't know. 25 times then I can probably be in a spot that's better. So I'm hoping that I can have that kind of a structure to it. If I. Am able to lay that out. I think it'll be much more clear. Then I have the full problem of. The cover letter and sort of the other experience that I'm going to write in it for the resume piece.
+
+I think other experiences. Going to get cut on a new doc. Maybe it should stay in. And contain some creative director stuff. I was thinking about that, you know, like maybe the core competencies thing can be like more. Tailored to. A spread set of things. That's. Technology project management. Content creative. And yeah, I can. I should do a quick draft of, you know, like one versus the other for like, for resumes in there. The bottom. Job listing there. And I should AB test against a couple of me that's going to do where I have one that's like a creative director turned web content editor. And the other one that's like. That just starts with. Content editor. But I think it is like it would be like, you know, 2018 creative director. Then. Changed in 20. One or whatever to be. Web content design. The Nike then Apple then out form. The Marion County. So we'll see if that works out.
+
+So yesterday definitely felt slow down, definitely felt like a. Motivated by like some in the moment needs. You know, just to get out on a walk or. So that's like some body stuff that I need to do. That's like not beyond like discipline. It's like I just have like physical needs like any sleep or I need to eat or drink water. And you do those in like healthy patterns. Not so much like. Just so that I'm setting myself up for success through the day. And I know that's kind of like what changes with some of these parts as my schedule gets more dysregulated over time. So I want to try and like make sure I'm doing that. Effectively. Better keep judging myself and I probably don't really need to. But I need to. Track my habits and continue like some like well-structured. Building.
+
+So, yeah, I need to. Rebuild and focus a lot of stuff. Man, I'm tired of rebuilding stuff every six months. It's a lot. But it seems like it's like if I have six months of my life feel stable, then that's like more than. More than it ever does. I need to get out my. Unemployment and. You file for food stamps again and then you try and keep that Bitcoin it's going up right now. Forty-seven thousand a day. Yeah. So that is just beautiful. Having that money around to help. Yeah. Really nervous about that part. I really like to keep that all. Steady. I really want to get another job so I can raise money. I'm just one person. I don't have very many expenses and well skilled in enough that I should be able to be hired at some stupid thing. So. Yeah. We'll see how it goes. Shoot. So trying to make work. I want to practice some video stuff. I need to shoot on that now. You know, like I need like February to have like some photos at the end of it. And so you have like process over like specific outputs. You know, like I need to do a process of taking photos or a process of taking videos today that produces mobile bits at the end of the month that are cool documentation of what I've done. You know, it's like fruit falls off. And I need to do this like I used to. I have a good good ways of just staying in that zone. Or you know, I try to take a couple pictures a day or try and take a picture, like a roll of photos on film a week. And yeah, I think I need to like try and like look for images again and look for ways to like generate and create new pieces like I used to that kind of like work basis or like what allowed me to make the photographs that I used to make that way so I need to be back to practice that way.
+
+
+So I have my tripod and my camera, and I'm out at a mountain or a beach that I drove to try and take pictures of it because I care. And like Washington's really close. Bunch of rivers and stuff are close. It's been different for me since I broke my arm. I've been way more shy about it. Through the winter and through different changes of artists, and so I might not be like a deep nature photographer anymore. Interesting, but I should definitely get out and make nice art of the views and of the scene of what's going on, and I want to kind of get in touch with myself and my creative self and stuff more. And maybe that's writing right now or maybe that's, you know, like some of the kind of like layout production stuff, but I need to like do a sprint of some things to be like, kind of in it and creative, and I think if I'm out a little bit, you know, in the process like I'm talking about. I just need to go out with the camera, stand somewhere new if there's no inspiration and just take a picture and let it feel the way that feels or write in a page and let that feel the way it feels, and I think, I think more work will come to me through that process.
+
+But, whatever, you know, I feel like without a job. I don't have the stability to really depend on that, and I'm going to try and like hold some of those things really secure as boundaries of like sleep time that I work. And I'm going to try and be specific about scope, but I just need to be talking to someone I'm not talking to anyone right now. Days change. I wonder if I'm doing this on hard mode. What am I doing about today that's on hard mode, you know, five in the morning, trying to get a journal thing done. What did I do yesterday? I was so the damn, I wrote kind of threw my notes and stuff, and yeah, it seemed like a dilly-dally a lot, I need to look at a few of those spots where most of my time is spent and kind of wasted it seems like sort of a lot of that home lab stuff is producing output but has been slow to configure. And there's a lot of configuration. So I need to clean that up and write out the most finished state of configuration that I can build for. And then the kind of wrapped with as many active tasks with that it's fun that I have a hobby that I'm actually just kind of interested in following like what's sticking with me so that's good. Nice to do. But I just need to clean up the table is sort of what I'm saying. So I just like have the table clean that I can do more with those machines or whatever it is.
+
+I need to sit in the chair and do work at my main desk more. I need to have a better ongoing use for the MacBook Pro. I have a good split between the MacBook Air and the desktop. I like to get the other hard drives and enclosures so I have more solid-state external drives. And I want to get RAM and do an upgrade for the Mac Pro, but that's a that might even be a thing I put off for the time being, given that I'll try and test the video editing today but it seems like it's doing okay. And it seems like I don't have to do that right now. So I'll probably take the HomePod back. Today I need to, I need to cancel the Orbit One stuff for certain today. And yeah, if I get that stuff done then get that taken care of. I need to iron my clothes and sort out like whatever this like, clothes mobility idea is here. And I need to set aside the B clothes. I need to set up my house, I need to configure my house, I need to clean stuff. I have guests perhaps coming over and clean and have it good. I need to clean my sheets. I need to laundry and sweep and put away things. Take out trash.
+
+I'll complete those things in phases over the next four days. I need to spend three hours a day doing them for the next few days. Moving things to the basement. Clean things, hanging six things up. I need to get off 23rd Street today. I want to get over to another neighborhood and get to a park. And I want to walk around there. And I want to go to downtown. I'll go to the east side. I think I'd feel good if I were trying to get myself around the city, a little bit more. I need to tune the state of my truck, I need to tune the state of my house. I need to tune the state of my mind, I need to meditate today. I need to focus on those anti-anxiety elements; a walk is good. Seeing new things in a neighborhood is good. Non-isolation is good. Talking with other people will be good. I need to talk to other people. Continue to continue my vitamins. Continue hormone replacement. I need to correct it out for an even effect so it's not up and down.
+
+Exercise has been very light, but consistent for a couple of days. I need to spend more time. Even if it's more small sessions doing reps. I see the improvements in my arms, but I need to spend more time doing that. And I need to do core exercises. I need high protein habit tracking. I need to go above 100 calories or what is 100 grams of protein a day. I need to increase water. I need to increase sleep. I need to decrease alcohol. I need to increase social interaction. I need to increase focus time. I need to increase relaxation couch time. I need this time blocked better. I also need to change a lot of things and not do any of that and get a job and apply to different places all over the country and move to Nashville if I have to. I'd like to say no to that and just get a job here in Portland. I'm here in Portland. I could get a job here in Portland. So maybe I should just try and solve my problems there. Everybody else kind of solves the problems. Portland's alright. If I had a good outcome for six months, then I'd do that. Yeah, I seem to just be in this moment. So I'm trying to feel what's around me. I have real-world things, you know, like I need to work on my taxes today. I need to write and edit, read for a while. And I need to record some audio podcast test stuff. I need to do some video test stuff. Not enough hours in a day for all of it. But it's sweet to try. 
+
+Fun day. Maybe look back at Sunday all these little silly ideas that I had that I kind of barely put together the pieces for in my mind. Takes a long time to think out some of the stuff, you know. Maybe today. Try and stay in the moment. I want to try and go to breakfast or some food. I also don't want to spend it, you know, and maybe just make some coffee. Go out somewhere here in town, go on a walk downtown or something with a coffee cup. It's not really like that nice out, you know, so it's a good time to stay inside and work. Just try and use the hours in the morning effectively. But I need to get out of the house to make that happen. When I get out of the house early, that happens better than when I get out of the house for the first time at one or two in the afternoon. It's bad if I just stay in and work a chunk and then leave. It's better if I leave early and then come back at nine thirty and work here for a while. But I've already been in the mood of being out or going on a walk or being at a coffee shop or whatever it is. Part of it, too, is that's like too light of a life. Really nice. You know, that's like what people say is a dream of like, oh, my life is just living in a little neighborhood, going to cafes, writing my memoirs, which is sort of what I've been doing now. It's like writing down my memories and pretending chat CPTs like effort of writing. I've seen it's not. So, yeah, maybe the answer is I need a haircut and I need to. Interview hard for a job. Was my most sober self. I think there's like a part of me that seems. I'm pretty together. Is this, you know, like I like. Probably my life stuff, you know, like it's just like my house isn't clean or nice or my truck's not clean or nice. It's those kinds of really like my hair or my. Like. Thinking, I don't know. For cleaning myself up a little bit, I can get things that.
+
+
+I maybe don't deserve. I'd like to. I'd like to get things for myself easier than the amount of work I put in, so I like the self-expression of having cool, really long hair, but I also feel like it makes me look like a kind of sad Charlie Brown character or something. Maybe I seem to email with it or something. Maybe not. I mean, I think a lot of it's just in my head and stuff, you know, I need. But I really like I just I am like to email with stuff, and that's where it's like I need to sort of lighten up with the emotions of it. Like, yeah, I can. I broke up now. I'm single now. I live on my own. I'm in Portland. I'm a cool Portland guy who's single, and I should meet people and I should talk to people. I should have fun with them. And I shouldn't be like, oh, whatever that kind of thing is. So it's not really there that much, but it's just like, oh, I'm quiet when I was around like other people. Maybe I'm just like more quiet as a person now. Maybe I like smoke too much to like really want to talk or be agitated that way. Maybe I like podcast enough or something. Probably fine. So that's kind of, you know, like some of the scope of the things I was thinking about. Whatever stability is. It's weird that it's like it takes a long time to get some stuff figured out. So I really count my blessings that I'm 35. I'm a well-formed man who is healthy. I'm keeping up with my habits of journaling. Of dressing nicely. Living in Portland, I'm focusing on my creative. I'm focusing on my work search. I'm focusing on improving. I'm focusing on bettering my resume. 
+
+I'm improving my output for those things versus six months ago. I'm doing well versus my feelings state one year ago. One year ago I was dealing with my breakup stuff. So it's been a year that, you know, it's been 12 months of trying to sort that out. A lot of the way that I feel is less out of the fire. I'm way more able to focus on what Linux distros that I want to set up in my home network home server. But it's a slow, and I notice like expensive, like emotionally dealing with it. I think I've spent a lot of money. Which is interesting. I'm also like healthy or something in a lot of ways than I've been. Also things I guess cost a lot more. I don't know, what did I do really? Like I went out to curry a couple more times. I think I was just like expensively repurchasing stuff. Or purchasing like, you know, moving. Like move from here to there. Move from California to here. Or buy a bed or whatever it is. It's just like, oh well that's like a lot of the income I'd have. So it was really nice to be like as middle class as I was that I could think about working, buying a bed, setting up a house, doing a couple of things. It's not as like free flow as it was in California where I could just like on a whim decide to go to Vegas, fly there, spend a lot of money, fly back. Gain the money back after a week or two. So it's funny like the things that I see and don't see in my spending. Which I'd like to kind of be better at. But I need to finish my taxes this year. I need to look at my budgets. Last year, this year looking forward. I need to try and find out the determined money I'll get from food stamp or from unemployment. And I need to do some direct job applications for different positions that I have to apply to. I need to get my documents more uniform. I hope to do that all today.
+
+
+
+
+
+
+
+
+
+
+———
+
+
+
+
+
+
+
+It's now 5.14am on February 9th, 2024.  I'm in my bedroom.  Yeah, 5.15 in the morning right now.  I'm already more than a week into February.  And yeah, feeling good today.  Trying to get up and get moving early.  I've been having a strong wave of energy around now, like 5 in the morning.  And then a hard crash where I want to take a nap around 7am.  Then I sleep hard until 10am.  Then wake up and feel kind of mid groggy for a lot of the day.  That happened to me before. I want to make sure that I watch that kind of sleep schedule thing.  I think I need to get out of the house more, doing this wave of stuff.  I think work from home is fine, but I think that this kind of work from home can be sort of  more dysregulated when I'm not on a more clear schedule.  I want to be kind of careful about that.  I'd like to get out today and do something.  I need to get my truck running.  And I need to take off on a drive for a section of time today.  And then I need to do some writing.  And I need to get some applications out really.  I have this automated thing that I need to get an updated resume and site.  And that I need to have my resume documents going out with updated information.  And I need to be applying to more difficult applications.  The easy apply thing is good.  I need to open that up to all work in certain categories.  Or more stuff.  And see if I can get better match-ups.  I notice a lot of the match-ups I get are just out of scope with my experience.  It's easily understood.  So it's fine.  And for these first round phone call interviews I really shouldn't get too serious about it.  But they are like a thing you put on your schedule for the day.  And then it's like, oh yeah, you don't even know me or want to talk to me or want to call me back.  So I need to understand that faster, sooner.  In sort of a less time-wasting way.  But there's a couple other projects that I need to be working on with that kind of attention.  So yeah, I need to do...  Some more with my resume docs.  
+
+
+
+I need to do more to configure my Jellyfin server.  I think if I get that going correctly with just a couple pieces of media on the Unreal server.  And have that set up on my phone.  And access on the other section of the local network.  Then I'll be close to having what I want there.  With a music library I can access while I'm walking around through Tailscale.  And the home server.  And a library of music or jazz or ASMR or fireplace audio.  Or movies or whatever on a little Beaty server piece that plays at home here.  Out of my speaker.  And that means I don't have to have Amazon Music for this section probably.  If I can get the songs and stuff which I have to do as a project itself.  Or I can...  I think I can get at least some music pretty easy.  I can probably get a couple playlists of stuff today and just have that repeat itself for a while.  That's probably good enough.  I can probably get four or five albums.  And get a really good playlist for myself sorted out.  And have that ready to go pretty quickly.  I should be able to put that in just a music folder that I can click between.  I should also try and set up my music, photo, video, audiobook library in Jellyfin there.  So I can serve those media pieces.  And I want to get a photo slideshow going.  So I just have a photograph of mine.  One of a hundred.  Just in rotation.  At all times.  If it's not the fireplace then it should be...  That.  Or some other piece, you know.  So, um...  Oh yeah, and then the audio can still be FinAmp.  From the phone.  But fireplace can just be on the TV.  Or photos on the TV.  So it doesn't have to interrupt the Jellyfin stream just to be photos.  Interesting.  Good option.  I need to get a remote or a game control.  I get a game control and just use it as a Jellyfin remote for a while.  That might be a fun way to do it.  And yeah, I need to iron my clothes.  And I need to pack stuff.  But then I'd have more of my house stuff together.  So my home lab would be coming together.  Get the media server, get the file server.  If I can get the wide file server ready I can have the time machine backup over network going.  And that's what I'm trying to do there.  So that would be good.  What does that mean?  If I get the machine backup and if I get my next cloud set up on that drive.  Or if I understand how to add the external drive to what's visible to the umbral.  Then I'll try and get it set up with the 4TB drive.  If I can get all that data sorted.  That's just going to be the 1TB so that's about 4TB safe.  Because I need to finish the whole data thing so that my documents are locked and loaded.  Before I mess with any of that stuff on that other drive.  And I really need to make sure my photos are square before anything gets messed with on that drive.  I probably just need to make purchase of another drive. 
+
+
+ Hey, new projects.  I have one terabyte I think I should shift over to it so that maybe that whole 1TB is doing backups.  For the Macs.  That's probably a good use of it for now.  Maybe I can backup a data drive to it.  I haven't done that yet.  I could try to time machine sync an external drive.  Like the Mac SSD or something like that.  I can time machine sync it.  So if I change my docs over there or something.  That's an idea.  But it's kind of tough for video files.  I don't know. I'll think about that.  Maybe I'll use sync thing for that.  Maybe time machine is still a good use.  Since I'm on Mac.  Not totally sure.  I need to get a set of docs together for my cloud.  Just like some important docs that I regularly use that I can file correctly or orderly.  So that I have some important paperwork pieces documented and accessible to me.  And then some other documents or certificates or signatures that I use.  Or I think I need to get access to again.  I'd like it to be in some kind of organization that helps me instead of just oddly stacked into an archive box somewhere.  Not here.  Clean is fine.  But clean is like nothing there.  So it's like how do I get a few of those things collected again.  Where I can get access to them easily and sort of in a known way.  Continue to find them when I need to.  I've noticed that a couple times with some of these projects.  It's hard to get to the files again if I need to find them.  So it's too bad that they're organized in a way where they end up having to be reorganized in the project much later on down the road.  And then it's confusing.  Just like whatever happens to the file now that they're like recategorized in some new library.  It doesn't matter.  I'm not even using the image.  I need to write my resume.  I'm 700 words away from having a document that's done.  The way that I need.  And I have 2000 words on a page.  Most of them are just like kind of nonsense.  I don't know.  I need to like copy and paste like whatever nonsense I can over to a new thing.  But I've got to be careful with these drafts.  It's like I'm making a draft.  It's just like well you just like copied like weird chunks of garbage from your other resume.  And then now it's just sort of like more like chopped sentences that don't seem to express a point or story.  They say like diligently whatever.  So I got rid of most of those words.  And I'm going back to probably model that's pretty close to my oldest resume.  I'm trying to go out to.  I want to look dense.  So yeah a lot of bouncing.  But yeah trying to go dense and shorter word count.  One page.  And I can always go back.  I mean I'm just trying to make a draft right now.  So I'm going to try and go through and sort of sort of like my older resume.  Make it an action word and sort of like a stub sentence.  I want the sentence to be short so that it can.  I don't know.  Why would I want that.  A short sentence with an action word at the beginning so that there's no fluff or confusion or added adjectives aren't directly.  Like managed directed oversaw.  And then like next word is like some technical word or process and then the next word is like some technical program or application that's used.  
+
+
+
+So it's like directed technology.  In project management software like a sauna.  And right.  So it's like.  Like.  That kind of structure.  So if I can follow that pattern.  And then do that.  I don't know.  25 times then I can probably be in a spot that's better.  So I'm hoping that I can have that kind of a structure to it.  If I.  Am able to lay that out.  I think it'll be much more clear.  Then I have the full problem of.  The cover letter and sort of the other experience that I'm going to write in it for the resume piece.  I think other experiences.  Going to get cut on a new doc.  Maybe it should stay in.  And contain some creative director stuff.  I was thinking about that, you know, like maybe the core competencies thing can be like more.  Tailored to.  A spread set of things.  That's.  Technology project management.  Content creative.  And yeah, I can.  I should do a quick draft of, you know, like one versus the other for like, for resumes in there.  The bottom.  Job listing there.  And I should AB test against a couple of me that's going to do where I have one that's like a creative director turned web content editor.  And the other one that's like.  That just starts with.  Content editor.  But I think it is like it would be like, you know, 2018 creative director.  Then.  Changed in 20.  One or whatever to be.  Web content design.  The Nike then Apple then out form.  The Marion County.  So we'll see if that works out.  So yesterday definitely felt slow down, definitely felt like a.  Motivated by like some in the moment needs.  You know, just to get out on a walk or.  So that's like some body stuff that I need to do. That's like not beyond like discipline. It's like I just have like physical needs like any sleep or I need to eat or drink water.  And you do those in like healthy patterns. Not so much like.  Just so that I'm setting myself up for success through the day. And I know that's kind of like what changes with some of these parts as my schedule gets more dysregulated over time.  So I want to try and like make sure I'm doing that.  Effectively.  Better keep judging myself and I probably don't really need to.  But I need to.  Track my habits and continue like some like well structured.  Building.  So, yeah, I need to.  Rebuild and focus a lot of stuff. Man, I'm tired of rebuilding stuff every six months.  It's a lot. But it seems like it's like if I have six months of my life feel stable, then that's like more than.  More than it ever does. I need to get out my.  Unemployment and.  You file for food stamps again and then you try and keep that Bitcoin it's going up right now. Forty seven thousand a day.  Yeah. So that is just beautiful. Having that money around to help.  Yeah. Really nervous about that part. I really like to keep that all.  Steady. I really want to get another job so I can raise money.  I'm just one person. I don't have very many expenses and well skilled in enough that I should be able to be hired at some stupid thing.  So.  Yeah.  We'll see how it goes.  Shoot. So trying to make work.  I want to practice some video stuff. I need to shoot on that now. You know, like I need like February to have like some photos at the end of it.  And so you have like process over like specific outputs.  You know, like I need to do a process of taking photos or a process of taking videos today that produces mobile bits at the end of the month that are cool documentation of what I've done.  You know, it's like fruit falls off. And I need to do this like I used to.  I have a good good ways of just staying in that zone.  Or you know, I try to take a couple pictures a day or try and take a picture, like a roll of photos on film a week.  And yeah, I think I need to like try and like look for images again and look for ways to like generate and create new pieces like I used to that kind of like work basis or like what allowed me to make the photographs that I used to make that way so I need to be back to practice that way.  
+
+
+
+
+\\\\\\\\\\\\\\\\
+
+So I have my tripod and my camera and I'm out at a mountain or a beach that I drove to try and take pictures of it because I care.  And like Washington's really close.  Bunch of rivers and stuff are close. It's been different for me since I broke my arm. I've been like way more shy about it.  Through the winter and through different changes of artists and so I might not be like a deep nature photographer anymore.  Interesting, but I should definitely get out and make nice art of the views and of the scene of what's going on and I want to kind of get in touch with myself and my creative self and stuff more.  And maybe that's writing right now or maybe that's you know like some of the kind of like layout production stuff but I need to like do a sprint of some things to be like, kind of in it and creative and I think if I'm out a little bit you know, in the process like I'm talking about.  I just need to go out with the camera stand somewhere new if there's no inspiration and just take a picture and let it feel the way that feels or write in a page and let that feel the way it feels and I think, I think more work will come to me through that process.  But,  whatever you know I feel like without a job. I don't have the stability to really depend on that and I'm going to try and like hold some of those things really secure as boundaries of like sleep  time that I work.  And  I'm going to try and be specific about scope but I just need to be talking to someone I'm not talking to anyone right now.  Days change.  I wonder if I'm doing this on hard mode What am I doing about today that's on hard mode, you know, five in the morning, trying to get a journal thing done. What did I do yesterday.  I was so the damn, I wrote kind of threw my notes and stuff and yeah it seemed like a dilly dally a lot, I need to look at a few of those spots where most of my time is spent  and kind of wasted it seems like sort of a lot of that home lab stuff  is producing output, but has been slow to configure.  And there's a lot of configuration. So I need to clean that up and write out the most finished state of configuration that I can build for.  And then the kind of wrapped with as many active tasks with that it's fun that I have a hobby that I'm actually just kind of interested in following like what's sticking with me so that's good.  Nice to do.  But I just need to clean up the table is sort of what I'm saying.  So I just like have the table clean that I can do more with those machines or whatever it is. I need to sit in the chair and do work at my main desk more.  I need to have a better ongoing use for the MacBook Pro.  I have a good split between the MacBook Air and the desktop.  I like to get the other hard drives and enclosures so I have more solid state external drives.  And I want to get RAM  and do an upgrade for the Mac Pro, but that's a  that might even be a thing I put off for the time being, given that I'll try and test the video editing today but it seems like it's doing okay.  And it seems like  I don't have to do that right now.  So  I'll probably take the HomePod back.  Today I need to, I need to cancel the Orbit One stuff for certain today.  And yeah, if I get that stuff done then  get that taken care of. I need to iron my clothes and sort out like whatever this like, clothes mobility idea is here.  And I need to  set aside the B clothes.  I need to set up my house, I need to configure my house, I need to clean stuff.  I have guests perhaps coming over and clean and have it good. I need to clean my sheets.  I need to  laundry and sweep and put away things.  Take out trash. 
+
+
+
+ I'll complete those things in phases over the next four days I need to spend three hours a day, doing them for the next few days.  Moving things to the basement.  Clean things, hanging  six things up.  I need to get off 23rd Street today I want to get over to another neighborhood and get to a park.  And I want to walk around there. And I want to go to downtown.  I'll go to the east side.  I think I'd feel good if I were trying to get myself around the city, a little bit more.  I need to tune the state of my truck, I need to tune the state of my house.  I need to tune the state of my mind, I need to meditate today.  I need to focus on those anti anxiety elements, a walk is good.  Seeing new things in a neighborhood is good.  Non isolation is good.  Talking with other people will be good.  I need to talk to other people.  Continue to continue my vitamins.  Continue hormone replacement.  I need to correct it out for an even effect. So it's not up and down.  Exercise has been  very light, but consistent for a couple days.  I need to  spend more time.  Even if it's more small sessions doing reps.  I see the improvements in my arms, but I need to spend more time doing that.  And I need to do core exercises.  I need high protein habit tracking.  I need to go above 100 calories or what is 100 grams of protein a day.  I need to increase water. I need to increase sleep. I need to decrease alcohol. I need to increase social interaction.  I need to increase focus time.  I need to increase relaxation couch time.  I need this time blocked better.  I also need to change a lot of things and not do any of that and get a job and apply to different places all over the country and move to Nashville if I have to.  I'd like to say no to that and just get a job here in Portland. I'm here in Portland. I could get a job here in Portland. So maybe I should just try and solve my problems there. Everybody else kind of solves the problems.  Portland's all right. If I had a good outcome for six months, then I'd do that.  Yeah, I seem to just be in this moment. So I'm trying to feel what's around me.  I have real world things, you know, like I need to like work on my taxes today. I need to like write and edit, read for a while.  And I need to record some audio podcast test stuff.  I need to do some video test stuff. Not enough hours in a day for all of it.  But it's sweet to try. Fun day. Maybe look back at Sunday all these little silly ideas that I had that I kind of barely put together the pieces for in my mind. Takes a long time to think out some of the stuff, you know.  Maybe today. Try and stay in the moment.  I want to try and go to breakfast or some food.  I also don't want to spend it, you know, and maybe just make some coffee.  Go out somewhere here in town, go on a walk downtown or something with a coffee cup.  It's not really like that nice out, you know, so it's a good time to stay inside and work.  Just try and use the hours in the morning effectively. But I need to get out of the house to make that happen.  When I get out of the house early, that happens better than when I get out of the house for the first time at one or two in the afternoon.  It's bad if I just stay in and work a chunk and then leave.  It's better if I leave early and then come back at nine thirty and work here for a while.  But I've already been in the mood of being out or going on a walk or being at a coffee shop or whatever it is.  Part of it, too, is that's like too light of a life. Really nice.  You know, that's like what people say is a dream of like, oh, my life is just living in a little neighborhood, going to cafes, writing my memoirs, which is sort of what I've been doing now.  It's like writing down my memories and pretending chat CPTs like effort of writing.  I've seen it's not.  So, yeah, maybe the answer is I need a haircut and I need to. Interview hard for a job.  Was my most sober self.  I think there's like a part of me that seems.  I'm pretty together.  Is this, you know, like I like.  Probably my life stuff, you know, like it's just like my house isn't clean or nice or my truck's not clean or nice.  It's those kinds of really like my hair or my.  Like.  Thinking, I don't know.  For cleaning myself up a little bit, I can get things that.  
+
+
+
+I maybe don't deserve. I'd like to.  I'd like to get things for myself easier than the amount of work I put in, so I like the self-expression of having like cool, really long hair, but I also feel like it makes me look like a.  Kind of sad Charlie Brown character or something.  Maybe I seem to email with it or something.  Maybe not. I mean, I think a lot of it's just in my head and stuff, you know, I need. But I really like I just I am like to email with stuff and that's where it's like I need to.  Sort of lighten up with the emotions of it. Like, yeah, I can. I broke up now. I'm single now. I live on my own. I'm in Portland.  I'm a cool Portland guy who's single and I should meet people and I should talk to people. I should have fun with them. And I shouldn't be like, oh, whatever that kind of thing is.  So it's not really there that much, but it's just like, oh, I'm quiet when I was around like other people. Maybe I'm just like more quiet as a person now.  Maybe I like smoke too much to like really want to talk or be agitated that way.  Maybe I like podcast enough or something. Probably fine. So that's kind of, you know, like some of the scope of the things I was thinking about.  Whatever stability is. It's weird that it's like it takes a long time to get some stuff figured out.  So I really count my blessings that I'm 35.  I'm a well-formed man who is healthy.  I'm keeping up with my habits of journaling.  Of dressing nicely.  Living in Portland, I'm focusing on my creative. I'm focusing on my work search. I'm focusing on improving. I'm focusing on bettering my resume.  I'm improving my output for those things versus six months ago.  I'm doing well versus my feelings state one year ago.  One year ago I was dealing with my breakup stuff.  So it's been a year that, you know, it's been 12 months of trying to sort that out.  A lot of the way that I feel is less out of the fire.  I'm way more able to focus on what like,  Linux distros that I want to set up in my home network home server.  But it's a  slow and I notice like expensive, like emotionally dealing with it.  I think I've spent a lot of money. Which is interesting.  I'm also like healthy or something in a lot of ways than I've been. Also things I guess cost a lot more.  I don't know, what did I do really? Like I went out to curry a couple more times.  I think I was just like expensively repurchasing stuff.  Or purchasing like, you know, moving. Like move from here to there. Move from California to here.  Or buy a bed or whatever it is. It's just like, oh well that's like a lot of the  income I'd have. So it was really nice to be like as middle class as I was that I could think about  working, buying a bed, setting up a house,  doing a couple of things. It's not as like free flow as it was in  California where I could just like on a whim decide to go to Vegas, fly there, spend a lot of money, fly back.  Gain the money back after a week or two. So it's funny like the things that I see and don't see in my spending.  Which I'd like to kind of be better at. But I need to finish my taxes this year. I need to look at my budgets.  Last year, this year looking forward. I need to try and find out the determined money I'll get from food stamp or from  unemployment. And I need to do some  direct job applications for different positions that I have to apply to.  I need to get my documents more uniform.  I hope to do that.  All today.  [BLANK_AUDIO]

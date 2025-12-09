@@ -1,0 +1,2 @@
+Title: Software Compatibility PlanningCreated: 2025-04-18 9:33:54 PMModified: 2025-04-18 9:33:54 PM--------------------------------------------------Software Compatibility Planning
+Evaluating Adobe suite needs, Final Cut Pro requirements for new system. Considering older versions. **Date:** 2025-02-11 **Priority:** Medium #software #compatibility #tools 

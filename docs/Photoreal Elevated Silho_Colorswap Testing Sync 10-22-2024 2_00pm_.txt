@@ -1,0 +1,122 @@
+Title: Photoreal Elevated Silho/Colorswap Testing Sync 10-22-2024 2:00pm…Created: 2024-10-28 3:02:26 PMModified: 2024-10-28 3:02:26 PM--------------------------------------------------Photoreal Elevated Silho/Colorswap Testing Sync 10-22-2024 2:00pm 
+
+
+
+Photoreal Rendering Project Status and Action Items
+📝 "Main goal is to render and deliver um spring D1 elevated color swap using the approved photo real textures." The team is working on rendering and delivering spring D1 elevated color swap projects using approved photoreal textures. 💡 "It's going to be late if if it's just they don't have the they'd rather get the texture right and have it late rather than getting redoing the work again." While texture reference deadlines are important, ensuring the accuracy of textures is prioritized to avoid rework. 🌟 "Anybody have anything to bring up at all in relation to the photo real stuff, meetings, kind of anything? Action items, questions, concerns, comments." The team actively seeks input and feedback to collaboratively address project challenges and ensure alignment.
+
+
+
+• West Elm Spring D1 Goals and Concerns:
+a. The main goal is to render and deliver the Spring D1 elevated color swap using approved photo real textures with a final delivery date of November 29th. b. A secondary goal is to render and deliver the backlog carryover for elevated color swap work orders using photo real textures by the end of Q4. c. A major concern is the texture reference cutoff, which was expected on the 25th. The delay in receiving these textures puts the Spring D1 work orders at risk, as it leaves limited time to turn them around and get them approved.
+• Addressing Texture Reference Delay:
+a. West Elm has already been informed that their Spring deliveries will be at risk if they experience any delays in texture approval. b. The team understands that West Elm would prefer to have the textures correct, even if it means a delay, rather than having to redo the work.
+• West Elm Spring D1 Work Order Status:
+a. The speaker has reviewed Spring work orders to determine which ones can be rendered based on the available texture references. b. They have marked these work orders accordingly, indicating what is ready in terms of assets and textures. c. There are two Spring D1 work orders for elevated color swap.
+• West Elm Spring D1 Work Order Details:
+a. The first work order is a small one for BB, consisting of only one asset and 66 SKUs. Most of the SKUs rely on carryover textures, leaving only two renderers that can be started. b. The second work order is for elevated D1 and involves 20,000 SKUs, with 7,000 SKUs ready for rendering. A proposed timeline has been created to keep this work order on track despite the texture reference issues.
+• Pottery Barn Photoreal Texture Update Goals:
+a. The primary goal for Pottery Barn is to update all photo real textures provided by PDM and obtain approval within Q4. b. This includes re-updating previously completed work and re-rendering and re-delivering all carryover PBM elevated color swap render work orders by the final delivery date in Q4.
+• Pottery Barn Texture Update Priorities:
+a. The focus for Q4 is on the priority textures. Non-priority work within Q4, particularly for At Home, is looking tight and timelines have not yet been established. b. The 23 priority textures need to be rendered by Q4. However, the 192 non-priority textures do not need to be rendered by Q4, although approval for all textures is desired.
+• Pottery Barn Work Order Timeline and Rendering Capacity:
+a. A priority work order timeline has been created for the 23 (now potentially 24) textures. b. Due to the volume of work, rendering capacity needs to be monitored closely. Job Master is being used to track the coded renders per day, but it is essential to consider potential issues that could affect rendering speed.
+• William Sonoma Home Elevated Color Swap Updates:
+a. The main goal for William Sonoma Home is to create and update scenes for elevated color swap using real texture rendering, with a pilot planned for early Q4. b. The target launch date for Spring 2025 elevated silhouy is January 30th, which requires scene completion and delivery at least a week prior.
+• William Sonoma Home Timeline and Blocker Resolution:
+a. Previously, there were two blockers, but those have now been resolved. b. A timeline is expected to be available by the end of the following day.
+• Updates and Action Items:
+a. The speaker is receiving many updates, with one case requiring Jessica or Nelly to review. b. Garden materials are still on track to be started. c. The speaker will confirm with Nelly about the status of final renders and update Chris. d. The meeting concludes with a request for any additional updates or action items related to photo real work, meetings, or concerns.
+This outline summarizes the key points discussed in the meeting, providing a structured overview of goals, concerns, and progress for different brands and projects. It can serve as a helpful guide for understanding the team's priorities and tracking the status of various initiatives.
+
+
+
+
+
+
+Action Items:
+📅 Deliver West Elm spring D1 elevated color swap renders by 11/29.
+🔍 Review Spring work orders for West Elm to see what can be rendered based on available texture references.
+📅 Deliver West Elm backlog carryover renders for elevated color swap work orders using photoreal textures by the end of Q4.
+🔍 Mark West Elm work orders to indicate asset and texture readiness.
+🔍 Discuss whether to start rendering the small West Elm BB work order (one asset, 66 SKUs) given that most SKUs use carryover textures.
+🧑‍🎨 Assign Jessica to the West Elm elevated D1 work order (20,000 SKUs, 7,000 render-ready).
+📨 Send Jessica the proposed timeline and filter for render-ready SKUs for the West Elm elevated D1 work order.
+🧑‍🎨 Have Marco and Luke send Jessica the other West Elm work order (the priority one with newly approved photoreal textures).
+🔍 Review the West Elm work order from Marco and Luke to identify render-ready items and prioritize accordingly.
+📅 Deliver all Pottery Barn photoreal textures, updated with PDM-provided files, by the end of Q4.
+📅 Re-render and re-deliver all carryover Pottery Barn elevated color swap render work orders by the end of Q4 (prioritizing the 23 priority textures).
+🔍 Determine the feasibility of completing Pottery Barn non-priority work (particularly At Home) within Q4, considering its tight timeline.
+📅 Create timelines for Pottery Barn non-priority texture updates and rendering after assessing the progress of priority approvals.
+📅 Render all 23 priority Pottery Barn textures by the end of Q4.
+🔍 Secure a swatch for the 24th Pottery Barn texture so it can be included in the rendering timeline.
+🧑‍🎨 Assign Jessica and Nelly to the rendering of the 23 (potentially 24) priority Pottery Barn textures.
+🧑‍🎨 Consider bringing in a third person to help with rendering Pottery Barn textures if the workload becomes too heavy.
+🔍 Monitor Job Master closely to track rendering progress and identify potential issues that could impact deadlines.
+📅 Create and update scenes for William Sonoma Home elevated color swap using real textures by early Q4.
+📅 Deliver William Sonoma Home elevated color swap scenes for the Spring 2025 launch by January 23rd (one week before the launch date).
+🔍 Obtain timeline updates from Ben for the William Sonoma Home scenes.
+📨 Send timeline updates for PBK and PBT work orders to Cat.
+🔍 Check for an email regarding a fur texture update request for William Sonoma Home and determine if an update is needed.
+📝 Create a new edits record if the William Sonoma Home fur texture requires an update.
+🔍 Confirm if the blocker for the Rejuvenation scene update is still present.
+📅 Obtain timelines from Manny for the batch over process for Rejuvenation scenes.
+🔍 Have Jessica or Nelly review the case where render output is not good.
+🔍 Investigate why the large sofa for the problematic case rendered in the regular nonconfig scene.
+🔍 Check render debug files to ensure limiter values are adjusted properly.
+🔍 Confirm with Nelly if the final renders for Garden materials are complete and update Chris on the status.
+📅 Start work on updating Garden materials.
+This list compiles the specific tasks, considerations, and deadlines mentioned throughout the conversation to provide a comprehensive overview of the project's action items.
+
+
+
+
+
+
+🌱 West Elm Spring D1 Rendering Project Is Facing Potential Delays The primary objective for the West Elm Spring D1 project is to render and deliver elevated color swap visuals using approved photoreal textures, with a final deadline of November 29th. However, there's a concern regarding the timely receipt of texture references, which were expected on the 25th. This delay has the potential to put the project at risk as it reduces the available time for rendering and approval processes.
+
+🔍 Prioritizing Accuracy Over Speed for West Elm Texture Approvals While meeting deadlines is crucial, the team acknowledges that ensuring texture accuracy is paramount to avoid rework. West Elm has been informed about the potential risks associated with delays in texture approvals, and they agree that prioritizing texture correctness, even if it means a slight delay, is preferable to rushing and potentially needing to redo the work.
+
+🔨 Current Status of West Elm Spring D1 Work Orders To make the best use of available resources, the team has already reviewed West Elm's Spring work orders to identify render-ready items based on available texture references. These work orders have been marked accordingly to indicate the status of both assets and textures. There are two main work orders for Spring D1 elevated color swap. The first is a smaller order for BB, consisting of one asset and 66 SKUs, with most relying on carryover textures, leaving only two renderers ready to begin. The second, a larger order for elevated D1, comprises 20,000 SKUs, with 7,000 currently ready for rendering.
+
+📅 Proposed Timeline for West Elm Elevated D1 Work Order To keep the West Elm elevated D1 work order on schedule despite the texture reference challenges, a proposed timeline has been created. This timeline will be shared with Jessica, the assigned renderer for this project. To further assist Jessica, a filter highlighting render-ready SKUs will also be provided.
+
+🤝 Collaboration and Communication for West Elm Work Orders To ensure smooth progress, Marco and Luke are requested to provide Jessica with another West Elm work order that's considered high priority. This particular work order includes newly approved photoreal textures, making it a priority for rendering. A follow-up review of this work order will be conducted to pinpoint render-ready items and prioritize them accordingly.
+
+✨ Pottery Barn Photoreal Texture Updates: Prioritizing Work in Q4 The main objective for Pottery Barn in Q4 is to update all photoreal textures using files provided by PDM and obtain approvals by the end of the quarter. This task encompasses re-updating previously completed work and re-rendering and re-delivering all carryover Pottery Barn elevated color swap render work orders.
+
+⚖️ Balancing Priority and Non-Priority Work for Pottery Barn Texture Updates The team will focus on rendering 23 priority Pottery Barn textures by Q4. While approval for all textures, including the 192 non-priority textures, is desired within Q4, the rendering of these non-priority items might extend beyond the quarter. Given the tight timeline, careful consideration will be given to the feasibility of completing non-priority work for At Home within Q4. Timelines for these non-priority texture updates and rendering will be established after assessing the progress of the priority approvals.
+
+🚀 Pottery Barn Texture Rendering: Addressing Capacity and Potential Bottlenecks A dedicated work order timeline has been crafted for the 23 (potentially increasing to 24 pending a missing swatch) priority Pottery Barn textures. Recognizing the volume of work, the team will closely monitor Job Master to track coded renders per day and proactively identify any issues that might impact rendering speed and overall project timelines.
+
+🎨 William Sonoma Home: Preparing for Spring 2025 Launch For William Sonoma Home, the aim is to create and update scenes for elevated color swap visualizations utilizing real textures. A pilot project is slated for early Q4. The Spring 2025 launch of elevated silhouy is scheduled for January 30th, necessitating the completion and delivery of scenes at least a week prior, by January 23rd.
+
+🚧 Addressing Blockers and Timeline Updates for William Sonoma Home Two previous blockers for William Sonoma Home have been successfully resolved. Ben, the individual responsible for timelines, is expected to provide an updated timeline by the end of the following day. There's also a pending inquiry regarding a potential fur texture update request for William Sonoma Home, requiring verification and a new edits record if an update is deemed necessary.
+🗃️ Status Updates and Action Items Across Brands The team is actively working through a number of updates, with one specific case needing review by either Jessica or Nelly. Work on updating Garden materials is expected to commence soon. The meeting concludes with a general call for any additional updates, action items, questions, concerns, or comments related to photoreal work, meetings, or any other pertinent matters.
+
+
+
+
+
+
+Okay, here is a refined and organized version of the text, suitable for a book chapter or blog post:
+We're all still recovering from yesterday's system outage, but let's jump into today's agenda and see where we're at. First, let's align on our main goals.
+Our main goal is to render and deliver the Spring D1 elevated color swap using the approved photoreal textures. The final delivery date for West Elm's D1 is November 29th. Our secondary goal is to render and deliver the backlog carryover for elevated color swap work orders using the photoreal textures by the end of Q4. This is getting a little tight due to the texture approvals.
+One of our main concerns right now is the texture reference cutoff. We were expecting to see all the references in by the 25th. This is putting us in a bit of a tight spot for turning those around and getting them fully delivered for any Spring D1 work orders that are using those carryover textures. Ideally, we could turn them around fast and get them approved quickly, but it's still a little risky for those Spring work orders using carryover textures.
+We've already flagged this issue to West Elm. They know that if approvals run late, their Spring deliverables are at risk. They'd rather get the texture right and have it be late, rather than rushing it and having to redo the work.
+I've already combed through some of the Spring work orders to see what we can start rendering based on what Christa was able to turn around reference-wise. I marked those work orders as asset and texture ready. I also checked for ongoing UV RV fixes and marked anything that was good to go asset-wise in the asset columns. For texture approvals, I used the work order automation texture list Christa provided and anything with a photoreal approval date.
+Let's go over the West Elm Spring D1 work orders for elevated color swap. The first one is a small BB work order with only one asset and 66 SKUs. Almost all those SKUs are carryover textures by reference, so only two renderers can even be rendered for this one. I'm not sure if it makes sense to even start that one, seeing as it's so small. The second work order I do want to get started is an elevated D1 work order. Jessica, this one would be you. It's 20,000 SKUs for Spring D1, and 7,000 of those SKUs are actually good to render in terms of assets and textures. To keep this one on track with the texture reference issues, I put together a proposed timeline, which I can send after this meeting in the photoreal chat. There's also a filter in the asset-ready and texture-ready columns for you, but if you need anything else, just let me know.
+Marco and Luke need to send you the other West Elm work order. It's the priority - it's the new textures that are already approved in photoreal. That one will probably have a lot that you can already start rendering. I'll send out the meeting minutes after this meeting, but if we can get that work order sooner rather than later, I can pass through it to see what’s ready.
+Now for the carryover stuff. It's more or less blocked by texture reference at this point. Everyone's on the same page with that. The expected delivery is still Q4. I passed through the one we had, and out of the 15,000 SKUs, there's only 2,500 that are even ready to render. I'm not super sure how much sense it makes to start this one just yet. Spring is the priority right now.
+Now onto Pottery Barn. Our main goal is to update all the photoreal textures provided by PDM and get them approved within Q4. We're also going to rerender and redeliver all the carryover PBM elevated color swap render work orders by Q4 as well.
+For the 23 priority textures, we need to render those and have them delivered by Q4, if possible. The 192 non-priority textures don't have a work order yet and don't need to be rendered by Q4, but we still need to get through all the textures and get them approved by Q4. We haven’t planned out timelines for the non-priority textures yet.
+I did create a priority work order timeline for those 23 textures, which I passed off to Jessica and Nelly. If we need extra help rendering those, we may be able to pull in someone else. I’ll send you the timeline via email.
+With William Sonoma Home, the main goal is to create and update the scenes for elevated color swap for the real textures rendering in early Q4. We are also aiming to launch the Spring 2025 elevated silhouy on January 30th. We have to have everything done and delivered at least a week before launch. The two blockers that were holding us up have been resolved as of today. Ben should have an updated timeline for you by the end of tomorrow.
+Just going back to Pottery Barn for a second, was that fur texture ever dropped from the portal updates? If they still want to update it, we’ll have to put it on a different edits work order.
+We also have PBK and PBT timelines. I believe I added them to the ticket. Everything is still good on that end, right?
+Last but not least, for Rejuvenation, we need to update the scene for the new category types for the elevated pilot renders. We sent over a timeline already, but there is a blocker ticket. Is that still the case? For the Garden materials, we're good to go ahead and get started on them. If possible, we should get those updated materials in today.
+I'm getting a lot of the things. There's just one case that we need Jessica or Nelly to look at. We need to use that large sofa. It looks like that one rendered out in the regular non-config scene. When you zoom out, it shows all that black space.
+That's all the updates I have for now. Does anyone have anything else to bring up in relation to the photoreal stuff, meetings, or anything else? Any action items, questions, concerns, or comments?
+
+
+

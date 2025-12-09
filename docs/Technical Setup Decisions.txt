@@ -1,0 +1,2 @@
+Title: Technical Setup DecisionsCreated: 2025-04-18 9:34:05 PMModified: 2025-04-18 9:34:05 PM--------------------------------------------------Technical Setup Decisions
+Evaluating conversion of main PC to Pop OS and integration of Raspberry Pi units for workflow optimization. **Date:** 2025-01-22 **Priority:** Medium #hardware #software #infrastructure 

@@ -1,0 +1,205 @@
+Title: Bose FAQCreated: 2023-03-15 3:12:08 PMModified: 2023-03-15 4:46:12 PM--------------------------------------------------Bose FAQ
+
+Bose display frequently asked questions 
+
+Soundbar display
+Wearables display
+-
+
+No data from the sensor module distance detector
+Media player is off-line
+Sound bar is off
+Touch Bar is off
+TV screen is off-line
+Subwoofer bass module is off-line
+Accent lighting pads do not light when product is changed or selected
+No audio from headphones on wearables display
+
+
+
+
+
+
+LS 424 player is off-line 
+Touch bar screen is cracked no data 
+Ethernet cable is bad 
+USB-C port is bad 
+Micro USB cable for soundbar 600 is bad 
+Power to Touch Bar disconnects when drawer opens 
+
+Reset a brightsign player 
+Load update to Sd card for brightsign player 
+Launch presentation in Bright author connected . 
+
+
+
+
+
+
+
+
+
+
+
+-
+
+How to reinstall a W-2 media player
+How to reinstall a W3 media player
+How to reinstall a S2 media player
+How to reinstall a S3 media player
+How to reinstall a S for media player
+How to reinstall a sensor detector unit
+How to reinstall a power strip
+How to reset a powered off Touch Bar
+How to remove and install a Touch Bar
+
+
+
+
+Revisit Reporting: 3/15 End of Day
+ 
+7 Soundbar Display Revisits of 30
+5 – Replacement Parts
+       497 – Damaged touchscreen – Replacement available – Install Week of 3/17
+       496 – Ethernet Cable replacement – Shipping 3/15
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Install Week of 3/17
+1502 – Replacement USB Micro cable for 600 SB – Shipped to Rep install week of 3/17
+15 – S2, S3, S4 Offline & No Data – Replacement Power strip needed per Rep 3/13 – Shipping 3/15
+2 – Troubleshooting
+                     2506 – No Touchscreen Data - New
+                     1402 – No Touchscreen Data - New
+ 
+2 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 –No Data– Pending AL
+ 
+1 – Troubleshooting Revisits
+                                1761 – No Audio from either of the headphones – Need to confirm solution
+
+Revisit Reporting: 3/14 End of Day
+ 
+7 Soundbar Display Revisits of 30
+5 – Replacement Parts
+       497 – Damaged touchscreen – Replacement available – Install Week of 3/17
+       496 – Ethernet Cable replacement – Pending Rep address
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Install Week of 3/17
+1502 – Replacement USB Micro cable for 600 SB – Shipped to Rep install week of 3/17
+15 – S2, S3, S4 Offline & No Data – Replacement Power strip needed per Rep 3/13 – Pending Rep address
+2 – Troubleshooting
+                     419 – S2,S3& S4 Offline – Need troubleshooting - New
+                     1761 – No Touchscreen Data – Need troubleshooting - New
+ 
+2 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 –No Data– Pending AL
+ 
+1 – Troubleshooting Revisits
+                                1761 – No Audio from either of the headphones – Need to confirm solution
+
+
+Revisit Reporting: 3/13 End of Day
+ 
+5 Soundbar Display Revisits of 30
+5 – Replacement Parts
+       497 – Damaged touchscreen – Replacement available – Shipping 3/13
+       496 – S3 Player replacement –Installed 3/8 – Issue still present pending direction OF
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Pending Bose Inv.
+1502 – Replacement USB Micro cable for 600 SB – Shipped to Rep install week of 3/17
+15 – S2, S3, S4 Offline & No Data – Replacement Power strip needed per Rep 3/13 – Pending Rep address
+ 
+2 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 –No Data– Pending AL
+ 
+1 – Troubleshooting Revisits
+                                1761 – No Audio from either of the headphones – Need to confirm solution
+
+(2/20- 3/9) Feb. Continuity Visits:
+30 Locations Reported of 30
+25 reported both displays complete
+1425 Wearables –No Data – Pending
+1761 Wearables –Headphones no audio – Pending AL
+496 – Soundbar – Left screen not working – S3 Player replacement – 3/8 – Did not resolve the issue - New
+497 – Soundbar – Touchscreen Replacement – Pending Inv.
+945 – Soundbar – Subwoofer replacement needed – Pending AL
+ 
+Revisit Reporting: 3/10 End of Day
+ 
+7 Soundbar Display Revisits of 30
+3 – Replacement Parts
+       497 – Damaged touchscreen – Replacement needed – Pending Inventory
+       496 – S3 Player replacement – Shipped 2/23 – 3/8
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Pending AL
+ 
+3 – Troubleshooting Revisits
+15 – S2, S3, S4 Offline & No Data – Pending AL Visit
+       530 – No Touchscreen Data – Pending AL
+       663 – No Touchscreen Data – Pending AL
+ 
+2 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 –No Data– Pending AL
+ 
+1 – Troubleshooting Revisits
+                                1761 – No Audio from either of the headphones – Need to confirm solution
+
+7 Soundbar Display Revisits of 30
+4 – Replacement Parts
+        1502 – Replaced USB issue still present for 600 not connecting when selected – Pending AL visit
+        497 – Damaged touchscreen – Replacement needed – Pending Inventory
+        496 – S3 Player replacement – Shipped 2/23 – 3/8
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Pending AL
+ 
+3 – Troubleshooting Revisits
+15 – S2, S3, S4 Offline & No Data – Pending AL Visit
+       530 – No Touchscreen Data – New
+       663 – No Touchscreen Data - New      
+ 
+3 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 – W2 Offline- No Data (Rep requested a W2 Player)  – 3/10
+ 
+2 – Troubleshooting Revisits
+                                 1502 – W2 & W3 Offline/ No Data Reporting – 3/9
+                                 1761 – No Audio from either of the headphones – Need to confirm solution
+
+
+(2/20- 3/3) Feb. Continuity Visits:
+28 Locations Reported of 30
+22 reported both displays complete
+1425 Wearables – W2 Player requested - New
+1761 Wearables –Headphones no audio – New
+496 – Soundbar – Left screen not working – S3 Player replacement – Rep visiting did not have parts.
+497 – Soundbar – Touchscreen Replacement – Pending Inv.
+945 – Soundbar – Subwoofer replacement needed – New
+1502 – Wearables – Display removed from Salesfloor – Soundbar – Demo audio issue -New
+ 
+Revisit Reporting: 3/6 End of Day
+ 
+5 Soundbar Display Revisits of 30
+4 – Replacement Parts
+        1502 – Replaced USB issue still present for 600 not connecting when selected – 2/21
+        497 – Damaged touchscreen – Replacement needed – Pending Inventory- 2/22
+        496 – S3 Player replacement – Shipped 2/23 – Pending Install AL
+945 – Right Sub-Woofer No Audio/S2,S3&S4 Offline – Replacement – Pending AL
+ 
+1 – Troubleshooting Revisits
+15 – S2, S3, S4 Offline & No Data – Pending AL Visit
+      
+ 
+3 Wearables Display Revisits of 30
+1 – Replacement Parts
+1425 – W2 Offline- No Data (Rep requested a W2 Player)  – Pending install AL
+ 
+2 – Troubleshooting Revisits
+                                 1502 – W2 & W3 Offline/ No Data Reporting – 2/21
+                                 1761 – No Audio from either of the headphones – Need to confirm solution
+ 
+
+
+
+
+
+
+Araz notes 
+

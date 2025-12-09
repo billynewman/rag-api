@@ -1,0 +1,258 @@
+Title: 7-1-25Created: 2025-07-01 12:29:00 PMModified: 2025-07-02 3:54:13 PM--------------------------------------------------7-1-25
+
+
+Today is Tue, Jul 01
+
+🏖 The Weather Will Be
+🌤The weather is currently: 81.662°F
+🔥High: 86.684°F
+❄️Low:  61.862°F
+
+
+
+📉Overdue:
+Start tax documents today.
+. 🧹 "Sweep the floor"
+
+
+
+
+
+
+
+12:33 PM. I am at home. I am sitting at my desk. I have just written an email to Matthew and Caroline about a PDF update. I have also sent an email to Matthew replying to a Leap update problem. I will now be working on an invoice to send to them and the bookkeeper. I need to send this invoice out Nassar that I can’t get paid in the shortest amount of time. This is important. I am late on rent. 
+
+I am listening to Psalms 20- through 24 right now earlier today I listen to first Samuel. I should listen to second Samuel, some of the other early kings sections. 
+My state is I am in Portland. I have a sore back. I feel a bit stressed. I am short on money. I am stressed on options. I am spared. I should reduce. I should re-focus. I should be working only on high priority, through job applications. my story is that I am still troubled in Portland and sad often through the days. My strategy is today to read the Bible to send emails to the job that is paying me so I can bill for it to send an invoice so I can pay my rent to send the follow up to a wedding client potential so that I can close the deal with a better plan.
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+Westin nanea creative director photo studio 
+Add apple as contract non extended exp.  
+
+Cwm 
+William Sonoma
+Hhs
+Outform 
+Nike
+15five 
+
+Apple 
+Airbnb
+Guaranty 
+Jawbone it program manager 
+
+@ osu it support 
+
+
+
+
+
+
+
+
+
+
+
+-
+New resume goal. Simple flat layout. Double spāce easy to read two line descriptions Point. 
+Indesign 
+
+White space 
+
+A+ level rewrites on description. Archive job descriptions details from job posts. 
+
+Structure new high end resume. Easy to read complete thoughts. 
+-
+
+
+
+
+
+
+
+
+
+
+
+Position Title:
+Information Technology Associate (EOC Technology Support Associate)
+
+Job Description:
+Interviews: Due to the high volume of applications, it may take several weeks after the job posting deadline for us to schedule interviews.
+
+Starting Pay: In this job profile, we offer candidates new to OJD up to the fourth step of the salary range, depending on experience.
+
+Benefits
+The Oregon Judicial Department (OJD) provides a variety of employee benefits that includes health, dental, and vision coverage, and paid leave. Optional employee-paid benefits include life insurance, long- and short-term disability, long-term care, flexible spending accounts, and commuter benefits. New employees who are not already Public Employees Retirement System (PERS) members will participate in the Oregon Public Service Retirement Plan (OPSRP) and the Individual Account Program (IAP) after six calendar months of employment in a qualifying position. The OPSRP plan can provide a lifetime pension after five years of service and the IAP is a separate investment account in addition to the pension. Employees also have an opportunity to participate in the Oregon Savings Growth Plan, a 457(b) deferred compensation retirement plan. For additional information on OJD employment benefits, visit here.
+
+Position Highlights
+OJD’s Office of the State Court Administrator is hiring an Eastern Oregon Courts (EOC) Technology Support Associate (Information Technology Associate) to join its team at the 7th Judicial District (Hood River Circuit Court in Hood River, Wasco County Circuit Court in The Dalles, Sherman County Circuit Court in Moro, Gilliam County Circuit Court in Condon, and Wheeler County Circuit Court in Fossil). The reporting location for this position is Hood River or The Dalles.
+
+In this role, you will be part of a regional team spread across multiple courts that works together to provide support and resolution for court technology issues. You will provide technical and project support located out of the 7th Judicial District and will provide Tier 1 and Tier 2 technical customer support for 16 circuit courts in Oregon. To sustain the functionality of the courts, you will set up, replace, remove, install, configure, and triage/troubleshoot (onsite and remotely) equipment such as computers, printers, networks, audio/visual equipment, and telecommunications technology.
+
+In providing Tier 1 support, you will triage technical issues, use the iSupport system for data entry and issue management, submit help tickets, assist with Active Directory password resets, and provide phone, remote, and written customer service on behalf of the Enterprise Technology Services Division (ETSD) to judges, management, court staff, end-users, contractors, vendors, governmental agencies, and the public. You will also install and troubleshoot hardware equipment and software packages.
+
+In providing Tier 2 support, you will review support requests for computer software and OJD systems applications, troubleshoot to determine the scope and nature of the requests, and resolve or transfer problems to the appropriate section support staff as needed. You will submit help tickets with vendors for defective hardware and software, document procedures, evaluate complex problems related to system and network hardware and software, help manage profiles and passwords, and address implications to the overall system. You will also monitor system hardware and software for EOCs and proactively notify courts and other customers of necessary maintenance actions.
+
+
+
+SYSTEMS ADMINISTRATOR, Carolyn W. Miller, P.C. | Jan 2025 - Jul 2025
+• Infrastructure & Configuration: Deployed Windows 11 workstations with Active Directory integration, configured Group Policy for automated Office, Adobe, and LEAP software distribution across multiple locations.
+• Cybersecurity Operations: Maintained enterprise security through SentinelOne agent deployment, WatchGuard firewall administration, FortiClient VPN with certificate authentication, and strategic antivirus exclusions for legal database protection.
+• Hardware Lifecycle Management: Directed procurement and vendor evaluation, implemented WDS system imaging, maintained barcode asset tracking, executed DoD-compliant data sanitization, and coordinated certified e-waste recycling.
+• System Integration: Spearheaded LEAP.us rollout including server configuration and database migration, resolved network latency through QoS implementation, architected Outlook integration, and developed PowerShell automation scripts.
+• Technical Support: Provided Tier 1/Tier 2 helpdesk support, diagnosed printer infrastructure and driver conflicts, resolved Outlook PST corruption, troubleshot multi-monitor displays, and maintained RDP remote access.
+• Vendor Coordination: Managed SLA-based ticket resolution, warranty claims, software licensing compliance audits, and negotiated service agreements to optimize operational costs.
+
+
+
+
+
+
+
+-
+
+
+
+SYSTEMS ADMINISTRATOR, Carolyn W. Miller, P.C. | Jan 2025 – Jul 2025
+• Deployed Windows 11 workstations with Active Directory integration and configured Group Policy for automated deployment of Office, Adobe, and LEAP software across multiple locations.
+• Strengthened endpoint and network security by deploying SentinelOne agents, administering WatchGuard firewalls, configuring FortiClient VPN with certificate-based authentication, and managing antivirus exclusions for legal database performance.
+• Led procurement and vendor evaluations, implemented WDS imaging workflows, maintained barcode-based asset tracking, executed DoD-compliant data sanitization, and coordinated certified e-waste recycling.
+• Directed LEAP.us rollout including server-side configuration and database migration. Resolved latency via QoS tuning, architected Outlook integration, and developed PowerShell scripts to automate routine admin tasks.
+• Delivered Tier 1 and Tier 2 support; diagnosed printer driver conflicts, resolved Outlook PST corruption, troubleshot multi-monitor display issues, and maintained secure remote access through RDP.
+• Oversaw SLA-based ticket resolution, coordinated warranty claims, conducted licensing audits, and negotiated vendor agreements to reduce operational costs and ensure compliance.
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+Managed high-precision 3D geospatial data workflows for Apple Maps, optimizing annotation protocols and spatial analysis procedures to reduce processing times by 30% and improve dataset accuracy by 25% for CarPlay and autonomous navigation systems. Directed cross-functional QA efforts using ArcGIS, SketchUp, and internal Apple toolsets to correct spatial data deficiencies across national datasets, integrating LIDAR capture and 3D modeling technologies for enhanced mapping fidelity. At Airbnb, led media operations for the Airbnb Plus program, overseeing photographic content production across 500+ listings while developing national training standards for brand-compliant visual assets. Earlier roles included spearheading WordPress development and content strategy for enterprise clients, maintaining network and asset infrastructure at Oregon State University, and administering digital workflows across responsive platforms—leveraging tools including AEM, Airtable, and Adobe Creative Suite to deliver scalable digital solutions across client-facing environments.
+
+
+Optimized 3D geospatial data workflows for Apple Maps, reducing annotation processing time by 30% and increasing dataset accuracy by 25% through LIDAR integration and advanced 3D modeling for CarPlay and autonomous navigation systems.
+Executed high-level spatial data validation and correction across national and municipal datasets using ArcGIS, SketchUp, and proprietary Apple toolsets, ensuring compliance with quality standards and system integrity.
+Led cross-functional QA and deficiency remediation initiatives, developing annotation protocols and GIS data correction strategies that enhanced production mapping accuracy and performance.
+Directed photography operations for Airbnb Plus, coordinating nationwide media production across 500+ premium listings and developing training systems to standardize brand-compliant visual content delivery.
+Managed WordPress development and digital content strategy for enterprise clients, establishing cross-platform optimization frameworks to ensure seamless performance across desktop, mobile, and tablet interfaces.
+Provided enterprise-level technical support at Oregon State University, managing network infrastructure, training staff on specialized software systems, and overseeing digital asset server operations in academic environments.
+Applied tools including AEM, Airtable, Adobe Creative Suite, and Figma to streamline digital production workflows, support cross-team collaboration, and execute scalable content initiatives for clients such as Nike, Apple, and Rare Beauty.
+
+
+
+
+
+Directed national and global retail technology deployments as Technical Project Manager for clients including Bose, Samsung, Intel, Rare Beauty, ASUS, and H&M, overseeing end-to-end execution of interactive display systems across 800+ locations. Led cross-functional hardware and software integration initiatives, including AR display technology, automated media playback via BrightSign scripting, and Times Square flagship installations, ensuring compliance with brand standards and technical specifications. Managed Agile development cycles with Bose stakeholders, delivering program reports and coordinating sprint planning to align technical outcomes with marketing objectives. Established QA and validation protocols for SolidWorks schematic reviews and Linux-based server configurations, ensuring consistent compliance across digital product lines. Produced comprehensive technical documentation and training materials, supported vendor engagement, and enforced performance monitoring frameworks across nationwide installations leveraging tools such as Airtable, Figma, and proprietary CMS platforms.
+
+Directed large-scale retail technology deployments for clients including Bose, Samsung, Intel, Rare Beauty, ASUS, and H&M, managing end-to-end execution of interactive display systems across 800+ store locations.
+Led cross-functional hardware and software integration projects, including flagship installations in Times Square and AR-based mannequin displays, aligning deliverables with brand and deployment standards.
+Engineered automated media playback systems using BrightSign scripting, creating dynamic scheduling algorithms and remote content distribution networks for nationwide retail environments.
+Implemented Agile project management methodologies with Bose marketing teams, facilitating sprint planning, stakeholder communication, and program outcome reporting to ensure strategic alignment.
+Established rigorous QA protocols for 3D SolidWorks schematic validation, technical drawing reviews, and hardware manufacturing compliance across multiple product lines.
+Developed comprehensive technical documentation, training materials, and system implementation guides to support internal teams, vendors, and client stakeholders.
+Managed software and hardware systems integration for Intel Gaming Cube displays and Rare Beauty’s interactive retail environments, including performance testing, vendor coordination, and onsite execution.
+Administered complex Linux server infrastructure and custom software deployment for AR display technologies, enhancing customer engagement and in-store experiential marketing capabilities.
+Utilized project management and collaboration tools including Airtable, Figma, and proprietary CMS platforms to coordinate deliverables, track milestones, and support execution across cross-functional teams.
+
+
+
+
+
+
+Led the full-scale 2024 web infrastructure redesign for Oregon Health & Human Services, modernizing 15+ program websites through responsive UI frameworks and accessibility-first design using Figma, VS Code, and Adobe InDesign. Directed SharePoint-to-responsive CMS migration, ensuring seamless database integration and preservation of critical public health data across mobile platforms. Enhanced public program user experience metrics by 40% through stakeholder-aligned interface optimization and rigorous adherence to WCAG 2.1 AA and Section 508 compliance across 100+ pages. Standardized digital asset management and content production workflows, securing multimedia libraries with automated SharePoint backup and disaster recovery protocols. Reduced project delivery timelines by 25% through Agile sprint implementation in Asana, coordinating cross-functional teams and aligning enterprise-level documentation frameworks across Microsoft Project and SharePoint for unified UI/UX reporting and version control.
+
+
+
+Led 2024 web infrastructure redesign for Oregon Health & Human Services, modernizing 15+ program websites using Figma for prototyping, VS Code for development, and Adobe InDesign for asset creation.
+Directed complex SharePoint migration, transitioning legacy content to mobile-responsive architecture with seamless database integration and preservation of critical public health data.
+Improved user experience metrics by 40% through enterprise-level UI/UX redesign, implementing accessibility-first design and aligning cross-departmental stakeholder requirements.
+Ensured full Section 508 and WCAG 2.1 AA compliance across 100+ public-facing web pages, conducting accessibility audits and enforcing state digital content regulations.
+Streamlined digital asset management operations, establishing secure SharePoint backup workflows, disaster recovery protocols, and version control for mission-critical content.
+Reduced project completion time by 25% through Agile implementation in Asana, managing sprint planning, milestone tracking, and cross-functional coordination.
+Developed standardized documentation systems in SharePoint, including UI wireframe templates and integrated project management tracking across Microsoft Project and Asana.
+Oversaw content production workflows for HHS communications platforms, managing asset lifecycle from creation through multi-channel distribution across state agency properties.
+
+
+
+
+Directed cross-functional content production for West Elm, Pottery Barn, and Williams Sonoma Home, overseeing complex 3D rendering workflows and ensuring on-time delivery of seasonal marketing campaigns through strategic resource allocation and risk mitigation. Designed and implemented a robust Jira project infrastructure with custom epics, sprint timelines, and granular task tracking, supported by enterprise-level documentation in Confluence. Resolved critical delivery threats for high-visibility West Elm “Photo Real” campaigns by identifying texture reference failures and coordinating targeted technical interventions. Managed 3D asset creation pipelines for Williams Sonoma Home, supervising rendering operations and enforcing QA protocols to deliver premium e-commerce visuals. Led automation-based crisis resolution for West Elm holiday imagery, correcting 130+ model errors to preserve brand consistency. Optimized team productivity by tracking rendering blockers and reallocating resources dynamically, minimizing disruption and maintaining adherence to Pottery Barn’s 3D photo-real texture update schedules.
+
+
+
+Directed cross-functional content production for West Elm, Pottery Barn, and Williams Sonoma Home, managing complex 3D rendering workflows to ensure on-time delivery of seasonal marketing campaigns through strategic resource allocation and risk mitigation.
+Designed and implemented a comprehensive Jira project management system with custom epics, sprint timelines, and granular task tracking, complemented by enterprise-level documentation in Confluence.
+Resolved critical delivery risks for West Elm’s high-visibility “Photo Real” campaigns by identifying texture reference failures and coordinating targeted technical solutions.
+Managed 3D asset creation pipelines for Williams Sonoma Home, overseeing rendering workflows and enforcing quality assurance protocols to deliver premium e-commerce visuals.
+Led automation-driven crisis resolution for West Elm holiday imagery, correcting over 130 model errors to maintain brand consistency and delivery standards.
+Optimized team productivity by monitoring rendering blockers and dynamically reallocating resources, minimizing disruptions and ensuring adherence to Pottery Barn’s 3D photo-real texture update schedules.
+
+
+
+
+
+
+SYSTEMS ADMINISTRATOR, Carolyn W. Miller, P.C. | Jan 2025 - Jul 2025
+• Infrastructure & Configuration: Deployed Windows 11 workstations with Active Directory integration, configured Group Policy for automated Office, Adobe, and LEAP software distribution across multiple locations.
+• Cybersecurity Operations: Maintained enterprise security through SentinelOne agent deployment, WatchGuard firewall administration, FortiClient VPN with certificate authentication, and strategic antivirus exclusions for legal database protection.
+• Hardware Lifecycle Management: Directed procurement and vendor evaluation, implemented WDS system imaging, maintained barcode asset tracking, executed DoD-compliant data sanitization, and coordinated certified e-waste recycling.
+• System Integration: Spearheaded LEAP.us rollout including server configuration and database migration, resolved network latency through QoS implementation, architected Outlook integration, and developed PowerShell automation scripts.
+• Technical Support: Provided Tier 1/Tier 2 helpdesk support, diagnosed printer infrastructure and driver conflicts, resolved Outlook PST corruption, troubleshot multi-monitor displays, and maintained RDP remote access.
+• Vendor Coordination: Managed SLA-based ticket resolution, warranty claims, software licensing compliance audits, and negotiated service agreements to optimize operational costs.
+
+
+
+
+
+
+
+
+￼
+￼
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+
+
+
+
+￼

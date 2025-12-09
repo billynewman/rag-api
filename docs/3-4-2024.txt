@@ -1,0 +1,299 @@
+Title: 3-4-2024Created: 2024-03-04 6:26:44 AMModified: 2024-03-04 10:53:52 AM--------------------------------------------------3-4-2024
+
+Today is Mon, Mar 04
+
+🏖 The Weather Will Be
+🌤The weather is currently: 27.878°F
+🔥High: 44.258°F
+❄️Low:  33.152°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+—
+
+
+——-
+
+Use related Emoji symbols as bullet points. create a 3 sentence summary of this text with emojis and a list of things like action items, tasks, todos, 'I need to's' and 'consider" with emoji points.  do this for the next set of text sections I upload. ]
+Please process the upcoming sections of text with the following objectives:
+		Summarization: Condense the content into a 3-sentence summary. Capture the essence of the text, highlighting key points and themes. Use relevant emojis to represent each main idea within the summary, enhancing visual appeal and immediate understanding.
+		Action Items Identification: Extract actionable tasks, to-dos, and considerations from the text. List these items clearly, using appropriate emoji symbols as bullet points to categorize and emphasize each action.
+Ensure that the summary and action items reflect the core information and necessary steps derived from the text. Your output should be formatted as shown in the example below:
+Example Format:
+Write the output in the format of the following example of text - 
+
+“
+**Summary:**[Insights or reflections drawn from the text, with future considerations.][Brief description of the date and time, with relevant details.]
+ [Key activities and preparations needed, using concise language.]
+🕢📅 Morning of January 19, 2024, 7:35 AM. Plumber scheduled 9-11 AM to fix kitchen sink. 🚿 Need to prepare, shower, take out trash, and clean apartment. ❄️ Cold, snowy, icy; expecting warmer weather but still dealing with slush and refreezing. 📋 Reflecting on unsuccessful interviews, considering refining resume for high-level positions, and exploring higher-paying job opportunities.
+
+**Action Items:**
+1. 🛠️ [Specific task related to the plumber's visit, with time frame.]Await plumber between 9-11 AM.
+2. 🚿  [Personal preparation activities, detailed in a clear, actionable manner.]Shower and get ready for the day.”
+
+Do you understand these instructions?
+——
+
+
+
+**Summary:**
+🌅 On March 4th, 2024, the author woke up early at 3:12 AM, reflecting on the previous day's activities which included waking up early, attempting to work on GPT notes, journaling, and staying indoors due to rain and cold. ☕ They managed to complete their GPT notes, tidy up the apartment for Liz's visit, and appreciated the clean state of their living space after some vacuuming and dusting. 🍕 The evening was spent socializing at Pizza Thief, enjoying pizza slices, and meeting acquaintances before returning home and planning to sleep early after cooking.
+
+**Action Items:**
+1. 📝 Continue to work on GPT notes and journaling for personal reflection and productivity.
+2. 🧹 Make dusting and wiping down surfaces a more regular part of the cleaning routine to maintain a tidy living space.
+3. 🍽️ Plan and prepare meals in advance to align with meal plans, ensuring a balanced diet.
+4. 🚶‍♂️ Consider incorporating more outdoor activities into the daily routine, weather permitting, for exercise and fresh air.
+5. 🔄 Keep up the habit of decluttering and organizing the apartment, especially before having guests, to maintain a welcoming environment.
+6. 🐶 Engage in social interactions and community activities, like visiting local eateries and interacting with neighbors, to foster connections and well-being.
+
+
+**Summary:**
+🛌 After enjoying a ribeye steak and acknowledging the need for groceries, the author reflects on a quiet day focused on personal progress and contemplation about life advancements over the past four years. 🍕 The day included minimal distractions, with an emphasis on self-care and maintaining a positive mindset towards personal growth and happiness. 💼 The upcoming goals include catching up on sleep, working on GPT notes and podcasting, addressing financial responsibilities like rent and bills, and preparing for tax submissions.
+
+**Action Items:**
+1. 🛒 Go grocery shopping to restock essentials like protein shakes, juice, and soda water.
+2. 🧼 Wash bed sheets and maintain a clean living environment.
+3. 💤 Ensure adequate rest to support health and productivity.
+4. ✍️ Dedicate time to complete GPT notes and pursue writing or podcasting projects.
+5. 💳 Address financial tasks: configure Venmo for rent payment, deposit funds for rent, update payment methods for services, and pay any overdue bills.
+6. 📊 Try the new unemployment system online and ensure it's set up correctly.
+7. 📁 Organize and prepare tax documents for submission, aiming to complete taxes by the 15th.
+8. 📈 Explore job opportunities on LinkedIn, reconfigure application settings if necessary, and follow up diligently on job applications.
+9. 🏋️‍♂️ Organize workout equipment and schedule to maintain physical health.
+
+
+**Summary:**
+🔄 The author notes a significant increase in job applications, from 7,000-8,000 to around 14,000-15,000, but expresses concerns about the efficiency and relevance of these applications. 📄 Plans to revert to an old resume format and adjust the job application system's configuration to improve job match accuracy and increase chances of receiving quality offers. 🌧️ Despite some underlying sadness, there's a resolve to focus on personal and professional growth, with intentions to engage in writing, resume updates, and completing necessary tasks like unemployment applications.
+
+**Action Items:**
+1. 🔍 Review and modify the job application system's configuration to ensure more accurate and relevant job applications.
+2. 📝 Update resume to a previous format that may yield better results and tailor it for creative director positions.
+3. 📊 Allocate time for important tasks such as integrating resume documents and refining application strategies to secure desirable job offers.
+4. 🖋️ Dedicate efforts to writing and focusing on professional documents to enhance job prospects.
+5. 📈 Explore and apply for creative director roles that align with career aspirations and skills.
+6. 🌤️ Monitor the weather and plan to go outside for errands or a change of environment, aiming to balance work tasks with physical activity and mental health.
+7. 🚗 Consider running errands and driving as opportunities to get out of the house and break the routine.
+8. 🕰️ Schedule regular check-ins to assess progress on tasks and emotional well-being, maintaining a balance between professional ambitions and personal growth.
+
+
+
+
+————
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors and context errors in the sentences and break  the text into paragraphs. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read and is well organized paragraphs of ideas in a conversational tone and is good writing but is in the same voice used by the writer . Use emojis at the start a paragraph that represents the theme or topic.
+ reorganize the provided text section into a coherent outline, ensuring each new paragraph centers around a distinct thesis and supporting idea. Follow these instructions:
+		Identify Core Ideas: Extract the main ideas from the text to serve as the foundation for each new paragraph.
+		Formulate Theses: For every paragraph, craft a clear thesis statement that encapsulates the central idea.
+		Supporting Details: Develop each paragraph with supporting details that reinforce the thesis, ensuring logical progression and coherence.
+		New Structure: Reassemble the text so that it flows logically from one idea to the next, with seamless transitions between paragraphs.
+		Clarity and Engagement: Ensure each paragraph is written clearly and engagingly, making the text accessible and interesting to the reader.
+		Preserve Original Voice: While restructuring, retain the unique voice and style of the original writer to maintain the authenticity of the text.
+The objective is to transform the existing text into a well-organized document, where each paragraph is built around a strong, central thesis, supported by relevant details and examples. This new structure should enhance the readability and coherence of the text, making it more impactful and engaging for the reader.
+Include emojis at the head of the paragraph. 
+
+Write the output in the format of the following example of text - 
+“
+🌅 It's 7:35 in the morning on this chilly Friday, January 19th. I'm attempting to jot down some notes before hopping into the shower. Between 9 and 11 today, a plumber is scheduled to arrive to help me with my kitchen sink. First things first, I need to pull myself together, take a shower, and tackle a few chores, including taking out the trash and tidying up the apartment.
+
+❄️ The weather outside remains cold, with lingering snow and icy streets. Despite expectations of a warmer day, there was still some sleet yesterday. The temperature has hovered just above freezing, resulting in slushy conditions during the day and icy patches at night.”
+
+Do you understand these instructions?
+———
+
+
+
+🌅 Good morning! It's March 4th, 2024, and I've begun my day quite early, recording these thoughts at 3:12 AM. After waking up, I found myself wandering from the living room back to the comfort of my bed, reflecting on the events of yesterday.
+
+🛏️ Yesterday, Saturday the 3rd, my day started early. I experienced a pattern of waking up, staying awake for a few hours, and then taking a brief nap in the afternoon. Despite the unusual sleep schedule, I managed to make the most of my waking hours.
+
+☕ The day was spent in a mix of productivity and relaxation. I dedicated some time to work on my GPT notes and journaling, accompanied by music. The inclement weather, with its rain and chill, discouraged any outdoor activities, keeping me indoors.
+
+🏠 Focused on tidying up, I took on the task of cleaning the apartment in anticipation of a visit from Liz. The effort to organize and declutter proved fruitful, making the space more welcoming. I even tackled some overdue tasks, like taking larger boxes to the basement and ensuring the main living areas were presentable.
+
+🧹 Cleaning extended to dusting and vacuuming, tasks I don't regularly engage in but found necessary for maintaining a pleasant living environment. I discovered an Orick vacuum someone had discarded, which seemed like a valuable find, enhancing my cleaning arsenal.
+
+👥 Liz's visit was a highlight of the day. Preparing for her arrival motivated me to clean thoroughly, resulting in a satisfyingly neat home. Our time together in the afternoon was enjoyable, a pleasant break in the routine.
+
+🍕 The evening brought a simple adventure for pizza at Pizza Thief, where I encountered familiar faces and enjoyed the local atmosphere. Despite the day's rain and the damp chill, the brief outing was a welcome change of pace.
+
+🌜 The day concluded with a sense of tiredness, leading me to yearn for sleep early in the evening. Before settling down, I managed to prepare some meat for my upcoming meals, adhering to my meal plan.
+
+In summary, the day was a blend of quiet productivity, social enjoyment, and the simple pleasures of home and community.
+
+
+🍕 Reflecting on a personal moment, I indulged in pizza as a simple pleasure, embracing the experience for its uniqueness. The day concluded with the preparation of a ribeye steak, a satisfying end to my culinary endeavors.
+
+🛒 The realization hit that my pantry is nearly empty, highlighting the need for grocery shopping. I'm running low on essentials like protein powder, juice, and soda water, signaling a need for organization and planning in my dietary habits.
+
+🏠 The day was characterized by a serene and introspective mood, offering an opportunity for personal growth and reflection. Amidst the quiet, I acknowledged the progress I've made over the past four years, embracing a positive mindset towards moving forward and finding happiness.
+
+🌜 As the night drew to a close, the focus shifted to rest and rejuvenation, with plans to tackle the day ahead after a few more hours of sleep. The agenda is set with aspirations to engage in productive activities such as completing GPT notes and venturing into writing or podcasting.
+
+💼 A pressing task for the day is to manage financial responsibilities, including paying rent and navigating the inconvenience of a Venmo issue. Addressing banking challenges and updating payment methods for various services are immediate priorities.
+
+🖥️ Embracing new opportunities, I plan to explore the newly launched Francis Online unemployment system and undertake the task of organizing my tax documents. The goal is to prepare thoroughly for tax submissions, aiming for completion by mid-March.
+
+📈 In the realm of professional development, there's a determined effort to seek employment and leverage platforms like LinkedIn more effectively. Despite the daunting number of job applications submitted, the resolve remains to improve strategies and secure meaningful work opportunities.
+
+Through these reflections, the narrative weaves together themes of personal enjoyment, practical necessities, introspective growth, and professional ambitions, illustrating a day filled with diverse pursuits and thoughtful planning.
+
+
+📊 Reflecting on the job application process, I've noticed a fluctuation in the number of jobs available, ranging from 7,000 to 15,000. Despite a high daily application rate, there's a concern about the efficiency and relevance of these applications, prompting a reevaluation of my resume and application strategy.
+
+💻 The need to optimize my job search is evident, with plans to revert to a previous resume format and adjust the configuration for better targeting. This approach aims to enhance the application process, allowing for a more effective job search and the pursuit of quality job offers.
+
+🛠️ Today's focus will include working on integration, resume, and documentation, which are crucial for advancing my career prospects. The goal is not just to find any job but to secure a position that aligns with my aspirations as a creative director, offering both fulfillment and growth.
+
+🌞 Despite the challenges and occasional sadness, this morning brings a sense of optimism. There's an acknowledgment of the emotional journey I'm on, paired with the hope for exciting opportunities ahead.
+
+🏙️ Reflecting on personal experiences, such as visiting bars and exploring Portland, I recognize the value of these moments while also anticipating the evolution of my lifestyle. The transition from current activities to new ventures is seen as a natural progression, albeit accompanied by its own set of challenges.
+
+📝 Today's agenda is filled with a mix of professional tasks and personal errands. Writing, focusing on resumes and work-related documents, and addressing unemployment applications are top priorities. The importance of breaking up the routine and getting outside is also acknowledged, with plans to venture out if the weather permits.
+
+In summary, the day is set to be a blend of introspection, strategic planning for job applications, and taking actionable steps towards personal and professional goals. Amidst the responsibilities, there's an underlying current of hope and anticipation for what the future holds.
+
+
+
+
+
+
+
+——-
+rewrite the next 10 sections of  transcript next. provide output that addresses each contextual point made in the original text but is the same shorter word count as the input text. write as in first person while reducing confusion and verbose writing.  with the following guidelines:
+		Context Preservation: Ensure the revised text retains the original context and message.
+		Brevity: Aim for conciseness in your revisions, removing unnecessary details without losing the essence.
+		First-Person Narrative: Convert the narrative to the first person, where applicable, to create a more intimate and direct connection with the reader.
+		Clarity and Conciseness: Enhance clarity by simplifying complex sentences and eliminating verbose expressions.
+		Original Voice: Maintain the unique voice of the original writer, ensuring the revisions reflect their style and tone.
+		Structured Writing: Organize the content into clear, concise paragraphs, grouping related ideas together for better flow and readability.
+		Influenced Style: Infuse the writing with elements reminiscent of Jordan Peterson's analytical depth, Ernest Hemingway's straightforward simplicity, and Hunter S. Thompson's vivid, punchy prose.
+Your goal is to transform the transcript into engaging, clear, and succinct content that resonates with the styles of the mentioned authors while keeping the original voice intact.Keep the voice of the original writer of this text but create clear sentences formatted in organized in new clear paragraphs  that reflect the same intent. Merge it with a style of Jordan Peterson, Hemingway and hunter s Thompson. 
+
+Do you understand these instructions?
+———
+
+
+
+
+Good morning. It's 3:12 AM, March 4th, 2024, and I've just woken up. After a brief stroll to the living room, I'm back in bed, reflecting on yesterday. I rose early, dozed off around 5 PM, and was back up by 8. The day was spent indoors due to the chilly rain. I managed to complete some GPT notes, dabbled in journaling, and listened to music, but didn't venture out. After a shower, I tidied the apartment in anticipation of Liz's visit, which was a delightful prospect. I cleared out some clutter, including old boxes to the basement, making sure the living spaces looked presentable. I'm not one for frequent cleaning, but I did some dusting and vacuuming, even trying out a discarded Orick vacuum that seemed a decent find.
+
+Liz's arrival at 2:20 PM added a spark to the afternoon, making for an enjoyable time together until she left to dine with her parents. Later, I ventured out for pizza, bumping into a familiar face and her dog at the bar, which was a pleasant encounter. Despite the dreary weather, the outing to Pizza Thief for a couple of slices was a small highlight. The evening concluded with me feeling worn out, ready to sleep by 8:30 PM, though I had planned to cook some meat for my meal prep. The rhythm of waking and sleeping seems a bit off, but such is life's ebb and flow.
+
+
+
+I realized I needed to focus more on myself, minimize distractions, and enjoy simple pleasures, like that pizza outing. Afterward, I cooked a ribeye and reflected on my dwindling groceries; it's time for a shopping run. I'm out of essentials like protein shakes, juice, and soda water. Organizing my workouts could be beneficial too. The day ended quietly with a steak dinner, and then I hit the sack, noting the need to wash my sheets.
+
+It was a calm day, allowing me some introspection and acknowledgment of the personal growth I've experienced over the past four years. I'm embracing the mindset that it's alright to move forward, be happy, and live fully, though I'm still figuring out some aspects of my life.
+
+Today, I aim to catch some more sleep before diving into a project. I plan to finish some GPT notes and maybe do some writing or podcasting. I need to sift through podcast clips for potential blog posts. Also, paying my rent is a priority, which means sorting out my Venmo or ensuring my bank account can cover it. Dealing with the Venmo hiccup and updating my payment methods due to a new bank card are on my list.
+
+I'm also launching into the new unemployment system today and need to kickstart my tax preparations, aiming to wrap them up by the 15th. Finding more work and capitalizing on job opportunities, especially on LinkedIn, is crucial. I suspect my application settings might be off, as I've applied to a staggering number of jobs without success. It's a puzzle I'm determined to solve.
+
+
+
+The job application numbers have been fluctuating wildly, from around 7,000 to 15,000, with about 200 applications sent out daily. Yet, the system seems glitchy and inefficient, often applying to the wrong jobs or getting stuck. Despite this, I'm curious why my resume isn't yielding results and plan to revert to a previous format and adjust the settings to improve job match accuracy.
+
+Today's focus is on tweaking the application configuration to streamline the process and increase the relevance of job matches. I'm aiming for quality offers, specifically in creative director roles that align with my aspirations. I don't need to start a business to find fulfillment; the right job is out there.
+
+This morning, despite a lingering sadness and heartbreak, I'm embracing patience and the learning journey. There's a mix of emotions, from the excitement of exploring Portland's neighborhoods to the anticipation of personal growth beyond my current phase. Growth entails facing problems, not just reaping rewards.
+
+My agenda includes writing, updating resumes, handling unemployment tasks, and other applications. It's crucial to balance indoor tasks with getting outside, whether for errands or simply to enjoy a good weather day. I'll aim to check back in a few hours to reflect on my progress.
+
+
+
+
+
+
+
+
+
+——
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors, grammar and context errors in the sentences and break  the text into new paragraphs where the ideas are ordered and clear. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read like a book and is well organized in a conversational tone and is good writing but is in the same voice used by the writer . edit and restructure the following text, adhering to these guidelines:
+		Preserve Word Count: Maintain the original length of the text as closely as possible.
+		Correct Errors: Fix any paragraph, spelling, grammatical, and contextual errors.
+		Reorganize Content: Rearrange the sentences and ideas for better flow and coherence. Introduce new paragraphs to separate distinct ideas or topics.
+		Enhance Clarity: Improve sentence structure to enhance clarity, ensuring the text is easily understandable.
+		Format for Readability: Adapt the formatting suitable for a book or blog, focusing on readability.
+		Conversational Tone: Retain a conversational tone, making the text engaging and relatable.
+		Preserve Voice and Vocabulary: Keep the original voice and vocabulary of the writer, ensuring the revised text reflects the same style and language nuances.
+The text is a transcript of spoken words. Your task is to transform it into a well-organized, conversational, and reader-friendly draft, suitable for publication as a book chapter or a blog post. 
+
+Do you understand these instructions?
+——-
+
+
+
+
+
+
+
+Good morning, journal. Today is March 4th, 2024, and I find myself awake at the early hour of 3:12 AM. I've just risen, wandered to the living room, and now I'm back in bed, resting my head on my pillow.
+
+Yesterday, which was Saturday, March 3rd, I woke up early, much like today. I spent a few hours awake before dozing off again around 5 PM, only to wake up at 8 PM. That felt alright, though. I started my day by making coffee and attempting to sort through some notes on GPT. I tried to journal and listen to music, but I didn't venture outside. The weather was dreary with a lot of rain and a chill in the air. Eventually, I completed my notes on GPT and decided to take a shower.
+
+I noticed that Liz had reached out to me around noon, suggesting she come over, which sounded like fun. So, I got to tidying up the apartment, making it look presentable. I even managed to take some larger boxes filled with clothes down to the basement. The living room, bedroom, and bathroom were all looking decent, though I admit the bathroom could use a bit more attention.
+
+I'm not usually one to fuss over dusting or wiping down surfaces, but I made an effort. I went around wiping the tops of surfaces and dusting a bit. I've been trying to vacuum more frequently too. I have a small vacuum that does an okay job for the most part. Recently, I found another vacuum, an Oreck, discarded outside. It looked like a decent model, possibly expensive in its heyday. It's a traditional bag-style vacuum, and though it was thrown out, it might just be an upgrade from what I currently have.
+
+After a good amount of cleaning and vacuuming, Liz came over. I had been bustling about, moving bins from the bedroom to the living room and then down to the basement. I swept and vacuumed thoroughly, and I think the place looked pretty good. It felt rewarding to have the house in such nice condition, and I'm keen on maintaining it that way.
+
+Liz arrived around 2:20 PM, and we had a delightful afternoon together. It was really nice to spend time with her on a weekend again. She left around 5 PM to have dinner with her parents, and I stayed back, tidying up a bit more.
+
+Later in the evening, I ventured out for some pizza. Despite the rain and the temperature lingering around 39 degrees, I made my way to Pizza Thief around 7 PM. I didn't go for a long walk, just straight to the point. There, I ran into a lady I know from the bar, a writer, along with her boyfriend and their adorable dog. It was a pleasant encounter, and I enjoyed meeting their dog. After grabbing two slices of pizza, I lingered for a bit before heading home.
+
+Feeling tired and ready for bed, I reflected on my day. I had woken up at 3 AM, stayed up for a bit, then caught up on some sleep, only to find myself tired again by the night. I had plans to cook some meat as part of my meal prep, aiming for an early bedtime around 8:30 PM.
+
+
+I've been making a conscious effort to minimize distractions and focus on self-improvement. And speaking of distractions, I did indulge in some pizza recently, purely for the experience, which was quite enjoyable. Following that, I prepared a ribeye steak and then called it a night. However, I've realized I'm running low on groceries, including essentials like protein powder, juice, and soda water. It might be a good time to organize my pantry and plan a grocery shopping trip.
+
+Yesterday was fairly subdued but productive. I wrapped up the day with a nice steak dinner and then prepared for bed, though I noted a reminder to wash my sheets. Overall, it was a good, quiet day that allowed me some time to reflect on my emotions and the progress I've made over the past four years. I've been embracing a mindset that it's okay to move forward, to seek happiness and live my life fully, and I'm trying to hold onto that positive outlook, despite the constant changes.
+
+Today, my immediate goal is to get a bit more sleep, then start the day with a project I've been eager to tackle. I plan to work on my GPT notes and perhaps do some writing or podcasting. I'm considering converting some podcast clips into text for blog posts, exploring new ways to repurpose content. A pressing task for today is to pay my rent, which involves sorting out my Venmo account or ensuring I have sufficient funds in my U.S. bank account. The Venmo issue has been a hassle, compounded by the inconvenience of obtaining a new bank card and updating the payment information for various services.
+
+Beyond these immediate tasks, I need to navigate the new unemployment system online, which just launched. My taxes are also a priority; I aim to organize my documents and start filling out the forms, with a goal to complete this by the 15th.
+
+Looking ahead, I'm hopeful about finding new work opportunities and plan to be more proactive in following up on job applications through LinkedIn. I suspect there may be an issue with how my files are configured, potentially limiting the number of job applications I'm able to submit. It's a bit disheartening to see many positions closing applications, but I remain interested in understanding this process better, especially considering I've applied to a staggering number of jobs, around 7,000, by my last count.
+
+
+The job application process has been somewhat of a rollercoaster, with the numbers fluctuating between 7,000 to 8,000 and then soaring to approximately 14,000 to 15,000. Yesterday alone, it seemed like there were about 200 applications sent out. However, I'm not entirely sure what it's applying to at the moment, as it occasionally gets stuck or applies to the wrong positions, making the process less efficient than desired. Despite this, the sheer volume of applications has piqued my curiosity, especially regarding why my resume might not be yielding the expected results.
+
+In light of this, I'm considering reverting to my previous resume format and tweaking some of the configuration settings to improve the application process. My goal is to refine the system to navigate through job categories more efficiently, especially for positions that are still open to applicants. Today, I plan to focus on adjusting the configuration file to optimize this process.
+
+Beyond the immediate task of resume integration, I'm also looking to refine my documents. These efforts are crucial for me, as they could significantly enhance my chances of landing not just any job, but one that genuinely aligns with my aspirations and provides a substantial offer. I'm on the lookout for creative director positions that fit my skill set and ambitions, believing that the right job is out there without the necessity of creating my own business from scratch.
+
+This morning, I find myself in a relatively good state of mind, despite occasionally feeling a bit down. It's a complex mix of emotions, but I'm trying to be patient and accept that healing from heartbreak is a gradual process. I'm learning and growing through this experience, and I'm optimistic about the enjoyable moments yet to come.
+
+Reflecting on the past year, my adventures in Portland's vibrant neighborhoods have been enjoyable, but I'm also excited about the prospect of evolving beyond my current lifestyle. Growth inevitably comes with its own set of challenges and problems, but I'm ready to face them and continue my journey.
+
+Looking ahead, I plan to dedicate more time to writing and focusing on my resume and work-related documents. Additionally, I need to address unemployment matters and other applications. It's important to balance these tasks with getting out of the house, whether it's contingent on the weather or simply the need to run errands and stay active.
+
+In summary, while there are many tasks at hand, from refining my job application strategy to managing personal growth and daily responsibilities, I'm hopeful that everything will proceed smoothly. I'll make a point to check in again in a few hours to assess my progress.
+
+
+
+
+
+
+
+
+
+
+
+—
+
+
+
+
+
+
+
+Good morning pages.  I've been recording 100 for March 4th, 2024.  It is currently 3.12 in the morning.  And I've just woken up.  I just went over to the living room.  Walked back over here, laid back down in bed, I'm on my pillow.  Yesterday, Saturday the 3rd, I woke up early in the morning.  I was up for a few hours like this, then I think I fell asleep around 8 o'clock, or sorry, 5 o'clock.  Slept for a few hours until I was up again around 8 o'clock, which is okay.  And then I made coffee.  And I tried to work on some GPT notes.  I tried to journal, I tried to listen to some music.  I did not get outside of the house much yesterday.  It rained a lot, it was colder.  I finished my GPT notes.  And I took a shower.  I saw that Liz had gotten a hold of me around noon.  She wanted to come over, which is fun.  I worked on cleaning up, or picking up the apartment.  And it looks nice.  It worked out okay.  I took a few of those larger boxes down to the basement, they have some of those clothes in it.  My living room and bedroom looked clean, and so did the bathroom, kind of.  I should go through and dust.  I'm not really one to dust a lot or wipe stuff down, but I'll walk around.  I'll wipe off the top surfaces and dust up some stuff.  I'll try to vacuum more often.  I have that little vacuum, which is okay, I get some things.  I have that other vacuum now, that was outside of the house.  I picked some vacuum up, you know, just somebody's old vacuum.  It was an Orick, which was a nicer one.  That's kind of why I picked it up, it would have been a hundred bucks or a couple hundred bucks way back.  It's just a regular bag-style vacuum.  So it's perfect, but it might be better than what I got, I guess.  They threw it away, so maybe not.  So, yeah.  Yeah, Liz came over after I cleaned up.  I hustled around for a while.  I picked up the bins that I had once in the bedroom that had now been out in the living room,  and I carried those all down to the basement.  And I swept a lot, and I vacuumed.  And I think it worked out okay.  I think I have to rattle my can more.  Anyway, I worked well to clean up the house, and I like it being in nice shape.  I want to try and keep it, a lot of it like that.  I met with Liz around 2.20 in the afternoon when she came over,  and it was fun that she came over. I was very happy to get to hang out with her for a weekend afternoon again.  I think we had a fun time.  Huh.  She left around 5 o'clock to go make dinner with her mom and dad.  I stayed here, cleaned a few things up.  And then I went out for pizza.  I walked up to Pizza Thief at around 7 o'clock.  I didn't go out on a big walk yesterday. It was raining in 39 most of the day.  But I went out to Pizza Thief, and I got two slices.  And I met that one lady that I see out at the bar who was the writer.  I saw her and her boyfriend and their doggie out at a bar.  And it was a really sweet doggie, and I liked giving them.  It was a nice, cool doggie. And I got my two slices and hung out there and nibbled on my slices, maybe, to...  Then I walked back home. Then I was tired and sleepy.  And I think I was telling you I woke up at 3 for a couple hours and fell asleep then back up, but I was tired at night.  I wanted to go to sleep at around 8.30.  But I still wanted to cook some meat at first, sort of my meal plan stuff. 
+
+ So I tried to catch it and work on myself.  Not have too many distractions.  But yeah, pizza. For personal experience, I guess. It was cool.  And then...  I made a ribeye. I fell asleep.  I'm out of most of my groceries right now. I need to go grocery shopping.  I am out of protein powder. Well, I have powder, but not the shakes.  I have no juice. I have no soda water.  Yeah.  Maybe that might be something. Organizing what I have to work out would be okay.  So that was most of the day. Finished the day eating some steak.  And then almost right after that, made bed. I have to wash my sheets.  So yeah, it was a good day yesterday. It was pretty mellow and quiet.  And I think I made some progress on some of my feelings.  I'm also trying to account for some of the progress that has occurred to me over the last four years.  And at least some of my mindset in that it's okay to move myself forward and be happy and live my life.  And that mindset's good and it's okay to have that.  But I'm not sure. A lot of things are okay. I've been changing around.  So today, my goals and ambitions are to fall back asleep and get a few more hours of rest.  Then I want to wake up and get started with a project early.  I'd like to complete some GPT notes.  And then I'd also like to complete some writing today or podcasting.  I need to grab those podcasting clips and see which of them could be transposed into text to be a blog post.  This is the kind of possibility I'm trying to figure out how to work with.  I need to pay my rent today. That is a big goal.  I have to configure my Venmo account to make that payment or I have to get enough money deposited in my U.S. bank account to cover the rent.  This has to be paid to Linda today.  This Venmo problem has been a bit of an inconvenience. I hope that it can be resolved.  Some of the issues around getting a new bank card have been frustrations.  I need to go through and change some of the services that rely on the old card.  I need to take care of other financial responsibilities today, like paying other bills that are perhaps past due.  I need to try the new unemployment system online, the Francis Online system.  That is just launched today.  I need to do my taxes. I need to do a sprint on gathering my tax documents.  I need to assemble them into a folder and I need to prepare more of the information into my tax forms.  I should be doing this today and tomorrow and I should try to have my taxes finished by the 15th.  Interesting.  I hope that I'm able to find more work and other interesting opportunities. I need to be following up more diligently with the work that comes through on the applications on LinkedIn.  I need to configure my files. I think that they are misconfigured and not providing me the number of applications to these jobs that I would need.  I see that many of the jobs are no longer accepting applications. So that means certainly I didn't get any of them.  This is interesting to me. I think I've applied to something like 7,000 jobs. 
+
+ It seems like it's gone from somewhere around 14,000 to around 7,000 or 8,000 to around 14,000 or 15,000 now.  It seems like it's done about 200 jobs a day yesterday. I don't know what it's applying to right now. It seems like it also gets stuck and doesn't apply to things correctly.  So it's not that efficient. But if it is really effectively applying to 200 jobs a day, even if it's mostly wrong things, I'm interested to know why that resume is just not working.  So I will be experimenting with shifting back to my old resume format and some of it as a configuration file and options there.  And I'll try and select more jobs for it to not detect so that it's able to move through more categories of jobs more quickly for jobs that are still accepting applicants.  So, yeah, I'll continue with that today. But the configuration file is what I need to work on there.  So I need to do integration, resume, docs. I should work on there. And those things are pretty important to me. And that will help me actually get further if I do that.  Or help me get good offers. That's what I should be working for is a real good offer.  Because there are jobs that will provide me what I'm looking for. And I don't have to make the whole business myself.  So I should be applying to every one of those types of jobs out there that are the real type of creative director position that I would want to be working in.  But it's okay. I'm having a good moment this morning here.  Even still sometimes I'm a little sad with stuff. It's a lot. But it's okay today.  Yeah, it's interesting kind of feeling things as they are now.  I wish it was easier to drop some of the sadness and the blue feeling I've got.  It's okay. And I like being kind of patient and understanding that I'm just still heartbroken.  But I'm learning things. And it's been okay. And soon there'll be a lot of fun things to come about too.  As much fun as it is to have gone to the bar this year, to have been single and kind of getting to walk around. Fun little neighborhoods of Portland and stuff.  It'll be fun too to be a guy who's growing out of that. Who's doing different things in his own things.  It's sad it's not only going to be like fun solutions, it'll also be a lot of problems with the growth.  Try and check in on them again. So that's most of the stuff I can think about.  I think it was a lot of the yesterday stuff. A lot of my hopes for some of the things I'll work on today. I want to do more writing.  And more like resume and work document focused stuff.  Like I also have to do unemployment and some other application pieces. So those need to get done.  But really I need to break things up and try and get out too. So if I look at the weather and I see a good day before I'll do it then.  But no matter what I need to get out of the house and drive and work and do some errands and stuff today.  So hopefully all those things are going to go smoothly for me. I'll try and check in in a few hours.  [BLANK_AUDIO]

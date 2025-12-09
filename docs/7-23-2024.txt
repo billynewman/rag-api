@@ -1,0 +1,320 @@
+Title: 7-23-2024Created: 2024-07-23 6:22:39 AMModified: 2024-07-24 1:22:47 PM--------------------------------------------------7-23-2024
+
+Today is Tue, Jul 23
+
+🏖 The Weather Will Be
+🌤The weather is currently: 54.23°F
+🔥High: 81.302°F
+❄️Low:  52.79°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+Buy Camera clock battery
+Amazon prime account pay or cancel? 139$ yeah no
+Audit wallet phone app / new wallet
+Pay bills
+
+
+
+-
+
+-
+Day Summary
+-
+
+outline 
+
+—
+
+50 Points 
+
+-
+
+Restructure 
+
+-
+
+New text 
+
+-
+Old transcript 
+-
+File of audio
+-
+Photos from day 
+-
+Calendar
+-
+Walking fitness 
+-
+weather 
+-w
+
+
+Interview Prep Document
+Job Description: Content Developer at Apple
+Engineering team at Apple is seeking a passionate, detail-oriented Content Developer to handle data within CMS and catalog management tools. This role will contribute to the success of the team by setting up the content and guiding data infrastructure for new features and projects that the engineering team delivers into production. In this role, individuals will work alongside many talented individuals who design, engineer, validate, and ship these great e-commerce features. Role will be to set up and manage multiple types of data that are key to these new features.
+
+Key Qualifications Matched with Relevant Experience
+Excellent written and verbal communication skills, attention to detail, leadership, and the ability to work with minimal supervision.
+William's Experience:
+As a Technical Project Manager at Outform, William led technical hardware direction, managed cross-functional teams, and created detailed technical documentation.
+At Health & Human Services, he coordinated with the Communications Director to streamline written content production and graphic content management.
+
+2 or more years experience with CMS tools such as WordPress, Joomla, Drupal, or AEM.
+William's Experience:
+As a Web Content Manager at 15Five, William maintained digital assets in WordPress, managing front-end HTML5 web content projects.
+At Guaranty, he created and managed WordPress sites with HTML and CSS.
+
+2 or more years experience with Catalog Management tools such as FileMaker, SAP CRM, or Salsify.
+William's Experience:
+At Health & Human Services, William implemented a digital asset management system to safeguard multimedia assets and establish backup processes.
+
+
+
+
+2 or more years experience with global e-commerce shopping experience development and execution.
+William's Experience:
+As a Technical Project Manager at Outform, he developed and managed technical display projects for global clients like Bose, Samsung, Intel, Google, and ASUS.
+
+
+
+Experience with a repository such as GitHub, familiarity with JSON, XML schemas.
+William's Experience:
+His technical skills include GitHub, and at Guaranty, he managed WordPress development involving HTML and CSS.
+
+
+
+Demonstrated experience working with minimal supervision on large, cross-functional projects.
+William's Experience:
+As a Technical Project Manager at Outform, he led large projects with minimal supervision, managing cross-functional teams and complex schedules.
+At Apple, he optimized 3D annotation processes and managed 3D data projects independently.
+
+
+Strong decision making and prioritization skills; have experience executing complex production schedules with dependencies and competing priorities.
+William's Experience:
+At Nike, he managed daily content tasks, negotiated timelines, and handled dependencies using Wrike, Excel, Smartsheets, and Miro.
+
+
+
+Ability to establish rapport, credibility, and influence across a large, matrixed organization.
+William's Experience:
+He managed cross-functional remote teams at 15Five and collaborated with various stakeholders at Outform and Health & Human Services.
+
+
+
+Comfortable upholding organizational values and best practices, while balancing competing time-to-market pressures and maintaining business relationships.
+William's Experience:
+At Outform, he managed tight schedules and balanced competing priorities for high-profile clients like Bose and Samsung.
+At 15Five, he ensured brand consistency while meeting project deadlines.
+
+
+
+Possess a passion for effective communication, both written and verbal, with technical and non-technical cross-functional teams.
+William's Experience:
+He has extensive experience communicating with cross-functional teams at Nike, Outform, 15Five, and Health & Human Services.
+
+
+
+Able to anticipate, troubleshoot, and resolve problems on the fly.
+William's Experience:
+At Nike, he troubleshooted clarifying questions and coordinated updates effectively.
+At Apple, he efficiently identified and corrected map data issues.
+
+
+
+
+Strong technical background, and an ability to collaborate effectively with engineers.
+William's Experience:
+He has a robust technical background, including JavaScript, React, and database web development.
+Collaborated with engineers at Apple, Outform, and Health & Human Services.
+
+
+
+
+Passion for delivering an excellent user experience for both business-users and customers.
+William's Experience:
+As a Web Content Designer at Health & Human Services, he enhanced user experience through UI redesign and ADA-compliant content.
+
+
+
+Comfortable working in a rapidly changing environment where ambiguity and short turnaround schedules are the norm.
+William's Experience:
+At Outform, he managed fast-paced, high-stakes projects for clients like Intel and Google.
+At Nike, he handled rapidly changing project requirements and timelines.
+
+
+
+
+
+High degree of ownership and accountability.
+William's Experience:
+He demonstrated ownership and accountability in leading projects at Outform, Apple, Nike, and 15Five.
+
+
+
+
+Summary
+William Newman possesses a comprehensive skill set and experience that aligns well with the Content Developer role at Apple. His background in managing digital assets, CMS tools, catalog management, and global e-commerce projects, combined with his ability to work independently, communicate effectively, and manage complex schedules, makes him a strong candidate for this position.
+——————————
+
+
+
+**Your pay has already been discussed, so please direct any of those questions about pay or benefits back to Planet Technology if asked. Do not ask about pay/benefits during the interview, please.
+--- INTERVIEW PREP
+Possible Interview questions and reminders:  -  Tell me about yourself -
+ have an answer relating to how your experience directly relates to this position! 
+(keep this brief, under a minute brief elevator pitch as to why you're the best fit for the role)
+
+[I am a digital creative with a degree in new media communications from Oregon state. I have just completed a contract at Nike for a digital creation lead where I was responsible to project manage content for Nike apparel studio.]
+
+
+How familiar are you with Apple Products?  	[I am very familiar with all Apple products. I have been an Apple and Mac user for 20 years. I use Mac products in my professional work.] 
+
+How familiar are you with Apple Software?  	[I am an Apple pro software user. I have extensive experience editing in Final Cut Pro. I also have extensive experience in audio production using the DAW Logic Pro. ] 
+
+Do you use a Mac at work or home?
+[I use a MacBook Pro at home and at work for my work and personal computing. I also use an iPhone and other Apple products. ]
+
+Why are you interested in HOGARTH? (check out their website and about me page!) [This company hires creative talent. I think it would be a good extension and continuation of my career goals to work for a company involved directly in contact management at a high-level. This is why I want to join Hogarth.] 
+
+Why are you interested in this role? (ask why they like working there/ how the team is unique/special) [I think this is a unique opportunity. I think it would be a good extension of my career goals. And I think there’s a lot I could bring to the team. Why do you like working on the team.? Is this a special team] 
+
+
+
+They may ask you about your relocation plans to Sunnyvale, CA if you are not local. Be prepared to answer with a definite plan of action and a timeline. 
+
+[Yes I am prepared to relocate to the San Jose area. My contract in Beaverton Oregon at the Nike world headquarters has just completed. I am available for a relocation to a new area. I am already familiar with the San Jose area. I have friends and relatives in the area and can be on location right away.]
+
+What is your favorite Apple product?   [Mac Pro]
+
+Have you used Mac OS before?  -Yes I have used macOS extensively since Mac OS9
+
+Do you feel comfortable working on Apple computers? -[Yes I am most familiar and capable as a power user with the Mac operating system environment. 
+PM / Producer roles: 
+
+What is your proficiency level in TOOLS ? (**Adobe Creative suite,
+
+SEO, Analytics tools, HTML, CSS, any CMS
+
+(they're using Adobe Experience Manager!)** 
+
+[I am an Adobe experience manager author. My professional experience with the tool was as a constant manager uploading digital assets as photo video and written copy files as fragments to the Adobe experience manager.]
+- What kind of content have you worked with and in what capacity? (this role is focused on content management and for various asset types for web, mention what you have worked with like interactive, motion / animation, digital content, video, copy, etc,.) 360 VR files. Photo image files. Illustrator files. Audio wave files. AR photogrammetry renderings Video assets. Multi language English Spanish written copy
+
+How have you managed assets acquisition and tracking? (You might mention tools, methodologies, and types of files/assets you handled)
+
+Photo image and illustration files at Nike on a change lot.
+- Do you have experience handling localization vendors? preparing files/assets for localization (translation/globalization)? managing 3rd party vendors?
+Yes I have experience working at UNSECRET dental and other dental change trans localizing Spanish English content. I also have experience as a program manager filtering content for Australia and New Zealand and America.
+
+how do you stay organized? (tools, methods, approach) Written notes project management tools Getting things done productivity infrastructure. 
+
+how do you handle stressful situations?  
+
+tell me about a time when things went wrong? (how did you save the day?) [Computer bottleneck as resources were tight during a crunch. Negotiated with other branch to have staff use access computer resources for editing.] 
+
+What do you do when something is going to be late? (Hint: It will NOT be late, how do you prevent that and get ahead of issues?) [They will not be late I were to mitigate this] - questions about dealing with putting out fires. 
+
+How do you create milestone markers for teams?  
+
+how do you prioritize competing priorities and last-minute changes? 
+You should ask:  - Ask what the team is like - who are you working with and reporting to, you want to know that you're joining an exciting and dynamic team!
+- Ask what success looks like in this position - you want to know what the day to day looks like and how your success will be measured
+
+At the end of the interview, politely ask what the next steps are in the interview process and express your excitement to work with them- they want to know you're enthusiastic! 
+AFTER the interview, please give Kate a call and let her know how it went. We'll get a thank you note from yourself and forward it along - it's a nice icebreaker to ask for feedback. 🙂 
+Job description / POSITION SUMMARY 
+interview on july 23 2024 
+3:00 PM PST
+
+Please Confirm
+
+Job Description :
+Content Manager
+Permanent
+Austin, Texas
+Engineering team at Apple is seeking a passionate, detail-oriented Content Developer to handle data within CMS and catalog management tools. This role will contribute to the success of the team by setting up the content and guiding data infrastructure for new features and projects that the engineering team delivers into production. In this role, individual will work alongside many talented individuals who design, engineer, validate, and ship these great e-commerce features. Role will be to set up and manage multiple types of data that are key to these new features.  
+Key qualifications 
+• Excellent written and verbal communication skills, attention to detail, leadership, and the ability to work with minimal supervision. 
+• 2 or more years experience with CMS tools such as WordPress, Joomla, Drupal, or AEM 
+• 2 or more years experience with Catalog Management tools such as FileMaker, SAP CRM, or Salsify 
+• 2 or more years experience with global e-commerce shopping experience development and execution 
+• Experience with a repository such as github, familialrity with JSON, XML schemas 
+• Demonstrated experience working with minimal supervision on large, cross-functional projects 
+• Strong decision making and prioritization skills; have experience executing complex production schedules with dependencies and competing priorities 
+• Ability to establish rapport, credibility and influence across a large, matrixed organization 
+• Comfortable upholding organizational values and best practices, while balancing competing time-to-market pressures and maintaining business relationships 
+• Possess a passion for effective communication, both written and verbal, with technical and non- technical cross-functional teams 
+• Able to anticipate, troubleshoot, and resolve problems on the fly 
+• Strong technical background, and an ability to collaborate effectively with engineers 
+• Passion for delivering an excellent user experience for both business-users and customers 
+• Comfortable working in a rapidly changing environment where ambiguity and short turnaround schedules are the norm 
+• High degree of ownership and accountability 
+
+
+
+——————————————————
+
+Content Developer for Apple Online Retail Engineering
+
+Austin, Texas, United States
+Software and Services
+Summary
+Posted: Jul 13, 2024
+Weekly Hours: 40
+Role Number:200556231
+The Online Retail Engineering team at Apple is seeking a hard-working, detail-oriented Content Developer to handle data within our CMS and catalog management tools. This role will contribute to the success of the team by setting up content and guiding data infrastructure for new features and projects that the Apple Online Retail Engineering team delivers into production. Your work will be seen by millions of customers world-wide.
+
+
+Description
+The Content Development team works on developing and improving features of the customer journey for all of Apple's e-commerce customers.
+ In this role, you will work alongside many dedicated individuals who design, engineer, validate, and ship these phenomenal e-commerce features. 
+Your role will be to set up and manage multiple types of data that are key to these new features. Your day-to-day would include setting up content, products, and media assets in the Publishing tools to support engineering projects and testing. You would track, package, and deploy all project data to production in accordance with sophisticated release plans. You will work proactively to achieve a bug-free environment, coordinate with off-shore and onshore resources to ensure tasks are completed efficiently, and produce detailed documentation of feature setup.
+
+Minimum Qualifications
+Excellent written and verbal communication skills.
+
+Preferred Qualifications
+Demonstrated experience working on large, multi-functional projects
+Strong decision making and prioritization skills; have experience driving sophisticated production schedules with dependencies and challenging priorities
+Ability to establish rapport, credibility and influence across a large, matrixed organization
+Comfortable upholding organizational values and standard methodologies, while balancing competing time-to-market pressures and maintaining business relationships
+Possess a passion for effective communication, both written and verbal, with technical and non-technical multi-functional teams
+Able to anticipate, troubleshoot, and resolve problems on the fly
+Strong technical background, and an ability to collaborate optimally with engineers
+Passion for delivering an excellent user experience for both business-users and customers
+Comfortable working in a rapidly changing environment where ambiguity and short turnaround schedules are the norm
+High degree of ownership and accountability
+2 or more years experience with CMS tools such as WordPress, Joomla, Drupal, or AEM
+2 or more years experience with Catalog Management tools such as FileMaker, SAP CRM, or Salsify
+2 or more years experience with global e-commerce shopping experience development and execution
+Experience with a repository such as SVN or git
+￼
+￼
+
+￼
+￼
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

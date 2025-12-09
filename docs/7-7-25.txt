@@ -1,0 +1,120 @@
+Title: 7-7-25Created: 2025-07-07 3:29:13 AMModified: 2025-07-07 9:02:24 AM--------------------------------------------------7-7-25
+
+
+
+Today is Mon, Jul 07
+
+🏖 The Weather Will Be
+🌤The weather is currently: 57.488°F
+🔥High: 87.764°F
+❄️Low:  58.964°F
+
+📅 Today's Calendar
+
+
+
+📉Overdue:
+Start tax documents today.
+. 🧹 "Sweep the floor"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+ History and Cover Letter
+
+This recruitment requires a complete resume/work history and cover letter that addresses the Requested Skills and Attributes. To be considered for this position, you must follow these instructions: 
+
+Resume/Work History
+Attach your updated resume in the Resume/Cover Letter section of the application. The attached resume file should include your name.   AND   
+Complete the Job History/Work Experience portion of your Workday profile.  
+
+Cover Letter
+Attach your cover letter (not to exceed two pages) in the Resume/Cover Letter section of the application. The attached cover letter file should include your name. 
+In the body of your cover letter, please include responses to all Requested Skills and Attributes listed below.  
+Address the cover letter “To the Hiring Manager.” 
+
+Failure to follow these above points may result in rejection of your application.
+All application materials will be evaluated for consistency of information, and your letter will be evaluated for grammar, spelling, punctuation, and language use in addition to demonstrated experience.
+
+The application deadline is 11:59 p.m. on the date listed above.
+
+
+
+
+
+
+
+
+-
+William C. Newman Portland, OR william@wphoto.co | (541) 441-4272 LinkedIn | Portfolio
+July 7, 2025
+Oregon State Police Human Resources Division 3565 Trelstad Ave SE Salem, OR 97317
+RE: Information Systems Specialist 6 (REQ-183129)
+Dear Hiring Committee,
+I am writing to express my interest in the Information Systems Specialist 6 position (underfill eligible for ISS5) with the Oregon State Police. I meet and exceed the minimum qualifications for this role through a demonstrated history of advanced Microsoft Exchange and Active Directory administration, as well as enterprise security, endpoint management, and high-level systems coordination. My technical leadership spans both government agencies and private sector engagements with Nike, Apple, Rare Beauty, and Oregon Health & Human Services.
+In my most recent role at Carolyn W. Miller, P.C., I served as Systems Administrator overseeing the deployment and administration of Windows 11 workstations, Group Policy enforcement, and secure software distribution using Active Directory-integrated imaging and PowerShell automation. I led the full implementation of LEAP software—coordinating server-side migration, database provisioning, and Outlook integration—while improving endpoint protection through SentinelOne deployment, WatchGuard firewall configuration, and FortiClient VPN with certificate-based authentication. These projects directly contributed to operational uptime, user productivity, and system security posture across multiple office sites.
+While contracting for Oregon Health & Human Services, I developed ADA-compliant, mobile-first SharePoint infrastructure and supported a complete digital transformation of legacy content systems. Using Asana, Figma, InDesign, and Visual Studio Code, I redesigned public-facing interfaces to align with WCAG standards and implemented sustainable knowledge management systems within SharePoint, improving inter-agency collaboration and access to critical services.
+During my tenure with Outform, I led cross-functional teams in managing high-visibility technical programs for clients including Intel, Samsung, ASUS, and Bose. This included Linux-based server management, Agile product sprint planning in Jira, and integrated BrightSign scripting for digital media signage systems deployed across over 800 retail locations. These large-scale rollouts required vendor coordination, QA scripting, and risk mitigation strategies under tight deadlines and complex technical environments.
+I have demonstrated consistent success managing workloads in high-demand settings using tools such as Wrike, Jira, Confluence, Asana, Smartsheets, and Microsoft 365 admin portals. My analytical skills are complemented by strong documentation practices and vendor coordination, including negotiating SLA coverage and ensuring software license compliance. Whether in a legal, government, or enterprise context, I prioritize enforceable access control, log monitoring, backup routines, and network segmentation to reduce vulnerabilities and ensure business continuity.
+In addition to technical proficiency, I bring communication, leadership, and user support strengths. I have provided Tier 1 and Tier 2 support, resolved complex Outlook PST corruption issues, led knowledge base documentation efforts, and successfully onboarded non-technical users to new platforms.
+My qualifications align directly with your preferred skills, including:
+Hands-on Microsoft Exchange and Active Directory configuration 
+Experience implementing eDiscovery-supportive documentation systems 
+Familiarity with Microsoft 365 security best practices 
+Strong analytical problem-solving in varied IT ecosystems 
+Demonstrated ability to prioritize workloads and meet evolving agency needs 
+I am confident that my background in enterprise systems administration, digital content management, and scalable infrastructure support would be a valuable asset to the Oregon State Police IT team. I welcome the opportunity to contribute to your mission and uphold your agency’s operational security and technological resilience.
+Thank you for considering my application. I look forward to the opportunity to discuss how my experience may support the objectives of the Oregon State Police.
+Sincerely, William C. Newman william@wphoto.co (541) 441-4272
+
+
+-
+
+
+-
+
+
+
+-
+
+
+
+-
+
+
+
+
+
+￼
+￼

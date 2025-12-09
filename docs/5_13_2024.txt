@@ -1,0 +1,429 @@
+Title: 5/13/2024Created: 2024-05-13 4:30:54 AMModified: 2024-05-15 10:38:54 AM--------------------------------------------------5/13/2024
+
+
+Today is Mon, May 13
+
+🏖 The Weather Will Be
+🌤The weather is currently: 55.652°F
+🔥High: 70.088°F
+❄️Low:  50.972°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Podcast chapters in HyperCatcher
+Complete grandmas secret photos
+Clean up house
+threshold  candle repurchase
+Configure Jellyfin library
+Resume and apply to 100 real jobs this week.
+Futureme.org
+Complete taxes
+Change car insurance
+Drive out of house
+Soon to watch battery replacement
+Envoy SSD enclosure
+
+￼
+
+It is early morning right now and I am writing in this on the keyboard. With text.  It is ok.  I am up early around 3:30 I fell asleep last night around 11 I think I was tired from a long day.  I did not see the aurora and that will be ok. 
+
+I am getting sleepy again. It is just after 5 am here now.  
+
+I want my spring to go well and be fun.  It is sometimes. But now I am tired
+
+I am rendering transcript from yesterday. 
+
+
+
+
+## what does BILLY Know? 
+
+`this is just a doc. but what is in the journal that is valuable. `
+
+!getbetter
+#really
+* all 
+* this 
+* work 
+
+-
+
+
+ChatGPT
+Outline of the Provided Text
+Paragraph 1: Morning Routine and Job Applications
+Key Idea: Morning activities and job applications.
+Summary:
+a. Recording time and place: 10:40 a.m. on May 13, 2024.
+b. Plans to leave the house for breakfast and daily errands.
+c. Recently replied to a recruiter about a Starbucks position.
+d. Considering other job opportunities at eBay and a web production associate role.
+Details:
+The Starbucks job is a full-time AEM asset editor with a high salary.
+The eBay job in San Jose offers $37 an hour.
+The web production associate role pays $35 an hour on contract.
+Need to improve skills and update the resume with media and project management certifications.
+Paragraph 2: Email and Resume Configuration
+Key Idea: Email configuration and resume updates.
+Summary:
+a. Configuring email addresses and signatures.
+b. Updating resume details for job applications.
+c. Need to align contact information across platforms.
+Details:
+Switching names and aligning email addresses.
+Creating a website that links correctly.
+Considering building a simple Hugo site or using WordPress.
+Paragraph 3: Website Development and Backup
+Key Idea: Website development tasks.
+Summary:
+a. Front-end development on personal website.
+b. Creating backups and making edits.
+Details:
+Removing unused items from the website.
+Making another backup before editing.
+Paragraph 4: Email Application and Configuration
+Key Idea: Email application usage.
+Summary:
+a. Using MailMate for email management.
+b. Debating overconfiguration issues.
+Details:
+Considering whether to stick with Apple Mail.
+Simplifying note-taking apps similar to using Apple Notes.
+Paragraph 5: Domain and Email Management
+Key Idea: Domain management and email addresses.
+Summary:
+a. Deciding between different domain names.
+b. Benefits of self-hosted services.
+Details:
+Switching email addresses frequently.
+Importance of having consistent contact information.
+Paragraph 6: Social Media and Online Presence
+Key Idea: Managing online presence.
+Summary:
+a. Reducing social media usage.
+b. Managing self-hosted services.
+Details:
+Deleting some social media accounts.
+Keeping Instagram mostly intact but being selective.
+Paragraph 7: Daily Activities and Fatigue
+Key Idea: Daily activities and managing energy.
+Summary:
+a. Reflecting on the previous day’s activities.
+b. Aiming to be more productive.
+Details:
+Feeling tired in the afternoon.
+Planning more productive tasks and outings.
+Paragraph 8: Email Responses and Job Applications
+Key Idea: Email responses and job follow-ups.
+Summary:
+a. Replying to emails and job applications.
+b. Reflecting on interactions with recruiters.
+Details:
+Responded to recruiters from LinkedIn.
+Updating and sending out resumes.
+Paragraph 9: Interaction with Family
+Key Idea: Family interactions and emotions.
+Summary:
+a. Reflecting on Mother's Day interactions.
+b. Managing emotional responses.
+Details:
+Conversations with the mother didn’t go well.
+Balancing expectations and emotional reactions.
+Paragraph 10: Plans for the Day and Housekeeping
+Key Idea: Daily plans and household tasks.
+Summary:
+a. Planning outings and household chores.
+b. Utilizing the Ninja air fryer.
+Details:
+Considering a camping trip.
+Trying to cook more meals at home using the air fryer.
+Enhanced and Reordered Text
+1. Morning Routine and Job Applications
+Recording time and place: 10:40 a.m. on May 13, 2024.
+Plans to leave the house: Intend to go for breakfast and run errands.
+Job applications:
+Replied to Amy Beth for a Starbucks position as a full-time AEM asset editor.
+Considering eBay position in San Jose ($37/hr).
+Web production associate role ($35/hr contract).
+Skill improvements: Need to update resume with media and project management certifications.
+2. Email and Resume Configuration
+Email and signature alignment: Switching names and ensuring consistency across platforms.
+Resume updates: Aligning contact information and considering building a simple Hugo site or using WordPress.
+3. Website Development and Backup
+Front-end development tasks: Removing unused items from the personal website.
+Creating backups: Ensuring website edits are backed up.
+4. Email Application and Configuration
+Using MailMate: Managing emails and debating overconfiguration issues.
+Simplifying note-taking: Considering sticking with Apple Notes for simplicity.
+5. Domain and Email Management
+Choosing domain names: Debating between different domain names and the importance of consistent contact information.
+Self-hosted services: Benefits and considerations.
+6. Social Media and Online Presence
+Reducing social media usage: Deleting some accounts but keeping Instagram mostly intact.
+Managing online presence: Being selective about connections.
+7. Daily Activities and Fatigue
+Reflecting on previous day: Feeling tired and aiming for more productivity.
+Planning productive tasks: Scheduling more outings and activities.
+8. Email Responses and Job Applications
+Replying to emails: Interactions with recruiters and updating resumes.
+Following up on job applications: Responding to LinkedIn recruiters.
+9. Interaction with Family
+Mother’s Day reflections: Conversations didn’t go well, managing emotional responses.
+Balancing expectations: Understanding and tolerating emotional reactions.
+10. Plans for the Day and Housekeeping
+Outings and chores: Considering camping trips and utilizing the Ninja air fryer.
+Cooking at home: Trying to cook more meals and clean the house.
+
+
+
+Yes, I understand what to do. Here are the summarized points and actionable tasks based on the text provided:
+
+### Summary:
+📝 I recorded my activities at 10:40 a.m. on May 13, 2024.  
+🍳 I plan to leave the house for breakfast and other errands.  
+💼 I applied for a Starbucks AEM asset editor position and considered other job opportunities.  
+📧 I need to update my email configurations and resume details.  
+🌐 I am working on front-end development for my personal website and making backups.  
+📬 I am using MailMate for email management but debating overconfiguration.  
+📛 I am deciding between different domain names for consistency.  
+📉 I am reducing my social media presence and managing online accounts.  
+🚶‍♂️ I reflected on my daily activities and felt tired, aiming for more productivity.  
+👩‍👦 I had a difficult conversation with my mom on Mother's Day and am managing my emotional responses.
+
+### Action Items:
+1 📅 Leave the house to get breakfast and run errands.
+2 🔍 Look into the skills needed for the Starbucks AEM asset editor position.
+3 💼 Consider applying for the eBay job in San Jose.
+4 📄 Update resume with media and project management certifications.
+5 📧 Align contact information across all email addresses.
+6 🖥️ Create a simple Hugo site or WordPress site for portfolio.
+7 💾 Remove unused items from the personal website.
+8 📂 Create another backup of the website before editing.
+9 📧 Configure MailMate for email management.
+10 📝 Stick with Apple Notes for simplicity in note-taking.
+11 📛 Decide between the wmp.app and wphoto.co domain names.
+12 📧 Ensure consistent email addresses across platforms.
+13 📉 Delete unnecessary social media accounts.
+14 📸 Keep Instagram mostly intact but be selective about connections.
+15 🔄 Reflect on the previous day's activities to identify areas for improvement.
+16 🏃 Plan productive tasks and outings to stay active.
+17 📧 Respond to LinkedIn recruiters regarding job applications.
+18 📄 Update and send out resumes to potential employers.
+19 👩‍👦 Balance expectations and manage emotional responses during family interactions.
+20 🏕️ Plan a camping trip for upcoming Labor Day.
+21 🌞 Try to spend more time outside and tan.
+22 🍳 Cook more meals at home using the Ninja air fryer.
+23 🔄 Clean and test the Ninja air fryer.
+24 📝 Research air fryer recipes to use it effectively.
+25 🚗 Plan to drive to Bend for a brake job on the truck.
+26 📅 Schedule daily trips to Bend starting in June.
+27 💬 Reply to technical writer email.
+28 📝 Continue working on resume updates.
+29 🛠️ Fix overconfiguration issues with email accounts.
+30 📧 Set up email signature for the WMP account.
+31 🌮 Walk to the taco truck for lunch.
+32 💻 Log into BlueHost and configure IMAP settings.
+33 📧 Try out Alpine terminal email program.
+34 📨 Revert to Thunderbird and Rainloop for simpler email management.
+35 📧 Set up email signatures for all accounts.
+36 📉 Consider reducing online presence further by deleting old accounts.
+37 🛠️ Continue front-end web development on the personal website.
+38 📝 Make a list of all online accounts for better management.
+39 📂 Create backups for all important files and projects.
+40 🛠️ Update website with current projects and information.
+41 📧 Send follow-up emails to recruiters.
+42 📝 Schedule breaks to avoid afternoon fatigue.
+43 📝 Plan and organize daily activities for better productivity.
+44 📧 Create a standard email template for job applications.
+45 📧 Respond to Amy Beth about the Starbucks position.
+46 📄 Review and edit the resume for specific job applications.
+47 🏃 Plan outdoor activities to stay active and energized.
+48 📛 Review and update all online profiles with current information.
+49 📉 Limit time spent on social media to focus on productive tasks.
+50 📝 Plan a weekly review to track progress and adjust plans.
+-
+
+
+
+
+
+Revised and Organized Text
+🌅 Morning Routine and Daily Plans:
+Today, I recorded my activities at 10:40 a.m. and felt ready to start the day. I planned to leave the house for breakfast and to complete some errands. Addressing various job applications is also on my agenda. I recently applied for a full-time AEM asset editor position at Starbucks, which offers a competitive salary. Although I lack some of the required skills, I’m determined to improve them.
+💼 Job Opportunities and Skill Development:
+Aside from the Starbucks role, I am considering other job opportunities, such as a $37/hour position at eBay in San Jose and a web production associate role at $35/hour on a contract basis. To improve my chances, I need to update my resume with media and project management certifications. These updates will enhance my qualifications and better align with the job requirements.
+📧 Email Configuration and Resume Updates:
+I need to streamline my email configurations and ensure my resume details are up-to-date. Consistency across my contact information is crucial to avoid confusion. I am also contemplating creating a simple Hugo or WordPress site to present my portfolio professionally.
+🌐 Website Development and Maintenance:
+Working on my personal website is a priority. I aim to improve its front-end development, create backups, and remove unused items. This organized approach ensures that my site remains functional and updated, reflecting my current projects and skills.
+📬 Email Management and Simplification:
+Using MailMate for email management, I am cautious about overconfiguring. Considering whether to stick with Apple Mail, I recognize the importance of simplicity. Adopting a straightforward approach with tools like Apple Notes for note-taking might also help me stay organized.
+📛 Domain and Email Address Consistency:
+Choosing between different domain names, such as wmp.app and wphoto.co, is essential for maintaining consistency. A stable and consistent email address across platforms will prevent confusion and ensure professional communication.
+📉 Managing Online Presence:
+To streamline my online presence, I am reducing my social media usage. While keeping my Instagram mostly intact, I’ll be more selective about connections. Deleting some accounts will help reduce my digital footprint and enhance my online privacy.
+🏃‍♂️ Daily Activities and Productivity:
+Reflecting on yesterday’s activities, I realized I felt tired and unproductive in the afternoon. Today, I aim to stay more active and plan productive tasks and outings. This approach should help me maintain higher energy levels and achieve my goals.
+📧 Responding to Job Applications:
+I have been actively responding to LinkedIn recruiters and updating my resumes for various job applications. Following up on these opportunities is essential to secure a suitable job. Keeping track of my communications ensures that I stay on top of potential offers and don’t miss out on any opportunities.
+👩‍👦 Family Interactions and Emotional Management:
+Mother’s Day was challenging as conversations with my mom didn’t go well. Managing my emotional responses and balancing expectations are vital for maintaining healthier relationships. Understanding the need for emotional tolerance helps me navigate family interactions more effectively.
+🏕️ Future Plans and Household Tasks:
+Planning a camping trip for Labor Day is an exciting prospect. Meanwhile, I’m focusing on household chores and trying to utilize the Ninja air fryer for cooking meals at home. Spending more time outdoors and keeping the house clean are priorities for maintaining a balanced and fulfilling lifestyle.
+-
+
+---
+
+This morning at 10:40 a.m. on May 13, 2024, I recorded my activities while sitting at my desk. I felt ready to start the day, planning to leave the house for breakfast and complete some errands. Addressing various job applications is also on my agenda. Recently, I applied for a full-time AEM asset editor position at Starbucks, which offers a competitive salary. Although I lack some of the required skills, I’m determined to improve them.
+
+Aside from the Starbucks role, I am considering other job opportunities, such as a $37/hour position at eBay in San Jose and a web production associate role at $35/hour on a contract basis. To improve my chances, I need to update my resume with media and project management certifications. These updates will enhance my qualifications and better align with the job requirements.
+
+To streamline my job applications, I need to align my email configurations and ensure my resume details are up-to-date. Consistency across my contact information is crucial to avoid confusion. I'm also contemplating creating a simple Hugo or WordPress site to present my portfolio professionally.
+
+Working on my personal website is a priority. I aim to improve its front-end development, create backups, and remove unused items. This organized approach ensures that my site remains functional and updated, reflecting my current projects and skills.
+
+Currently, I'm using MailMate for email management, but I'm cautious about overconfiguring. Considering whether to stick with Apple Mail, I recognize the importance of simplicity. Using straightforward tools like Apple Notes for note-taking might also help me stay organized.
+
+Choosing between different domain names, such as wmp.app and wphoto.co, is essential for maintaining consistency. A stable and consistent email address across platforms will prevent confusion and ensure professional communication.
+
+To streamline my online presence, I'm reducing my social media usage. While keeping my Instagram mostly intact, I'll be more selective about connections. Deleting some accounts will help reduce my digital footprint and enhance my online privacy.
+
+Reflecting on yesterday’s activities, I realized I felt tired and unproductive in the afternoon. Today, I aim to stay more active and plan productive tasks and outings. This approach should help me maintain higher energy levels and achieve my goals.
+
+I've been actively responding to LinkedIn recruiters and updating my resumes for various job applications. Following up on these opportunities is essential to secure a suitable job. Keeping track of my communications ensures that I stay on top of potential offers and don’t miss out on any opportunities.
+
+Mother’s Day was challenging as conversations with my mom didn’t go well. Managing my emotional responses and balancing expectations are vital for maintaining healthier relationships. Understanding the need for emotional tolerance helps me navigate family interactions more effectively.
+
+Planning a camping trip for Labor Day is an exciting prospect. Meanwhile, I’m focusing on household chores and trying to utilize the Ninja air fryer for cooking meals at home. Spending more time outdoors and keeping the house clean are priorities for maintaining a balanced and fulfilling lifestyle.
+
+---
+
+
+I'm recording this morning at 10:40 a.m. It is May 13, 2024, and I'm sitting at my desk in the chair. I'm planning to leave the house soon to get breakfast and run some errands. This morning, I've been sorting out some configuration issues and replied to a recruiter named Amy Beth regarding a full-time AEM asset editor position at Starbucks. The job involves creating menu boards and offers a high salary. Although I lack some of the necessary skills, I should definitely explore this opportunity.
+I also came across another job for eBay in San Jose, California, paying $37 an hour. It would be challenging to make it work logistically. Another option is a web production associate role on a contract basis, offering $35 an hour. These positions are promising, so I need to focus on these types of gigs, incorporating media direction and front-end web development. Additionally, it might be beneficial to highlight any Azure or AWS project management certifications I have.
+Throughout the day, I plan to organize and simplify my tasks. This morning, I made some progress on my resume, although it’s been slow and somewhat confusing. I need to ensure that all my contact information is consistent—every email address, signature, and phone number should align. For instance, using "william wmp.app" as my email handle and linking it to a professional-looking site would be ideal.
+Beyond that, I'm considering setting up a WordPress or Hugo site to improve my online presence. I also need to make some front-end development updates to my Billy Newman Photo website. I'll back up my current content and make necessary edits to improve its functionality.
+
+As I sit here at my desk, typing in my password, I’ve just finished making my coffee. I'm planning to review my resume and configuration files for a few minutes. I also want to check my email and email signature. I've been experimenting with MailMate, an email application for Mac, which seems decent and similar to Apple Mail. However, I'm hesitant to make major changes to my configuration right now.
+I’ve been contemplating whether to use "wmp.app" or "wphoto.co" for my email address. Over-configuration can be frustrating, and it’s probably better to stick with one stable email address. Additionally, I'm considering moving away from various services, preferring self-hosted or self-developed solutions. This process involves switching out old services for new ones and sometimes deleting outdated content.
+Yesterday was a productive day, although I got tired in the afternoon and didn’t accomplish much. Today, I want to ensure I stay active. I have some tasks related to my truck, such as checking the brakes. I plan to drive around town and be more productive, rather than just walking around and taking notes. The weather is nice, and I should make the most of it—perhaps even drive to Bend.
+
+
+I'm planning to drive to Bend to get my brakes checked and spend the day there. I should make this a regular activity, especially from June onwards. No important emails this morning, but I did come across one for a technical writer position. I need to send a response to that.
+
+Yesterday was quite busy. I woke up at 3:30 a.m., drank some water, and rendered my transcript. I spent some time on my computer clearing out emails and getting the easy apply configuration set up again. After a brief nap, I woke up at 7:30, sent some messages, and had some ruminating thoughts. I drank more water, took vitamins, and showered around 8:30. By 9:30, I was dressed and checked Instagram and LinkedIn, responding to recruiters. I also edited my resume and sent it to Amy Beth for the Starbucks AEM position, but my resume wasn't quite right for it yet. I need to refine it further.
+
+Later, I responded to a web production manager email and hoped for a call about that. At 11:30, I took a walk on 23rd Street, went to Barista Coffee, and messaged Ren, who was in Florence or Rome and flying back that day. Around noon, I walked back from Barista Coffee and stopped at Pine State for breakfast. Afterward, I returned home to rest and did some computer work, including listening to This Week in Tech.
+
+By 2:30, I was back at the computer, replying to emails and logging into BlueHost to configure the IMAP settings for my WMP account. I also checked out Alpine, a terminal email program, but realized it was overkill. Instead, I stuck with Thunderbird, Rainloop, MailMate, and Mail, despite the over-configuration.
+
+At 4 p.m., I set up my email signature for the WMP account and by 4:30, I was tired and hungry. I walked to the taco truck around 5 p.m., got a new taco dish, and ate it with guacamole at home. By 7:30, I was feeling very tired and took a solid nap at 8 p.m., waking up briefly around 9 p.m. but falling back asleep soon after. I woke up today around 6 a.m., hoping for a reset.
+
+I'm definitely tired and need to be more active. Yesterday, I only took one serious walk, which isn't enough for such a nice day. Today, I plan to be outside more and avoid spending too much time on unproductive activities. My calendar hasn't been very helpful in tracking or accomplishing important tasks, so I might rethink how I use it.
+
+I also reflected on family matters, especially since it was Mother's Day. I talked to my mom, but it didn't go as well as I'd hoped. I need to manage my expectations and approach our interactions with a lighter, more strategic mindset rather than hostility. It's important to have fun with her while she's still around and not get caught up in conflicts.
+
+
+
+But it's the same with my friends. When I told them, "Hey, I'm not coddling you. You've got something going on. Don't do this," it was good for me. They understood and gave me space. With my mom, it's a different story. I get that it's Mother's Day, and she often doesn’t know what she's doing or saying. She's a troubled person, getting older and more confused. Sometimes I have to tell her, "No, that's ridiculous. I wouldn’t do that." I need to understand that I have the support to tolerate these emotional reactions.
+
+I really need to clean the house and get organized. I need to help myself and get my things together so I can drive out to the Owyhees or go camping on 395. Labor Day is coming up, and I should plan something—maybe camping or going to a show. I should make the most of summer and try to tan today, getting some sun.
+
+For now, I'm thinking of going for a walk and maybe getting breakfast, but I also need to be home more. I should cook and do some meal planning. I want to clean up and use the Ninja air fryer I picked up off the street. I'll clean it and try it out with some chicken or other foods. I need to find some air fryer recipes since I'm not sure how to use it yet.
+
+Today, I want to spend a lot of time outside. Maybe I can work from my car or truck or get a brake job done on my truck. We'll see if any of that happens. Anyway, I'm heading out now. Bye.
+
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+-
+
+---
+
+I'm recording this morning at 10 40 a.m. It is May 13, 2024 and I am sitting at my desk in the chair.  I'm going to leave the house. I want to leave the room. I want to go get a breakfast. I want to go  do some stuff for the day. I have just been trying to sort out some configuration stuff and I just  replied to a recruiter named Amy Beth for a really good position at Starbucks for a full-time AEM  asset editor to make like menu boards for Starbucks. It pays a lot of money. I don't have  really the skills needed for that but I should definitely look into that. I mean my goodness  that I'm looking at another one here for well that was a job in for eBay at in California in  San Jose and it's like 37 an hour so it'd be kind of tough to make it all work out and then this one  was like a web a web production associate for like 35 bucks an hour on contract.  So those are pretty good. So I need to like really tune in and go for those kind of gigs with like  a little bit of the media stuff tossed in there a lot you know so it's like web and media direction  on every job in some way you know it's like a web front end media direction at every job  and maybe like some of this like Azure AWS project management certification stuff I should kind of  like just throw out there as like hey I got I've got this from way back sort of a thing. So I need  to make sure that I probably make those kind of updates but I think that that's kind of good.  I'm going to try and sort of arrange and simplify a little bit through the day if I can. Trying to  use like a couple different things but yeah it was good getting that little bit done on the  well I get a little bit of  the work I guess I'd have with rebuilding my resume sorted it's just pretty slow it's kind of silly and  it's still kind of confused so I need to like just switch the names over now so every every email  address every signature every phone number all kind of lines up it's william william or william  wmp.app and the email address is w okay and then it links to a site that looks like it's supposed  to and shows up the way it's supposed to that would be good to do and then  beyond that what am I looking for  yeah maybe I can get a wordpress or like a simple hugo site or something in there and then  get those links edited so they're showing up the cool way but I was noticing how much  front end development stuff I need to do on the billy newman photo website and really I think  I'm just going to try and like pull a bunch of those items that I'm not using correctly off to  a separate page it's good that I have that backup I'm going to make another backup  and then I'm going to make some edits and see how it works
+
+
+
+What? I'm sitting here at my desk and I'm typing in my password. I've just finished  making my coffee and I'm opening up some stuff. I was gonna try and look at my  resume for a minute. At least like one minute maybe that configuration file and  I was gonna try and look at my email and email signature. I was trying to mess with  MailMate. This like email application for Mac it's seemed okay. Seems like a good  side email program. It's a lot like Apple Mail really which is kind of one thing  I'm like oh maybe I shouldn't really shift around a lot of over configuration  right now if I don't need to. So that's one thing I was kind of thinking about  like maybe I should just keep with you know like the same thing with notes right  it's like you know just basic people use Apple Notes sort of mid people use every  combination of note taking apps and then the smartest people use Apple  Notes because it's just kind of like back to the simplest thing you have there now.  So that's something that I'm trying to play out a little bit more.  Going through my emails right now.  [  mechanical contractors]  I know I've been kind of going back and forth on the  should it be the wmp.app or should it be wphoto.co  There's reasons for both I'm sure. But again it's this thing like over  configuration where it's like why should I have an email address change every  couple months you know like shouldn't like one email address be good enough to  start.  So you know probably it seems like it's been like that for a long time but also  like the process of trying to move away from like different services I like  having some of my own self-hosted services or you know some of my own  self-developed services that sort of thing. So I like doing that I like kind  of changing things out with the old and with some new stuff. I like kind of  switching over. I think it's been kind of nice or interesting and try to move  over some more things across the internet for myself or delete some stuff. I was  thinking about like deleting some surface area on the internet too. I probably did  the right thing by like pulling out a bunch of social media stuff and I think  I might do that with some some other things too. Probably leave most of my  Instagram account intact but I'd like to maybe switch over to a different account  altogether and then be really particular about why or who is added to it.  Yesterday was a good day but I was noticing that I got tired in the afternoon  I didn't really seem to get much done. So I want to try and watch that today. I want  to really get out and I needed to like do some stuff with my truck right. So I need  to make sure that my you know I'm like okay I gotta go to the place check out my  brakes or go through town and do something. I just need to be doing stuff  today and it shouldn't just be like walk around and take notes or something. It  just seems like a little too much of a waste and it's nice out now I should be  on the road. I should drive to Bend. 
+
+Get my brakes with drive to Bend and hang out  there for a day. I should be doing that like every day the next week and  definitely like every day from June on.  So no important emails really.  Check out this one. Technical writer.  I mean uh send a thing over to him I guess.  Trying to reply to this guy.  [Silence]  [Silence]  [Silence]  [Silence]  [Silence]  [Silence]  [Silence]  [Silence]  Nice.  I just think maybe I sent it from the wrong one.  No, seems right.  The B&N address sent it? Okay so on my calendar.  [Silence]  Yesterday what was there? I woke up at 3 30 in the morning, drank some water, I  rendered my transcript, I was on my computer for a few, I cleared out my email.  This was all yesterday stuff and I got the easy apply config set up and running  again. I slept 6 a.m. 6 30 7 a.m. I woke up at 7 30, sent some messages but I had  some like kind of ruminating thoughts. I drank some water, had some vitamins, I got  in the shower at 8 30. By 9 I was 9 30 I was getting dressed. I checked my  Instagram, responded to some LinkedIn recruiters. So then I had to edit my resume and  set it out to Amy Beth, a recruiter for the Starbucks AM thing but that kind of  went nowhere and my resume isn't really built for that well enough yet. So I got  to I got to break all that stuff down in those spots and I need to get that done.  And I responded to a web production manager email that I sent, maybe I'll get  a call about that today. At 11 30 I was on a walk on 23rd Street. I went over to  Barista Coffee and I sat and drank outside,  messaged Ren who was in Florence or Rome  and I think it's flying back today. Then at noon I was walking back from Barista  Coffee and I was stopping into Pine State for breakfast. I did that at 12 30  and then at 1 o'clock I don't know, I think I went back home here and rested  for a bit. I think I did some computer stuff at 1 30 and rested for a bit. Then at 2  o'clock this was at home reset computer work listening to This Week in Tech. At 2  30 it says I was at the computer. I did some email replies. I logged into Blue  Host. I was trying to do some kind of afternoon front-end web development stuff.  So at 2 30 I was at the computer. Yeah, I logged into Blue Host. I was configuring  the IMAP stuff on the WMP account or like the WilliamW@WMP.APP and then  at 3 30 in the afternoon I was trying to check out Alpine, that like that terminal  email program but then I was, I halted myself because it was clearly useless  over configuration. So I went back to looking at Thunderbird and Rainloop and  MailMate and Mail which I'm all over configuring with multiple email accounts.  So I didn't fix my over configuration problem. Then at 4 p.m. 
+
+I got my email  signature set up for the WMP account, short link account. And at 4 30 I was tired and  hungry. After getting my email set up I walked over to the taco truck at about  five o'clock. I got that new taco dish they had, that like steamed layered one  and brought it home and ate it with guacamole.  And then definitely got pretty tired at like 7 7 30 it seemed like and then I was  definitely napping at 8 o'clock  at 8 30. That was a pretty solid nap too.  Let's see, yeah that was up for a second at like 9 o'clock. But then I fell back  asleep.  Yeah so I fell asleep like way early and hard like 8 o'clock or something like  that and I woke up at 6 or something today. So let's hope it's a reset you know.  Definitely tired. Maybe it's like walking around or something but I didn't even like  really walk that far yesterday. I think I only did like one serious walk yesterday.  So that's certainly not enough for as nice as it was. I need to be outside like  all day today. And I need to like stop doing probably all of this stuff. It seems  like the calendar doesn't help me do anything. It seems like it doesn't help  me track anything for any important reason or get anything or save me money.  Or feel more free or have more openness to what I get to do. And it's not like  more productively assembling where I'm going next either.  I was singing about like um...  like family stuff. It was Mother's Day and Sunday. I talked to my mom. It was okay  but it kind of didn't really go that well. A lot of that was her thing so I'm kind  of letting that be like her thing. But definitely like the part of it that's  mine is like what I attach to. And like what I don't understand how to flow with.  And so like too much of this is like going against the flow. So I want to have  like fun with my mom. And I probably could be a person that has fun with my mom  while she's around still. But like having like any expectations against the flow  of what will really happen is like not accurate to do. I should think of it like  more like a like a communications trap that I need to like have a strategy out  of. More than just like hostility which I think is like a lot of what it is. It's  just like no stop. You're like this is over. Kind of like mean stuff. And so a  lot of it probably needs to be like a lighter type of thing. 
+
+But it's like my  friends too when I was like hey no you're I'm not coddling you. You got something  going on. Don't do this. That was good for me with them because they're out. And then probably  with my mom it's a weird thing you know. But I also do understand it's like it's  Mother's Day. She doesn't know what she's doing. She doesn't know what to say. She  doesn't understand what she's talking about.  She's a troubled person who's getting older and she's confused a lot of the  time. So a lot of time yes you do have to just say like no that's ridiculous I  wouldn't do that.  And I need probably to understand like I have the support to just tolerate those  emotional reactions and stuff.  Yeah so.  I need to clean through the house really to just configure myself out of where I've  been. I need to like you know help myself I guess is kind of what I mean. I should  get my things together so I can drive out to the Oahu's or go out to 395 and go  camping or something like that. But I need to like get my things together. I want to  try and get my camping stuff set up or my traveling stuff set up. I think Labor Day  is coming up so I should go do something for that. Maybe I can go camping. Maybe I  can go to a show or something like that. I should definitely be out doing  summertime as hard as I can. I should try and tan today too. Try and go out and get some  sun. That might be fun. So for now I'm gonna try and leave and walk and maybe get  breakfast but also maybe not. I don't know I need to be at home more. I need to try  and cook some stuff here at the house and do some meal planning stuff. I want to try  and clean and work with that Ninja air fryer that I got. I picked it up off the  streets and brought it home. I'm gonna clean it up and try it out with some  stuff. See if it works good. Maybe I've got chicken. I've got some other foods and  stuff but yeah I'll try and like look at some air fryer recipes for how to use it  even. I'm not even really sure how to like use a deal so I'm gonna try and do some  air fryer stuff. See if I can get some more of that but I'm gonna try and spend some  time outside today. That's like a big part of the outside office today. So if I can do  that or if I can be in my car or truck somewhere or get to a place to do like a  brake job for my my my truck that'd be cool. So we'll see that some of that stuff  can happen but anyway other than that I'm gonna go. Bye.
+
+
+is a technical project manager digital creative director in the Pacific Northwest 
+w@wnp.app 
+https://wnp.app 
+https://www.linkedin.com/in/williamnewmanphoto/

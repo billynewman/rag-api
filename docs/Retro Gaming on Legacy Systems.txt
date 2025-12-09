@@ -1,0 +1,2 @@
+Title: Retro Gaming on Legacy SystemsCreated: 2025-04-26 12:32:20 PMModified: 2025-04-26 12:32:20 PM--------------------------------------------------Retro Gaming on Legacy Systems  
+Wrestling with a Windows XP gaming laptop’s loud fans and sluggish design, I pondered dual-booting Linux or installing Windows 7 to play Age of Empires. Retrocomputing offers unique nostalgic engagement but demands technical trade-offs. Prioritizing simplicity versus authenticity shapes restoration strategies. #Date: 2025-05-25 #Priority: Low #retrocomputing #gaming #XP 

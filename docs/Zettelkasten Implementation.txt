@@ -1,0 +1,2 @@
+Title: Zettelkasten ImplementationCreated: 2025-04-18 9:34:06 PMModified: 2025-04-18 9:34:06 PM--------------------------------------------------Zettelkasten Implementation
+Exploring AI-assisted tagging and categorization for building knowledge base in Notion or Obsidian. **Date:** 2025-01-22 **Priority:** Medium #PKM #organization #AI 

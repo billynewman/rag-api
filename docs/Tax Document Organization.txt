@@ -1,0 +1,2 @@
+Title: Tax Document OrganizationCreated: 2025-04-18 9:33:47 PMModified: 2025-04-18 9:33:47 PM--------------------------------------------------Tax Document Organization 
+Create 2025 tax folder for forms from multiple sources: unemployment, HHS, Marion County, Williams Sonoma, Kforce, crypto transactions. Handle incorrect W-2 issue. **Date:** 2025-02-26 **Priority:** High #taxes #documentation #organization #compliance 

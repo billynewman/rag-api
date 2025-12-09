@@ -1,0 +1,102 @@
+Title: 8-12Created: 2025-08-12 8:05:47 AMModified: 2025-08-13 4:16:21 PM--------------------------------------------------8-12
+
+
+Today is Wed, Aug 13
+
+🏖 The Weather Will Be
+🌤The weather is currently: 86°F
+🔥High: 85°F
+❄️Low:  63°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+Wedding photo edit
+Law office vpn exit node. 
+
+
+
+
+8:10 AM. I am walking back from barista coffee. Need to photo edit. Need to send Joanna a message. Need to set up Tailscale.
+Another 96 today. Hot. Used to be fine with this when I was young. Go to the fair and 110. Dry heat versus humidity.
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+-
+
+
+
+
+
+
+
+
+
+-
+
+
+
+
+
+
+
+
+-
+
+
+
+
+
+
+-
+
+
+
+
+
+//////////
+
+
+
+
+
+
+
+
+
+
+
+￼
+Hi Joanna, good morning. Thank you so much for getting back to me on Friday. I’m sorry I didn’t reach out to you again Monday. I was trying to troubleshoot the VPN.  Yesterday I sent over an invite to set up an account with a program called Tailscale. I know this is an accounting software. We will use to operate the VPN. You should be able to set up your new account with your email address and the Microsoft outlook exchange account option. Then you will download the Tailscale software to your computer. Then once it is active on your computer, we will create the tunnel and we can test the VPN with an exit node so that your traffic from your laptop to the office computers in Oregon will be encrypted the whole route.

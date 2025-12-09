@@ -1,0 +1,416 @@
+Title: 5-17-2024Created: 2024-05-17 5:42:09 PMModified: 2024-05-27 1:25:15 PM--------------------------------------------------5-17-2024
+
+
+Today is Fri, May 17
+
+🏖 The Weather Will Be
+🌤The weather is currently: 62.06°F
+🔥High: 65.444°F
+❄️Low:  46.328°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Resume and apply to 100 real jobs this week.
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+New Reminder
+
+-
+
+
+
+
+
+
+
+
+Key Ideas and Summaries
+Work Environment and Tools
+Reviewing Trillium Notes and VS Code on Umbral.
+a. Enjoyment and usefulness of VS Code.
+b. Plan to expand storage.
+c. Challenge in setting up a drive.
+Applying for jobs.
+a. Finished an RTR for a web developer position.
+b. Frustrations with application process.
+Task Management and Coding Skills
+Focus on practical tools and applications.
+a. Decision to use Apple Notes over Trillium Notes.
+b. Importance of learning Git and version control.
+Coding projects and writing.
+a. HTML5 app development.
+b. Integrating AI for code generation.
+Financial Management and Gratitude
+Recent expenses and financial planning.
+a. Spent on truck brakes.
+b. Grateful for financial stability.
+Future financial goals.
+Personal and Professional Development
+Refining personal and professional skills.
+a. Improve Adobe and After Effects skills.
+b. Focus on resume and LinkedIn optimization.
+Balancing work and personal interests.
+Social Interactions and Networking
+Experiences with friends and colleagues.
+a. Conversations with Troy and Rin.
+b. Interactions with Matthew and Alex.
+Insights from social experiences.
+Health and Well-being
+Physical health and self-care.
+a. Physical therapy for shoulder.
+b. Importance of staying active and energized.
+Mental well-being and self-reflection.
+Tool Utilization and Preferences
+Preferred tools for productivity.
+a. Transitioning from AnyType to Obsidian.
+b. Experimenting with new software and tools.
+Simplification of digital tools.
+Content Creation and Management
+Strategies for managing digital content.
+a. Reducing online exposure.
+b. Organizing and curating content.
+Balancing content creation with other tasks.
+Technical Projects and Learning
+Ongoing technical projects.
+a. Working with microcomputers and Umbral.
+b. Simplifying technical setups.
+Learning and development goals.
+Long-term Goals and Aspirations
+Vision for future projects and career.
+a. Simplifying and focusing on key areas.
+b. Aligning personal and professional goals.
+Personal aspirations and reflections.
+Expanded Details
+Work Environment and Tools
+Reviewing Trillium Notes and VS Code on Umbral:
+a. VS Code has been more useful and enjoyable.
+b. Planning to expand storage but facing challenges in setting up a drive.
+Job Applications:
+a. Applied for a web developer position with USCA, unsure of its nature.
+b. Frustrations with application process and uncertainties.
+Task Management and Coding Skills
+Focus on Practical Tools:
+a. Decided to use Apple Notes over Trillium Notes for better productivity.
+b. Recognized the importance of learning Git for version control and project management.
+Coding Projects:
+a. Aiming to develop an HTML5 app.
+b. Interested in integrating AI to assist with code generation and technical projects.
+Financial Management and Gratitude
+Recent Expenses:
+a. Spent $712 on truck brakes.
+b. Grateful for financial stability and Bitcoin's recent spike.
+Future Financial Goals:
+c. Planning to manage finances better and save for future needs.
+Personal and Professional Development
+Skill Improvement:
+a. Plans to improve skills in Adobe software and After Effects.
+b. Working on optimizing resume and LinkedIn profile.
+Balancing Interests:
+c. Striving to balance professional development with personal interests.
+Social Interactions and Networking
+Conversations and Interactions:
+a. Discussed various topics with friends and colleagues like Troy, Rin, Matthew, and Alex.
+b. Insights gained from social experiences and understanding others better.
+Health and Well-being
+Physical Health:
+a. Undergoing physical therapy for shoulder.
+b. Importance of staying active and energized.
+Mental Well-being:
+c. Self-reflection on personal growth and mental health.
+Tool Utilization and Preferences
+Productivity Tools:
+a. Transitioning from AnyType to Obsidian for better note management.
+b. Experimenting with new software and tools to find optimal solutions.
+Digital Simplification:
+c. Aiming to simplify the use of digital tools and reduce complexity.
+Content Creation and Management
+Digital Content Strategy:
+a. Reducing online exposure and organizing content effectively.
+b. Curating and managing content to maintain a professional online presence.
+Balancing Tasks:
+c. Balancing content creation with other responsibilities.
+Technical Projects and Learning
+Ongoing Projects:
+a. Working with microcomputers and exploring Umbral.
+b. Simplifying technical setups to enhance productivity.
+Learning Goals:
+c. Setting learning and development goals for future projects.
+Long-term Goals and Aspirations
+Vision for Future:
+a. Simplifying and focusing on key areas of interest.
+b. Aligning personal aspirations with professional goals.
+Personal Reflections:
+c. Reflecting on personal growth and future aspirations.
+Logical Arrangement
+Work Environment and Tools
+Task Management and Coding Skills
+Financial Management and Gratitude
+Personal and Professional Development
+Social Interactions and Networking
+Health and Well-being
+Tool Utilization and Preferences
+Content Creation and Management
+Technical Projects and Learning
+Long-term Goals and Aspirations
+Clarity and Engagement
+Review of Tools and Job Applications
+I've been reviewing Trillium Notes and VS Code on my Umbral. VS Code has been particularly enjoyable and useful. I'm planning to expand my storage but face challenges setting up a drive. Today, I applied for a web developer position with USCA, although I'm unsure about the details. The application process has been frustrating.
+Focus on Practical Tools and Coding Skills
+I've decided to use Apple Notes over Trillium Notes for better productivity and recognize the importance of learning Git for version control and project management. My goal is to develop an HTML5 app and integrate AI for code generation, which would significantly enhance my technical projects.
+Managing Finances and Expressing Gratitude
+Recently, I spent $712 on new brakes for my truck. I'm grateful for my financial stability, especially with Bitcoin's recent spike. Moving forward, I plan to manage my finances better and save for future needs.
+Improving Skills and Balancing Interests
+I aim to improve my skills in Adobe software and After Effects while optimizing my resume and LinkedIn profile. Balancing professional development with personal interests is crucial for my growth.
+Conversations and Networking Insights
+Recently, I've had insightful conversations with friends and colleagues like Troy, Rin, Matthew, and Alex. These interactions have provided me with valuable insights and a better understanding of others.
+Physical and Mental Well-being
+I'm undergoing physical therapy for my shoulder and emphasizing the importance of staying active. Reflecting on personal growth and maintaining mental well-being are also priorities for me.
+Utilizing and Simplifying Tools
+I'm transitioning from AnyType to Obsidian for better note management and experimenting with new software to find optimal solutions. Simplifying my use of digital tools is essential to reduce complexity.
+Digital Content Strategy and Management
+My focus is on reducing online exposure, organizing content effectively, and maintaining a professional online presence. Balancing content creation with other responsibilities is vital for my productivity.
+Technical Projects and Learning Goals
+I'm working with microcomputers and exploring Umbral to simplify my technical setups. Setting clear learning and development goals is essential for my future projects.
+Long-term Aspirations and Reflections
+My vision for the future involves simplifying and focusing on key areas of interest, aligning personal aspirations with professional goals, and reflecting on personal growth and future plans.
+
+
+
+
+
+
+
+Summary:
+📝 I'm currently reviewing Trillium Notes and VS Code on my Umbral, finding VS Code particularly useful.
+💡 I'm applying for jobs, including a web developer position, despite some frustrations with the process.
+🌟 I need to expand my storage but face challenges in setting up a drive.
+🛠️ Learning Git and version control is essential for my coding projects.
+💻 My goal is to develop an HTML5 app and integrate AI for code generation.
+💰 I recently spent $712 on truck brakes, and I'm grateful for my financial stability.
+📈 I aim to improve my Adobe and After Effects skills while optimizing my resume and LinkedIn profile.
+🤝 I've had insightful conversations with friends and colleagues, gaining valuable perspectives.
+💪 Physical therapy for my shoulder is important, as is maintaining my mental well-being.
+🔧 I'm transitioning to Obsidian for note management and simplifying my digital tools.
+Action Items:
+📅 Review Trillium Notes and VS Code on Umbral.
+📂 Plan to expand storage on Umbral.
+⚙️ Figure out how to set up a drive on Umbral.
+📑 Apply for web developer positions.
+🔍 Research more about USCA for the job application.
+📝 Write and refine the RTR for the web developer position.
+📧 Respond to job application follow-ups.
+🔧 Learn how to use Apple Notes effectively.
+📚 Study Git and version control systems.
+🛠️ Practice using Git for personal projects.
+💻 Develop an HTML5 app as a project.
+🤖 Research AI tools for code generation.
+📈 Improve skills in Adobe software.
+🎞️ Learn more about After Effects.
+📄 Optimize resume for job applications.
+🔗 Update LinkedIn profile with recent experiences.
+🗂️ Organize job application documents.
+📬 Follow up on job applications sent.
+💰 Manage finances to ensure stability.
+💵 Track expenses and plan budget.
+📅 Plan weekly review of finances.
+🛒 Purchase necessary items for projects.
+🚗 Maintain and repair the truck as needed.
+💪 Attend physical therapy sessions.
+🏃 Stay active to maintain energy levels.
+🧘 Practice mindfulness for mental well-being.
+📝 Reflect on personal growth regularly.
+🔧 Transition from AnyType to Obsidian.
+🗂️ Organize notes in Obsidian.
+🔍 Experiment with new productivity tools.
+📉 Simplify digital tools and reduce complexity.
+📦 Reduce online exposure by managing content.
+🗃️ Curate and organize digital content.
+📤 Balance content creation with other responsibilities.
+🖥️ Work on microcomputer projects.
+🛠️ Simplify technical setups for efficiency.
+🎯 Set clear learning and development goals.
+📅 Plan for future projects and aspirations.
+📊 Align personal goals with professional development.
+🤝 Engage in meaningful conversations with friends and colleagues.
+👥 Network with professionals in the field.
+📚 Read and research industry trends.
+🎯 Focus on skill improvement.
+📝 Keep a journal of progress and insights.
+📅 Schedule regular check-ins with mentors.
+💬 Seek feedback on personal and professional growth.
+🗣️ Practice public speaking and presentation skills.
+🧩 Work on problem-solving and critical thinking skills.
+📅 Set milestones for long-term projects.
+🎨 Explore creative projects and hobbies.
+
+
+
+‘
+
+
+
+
+
+New Structure:
+🌱 Work Environment and Tools
+I've been reviewing Trillium Notes and VS Code on my Umbral, finding VS Code particularly useful. Recently, I've been focused on expanding my storage but face challenges in setting up a drive. This task has been both frustrating and enlightening, revealing gaps in my knowledge that I need to address.
+
+🔍 Job Applications and Professional Development
+Today, I applied for a web developer position with USCA, although I'm not entirely sure about its details. The application process has been frustrating, but it's essential for my career growth. I need to optimize my resume and LinkedIn profile to improve my chances of landing a job.
+
+💡 Improving Technical Skills
+Learning Git and version control is crucial for my coding projects. I aim to develop an HTML5 app and integrate AI for code generation. This will not only enhance my technical skills but also provide valuable experience for future job opportunities.
+
+💰 Financial Management
+Recently, I spent $712 on new brakes for my truck, and I'm grateful for my financial stability. Managing my finances better and saving for future needs is a priority. Bitcoin's recent spike has been a fortunate boost to my financial situation.
+
+📈 Skill Enhancement in Adobe and After Effects
+Improving my skills in Adobe software and After Effects is part of my professional development plan. These tools are essential for my creative projects, and mastering them will open up more opportunities. I plan to spend more time practicing and learning these tools.
+
+🤝 Social Interactions and Networking
+I've had insightful conversations with friends and colleagues like Troy, Rin, Matthew, and Alex. These interactions have provided valuable perspectives and have been beneficial for my personal and professional growth. Networking and engaging with others in my field is essential.
+
+💪 Physical and Mental Well-being
+Attending physical therapy for my shoulder is crucial, as is maintaining my mental well-being. Staying active and reflecting on personal growth are key components of my self-care routine. I aim to keep a balanced approach to my health.
+
+🔧 Optimizing Productivity Tools
+I'm transitioning from AnyType to Obsidian for better note management and experimenting with new software tools. Simplifying my digital tools is essential to reduce complexity and increase productivity. Finding the right tools that work for me is a continuous process.
+
+📤 Managing Digital Content
+Reducing my online exposure and organizing my digital content effectively is a priority. I want to maintain a professional online presence while ensuring my content is curated and manageable. This involves balancing content creation with other responsibilities.
+
+🎯 Future Projects and Goals
+Working with microcomputers and exploring Umbral is part of my ongoing technical projects. Setting clear learning and development goals will help me achieve my aspirations. I need to align my personal goals with my professional development to ensure a coherent path forward.
+-
+
+
+
+
+
+
+
+
+Recording 225 at 4:06 PM on May 17th, 2024. I'm at my computer, looking at my calendar, and my desk. I've been working here for a bit. Recently, I've been reviewing the Trillium Notes web app and the VS Code installation on my Umbral. I've found VS Code particularly useful and enjoyable. I plan to expand and improve this setup to increase my available storage space, but I'm struggling to figure out how to do it. It should be straightforward, but something isn't clicking for me.
+
+Today, I tried to apply for a few jobs. I'm just finishing an RTR for a web developer position that pays decently with a company called USCA. I'm not entirely sure what USCA is, but I'll give it a shot. I'm still looking at my email, trying to open that application, but it's late, and I'm sure the person in charge is off their shift by now. Despite these challenges, applying to jobs is an ongoing effort, and I need to keep pushing through.
+
+I've been considering the tools I use. I decided to focus more on Apple Notes for my note-taking, occasionally pulling them out to edit in a code editor like VS Code. It reminds me of when I used Notepad to write my entire website – a rite of passage in a way. Learning tools like Git or working copy, and maybe even setting up a GitHub instance on my server, is on my to-do list. This would help with change and version control, making my workflow smoother.
+
+I also want to get better at coding, specifically HTML5, and possibly merge this with AI projects to generate code models that I can edit and incorporate into my technical projects. This will require spending more time writing both in notes and code.
+
+On the financial side, I recently spent $712 on brakes for my truck. I'm grateful for my financial stability, especially with Bitcoin's recent spike, which has helped. I've paid my rent and even have a bit left over for a beer tonight, which is nice. Managing my finances better and saving for the future is essential.
+I need to work on my resume and LinkedIn profile to reflect my true self and aspirations accurately. I've noticed that I've applied to an overwhelming number of jobs – over 10,000 this year alone – with little success. It's disheartening, but I must refine my approach and stay positive.
+
+Socially, I talked to Troy and Rin last night at the bar, and later, Matthew and Alex joined us. Troy and I discussed various topics, but I often feel out of sync with him. Matthew is heading to New York for a wedding, which sounds exciting. I wish I had more active social experiences like that.
+
+Physically, I'm dealing with a shoulder issue and have started physical therapy, which is helping. It's important to stay active and take care of my physical health. I also need to stay mindful and positive mentally.
+
+I've been thinking about my tools and productivity setup. Transitioning from AnyType to Obsidian for note management seems like a good move. Simplifying my tools to reduce complexity and increase efficiency is crucial. I also want to manage my digital content better, reducing my online exposure and organizing it effectively.
+
+Technical projects with microcomputers and exploring Umbral are ongoing. Simplifying my setups and aligning my learning goals with my personal and professional aspirations will help me progress. I need to ensure that my digital tools and content management strategies are efficient and effective.
+
+Lastly, I want to focus on future projects and goals. Developing an HTML5 app, integrating AI, and enhancing my coding skills are top priorities. I also need to improve my Adobe and After Effects skills for creative projects. Balancing professional development with personal interests is key to achieving my aspirations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+-
+
+
+
+
+
+
+
+
+
+
+Recording 225 at 4.06pm on May 17th, 2024.  I have my computer right now, looking at my calendar, looking at my desk.  Been working here for a little bit. The last little while I was reviewing...  I was reviewing that web app for Trillium Notes and I was reviewing the VS Code installation that I have on my Umbral.  Which I've had fun with. I think that's kind of been more useful. I think a couple things like that are kind of cool.  So I'm going to try and update and sort of build that out a little better so that I have more storage space available to me.  Still don't understand how to do that.  I don't know why it should seem like that little easy to get a drive going there, but we'll see if I can figure that part out.  It should be pretty easy. It's probably something straightforward that I don't even understand. I'm missing out on.  Yeah, today I've been trying to apply to a couple jobs.  What is it? As it is...  Yeah, today I've been trying to apply to a couple jobs.  I'm just finishing an RTR to a web developer position  That pays alright, you know.  with a USCA. I don't even know what that is really.  Yeah.  I'll try it again now.  I'll try it again now.  you know, i'll try it again you know  oh not this one that just goes to me so yeah i don't want that  ditch both of those drafts all right i'm still looking at my email trying to  open that uh my guy got it i'm sure it's like late  figure out what happened and it's 4 0 8 in the afternoon  end of that guy's shift  night there what is it like probably like way early in the morning  well it was a good job trying to get stuff through but um  yeah i was trying to check out umble stuff vs code trillion notes  it's a couple things i'm kind of against i guess kind of meyer again a little bit  but that thing for sure was like ditch trillion notes just  focus on  um whatever you need to do in apple notes and then sort of rarely pulling  that out to edit it in the code editor as it comes up  do you remember what you did in notepad it's like why did you even use that one  and just like style or something at the time to write your whole website in  notepad so as that goes it's like oh i guess it's like a rite of passage sort  of thing you can build things that way and that's a way i should kind of  consider it like i should learn how to use that tool i should learn how to use  Git or working copy or a Gitia thing,  like an install on my own server and a GitHub instance.  And then you'll learn how to like push code or even just like writing in this  case to, to do like change and version control stuff.  And maybe I can like learn to write into it or something like that. You know,  I don't know how to do graphs or something, but  So that's kind of something I'd like to learn how to do.  I think,  or writing code out into the notes app.  some set of like code that I need to write.  yeah, it seems like I should really just spend more time writing in the notes app  If any like save out stuff into that section or in some,  And then have that really enter into some other project management system after  that or some other like writing tool after that.  Like I'd like to use Scrivener more.  I don't think I outline enough in Scrivener, I don't think I outline enough in really any  of the tools right now.  So I do think I'm going to not use AnyType much more.  I'm going to try and make a full backup of my AnyType key phrases.  But I think that I'm not going to rely on AnyType to be my  notes utility tool for at least this time.  Maybe there's like another Linux future that will come into that.  I'm also trying to run things a little lighter around a couple of things too.  So let's see, I'm not sure if I want to use a database system.  Also it doesn't matter.  I don't even take notes.  I'd really prefer not to.  cross platform enough that it's around.  I prefer to use some kind of open text thing like Obsidian, which seems open enough and  cross platform enough that it's around. Also it doesn't matter, I don't even take notes.  That's kind of the big wonder of a lot of the stuff is like, well,  you know, is that even like a tool set that I need? I should probably just like work on  getting better Adobe editing software or  I should spend time getting better at  like video editing software and after effects management. So try and kind of understand that  file project management flow. I was looking at a job I think today for like after effects.  And I was like, Hey man, if you've learned after effects 10 years ago,  you could meet, you know, get a job. So so some kind of like more like a  media tune specialization of what I'm really good at is something I'd like to do.  I really need to complete the resume of the truth and the who I am asked to be and who I want to be  the truth. They're just like, Hey, I'm this guy. I do it this way.  Do I should want to be more aspirationally language.  Interesting.  Just emails that come up. I'm looking at this thing here. I'm going to link to this.  It says I've applied to 22,000 jobs.  from way back. So it means I have like a pilot like what? 10,000 jobs this year.  Good boy. Yeah. That's a lot. Not a good ratio. I guess you're still being like unemployed now,  Whoa. So I think that's something like it was around seven or 8,000  from way back. So it means I have like a pile of like what 10,000 jobs this year. Good boy.  Yeah, that's a lot. Not a good ratio I guess for just being like unemployed now, but I  should work on that one. Try and see if I can keep that going even once I do have something,  you know, so I'm just kind of still applying to similar style job setups. If I can do it,  it'll help me out a little bit more. But if it can't, so really liking these kind of remote  gigs and stuff. Should try and go for that. Also, yeah, try to go for like a more nice  kind of attitude and stuff. I think I'm kind of like bringing up weird darknesses from like  say stuff like, oh, I don't like going to meetings. I don't like talking to people. I don't like  way, way back. Yeah, I wish I didn't want to do that. Pretty nice dude. So I didn't even  interacting with coworkers. I don't like being nice to whoever I'm around or something like  that just seems like oh that's kind of like what we're doing right like so that was like a weird  thing from the past that wasn't something really like so much like what i do now i don't know  i could be nice i could be fun i can work do stuff that's good  you don't have to be frustrating to people or whatever yeah i'm not  i believe in burden i always think so i don't really have to like wall it on myself it's like  some weird problem burden um when i talk about stuff um i'm trying now pull out beef  i have this beef chuck pot roast  this one's got to be put into  the freezer  that was kind of the idea there i was like what if i uh take this back maybe uh make a roast up  in the dutch oven and  couple of weeks  so i was just maybe three roasts that are three pretty big meals  um  two pretty big cuts there  yeah it's all right um  okay so my day yesterday i was at the bar talked to troy in the evening for a while i talked to and  The day before kinda later in the night, Rin was there on the night off.  She got a vegan croissant.  I talked to Choi for a while.  I didn't want to say too much, you know, but he's got kinda like some, I don't know.  I'm past myself and I kinda like understand like who he is or sort of like what that means.  Where he's from, what it was like for him. He's like a smart, maybe dude.  Sort of like one of those Williams guys that uh,  like smart, high-actitude, does a lot of different stuff.  Um, also kinda goofy and stuff too, you know.  So it was cool, cool to talk to him though.  But I kinda get a little better at interviewing or something.  something there i don't know there's some like part of the night where like they like  turn it up or trim it off or something out so like i think i like tired  yeah i'm gonna try and like uh not get tired but yeah i think i got in earlier like at  5 30 or something like that so it was like 7 30 i was already like i was gonna go i was already  tired but i got to talk to matthew for a while and then um alex the uh doctor has been coming  in recently was hanging out for a while he was away cool guy nice to chat with him him and matthew  catching up for a bit while uh choi and i were talking and then i talked to will for a few food  chef guy from next door and then  that's not gonna katelyn she was helping me out with like my shoulder stuff  and she provided me some instructions on what how to do some pt physical therapy to tell my shoulder  which is this great there i need to help myself and then uh talking to matthew a bit  keep going in new york  i don't know who these people are exactly  and i think everybody is just a lot more just a person than i understand or something or at  least i know they they've agreed with themselves that they get to be there i don't know if i ever  ever  oh  um yeah so matthew what he's going over there in new york  this is some friends for the weekend and stuff i'm glad for him i'm glad he gets to go out  i think he's going to a wedding for one of the days but then he was just kind of going on a  on a tour so yeah it seems like these guys have like different kinds of  ways of being what i've been able to perceive here so i don't know what happened to me  the two are tears off i don't know if i yell that too much but i seem to have a different kind of life  it's just pretty boring where nothing ever seems to occur or happen that i want you know a lot of  lay out in that positive way you know like  a lot of problems but it doesn't really ever seem to like grow or develop or  one or two things really like that i guess i like yeah i ate dinner with somebody but  it doesn't matter all right okay thanks for having dinner or not even like like two  four weeks or something like that and get that that shit's in there get figured out and she  just kind of talks like a like a co-worker or something so i don't know  so  yeah it's okay it's like interestingly talking about this room lately but i am  confused that it's like sort of the neighboring thing and i'm confused that there's really like no  motivation for like too much with me and  i guess i kind of mentioned a couple poems now so it just doesn't really seem like there's a lot of  like just like chilling behind them seems like that kind of a i guess a high structure thing  so it's okay it's one of those girlfriends that's all right to lose  you know we're kind of dating or not i read the text and sort of thing i think she was saying like  i seem like a co-worker when i message her i'm just saying yeah yeah yeah  no it's because we haven't like talked or done anything lately and i don't want to share any  bonding experiences  so  okay  so  so this is like three chuck roasts well three of these guys are at the nike  try roast them up at a time or something yeah maybe i could even do them in the  second air fryer you know since i've just kind of been like roasting the stuff  or you know just kind of  it's not cuisine it's like well configured you know it's just like pretty good  so  one steak  two steaks  two steaks in the freezer  drop the staff from over here to the trash i should probably do a little  faux cleaning you know wipe dust knock down some stuff i need to get out of here and go on a walk  and i need like you know like get energy i need to get like ramped up and uh  i really need like complete some stuff you know i need like complete the uh that website stuff  some front end stuff i need to like just hit my website and just restructure those three links to  the three back end links that still work if i just like reset that most of that problem goes away  um which i think i should do you know and uh  i'm gonna have to try and make some  little front-end wordpress changes actually i gotta level up either my photo or my wordpress  or my project management skills to get hired to do something you know like i think i'm gonna try  on like interview with some stuff and say like yeah yeah yeah i was here at these jobs before  i'm gonna show up and have really no clue what's going on there and feel mostly incompetent to get  started well by this time like i should probably kind of know at least at my level what i'm trying  to do uh and i've been frustrated with myself of like kind of not not really knowing enough  material or skill uh and language to like kind of put down what i need to so i need to learn how to  write just english words would be great uh you know so i need like to have more time add a keyboard  you know writing and i need to learn how to code better so i need to be writing html stuff and my  goal is to like try to put together some kind of html5 app let's say i want to try and merge my  interest with the cursor you know or like some some kind of like a code ai project where i can  get like generating uh code models for components that i can edit and then add into technical  projects that i'm trying to work on and if i can do that in an ide environment in sort of a semi-focused  way i think that'd be like a cool way that i could build out what i'm doing or working on and i could  probably make it work if i was doing that i just spent seven hundred and twelve dollars on my brakes  for my truck i have the money so i'm very grateful bitcoin was up and it spiked a little bit today so  i'm very grateful um and i've paid my rent to the house so i'm very grateful i had my rent paid i  a very nice and very great fortunate moment to have in my life um so happy about that part of it but  was able to buy my truck brakes and i still have money to go out for a cool beer tonight which is  um man  yeah um i do need to get um i think i'm really noticing like if i don't like self-sabotage  a work portfolio or my linkedin or my resume or if i don't like get like weirdly swamped down  and making me one backup of my hard drive or setting up the email address i'm going to use  on my resume. So that's been like four months or something like that. Oh my god man.  Something here's got to change you know or you're like some kind of like  understanding of like how you're going to do stuff and you see it needs to shift around a little bit.  So yeah it sounds like really confusing then and you have to try and  try and make it work a little differently. I do need to renovate my site for sure. I've been  Well I have a feeling that I want to reduce the amount of exposure I have online.  seeing that for a long time. I gotta I'm also kind of noticing I love it.  So that there's really only a certain  But I am trying to think of this a little bit more you know. I just I'm not sure  I want like a almost like an almost I want a huge amount of content online that's just sort of the  set of profile material circulating and rebroadcasting in sort of like a remix way.  same chunk of content being repeated and then sort of pulled off the internet over time too. Like maybe  the podcast you know it's not every podcast from all time available because it's just me right.  Facebook side of it the Instagram side of it and then I think a little bit now the YouTube  So it should just be the last 20 night sky podcasts right something like that you know.  Or I don't know maybe podcast is the long side of it you know. Mostly it was like the  video side of it. If I could go in there and clean up a couple videos. Yeah I want to probably shift  really limit the type of thing I have available there. Or put money behind like a few of the  over to another service type you know. So maybe I go like put up some clips or something or like  pieces that I put up to be like a little more structured or something. But there's like a lot  of stuff that is just like one or two views and probably I guess that seems like it's a bad light  for me. So it's like where a bunch of that stuff on YouTube was years ago right. For this 360 stuff  I want to keep it there but a lot of stuff I might keep there if I can maybe hide it on my channel  then if it's like what 50 or something and then I should just have the last 50 episodes visible on my  sort of what I mean. So then it's like you know like I want to work on a spreadsheet right to like  make a bunch of new podcasts. But it's like well you should see how many podcasts that makes and  feed you know. So it's just those accessible perhaps you know rather than the idea. But I  So I don't know I'll try I'll try and keep working on I should I should keep working on myself for  I don't know I like having them all available it's like why not you know.  these podcasts and stuff and seeing what I can build. I got this great setup setup and system here  which really isn't much more complicated than what I'm working on right now. But I really need to  implement it and not over configure. It's just so perfectly simple right now if I don't try and  why are you getting into that right now you know. Just kind of refocus yourself on some other side  introduce a new Linux installation running some AI model or something like that. It's like why are you  of it. So I've been considering trying to find like an M1 Mac Mini used and set that up as my  like home server test computer.  But I'd like to get that and an old iPad you know. I don't know maybe I just there's an  just over configuration. I still have emails and photos that I see and videos I watch online and  amount of this that I want to like switch out but then there's also an amount that I'm like ah it's  But I don't know it's probably still like two or three hundred bucks or something like that.  things I edit photos I take you know it's all kind of right there it's all HD stuff so it's like I can  probably just replace stuff down the road. I can still advertise this for a long time you know. I'm  happy to like upgrade my screen that's great or you know like have a monitor again even though my old  one would have been fine for the time being. But it's cool to have like you know that set up.  So I bet I do want to I want to reduce a little bit of the older stuff.  Or even just like set aside some stuff for the time being you know if I'm not like selling it or  throwing it away for now it's just like I was just just stored for the time being but just a lot of  stuff could be out. But there's a couple of couple of things I want to try and put to use which is  cool or sort of put away. I have like a couple of these small like micro pieces like mini intel  computers here. One of them is running an umbral right now the other one is running an ombral.  The other one's just like the tv computer but they're not like used enough enough. The umbral  one is. So I want to try and work on those a little bit or experiment with them. And I think  I'm getting like enough tooling out of that. I don't need to get them back anything it's just like wow  why it's it's not you don't need to do that you just want what you want to open a text editor  on the web or something like why why. Part of it was like run like an lom or an ai thing or some  some other type of deal but really it's like a lot of that should just be reduced and simplified.  I want to try and like turn my iphone into more of a light phone where I'm really just kind of like  peeling back the services available to me through applications and ios and sort of reducing down to  a more like simple web app system or like a shortcut front end  integration system with my like home environment stuff. So you know it'll have to be like a pretty  big like software advancement for that but i'm really trying to like reduce so that you know i  have like less activity on my phone less activity on the screen and stuff but i can still get kind  of quick access to email quick access to notes and stuff and that's really where i want to try and  shift into simplification or reduction right. I set up a couple new iCloud addresses  and i know they also support like custom email which makes that tempting  and i think that there's like a failure point in the wnt.app idea that i have i think it's  going to be best tooled as a short link creator that i use for myself where i just put in the  https wnt.app/kcms or you know whatever whatever thing i want it to be so they can get those um  so i can get that relinked oh yeah they're like it just seems like that's going to be the the way  for me to do that to use it as like a short link uh well like bit.ly you know like the uh  so i was thinking yeah i could probably do it maybe like like that or something  the bit.ly short linking stuff um  that might be like an effective way for me to do it and the  at school having it there but maybe it's going to be better having something like william@wnt.app  where it just demonstrates my name in the email address  and i was noticing today and i think another time yesterday that like the roll my own email  thing is comes with a couple hiccups um so i like that i can move my address if i have like  billy@billianwntphoto.com or the bien@wntphoto.co okay  i can move my email address around any other thing you know if i keep setting it up with inapp  or i can like pull it into a different service or something if i keep that domain so i'd like  that as i kept my domain name over the years and broadly i think that's important for me to keep  going i think it's worth it for me to have my uh my domain forwarding stuff set up there and i like  the features and stuff that i get i think that i get like the air drop mail stuff with it too so  maybe it's really not that difficult but uh but i think like yeah the short the short email address  is really cool and then also the the idea probably like a very uh more straightforward  email address is a good idea i'd really like to kind of focus on some simplification over the  year like uh you know should i be citing like what my name is should it be citing what my email is  should you know like it's just like too many things to like configure it feels like and i'm really not  appreciating the state of over configuration i really want to be like in a better position of  something for a long time um i think i'm spending too much time doing that i think i should spend  activation uh or of embodiment you know where it's uh it's not like um you know like working to acquire  one more time um on like the execution side of it you know i think i don't really need a newer camera  i need a musical camera that i've got to do something creative with it and uh so i don't need  acquisition i need like deployment uh i need to be like creating and publishing instead of like  considering like oh yeah maybe i'll put on my list of to-dos a whole website to build or something  it's like oh it's like if i am doing it now it is what is doing but making it a calendar event or  a pomodoro or notes or something like that or even like this where the over configuration of  um text without an outline is um it's useful to get the free form communication out but if it's  um but if it's hours and hours and hours of thoughts it's probably today so it's helping a lot  though and i'm in better mindful states about it of who i am what i can do how positive i can be  like unstructured in time or in delivered like what i mean it's cool to get the thoughts out  what i can add to i'm trying to think now about like works that's like what can i do a relationship  what can i do a team um why am i going to be like a positive  contract um  and after you think a little bit of like how can i like play this play something out sweet  a little nicer instead of being like frustrated that someone wants to get to know me at work um  like that if i like someone that'd be great man that'd be so cool but a hundred times it's been  working with even though like they all disappear and they're all kind of like weirdos or something  i shouldn't see that as like a concern or like a liability um if i get to know someone that i'm  a little frustration to try and deal with any of those people um so i don't know maybe i'd  like a russian spy that's gonna like find you out or something like that or you know like you're  it out of it it's a bummer though when you just think like everyone who's talking to you is like a  kind of approaching it's like it's gonna be like an interrogation where they're just gonna inspect you  probably have a lot more fun with it if i was just like telling them who i am and getting what i want  sort of event um so sometimes it's kind of like that um  so i don't do it you know sometimes but different ideas oh i gotta be careful that i like talk about  myself i think i'll disparage my past works too much i think i need to do that that i think  and Pendulette was talking about the buying the Bailey circus stuff.  You don't disparage your product or your past product.  You don't say like, "Oh yeah, I went to the worst thing and I did it the most poorly and I never enjoyed it."  It doesn't really like help land anything.  Where it's like, I think yesterday I was saying something like, "Oh yeah, I'm a geologist, I'm a geographer."  And I'm like, "Oh, cool." And then like, I just sort of say, "Oh yeah, yeah, yeah, yeah, yeah, it's fine, it's not a big deal."  I don't really do it. No one hires me. I look for like, used arties. And then they go like, "Oh, okay."  So in that way it's like, "Oh, well I should probably just like drop that."  So yeah, man, that's great. Thank you so much for saying that.  And it has been really cool. I got to do some outdoor adventure tourism stuff and some portraits.  And I got to do stuff out in the desert, doing some stuff for like Oregon tourism departments.  And then I got to go to Hawaii and run a studio spot every day.  And done some wedding stuff and some other things kind of since then.  And yeah, photo service is cool.  And content is cool. But are interesting sort of.  And yeah, I should kind of say like more like that. Like a more power statement kind of thing.  So like, oh yeah, you know, I just had two pictures of things that weren't cool in a way that wasn't fun.  That's not really the truth. You know, like I did cool stuff that was fun.  And I liked it. And I liked the cool people that were pretty.  And I liked that. It was sort of like a communication thing.  I think I was hearing on a podcast where someone was trying to kind of corner someone after they were weird.  And their communication. They're like, "Oh, you have problems doing this and this."  And he's like, "No, we're doing great. It's fine. It's going really well."  And it's like, "Why feed into them or lay out some kind of terrain for them to speak about you?"  You know, if it's like an untrustworthy character.  But there's also kind of like the ending terrain of it where it's like, I don't know,  I should have like more tone and control over the look.  "Oh, I don't like this." You know, sort of thing.  I don't know what it was last time. It was the thing with like Troy.  It was cool chilling with him. And I like seeing him until the end of the night.  It was nice. But also it was kind of like we just didn't have a hip conversation.  I think I was tired for sure. I don't know what to talk to the guy about.  I don't really understand his art style or his thinking about creation and stuff.  It seemed like a weird empty shop front in St. Louis with stuff from a garage laid out as art displays just on the ground.  Like it was a chair with a sword on the wall above it. And I was like, "Sit here."  And he's like, "Oh yeah, I get it. Because there's a sword."  But you know, it's like, "Okay." So I was like, "Oh yeah, it's hard. It's stupid and stuff."  But he's also, you know, he's doing fine.  But I'm just trying to think. I don't know. Like really like land or interact with him and stuff.  For a long time I was like how Andrew and I were. I did it better at that.  We were talking about Bible stuff a couple nights ago.  That was fun. I had a nice time doing that.  And I've had a good time talking with Matthew and stuff about his different stuff.  About where he's going off to.  Traveling in New York. Sounds pretty cool.  I need to get out of town. I need to be doing some stuff. I need to have like the active life that people are talking about.  Like, "Hey, well, there's nothing out." That'd be fun.  So, I'll leave it there for now, maybe I can get back to this in a little while.
+
+

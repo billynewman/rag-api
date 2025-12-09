@@ -1,0 +1,2 @@
+Title: State-Story-Strategy FrameworkCreated: 2025-04-18 9:33:58 PMModified: 2025-04-18 9:33:58 PM--------------------------------------------------State-Story-Strategy Framework
+Using three-part framework to assess current situation: physical state (location/environment), personal narrative (story), and forward-looking strategy. **Date:** 2025-02-01 **Priority:** High #frameworks #planning #strategy 

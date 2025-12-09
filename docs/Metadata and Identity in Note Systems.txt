@@ -1,0 +1,2 @@
+Title: Metadata and Identity in Note SystemsCreated: 2025-04-19 3:57:08 PMModified: 2025-04-19 3:57:08 PM--------------------------------------------------Metadata and Identity in Note Systems  
+Good tags and metadata are vital to organizing creative and intellectual output. Current systems may lack this clarity, requiring refinement in how ideas are labeled and surfaced later. A note's usefulness often comes down to its retrievability. #Date: 2025-04-19 #Priority: Medium #zettelkasten #knowledgeorganization #metadata 

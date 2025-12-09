@@ -1,0 +1,506 @@
+Title: 2-4-25Created: 2025-02-04 7:01:07 AMModified: 2025-02-06 5:41:01 AM--------------------------------------------------2-4-25
+
+Today is Tue, Feb 04
+
+🏖 The Weather Will Be
+🌤The weather is currently: 33.17°F
+🔥High: 41.36°F
+❄️Low:  30.326°F
+
+📅 Today's Calendar
+
+corbel. 5 month contract 
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Read a photo book and transcribe notes
+Bills Rent electric gas parking
+complete showcase page min viable product.
+2025 pass set up
+1. 💼 Get job by February
+
+
+
+💡State Story Strategy
+📅 Calendar
+📝 Todo
+🏃‍♀️ Health
+📸 Photos 
+☀️Weather
+🧠 AI Summary Notes
+📝 Transcript
+🎙️ Voice Note 
+🌱 Today
+
+
+
+
+
+
+📧 Draft and send professional emails  
+🧹 Clean and organize house  
+💸 Pay bills promptly  
+📝 Simplify website content  
+!🛠️ Purchase necessary tech cables
+———
+
+
+
+
+
+Subject: Email Client Options for Your Consideration
+
+Dear Tom,
+
+Thank you again for the lunch at Buffalo Gap last Friday—I enjoyed our conversation about streamlining your email workflow. Here’s a concise breakdown of the options we discussed:
+Microsoft Outlook Professional - https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products 
+Ad-free, corporate-style interface
+Familiar workflow, no Ads 
+Thunderbird (Mozilla) - https://www.thunderbird.net/en-US/thunderbird/all/ 
+Free, open-source, no ads/telemetry
+Full features, but requires setup and learning curve time
+
+Thunderbird remains my personal recommendation for balancing ease and privacy. 
+Claws Mail (simple, no tracking) is another lightweight option, though less polished.
+I’d be happy to walk you through setup for any choice. Let me know your preference!
+Best regards, 
+Billy Newman
+Cell: (541) 441-4272 
+Email: billy@billynewmanphoto.com 
+Site: https://billynewmanphoto.com 
+
+
+
+——
+
+Draft 2 
+
+-
+Subject: Comprehensive Email Client Comparison - Outlook vs Thunderbird
+Dear Tom,
+Thank you again for the lunch at Buffalo Gap last Friday—I had a fun time talking with you your email workflow and the gaming PC hardware updates you have done.
+
+I've put together a detailed comparison of the options we discussed:
+
+
+Advanced calendar integration with Microsoft 365 suite
+Built-in Teams meeting scheduling and management
+Focused inbox feature automatically prioritizes important emails
+Robust contact management with LinkedIn integration
+Advanced search capabilities across all folders and attachments
+Mobile app available for iOS and Android with full feature parity
+Annual subscription cost: $99.99 (as part of Microsoft 365 Personal)
+
+
+
+
+Recently redesigned interface in 2024 with modern UI elements
+Built-in OpenPGP encryption for enhanced privacy
+Powerful message filters and tagging system
+Integrated RSS feed reader
+Large library of community-developed add-ons
+Cross-platform compatibility (Windows, Mac, Linux)
+Multi-account management with unified inbox
+Smart spam filtering that learns from your actions
+Completely free and open-source with regular security updates
+
+
+Based on your priorities around privacy and cost-effectiveness, I still recommend Thunderbird as your best option. Its recent updates have made it much more user-friendly while maintaining its strong privacy focus. The learning curve I mentioned is now significantly smoother.
+If you'd prefer a simpler alternative, Claws Mail offers a straightforward, no-frills experience, though it lacks the polished interface of Thunderbird or Outlook.
+I'm happy to schedule a time to help you set up whichever client you choose. We could do this over video call or in person—whatever works best for you.
+
+Thank you
+
+Billy Newman 
+Cell: (541) 441-4272 
+Email: billy@billynewmanphoto.com 
+Site: https://billynewmanphoto.com
+
+
+
+
+
+
+
+
+-
+
+Draft 3 
+-
+
+Subject: Email Options for the Future
+
+Dear Tom,
+Thank you again for taking the time to have lunch with me on Friday. I really enjoyed our conversation at The Buffalo Gap and appreciated the opportunity to discuss email options with you.
+
+After thinking more about our discussion, I wanted to share a few potential solutions that could work well for your email needs:
+Outlook (Professional Version) – This option provides an ad-free experience, similar to what companies use, ensuring a familiar workflow without intrusive advertisements or tracking. 
+Thunderbird (Mozilla’s Open-Source Email Client) – A full-featured, free, and open-source email client without ad tracking or telemetry concerns. The main downside is the learning curve involved in setting up and adjusting to a new system. 
+Claws Mail – A simple, lightweight email client with no tracking or telemetry. While it is actively maintained, it has a more basic interface and fewer features than Thunderbird. 
+Proton Mail (Secure Webmail Option) – If you're interested in enhanced security and privacy, Proton Mail’s professional suite offers encrypted email, a secure calendar, and cloud storage, making it a strong alternative to traditional webmail services. 
+I’d be happy to assist you in setting up any of these options or answer any questions you may have. Let me know what you think, and we can move forward with the best choice for your needs.
+Looking forward to hearing your thoughts.
+Best regards, Billy
+
+
+
+
+
+
+
+
+
+
+
+———
+
+Preparing for the Microsoft 365 Rollout: A Day in the Life of a Tech Consultant
+Setting the Stage It’s 6:01 a.m. on February 3rd, 2025. I’m reviewing my goals for the day, which revolve around configuring a new desktop workstation for a law office. My priority is a 7:00 a.m. Zoom meeting tomorrow with Mohammed, an IT specialist, to discuss installing Microsoft 365 and other critical software. Let’s break down the day’s agenda.
+
+The Microsoft 365 Puzzle First, I need clarity on how Microsoft 365 integrates into the law office’s workflow. Key questions for Mohammed include:
+Initial configuration steps for uptime reliability. 
+Installation and licensing processes for Microsoft 365. 
+Post-installation setup for Adobe Acrobat and LEAP legal software. 
+If a blank laptop arrives at the office, how does it transform into a fully operational workstation? My hunch: their IT team must handle pre-configuration. This meeting will confirm whether I can assist with pre-loading Windows or if their system requires internal protocols.
+
+Hardware Logistics Today’s on-site tasks demand preparation:
+Cables: I’ll need my Mini DisplayPort-to-HDMI adapter to connect the Mac to a monitor. A bulk order of these cables for the office is overdue. 
+Arrival Time: Aim to leave by 9:30 a.m., arriving at the law office by 10:00 a.m. to set up peripherals (keyboard, mouse) and create user/admin accounts. 
+Software Installation: By noon, I hope to install LEAP on the Windows 11 system and resolve migration quirks from Windows 10. 
+
+Side Hustles and Financial Realities While tech work dominates, financial pressures linger. I’ve billed $1,000 this month but won’t see payment for weeks. Balancing immediate tasks with long-term stability is tricky. My to-dos include:
+Applying for full-time jobs in Portland. 
+Launching a photography or web asset business (cough BillyPhoto.co cough). 
+Drafting an email for Tom (Matthew’s father) about transitioning to ad-free email clients like Thunderbird or ProtonMail. 
+
+Yesterday’s Lingering Tasks Groundhog Day was a slow burn. After battling congestion and a late start, I met Sarah at Prince Coffee, bought a domain on a whim, and napped through the afternoon. Unfinished chores—laundry, dishes, dusting—loom today.
+
+Closing Thoughts Tech consulting is a juggling act: configuring systems, appeasing budgets, and chasing paychecks. Every cable, software license, and email draft matters. As I sip my coffee and pack the DisplayPort adapter, I remind myself: today’s琐事 are tomorrow’s streamlined workflows. Now, off to the law office—let’s hope Mohammed has answers.
+P.S. If the Groundhog predicted six more weeks of winter, at least my heater works.
+
+
+
+
+
+
+
+
+
+
+Summary:
+📝 Preparing for tomorrow’s 7 AM Zoom meeting with Mohammed to finalize Microsoft 365 installation and workstation setup. 🕒 
+💡 Balancing urgent tech tasks with long-term financial stability through freelance work and job applications. ⚖️ 
+🌟 Recognizing the need for structured workflows to transform raw hardware into functional law office systems. 🖥️ 
+📅 Prioritizing deadlines: LEAP software installation by noon, laptop arrival Wednesday, and overdue cable orders. 🚨 
+💸 Managing cash flow gaps ($1,000 pending payment) while pursuing photography/web business ventures. 📸 
+🧹 Juggling household chores (laundry, dishes) alongside professional obligations. 🏠 
+📧 Drafting an email to Tom comparing Thunderbird, Outlook, and ProtonMail for secure communication. 🔐 
+🤒 Reflecting on yesterday’s sluggish productivity due to lingering illness and incomplete tasks. 😷 
+🔄 Addressing Windows 10-to-11 migration challenges for seamless LEAP software integration. 🔄 
+🚚 Coordinating logistics: DisplayPort cables, keyboard/mouse setup, and 9:30 AM departure for the law office. 📦 
+
+Action Items:
+📅 Schedule 7:00 AM Zoom meeting with Mohammed (Feb 4) to discuss Microsoft 365 setup. 
+🔍 Prepare questions for Mohammed: licensing, Acrobat/LEAP installation, and IT pre-configuration steps. 
+🛒 Order Mini DisplayPort-to-HDMI cables for office monitors (urgent). 
+🖥️ Install LEAP software on Windows 11 workstation by 12:00 PM today. 
+💰 Invoice law office for $1,000 in services rendered (30-day payment terms). 
+📝 Draft email to Tom re: Thunderbird vs. Outlook vs. ProtonMail (include security pros/cons). 
+💼 Apply to 5+ Portland-based tech/consulting jobs by EOD Wednesday. 
+🧺 Wash dishes, organize laundry, and dust living areas (today). 
+🌐 Finalize purchase of BillyPhoto.co domain and draft website content. 
+📦 Confirm Wednesday delivery details for new laptop (use as backup workstation). 
+🔧 Test Mini DisplayPort adapter on law office computer during setup. 
+🔄 Research Windows 10-to-11 migration tools for LEAP compatibility. 
+📞 Follow up with Matthew’s IT team re: administrator account creation. 
+💻 Backup MacBook Pro data before configuring law office systems. 
+🚗 Pack truck with cables, peripherals, and tools by 9:15 AM. 
+📋 Create checklist for workstation setup: user accounts, software, licenses. 
+☕ Brew coffee + eat breakfast before 8:00 AM to fuel productivity. 
+📅 Block 2 hours daily for job applications and business development. 
+💡 Brainstorm web asset shop services (e.g., SEO, branding) for BillyPhoto.co. 
+🧼 Deep-clean kitchen counters and dispose of accumulated trash. 
+📊 Track billable hours meticulously for law office project (10+ hours/week). 
+🔒 Test ProtonMail’s calendar/drive features for Tom’s email proposal. 
+📉 Analyze monthly expenses to offset $2,000 income gap. 
+🖨️ Ensure printer/scanner drivers are installed on new workstation. 
+📚 Review LEAP software documentation for migration best practices. 
+🚪 Organize shoes/clothes scattered around the house into designated areas. 
+💬 Follow up with Mohammed post-meeting to confirm next steps. 
+📌 Pin law office floor plan to truck dashboard for efficient setup. 
+🍕 Avoid impulsive takeout—meal prep to save time/money. 
+📲 Charge MacBook Air and backup power bank for on-site work. 
+📑 Print Thunderbird setup guide for Tom’s email transition. 
+🛠️ Configure Windows 11 firewall settings for LEAP compatibility. 
+🧾 Sort receipts for cable purchases and submit reimbursement request. 
+📆 Sync calendar with Matthew’s team to avoid scheduling conflicts. 
+🧴 Restock disinfectant wipes for keyboard/mouse cleaning. 
+💻 Test Adobe Acrobat licensing process on dummy workstation. 
+🚛 Confirm truck insurance coverage for equipment transport. 
+📈 Pitch “ad-free email migration” as a billable service to Tom. 
+🧩 Label all office cables to streamline future troubleshooting. 
+📉 Negotiate payment terms with vendors to align with cash flow. 
+🖱️ Source ergonomic mouse/keyboard for long-term workstation use. 
+🧯 Check surge protectors at law office to prevent hardware damage. 
+📊 Compare ProtonMail’s Business tier vs. Thunderbird’s open-source model. 
+🧹 Sweep/vacuum home office to reduce dust buildup. 
+📲 Set reminders to hydrate + stretch during on-site work. 
+💡 Document LEAP installation process for future client training. 
+🚪 Install hook near door for truck keys to avoid misplacement. 
+📋 Draft a client onboarding checklist for photography business. 
+🔄 Test Windows 11 rollback option in case of LEAP errors. 
+🌙 Prioritize 7–8 hours of sleep to recover from illness. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🌐 Preparing for a Critical IT Meeting Thesis: Tomorrow’s 7 AM Zoom call with Mohammed demands meticulous preparation to resolve Microsoft 365 integration, software licensing, and workstation configuration for the law office.
+Details: Key discussion points include initial setup steps for uptime, Adobe Acrobat/LEAP installation workflows, and protocols for deploying "blank" laptops. A DisplayPort-to-HDMI cable is essential for today’s on-site monitor setup, and bulk orders are needed for future workstations. 
+
+💻 On-Site Tech Setup Priorities Thesis: Today’s law office visit requires hardware logistics, software migration, and user account creation to ensure the Windows 11 system is operational by noon.
+Details: Tasks include testing LEAP software compatibility, configuring peripherals (keyboard/mouse), and addressing Windows 10-to-11 migration hurdles. A 9:30 AM departure ensures timely arrival, and labeled cables will prevent setup delays. 
+
+💰 Navigating Financial Pressures Thesis: Balancing freelance income gaps ($1,000 pending payment) with long-term stability requires aggressive job applications and side-business development.
+Details: Immediate actions include invoicing the law office, pitching Tom on Thunderbird/ProtonMail migration as a billable service, and finalizing the BillyPhoto.co domain. A strict 10-hour/week billing minimum is critical to offset cash flow gaps. 
+
+🏠 Juggling Personal and Professional Obligations Thesis: Household chores (laundry, dishes, dusting) and health recovery compete with tech deadlines, demanding disciplined time management.
+Details: Allocating 30-minute cleanup blocks between work tasks prevents clutter buildup. Meal prepping avoids costly takeout, and a 9:30 PM bedtime prioritizes recovery from lingering congestion. 
+
+🚀 Building a Sustainable Career Foundation Thesis: Transitioning from freelance gigs to stable employment or a photography/web business requires strategic planning and client outreach.
+Details: Drafting a client onboarding checklist for BillyPhoto.co, applying to 5+ Portland tech jobs, and documenting LEAP installation processes create scalable workflows. Networking with Matthew’s IT team opens doors for future contracts. 
+
+🔧 Reflecting on Productivity Pitfalls Thesis: Yesterday’s sluggish progress—due to illness and disorganization—highlights the need for stricter daily routines and task prioritization.
+Details: Lessons include avoiding unplanned naps, using DeepSeek for transcript-to-blog automation, and tracking billable hours in real time. A "no-meetings-after-4 PM" rule preserves energy for high-focus tasks. 
+
+📦 Logistics and Contingency Planning Thesis: Reliable tech outcomes hinge on anticipating risks, from cable shortages to Windows 11 rollback scenarios.
+Details: Confirming truck insurance for equipment transport, testing surge protectors at the law office, and backing up MacBook data pre-configuration mitigate disasters. Labeling all office cables streamlines future troubleshooting. 
+
+📈 Long-Term Growth Strategies Thesis: Scaling beyond one-off gigs requires monetizing expertise (e.g., ad-free email migrations) and diversifying income streams.
+Details: Pitching Tom on ProtonMail’s secure suite, developing a photography portfolio on BillyPhoto.co, and negotiating vendor payment terms align short-term tasks with long-term goals. 
+
+🧠 Final Takeaways Thesis: Success in tech consulting demands equal parts technical precision, financial agility, and self-care.
+Details: Documenting workflows, hydrating during on-site work, and protecting sleep hours ensure sustainability. Every cable ordered and email drafted is a brick in the foundation of a resilient career. 🛠️💤 
+
+
+
+
+
+
+
+
+🌐 Preparing for a Critical IT Meeting Thesis: Tomorrow’s 7 AM Zoom call with Mohammed demands meticulous preparation to resolve Microsoft 365 integration, software licensing, and workstation configuration for the law office.
+Details: Key discussion points include initial setup steps for uptime, Adobe Acrobat/LEAP installation workflows, and protocols for deploying "blank" laptops. A DisplayPort-to-HDMI cable is essential for today’s on-site monitor setup, and bulk orders are needed for future workstations. 
+
+💻 On-Site Tech Setup Priorities Thesis: Today’s law office visit requires hardware logistics, software migration, and user account creation to ensure the Windows 11 system is operational by noon.
+Details: Tasks include testing LEAP software compatibility, configuring peripherals (keyboard/mouse), and addressing Windows 10-to-11 migration hurdles. A 9:30 AM departure ensures timely arrival, and labeled cables will prevent setup delays. 
+
+💰 Navigating Financial Pressures Thesis: Balancing freelance income gaps ($1,000 pending payment) with long-term stability requires aggressive job applications and side-business development.
+Details: Immediate actions include invoicing the law office, pitching Tom on Thunderbird/ProtonMail migration as a billable service, and finalizing the BillyPhoto.co domain. A strict 10-hour/week billing minimum is critical to offset cash flow gaps. 
+
+🏠 Juggling Personal and Professional Obligations Thesis: Household chores (laundry, dishes, dusting) and health recovery compete with tech deadlines, demanding disciplined time management.
+Details: Allocating 30-minute cleanup blocks between work tasks prevents clutter buildup. Meal prepping avoids costly takeout, and a 9:30 PM bedtime prioritizes recovery from lingering congestion. 
+
+🚀 Building a Sustainable Career Foundation Thesis: Transitioning from freelance gigs to stable employment or a photography/web business requires strategic planning and client outreach.
+Details: Drafting a client onboarding checklist for BillyPhoto.co, applying to 5+ Portland tech jobs, and documenting LEAP installation processes create scalable workflows. Networking with Matthew’s IT team opens doors for future contracts. 
+
+🔧 Reflecting on Productivity Pitfalls Thesis: Yesterday’s sluggish progress—due to illness and disorganization—highlights the need for stricter daily routines and task prioritization.
+Details: Lessons include avoiding unplanned naps, using DeepSeek for transcript-to-blog automation, and tracking billable hours in real time. A "no-meetings-after-4 PM" rule preserves energy for high-focus tasks. 
+
+📦 Logistics and Contingency Planning Thesis: Reliable tech outcomes hinge on anticipating risks, from cable shortages to Windows 11 rollback scenarios.
+Details: Confirming truck insurance for equipment transport, testing surge protectors at the law office, and backing up MacBook data pre-configuration mitigate disasters. Labeling all office cables streamlines future troubleshooting. 
+
+📈 Long-Term Growth Strategies Thesis: Scaling beyond one-off gigs requires monetizing expertise (e.g., ad-free email migrations) and diversifying income streams.
+Details: Pitching Tom on ProtonMail’s secure suite, developing a photography portfolio on BillyPhoto.co, and negotiating vendor payment terms align short-term tasks with long-term goals. 
+
+🧠 Final Takeaways Thesis: Success in tech consulting demands equal parts technical precision, financial agility, and self-care.
+Details: Documenting workflows, hydrating during on-site work, and protecting sleep hours ensure sustainability. Every cable ordered and email drafted is a brick in the foundation of a resilient career. 🛠️💤 
+
+
+
+
+
+
+February 4, 2024 | 10:27 AM
+It’s 10:27 AM on a gray February morning, and I’m surrounded by a constellation of monitors—five glowing rectangles mapping out my day. LinkedIn hums on one screen, job applications half-filled. Messages blink on another. A podcast murmurs in the background, but my focus drifts to the deposition-like call I had earlier—a conversation so stiff it felt like squeezing water from a stone. The guy dodged every question about services his company needs, and I’m left wondering if this is just another scam. Turns out, their calendar syncing issues with Outlook have been “a two-week problem,” which I’m pretty sure is code for we’ve been winging it.
+The Job Hunt Grind
+LinkedIn’s become my digital treadmill. Applications pile up, but progress? Slower than a dial-up connection. Still, there’s a flicker of hope: a recruiter from Nike finally confirmed I’m still interview-eligible. Small win, but hey—I’ll take it. Meanwhile, my to-do list mocks me from the corner of a screen:
+Clean the house (because adulting). 
+Pay bills (the power company’s side-eye is getting aggressive). 
+Simplify website content (Billy Newman Photo Bio, I’m coming for you). 
+Buy tech cables  
+Tech Upgrades & Tangents
+A 2019 MacBook Pro arrives tomorrow—a pandemic-era relic once worth $2,500, now priced like a decent used bike. My 2015 model still chugs along, thanks to Linux’s Pop!_OS, but upgrading feels like planting a flag in I’m-responsible-I-swear territory. Thunderbird vs. Outlook debates rage in my head. Open-source purity or ad-free professionalism? Decisions, decisions.
+Cameras, Haircuts, and Existential Side Quests
+My camera gear collects dust—why own a Ferrari if you never leave the garage? Maybe I’ll film a tutorial. Or reshoot my LinkedIn headshot. First, though, this mop of hair needs a “business suit haircut.” (Translation: chop off two inches and pray for charisma.)
+The Productivity Trap
+DeepSeek’s AI tools promised editing miracles, but so far? Cringe-worthy clichés and missed thesis statements. Maybe I’ll pivot: use AI to highlight what’s not said in my podcast transcripts. If I ramble about first and third base, let it flag the absence of second base. Fill the gaps. Refine the narrative.
+Bills, Bills, Bills (And a Reality Check)
+Money’s tight, but manageable. Why does paying a power bill feel like solving a Rubik’s Cube blindfolded? I’ve got the funds. I’ve got the skills. So why the mental block? It’s time to shift from admin mode to execution mode—no more drafting, just doing.
+Closing Thoughts
+Oregon’s rain taps the window. I’m stuck here, but not stuck here. A “man at work” isn’t just a yellow sign; it’s a mindset. Today’s mission: apply, organize, code, walk, and maybe—just maybe—write something that doesn’t sound like a robot’s grocery list.
+
+P.S. Prince Coffee’s calling my name. Uptime, emails, and a cortado—priorities sorted.
+
+Style Notes: Retained the original’s stream-of-consciousness rhythm while tightening redundancies. Paragraph breaks and headers added for pacing. Minor edits to grammar/typos (e.g., “sinking” → “syncing”). Tech specs and casual asides preserved to mirror the speaker’s voice.*
+
+
+
+
+
+
+
+
+
+It's 10:27 in the morning on February 4th, and I'm surrounded by screens – five monitors to be exact. LinkedIn is open in my web browser, messages scattered across another screen, each display serving its purpose in my daily digital orchestra.
+
+Earlier this morning, I endured what felt like a deposition. The conversation was like pulling teeth, with my counterpart seemingly allergic to straightforward answers. We discussed technical services, specifically addressing some challenges with Leep's calendar syncing issues in Outlook. They claimed it's been an ongoing problem for two weeks, but I suspect that's not entirely truthful. It's frustrating spending half an hour listening to someone dance around the truth, though I suppose it's billable time.
+
+I'm working on transitioning to new opportunities, scanning LinkedIn for potential positions. Yesterday brought encouraging news – a recruiter confirmed I'm still eligible for interviews at Nike, which has been a lingering question. It's a small victory, but these days I'll take what I can get.
+
+My tech setup is evolving. Tomorrow brings excitement with the arrival of my new MacBook Pro 2019. It's the 2020 model, released at the pandemic's start. What used to be a $2,500 investment has significantly depreciated, making it a more accessible purchase now. My 2015 MacBook Pro still serves me well, especially running Linux with the Pop OS Cosmic desktop, but it's time for an upgrade.
+
+I've been experimenting with different productivity tools and systems. My calendar for today includes job applications, transcript recording and rendering, sending messages, a coffee run to Prince Coffee, and handling emails for the Matthew Law Office. I'm trying to establish a more balanced schedule, breaking down my tasks into manageable chunks.
+
+Photography remains a passion point. I've got one of the best cameras ever made, paired with equally impressive lenses. Yet I find myself wondering how to utilize this equipment more effectively. Speaking of image, I'm contemplating a more business-appropriate haircut, probably taking off a couple of inches for a more professional appearance.
+
+My to-do list keeps growing: setting up computer systems, drafting professional emails, house organization, prompt bill payment, and simplifying website content for the Billy Newman photo bio page. I still need to purchase some tech cables too. Each task gets copied over to new lists, ensuring nothing falls through the cracks.
+
+I've been exploring AI tools for content creation and transcription. Deep Seek has shown promise, though I'm not entirely convinced of its superiority. The output often feels clichéd, requiring substantial editing. I'm developing a system where I can take podcast transcripts, run them through GPT models like Deep Seek or Claude, and then augment them with additional research and context. I'm particularly interested in creating "negative prompts" to identify what's missing from discussions, helping me fill in important gaps in the narrative.
+
+At my core, I know I'm capable and valuable. I'm a smart person with strong work ethics and the ability to contribute meaningfully to any organization. Right now, I'm in Oregon, working to advance my professional development and create new opportunities. The key is moving from planning to execution – taking all these ideas, arrangements, and administrative tasks and transforming them into tangible progress.
+
+
+
+
+
+
+ 💰 Pay bills promptly
+ 🖥️ Simplify website content
+ 🔌 Purchase tech cables
+ 💻 Upgrade computer system
+ 🤖 Optimize AI editing tools
+ 🎯 Schedule focused work blocks
+
+
+
+
+
+
+
+
+2 weeks
+
+￼
+￼
+
+
+
+￼
+￼
+
+￼
+
+Hello and good morning this is recording number 38 it's 1027 in the morning and today is February 4th 2024 I am looking at a lot of different monitors right now I've got one two three four five up currently I see I see.
+I see the web browser with LinkedIn pulled up and I see my messages app over here.
+All right.
+So that's what I've got.
+Not bad, but also, you know.
+What can I do about it? I see.
+What's this one? Control shift C.
+Oh, wait, okay. This one, over, over, inter.
+See.
+So it makes sense, yeah.
+Well, yeah, okay, so.
+I was listening to some podcast for a little bit. I'm trying to go through and apply for some jobs on LinkedIn. I'm trying to get ready and move on for my day. I was up early talking when you're like squeezing the down it's like talking in a deposition the guy just doesn't want to speak about anything so it's kind of of interesting I was trying to talk to him about.
+The type of services that you need while you're there. That's been technically frustrating as a challenge that we've been moving forward with. So kind of interesting to see, sort of the way that they play around with stuff, it seems like they're really trying to scam a lot. And it seems like, I guess, given the other problem that, like they kind of noticed before, they were getting sued, you know, for the service.
+Aware that Leep had an issue internally with setting up and sinking calendar documents created an outlook and apparently this has been a problem that has occurred over the last two weeks they're saying.
+Which I told him was probably a lie and uh.
+Yeah, so interesting, you know, it's just like a guy lying to me for a half hour. So probably better ways to spend the morning of my time and I wish in that way I like I just kind of moved on to something else a little faster. And the other way too it's like, well hey you know what, you got to deal with me asking you the question. bad.
+Build some hours for that today as well. I'll try to communicate with them through the day and send and I'll try and communicate with them too about that if they want me to come in and try and finish some stuff with the computer I can go out and get the cables today that might be a good benefit for me and then also I need probably move around and do some other stuff here too.
+Our jobs.
+Word.
+Clinical transcripts. Under...
+And then, uh.
+What other part of that should be he?
+Have they like that?
+Okay.
+All right, communicating through emails.
+Oh yeah, I could probably call and bill for uptime too.
+And let's see I should go on a walk today for sure.
+It's like, like, how do I use this more? My camera, you know, I got like one of the best cameras It's ever existed. I mean get some other best lenses that have existed. That'd be a sure nice part of it.
+I wonder if it'll work.
+That was too much, huh?
+You can't get harder.
+Oh, you.
+Oh, I just hold that enough. But I got to, uh...
+I need to put the pieces together. I think my hair is too long and that I need to move to a more business suit attire kind of hair cut. Probably means I'm bringing it up a couple of inches I guess overall.
+So we'll see kind of out goes and how I can do some stuff for for my day here. I'd like to try and schedule some stuff so that it's a little bit more balanced than the types of things I'm doing. I'm looking at my notes from the last couple of days. Looking out yesterday here.
+Law office hours that got done set up the computer systems draft and sent professional emails that's you do today.
+Clean and organized house, that's for you to do today. Pay bills promptly, that's from you to day or day. Simplify website content is something I could also do on the Billy Newman photo bio page. Purchase necessary tech cables is also something that needs to get done still. So, each of these things can be copied, and punched over to the new stuff, I guess, here.
+So I'm trying to add that in for some of what I'm up to.
+I have a new computer arriving tomorrow. I'm excited about this. It's a Macbook Pro 2019, the 2020 model that was there, is the start of the pandemic. Used to be a $2,500 computer. Maybe it's the most expensive If you, you know, it was still.
+A computer that was about that same price. I mean maybe they say it went up to 35 but I kind of doubt it at that time you know and it's definitely like decreased in value so much now that it's just very expensive to make the purchase of it. So I had some of the immutable features that I'm interested in so if ultimately I end up kind of rolling around, I was kind of rolling around.
+And then maybe upgrading a MacBook Air in the future to something. I have like kind of the system complete there. The, you know, really though, it's like I'm kind of just doing it anyway, like the Macbook Pro routine inch that I've got from 2015. It's still a computer that I'm using, still functional, and it's still a very nice machine when I boot the Linux pop-o-S cosmic desktop onto it.
+It's.
+I'm seeing and replying to a message on a computer.
+Thank you.
+Well, you know, hey, back to 38 here, I just replied to this like text thing I got over here. So that's sent. I don't know what I was talking about from before. I'm submitting this application on LinkedIn that was sitting here from me.
+Thank you.
+Interesting, you know?
+Cord, green script.
+Right there.
+Okay.
+Interesting. I said I just added to my calendar, apply to jobs for the 10 a.m. slot on February 4th, 2025, apply to jobs, record transcript, render transcripts, send messages. Go to Prince Coffee, have uptime, call, write emails for Matthew Law Office.
+Thank you.
+Very interesting.
+Yeah.
+Thank you.
+Oh, the good news I heard from a recruiter yesterday, I don't know if this really matters, but a recruiter from a job at E, well, it was a Nike job. One of the questions that I've had a couple of times was, am I even eligible for an interview at Nike? And the answer is yes, they did check, and the answer is yes, I am still eligible for an interview there. and, um, um, creative,
+So I'd like to have this be a part of it. And then I'd like to try and get some better insight into some of the tools that I might want to use in.
+Well, I don't know, I don't know, in understanding the parts there. Maybe AI can now, maybe now. Right I pull up some research information about that. And hopefully that's kind of useful. What's some other stuff though? So I have that email for the mail stuff that I need to send.
+Thunderbird as a full service replacement that is open source or Outlook professional.
+Out like a professional will remove the ads and spam display. And then, the other one will do, why you have to be like a different system that you kind of have to like learn about, but both of them are good and fine to do and use. So I'd be happy to send them up with both of those systems that are entirely used. It's just if the interface of something that's cool.
+Interesting, you know? Kind of fun having the recording go in the full time. Probably get more context, more notes, more words and verbiage to be descriptive. I was trying to use deep seat this last time. I'm not 100% sure if I'm really sold that they have a better to be able to pull things off in that it's able to create some context, or some more reasoned information, it seems, it seems like,
+Relevant.
+Maybe not. I think a few of these in the last couple of days have changed a little bit where I come.
+It's a, I think it just like tries to pull up too much stuff and then it seems to sort of misstate or misstep some of the things that are pointed out as a thesis within the scope of the structure. That's probably still a pretty good outcome. You know, a lot of it's been really cliche writing, that's kind of what I've been surprised by. It's just, you know, like how like amusingly bad the editing of it is.
+A podcast that I recorded in the past, taking that and rendering that transcript out, taking the transcript, running that through this gPT model, probably using something like deep seek, maybe clog and then having AI take that draft and augment it with additional research information or contextual information about some of those things.
+Focus system thing and some of the tools that are there around it. So if that's the case that might be useful. I should also write a prompt about like what is not discussed, like a negative prompt. So I can take like a transcript and throw it in this discussion, and then communicate that to me and then provide extra answers about that type of thing, you know, so, uh,
+I don't know if that makes any like if I'm describing baseball and I say it's like first base then third base are like this and home bases like this well what did not get discussed well second base all right what is context to second base what happens there and then also what's the idea of in field and outfield offense and defense and whatever and so we.
+Can do that and that will probably help I guess pull out some of the information that's not described so that I can go back through and edit and better redescribe some of those counterpoint facts or argued facts this is also meant to be a process to be easy I have just finished a thing where I make no money and I am stuck I am stuck in Oregon and I don't have any...
+Human endeavor advancement or human development that's turned in a real develop direction. So that's why I need to move these types of things forward. Maybe it's just simple writing tasks that I can do every day and I get like a block of riding out. Maybe it's something else, but it's the kind of thing I'd like to do better with my time. I'd like to have these really focused writing sessions where I can come in and hang some things out of the park with it.
+Set of ideas and get good thinking around them.
+That's what I'm the writing ideas. But yeah, really all I was like, I think that's one, what is it, a writing session? You know, like an output session. It seems like I've had some of your writing sessions. I mean, I need to have these editing sessions, I need to get these things contextualized.
+Back into a simpler system. And then a lot of things need to go to output. So it just needs to go to an execution mode of this needs to now happen. The decree has been made, the administration has been sorted, the things are arranged. Now it has to move to a system of execution. And this is a problem that I've seen for a long time, right now, around paying my bills. I even have the money in the immediate moment to pay my power bill and.
+To capitalize my finances in a smart way. I'm a smart person. I'm a capable person. I'm a good worker. I have the ability to be worth money and be valuable to a company while I participate with them. I need to do this by I am asking me to do this by confidently understanding that what I am is a man at work and today.
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

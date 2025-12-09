@@ -1,0 +1,369 @@
+Title: 1/28/2024Created: 2024-01-28 9:24:20 PMModified: 2024-02-20 9:06:30 PM--------------------------------------------------1/28/2024
+
+Today is Sun, Jan 28
+
+🏖 The Weather Will Be
+🌤The weather is currently: 51.476°F
+🔥High: 58.298°F
+❄️Low:  49.946°F
+
+📅 Today's Calendar
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Errands / ToDo / Tasks
+Outside Time
+Ribeye Dinner 
+Relax
+Bed Time @ 6:45 AM
+7:00
+7:00 PM
+9:00 PM
+11:15 PM
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Order sweat block
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Buy supplements
+HHS build homepage
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+Download a shell app for Shortcuts
+Tissue recovery - trigger point massage
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Read the war of art
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+1 Image
+Whisper waas
+Get steak
+Pi hole configure
+Buy NDR7506 headphone muff
+Morning page Jan 2 2024
+Auto Pay Verizon ~ $136.00
+Snap raid hdd
+Don’t get distracted
+CITI COSTCO CARD Payment Due Date
+Eat dinner
+Check relax with rain
+Edit voice notes
+Clear Mac book air files
+Rebuild umbrel
+Leave and go to grandmas secret
+TP-Link Tapo Matter Supported Smart Plug Mini, Compact Design, 15A/1800W Max, Super Easy Setup, Works with Apple Home, Alexa & G
+Edit video from iPhone in final cut process  4 k workflow
+Open a New Private Browser Tab
+Go on walk to Japanese garden
+Shower
+—————
+
+
+
+
+
+
+
+
+
+**A Day in the Life and Tech Musings: 📅🤔**
+
+I am starting a recording, and today is Sunday, January 28th, 2024. 24 is an easy one to say. I may end up figuring it out most of the time. Some of the years seem like the odd ones, easy to forget. It's 11:47 am; I'm out of the shower, taking off my robe in my bedroom. It's been too much sitting around. I've been cautious about my diet and considerate about how much money I spend. It's time to have some make and moves energy. It's a benefit, and I've been very focused this month. As February approaches, I've been trying to be productive, cultivating healthy habits.
+
+Linux distro, ISOs—I haven't messed around with any of those. Feeling back up to specific Linux Raspberry Pi modules and stuff. Working on projects I've put off since last year. I've been bored since late January of last year, sitting in my truck and feeling down for a while. I've learned how to practice being a systems administrator on my weekends. Seems kind of weird; I should probably be out in the woods. Yet, here I am, a guy with not enough friends, playing my part. Still, I'd like to balance that with some outdoor adventures.
+
+I'd like to get into the mountains more, maybe find a place near the coast to practice. It's an intriguing idea, though a bit daunting. One more thing to put together, but why not? Maybe spend $15 on guitar hangers to declutter my space. Bills need attention, and even though Bitcoin and unemployment are in the mix, lifestyle adjustments might be necessary. I've been interviewing for jobs, but I need to take it more seriously, iterate on my resume faster.
+
+I've been stuck with the same resume for a month. It's not up to date or expressing my skills well. I should dedicate specific time slots for writing and drafting to create a more polished product. Getting dressed now; I've been sitting around too much. Black t-shirt, blue jeans. Need socks. What shirt for today? It's warm, around 60 degrees. Maybe something comfortable. These headphones are starting to go; I might prefer wired ones. But considering a home pod, need to research compatibility and maybe set up an iPhone 6s as a kiosk station.
+
+Thinking about smart plugs for lights but hesitant about echoes. The cost difference between Amazon echo and Apple home pod is significant. Exploring options and deals. I'm not sure how popular or unpopular they are.
+
+
+
+
+
+**Casual Tech Ramblings and Daily Musings: 🎙️💻🏠**
+
+"I am starting a recording and today is Sunday, January 28th, 2024. 24 is an easy one to say. I may end up figuring it out most of the time. Some of the years seem like the odd years, are easy ones for me to forget. For me, it's 11:47 am. I'm out of the shower, I'm taking off my robe, I'm in my bedroom, and it's been too much sitting around. I've been cautious about my diet and considerate about how much money I spend. It's time to have some make and moves energy. It's a benefit, and I've been very focused this month. It's going to be February now, and I've been trying to be productive. I've been doing some things that are good, healthy habits for me."
+
+"Linux distro, ISOs. I haven't messed around with any of those. I've been feeling back up to some stuff, like specific Linux Raspberry Pi modules and stuff. I've been working a lot on some projects that I've been putting off since last year. I've been bored since late January of last year. I was just sitting in my truck and feeling kind of down about it for a while. I didn't really feel up to messing around with technology stuff. I've learned how to practice being a systems administrator on my weekends. It seems kind of weird. Really, I should be a guy with not enough friends should be out in the woods or something. I guess what a guy with not enough friends does is my part of a take on it."
+
+"Then I have some time going out into the hills and doing some outdoorsy stuff. I'd like to get out into the mountains more. I want to try and balance that out a little bit more with my schedule through the week. I guess there's that side of it for me too. I have some time at my computer working on a Raspberry Pi board. I want to try and get back there to shoot my 22. I have a couple of speakers that were part of that PA system. I want to get my stuff back from Grants Pass. I want to get some audio stuff from down there. I'd like to try and set it up and have a music station going, something like that. I'd like to find a place I can drive out to up by the coast and go practice. For a while, I think that would be kind of fun. I'm interested in the idea of it, but it's also like, wow, what a project. One more thing to try and put together, but hey, why not?"
+
+"I should just spend $15 on some guitar hangers and some screws and nuts and bolts to hang up some picture cranes or something. I have too much boxes and shit sitting around. If that's what it is, it's $1.50 worth of staples, then I need to go get the staples. I can put it together in here. Here and there, I paid a couple, but I need to really pay out the bills. But that's going to really cover the spread for a lot of stuff. I still need to pay the bills that are on my list. I need to still manage my life in some ways, and I definitely do need to do that. I need to pay out my rent right now also. I'm out of paychecks, so it's coming up to Bitcoin now, and it's coming up to unemployment, but that's kind of where they cover the spread for a lot of stuff and I guess I'm gonna have to like trim it back a bit for a lot of the lifestyle things that I've been up to, and that could get pretty dark pretty fast here, you know if I don't keep my head on."
+
+"So I guess for those things yeah, I'm a little bit concerned. I've been interviewing for jobs, but I think I need to really take that much much much more seriously and I need to be iterating on my resume faster. It's been like one month, the same resume, and I think it's really not even up to date, and it's not clear that it's expressing what I am well. So I really have to rewrite those documents myself or by hand or with GPT. It was a couple three-hour writing sessions, you know. I should do like an hour of writing like this and then an hour drafting and then an hour of writing again. And if I did that like three or four times, I would probably have a much better product and be ready to show myself to more people."
+
+"I'm trying to get dressed right now. I've been sitting around like I was saying too much. I've got a black t-shirt and blue jeans on right now. I'll grab some socks here in a sec. What shirt should I go for today? It's warm out, I guess, around 60 degrees and you'll try maybe I'll try that messed me up no maybe not. Noticing these headphones are starting to go, you know honestly really, I like the wired ones a little bit more. I like the microphone dynamic a little bit more. Does that mean I'm going to buy them again maybe it's cheap, you know, but I'd rather spend 20 bucks than 120 bucks so that's got me. And if I spend 120 bucks, I've been thinking about my god did I think I'd ever say this I'm thinking about getting a home pod. I need to do some research to make sure this matches up with the versions of Mac OS that I'm running right now. Does it work with Catalina? That's a question, but I want to get maybe that or maybe just my iPhone 6s set up as a kiosk station with speakers and have that be like a home base thing."
+
+"I don't know if that works though, but I need to look more into like the matter smart plugs to see if I can control those over the land without a home base thing for Mac maybe I can use like a Mac Pro or you know like some my Mac or something that's like plugged in at home all the time as the home kit station but probably not with that's probably the answer is probably not with Catalina I probably have to have it upgraded to run home kit stuff on the Mac so anyway yeah it was one of the ideas is always get some smart plugs in here for more of the lights and stuff that are hung up around the house and I want to hang out more more lights but yeah I'd like to have that I wanted to try and stay away from the echoes this time around if I'm rebuilding if I have to rebuy I'd like to not buy those but I'm also frustrated that it's like oh it's like $14 for an Amazon echo but it's like $100 for the Apple one yeah she that's a lot so I'll try to figure that out you know but the big home pods just like 300 bucks you know those aren't that's a lot I don't want to I don't even need that but so I want to get the tiny the tiny so I'll try and figure figure that thing out see if there's a deal out there I might look around on guy but that's like 80 bucks or something still so I don't know that might be like when it's on sale so I think they
+
+
+
+
+
+**Tech Musings and Organizational Endeavors: 🖥️🎶**
+
+"I think they're not very good. I might look around online. It might be hard to repurpose those HomePod accessories for a voice assistant in the house. Maybe? I don't know how it works. You know, just like all Siri's around. Hey Siri, does that do anything? Not in this one, at least. At least it does in the recording. So yeah, I've got to try to figure that out if it'll react or something. And then I'll say yeah, maybe I could just do all this with the iPhone 6s that I've already got around and have that be like a little jazz jukebox that plays over that big stereo that I set up. That'd be fun. So I'm trying to figure that out right now."
+
+"Really, it's like how can I download a bunch of jazz FLAC files, put them on my old iPhone, and then mount that up and just have it play out the Bluetooth speaker, like 24 hours a day, something like that. You know, so it's just like a speaker that plays all the time. Maybe that'd be cool. So I was thinking about that. It was like a little radio station kind of thing, and I was trying to think of some other stuff that might be cool with that. I'm trying to set up like the home server thing so I could do it just out of the iPhone itself, which might be the most realistic for working since it does seem to not work great all the time. And then assign them a name through Siri, and hopefully that works well enough."
+
+"I'm trying to just do the like Home Assistant buttons on the kiosk to shut off the lights. But I'm also trying to have it like work out a Jellyfin, which is also a reason why I might not go with like a HomePod or something. I don't know, maybe there's an option there, but I guess you have to have an Apple TV, an iPad, or a HomePod for the HomeKit thing to work. But maybe that doesn't count with MATTER because you don't need a device kit to connect up. Anyway, all that's just kind of stuff."
+
+"But I need to clean the house. I really need to sweep. I need to take out the trash. I need to pick up the countertops. I need to wash the dishes. I need to do meal prep for the week. I need to move tech items around, like monitor stand, power cables, unused Raspberry Pi elements. I need to label a bag and categorize thumb drives by useful or unuseful. I have a lot of drives that I'd like to put backups of, say, important photos or all of my music could fit on just a thumb drive that I have sitting around somewhere. And that could be a type of hard backup that I don't have a system for yet."
+
+"And since I'm sitting on a bag of a bunch of 16GB cards, I'd like to put a lot of projects onto those cards, like I would have CDs in the past. And then put those in a bag and put them off somewhere so that I also have a backup in that location too. I need to buy another hard drive. I've probably been putting that off for a while. I picked up a few of them last year, so I've been working off of the new 1TB drive I have and the new 250 SSD that I've been working with. And that's really freed up a lot of that 1TB SSD that I used to put as my storage drive on my MacBook Pro."
+
+"I'd like to retire that 1TB drive and put that into the NAS. And I'd like to probably replace it with the new 1TB SSD that I built into an enclosure that I have sitting here. And I'd like to make a purchase of another drive that's more than 4TB and hopefully as large as 10TB to be another large network-attached storage drive that can be part of this home network system I'm trying to put together. I want it to be a very simple system. Maybe it would maybe be best for it to just be Mac. You know, like I have it plugged into the MacBook Pro over here or something like that. Preferably I'd like to make use of the Leva system over here since it's a more full enclosed x86 system that could probably work as a simple network-attached storage device to run a hard drive over USB 3. I also see USB-C there. And then have a powered 10TB drive attached to it and have it connect over the network as a drive."
+
+"So right now I've been practicing with a couple of different home server units like I keep talking about. I'm still running these guys. They've been like an obsession almost. So I want to try and shift away from that a little bit. And I need to really push through the like what am I producing out of this element. And then I need to arrive at that. I've continually had problems with the Umbrel. That's the thing I hear about that and its whole software system. So I should really take that as a flag of an issue and then maybe try and find like some other system working around that. I'm not going to be like a Docker Compose worker."
+
+"So it'd be interesting to learn about but also I think maybe it's like an appropriate time right now because I was trying to be productive. I really need to be productive on things outside of this. I really just need like a cloud to store a server of files where I can get through this backup project. And then I'll really arrive at like a few things, accomplish things where I have my data that's now well sorted into documents and like a photo library all the time. It's well sorted. I'm not complete with it. And then I have like the four terabyte drive as a preservation of the whole system."
+
+"Which I also think is good. And I'm trying to build that out onto the eight terabyte drive now where I have the new files, categorization, document folders. And then I have the complete 360 video and photo libraries stored there. And I think this is working for me as a system right now. I don't want to mix the video and photo and 360 together even with all the video files. I do want to organize the downloads and documents and the export and the audio files. I think there are duplicates amongst them. I would like to organize those down into documents and downloads, things I've created or things others have created. Perhaps."
+
+"I need to finish doing this work so that I can offload information that's on iCloud and on my MacBook Pro and MacBook Air and on my iMac so that those hard drive spaces are open. And I need to be producing new projects with them and new media with them in Pop 'n Cut and in Lightroom. And I need to be producing those projects now. I need to get to a productive stage of working with photographs and videos. I need to see if I can make this Behringer X-touch functional or profitable for me. And if not, perhaps consider selling it. But I think really I should just edit photos. And I have 150,000 photos and I have a cool tool that will help me do that really well."
+
+"So I should put things to use as really
+
+ the interior of the floor. But time gets a little bit more complicated. I'm expanding it. I would feel like a sister or something. It's one I like to do, given that's kind of fun to do. But also I'm kind of writing a consideration of the stuff. I forgot to do it. I was just spending a lot of time writing software out or like downloading a piece of an ISO, then writing that to a drive, then installing that onto a computer system, then having it crash, then stopping and troubleshooting, then installing it onto a computer system, then having it crash, then restarting from the download, then writing that onto a new sound drive, then having it try to install and then work a bit in the live demo and then crash again."
+
+"So there's just been a lot of that kind of stuff that's been going on. So I think that I'm going to try and prove it on some of the more experimental stuff that I do. I'll try to move a lot of say configuration or document creation on some of these little live systems. But I also think they're stable enough that I can probably just run, instead of a power outage, I can run Linux and this like, I have this Snowflake mix installation running. And it's a nice setup and it's running quite effectively off of this little thumb drive. It's a USB 2 thumb drive and a USB 3 port on this Leva system. It's a 1 gigahertz cell phone or something like that. Or maybe it's dual-core. I don't know. It's not this small, but it's really called console phone and it's got software in it. It's like a GNOME shell and I'm pleased to work with it right now. So it's kind of a cool way to now."
+
+"It's kind of interesting moving around like a system like this, but it's like, oh, okay. Well, yeah, I can just do this. This is fine. It's not a live install. So maybe I can get closer to what I want. But yeah, just like, you know, 43 instead of a Vintoys persistent live boot with it. Which I'm interested in doing, since I'm getting to understand how to get around Linux a little better and how to kind of navigate things in this desktop environment a little better. And this seems like a lot less to configure than a few of the other Linux distros that I've been dropped into before. In fact, I really quite like this version of Snowflake that's come out. And I'm probably unsure I would like things like Pop!_OS or things that are a little bit more high-performance. But yeah, there's a lot of them to go. It's like, oh, this is fine. This is nice. So I think I was like 43."
+
+"But I really appreciated how stable and I'm wondering if I can get that configured with, say, Plasma. I'll probably go with the Plasma desktop. But if I can get MX Linux working with Plasma desktop and clean it up a little bit and make a new install snapshot, then I might try and make that into a second desktop environment that I run off of a solid-state external drive for the Mac Pro. And if I can set up a working environment in Linux for a few days, I was trying to figure out the best way to do that or the most cross-platform way to do that."
+
+"It's really strange how the companies compete with each other and what could be delivered. Sort of why it seems like the open stuff is better. It's weird how their behaviors shift over time. But I don't know this for certain, but it seems like either one, there's the option of paying for some software or running Electron apps, something like that. Or running web apps, really. If I want to do a lot of, say, email or cloud work, I was going to say Microsoft Outlook and Microsoft Teams seem like good options if I want to work in the same environment on Windows. And I can get Teams. I think that's what it is, is I can get Teams on Linux. And I think now you can just get Slack. That was sort of the big holdup for a long time. Slack wasn't available on Linux. But I think you can get the Teams app to run native on a Linux machine now. It also will just run out of a..."
+
+
+
+
+
+**Tech Musings and Personal Goals: 🖥️📝🏡**
+
+"Continuing with the other one, I have Teams running out of a browser on a lot of computers, and that seemed to work in a way that was more stable than trying to re-login from a thumb drive or just from something booted up out of nowhere. But if it was a more stable system, maybe I could get used to it. I was trying to figure out graphic tools and it seems like also something like Canva through a web app or I wonder, you know, like some other kind of web app tool might be the most modern way of doing it there. If you're doing local editing for photos, I'm sure there's ways to do that. I'm not sure what a good workflow would be with that. That's the kind of thing that I think is too much weird time. I should just make a productive workflow with the tools that I have on my professional system. I shouldn't really make it."
+
+"You know, I can mess around with like, oh, like should I learn how to put email into Thunderbird or whatever it is. That's kind of like a fun little side thing because I'm not like an email guy, but I shouldn't spend a lot of time really trying to figure out weird photo editing tools per se. I'm interested in a few of them. Like I was trying to check out DigiCam. I put that on the Linux box. I think it ran a lot better on the Linux box. I don't know what was going on with it on the Mac. That was pretty weird. I should try and look into what is doing that. But it would just have like a really hard time trying to make the files. So there must be some other thing going on with that. I don't know what to do with those, like with the brew thing. So, I'll try to remember that and fix it. But yeah, that was going really slow."
+
+"But yeah, like DigiCam or some others, it's like, oh, it's foldering stuff, but I don't really want to get into that. I'd like to just sort of probably pay for really nice software to do my photo editing. And then I think I'll have a much better experience. I think that's like a more productive way of doing it, which is what I'm looking for. Same private video. You know, if I can show like there's some really great open options for video. But yeah, I want to try and run Overseer and Crowler. I want to try and organize some music libraries. Maybe some video or movie libraries. Maybe you know, music for sure. I want to get this jazz station going. That's really like kind of the goal with this to get like, are there like some ASMR or brown noise sounds or like nature thunder sounds and make like a 24-hour station of that. But it can put on an iPod or a Jellyfin server and a like a like a 24-hour station of jazz, the classic jazz music stuff. And I'd like to get that going. Run it off of a thumb drive as a playlist over a speaker and then just have it kind of like playing in the lobby the whole time sort of thing. What a project, Bill."
+
+"I need to clean the house. I need to put away stuff. I'm going to try and have company this week. So I need to clean up my house like a person is going to have people over. And you treat like that, like it's important to me, like I'm. Maybe working to take care of myself every day. And I'm doing a lot of stuff that's good and healthy for myself. I need to keep working out and keep focused on that. And I've been eating pretty well. And I need to double down on the amount of like exercise that I'm doing. You know, like I need to like break out the sets more and I need to do more. More work on that. I think overall, I can get care of myself pretty well. I'm feeling good most of the week and stuff and having a good time."
+
+"What I need to yesterday, I had like a weird headache thing. So I need to try and rehab my shoulder before I start getting a lot of like pain back in my shoulder and neck. And it's weird that it's been like, you know, 10 years now or something. I've had this pain in my shoulder. So I guess it'll, you know, I just kind of that sort of thing that lasts for a long time. So yeah, it hasn't been there. It hasn't been like giving me pain for a long time. So I'll try and figure out like what's going on with that and be careful with it. But I definitely need to continue to strengthen it with like some physical therapy, rehab stuff. And I think if I keep up with that, with those motions every day, like opening up my shoulder there, then that'll probably help me keep that zone relaxed. But yeah, I'll try and do that and then keep up with like some anti-inflammatories and some vitamins and stuff. Yeah, see if I can get some progress on some of these physical things. I think
+
+ if I'm tracking them, I'll do a little bit better. And doing this like free form journaling is like working pretty well. It's also not clear yet that I'm able to do the appropriate text processing to really like make this like a writing that's synthesized."
+
+"So I think that's just like my failure to complete the circuit of the process. And part of it is that like I'm writing out like 7,000 words at a time or something like that with these like long sessions of talking and stuff. But it could be cool, you know. Yeah, I could probably like figure out a way to like Pomodoro write myself into a book or into at least like enough notes to script out a chat GPT, LLM based outline of a document. That's pretty good. So yeah, that's what I'm up to. Today what are my goals? My goals are to clean a lot of the living room and kitchen and move B items from my bedroom, prepare for company as a beginning broadly for one hour."
+
+"I want to clean out my truck and take one step to complete that. I want to go to a coffee shop. It's almost one o'clock. I want to wrap up some tech projects and move forward. Hard drive backups, audit where I am with hard drives and hard drive backups on paper, audit where I am with Raspberry Pi-based projects and collect four main outcomes I want with Raspberry Pis running and identify what's keeping me from having that completed and which route I have to best succeed at that the fastest right now. Those are some thoughts."
+
+"I need to write out notes for the videos I have to prepare for Marion County. I should do a single note and writing session for the video topics and outlines of how I will discuss those things in a video and then I should record those Teams sessions. I figure there will be something like one or two or less than five-minute videos for each topic. I'll try and get into a couple of the easy and difficult parts of it. It should be something like ten to twenty videos and a lot of them should be something like one or three minutes long. Maybe one or two complicated sections should be five minutes. I'll try and go through and write down those twenty topics of videos including the ones Melissa sent over. I should spend some time writing by hand the outline of the titles of the videos. Then I should draft some ideas to text about those. I should work on my website today. I have billy.photo. I need to work on my Bluehost information."
+
+"I need to get the backup of my billynewmanphoto.com information. I need to put my domains to use. I need to put WFOTO, WLMP, and OrbitOne to use. I need to deprecate OrbitOne probably and I need to deprecate Christiansonscholarship.org probably. I need to redirect the Facebook and build out an analogous subpage on my site so that there is still a page that exists. I need to make sure that my billing for GoDaddy is stopped. I need to get my new card. I need to check my address I guess. Interesting. Yeah, that's everything for now."
+
+——————————
+
+
+
+**Summary: 🗓️🤔💬**
+
+The speaker begins a recording, reflecting on the date, and contemplates the ease of saying the year 24. They discuss a mix of personal and tech-related endeavors, expressing a desire to balance outdoor activities, financial considerations, and projects like setting up a music station. The speaker expresses concerns about finances, job interviews, and the potential purchase of tech equipment like a home pod.
+
+**Action Items & Considerations: 📝💼🤔**
+
+- Consider restructuring resume and iterate on it regularly. 📄
+- Actively explore job opportunities and take the job search more seriously. 🔍💼
+- Research compatibility of tech equipment with existing systems. 🖥️🔍
+- Address financial concerns, pay outstanding bills, and manage lifestyle expenses. 💸💰
+- Evaluate popularity and potential deals on specific tech items. 🤑👀
+- Plan and execute a balanced lifestyle, incorporating outdoor activities. 🌳🏞️
+- Set up and organize audio equipment for a potential music station. 🎶🎙️
+- Evaluate and potentially invest in new headphones. 🎧💸
+- Plan and execute a restructuring of physical space, such as hanging up picture frames. 🖼️🔨
+- Explore the possibility of engaging in more outdoor activities, like shooting the 22. 🔫🌲
+- Plan and prioritize health-related activities, including diet and exercise. 🥗🏋️
+- Consider a more structured writing process for better productivity. 📝⏳
+- Explore and plan potential creative projects, like putting together a 24-hour jazz station. 🎼🔄
+
+These actions and considerations reflect a diverse set of priorities, encompassing personal, professional, and creative aspects of the speaker's life.
+
+
+**Summary: 🏡💻🔄**
+
+The speaker contemplates repurposing HomePod accessories for a voice assistant setup, possibly using an iPhone 6s as a jazz jukebox connected to a stereo. They explore the idea of creating a continuous jazz radio station, considering tech setups and exploring HomeKit and MATTER compatibility. Additionally, the speaker lists household tasks, such as cleaning, organizing, and labeling tech items, and discusses plans for expanding network-attached storage, retiring old drives, and simplifying the home server setup.
+
+**Action Items & Considerations: 📝🛠️🤔**
+
+- Explore the feasibility of repurposing HomePod accessories for a voice assistant setup. 🗣️🔊
+- Investigate creating a continuous jazz radio station using an iPhone 6s and stereo setup. 🎵📻
+- Explore compatibility with HomeKit and MATTER for smart home functionalities. 🏡🔗
+- Prioritize household tasks, including cleaning, organizing, and labeling tech items. 🧹🖥️🔖
+- Evaluate and categorize thumb drives for storage and backup purposes. 📂🔗
+- Plan the purchase of a new hard drive, considering size and network-attached storage. 💾🔍
+- Consider retiring the 1TB drive in the MacBook Pro and replacing it with a new SSD. 💻⚙️
+- Explore using the Leva system as a simple network-attached storage device. 🔄🔗
+- Shift focus from current home server units and explore alternative systems. 🔄💡
+- Prioritize productivity on projects outside of tech setups and home servers. 🚀📈
+- Consider cloud storage solutions for file backup projects. ☁️💽
+- Focus on achieving a well-sorted data system with organized documents and photo libraries. 📂🖼️
+- Work towards completing the backup project and preserving the entire system. 💻🔒
+
+The speaker aims to balance tech-related activities, household organization, and the creation of a continuous jazz radio station while exploring improvements to the network-attached storage system.
+
+
+**Summary: 📂💻🛠️**
+
+The speaker reflects on the effectiveness of their current system, storing files, categorizing documents, and managing 360 videos on an eight-terabyte drive. They express the need to organize downloads, documents, and audio files, aiming to offload information from iCloud and Mac devices. Additionally, the speaker discusses exploring Linux distros, focusing on a stable Snowflake mix installation and considering configuring MX Linux with the Plasma desktop for a cross-platform working environment.
+
+**Action Items & Considerations: 📝🔄🤔**
+
+- Continue building the system on the eight-terabyte drive, emphasizing the separation of video, photo, and 360 content. 📂💽
+- Organize downloads, documents, and audio files to eliminate duplicates and enhance file management. 🗂️🔍
+- Offload information from iCloud and Mac devices to create free space for new projects. ☁️🖥️
+- Begin producing new projects using Pop 'n Cut and Lightroom, focusing on photographs and videos. 📷🎥
+- Evaluate the functionality and profitability of the Beringer X-touch and consider selling if not useful. 🎚️💰
+- Prioritize editing the collection of 150,000 photos using available tools. 🖼️🛠️
+- Explore experimental Linux setups, focusing on configurations and document creation. 🐧📝
+- Test stability and functionality of Linux installations, considering options like MX Linux with the Plasma desktop. 💻🔄
+- Set up a working environment in Linux for a few days to determine its cross-platform viability. 🌐💼
+- Consider Microsoft Outlook and Teams or Slack for email and cloud work in a Linux environment. 📧💬
+- Explore the availability of Teams app on Linux for a consistent working environment. 💻🤝
+- Reflect on the behavior of open-source options compared to proprietary software. 🔄🔄
+
+The speaker aims to optimize their file organization, shift towards Linux for stability, and evaluate cross-platform compatibility while considering efficient tools for their workflow.
+
+
+**Summary: 📝🤔🏠**
+
+The speaker explores stable systems for running Teams, emphasizing the importance of a reliable workflow. They contemplate graphic tools like Canva through web apps and express interest in various photo editing tools, leaning towards investing in professional software. Additionally, the speaker discusses health goals, including physical therapy for a recurring shoulder issue, while outlining tasks such as cleaning, tech projects, and website management.
+
+**Action Items & Considerations: 🗂️💪🏡**
+
+- Evaluate the stability of Teams running through a browser and consider its integration into daily workflow. 🖥️🔄
+- Explore modern graphic tools like Canva through web apps for efficient design work. 🎨💻
+- Prioritize using professional photo editing software for a more productive workflow. 📸💼
+- Focus on health goals, including daily calisthenics, doubled weightlifting, and rehabilitation for the shoulder. 🏋️‍♂️🔄
+- Maintain a clean living space for company and allocate specific time for cleaning tasks. 🧹🏠
+- Complete tech projects, including hard drive backups, Raspberry Pi projects, and audits. 🛠️📂
+- Draft outlines and prepare for video recordings for Marion County-related topics. 📹📝
+- Attend to website-related tasks, such as updating Bluehost information, working on billy.photo, and managing domains. 🌐🔧
+- Evaluate the usage and relevance of certain domains like WFOTO, WLMP, OrbitOne, and Christiansonscholarship.org. 🔄📑
+- Handle administrative tasks, including addressing billing issues with GoDaddy and updating card details. 💳🔄
+
+The speaker focuses on creating a productive routine, addressing both personal health and professional goals, while actively managing various tasks related to technology, cleaning, and website maintenance.
+
+———
+
+
+
+📅 Today is Sunday, January 28th, 2024, and I'm starting a recording. Time to make some moves. It's 11:47 AM, just out of the shower, shedding the robe. Gotta shake off the sitting around. Been mindful of diet and spending. Need that make-and-move energy. February is coming, and I'm focused. 🚿💪
+
+🖥️ Been productive, tackling projects like Linux distros and Raspberry Pi modules. Trying to balance tech stuff with outdoor activities. Want to shoot my 22, set up a music station. Aiming for that mountain time. $15 for guitar hangers, clean up the clutter. Bills to pay, financial balancing act ahead. 💻🌄💸
+
+📜 Updating the resume, job interviews on the horizon. Concerned about lifestyle adjustments if not careful. Need to rewrite documents and iterate on the resume faster. Gotta take the job search more seriously. 📝💼
+
+👖 Getting dressed, black tee, blue jeans. Socks next. Deciding on a shirt, it's warm, around 60 degrees. Headphones showing wear, considering wired ones for better dynamics. Contemplating a HomePod or setting up iPhone 6s as a kiosk. Research needed on compatibility. Smart plugs and lights in the home automation plan. 💡🎶🎧
+
+💰 Considering budget-friendly options, avoiding pricey smart devices. Echo vs. Apple's choices, weighing pros and cons. Hunting for deals, exploring options. The journey continues, looking for the right fit. 🔄🤔
+
+
+🔍 Exploring options for a voice assistant, considering repurposing HomePod accessories. Siri's not cooperating, need to figure out if it reacts. 🗣️🤷
+
+🎵 Thinking of turning the iPhone 6s into a jazz jukebox for the stereo. Planning a 24/7 jazz station. 🎷📱🔊
+
+🏡 Setting up a home server for automation, thinking of Home Assistant buttons for lights. Trying to make it work with Jellyfin. Debating HomePod but unsure about compatibility. 🤔💡
+
+🏠 House needs a cleanup—sweeping, trash, dishes, and meal prep. Organizing tech items, labeling, and categorizing. Planning backups for important files and projects on thumb drives. 🧹🗑️💾
+
+💽 Considering retiring the 1TB drive on the MacBook Pro, replacing it with a new SSD. Planning to purchase a larger network-attached storage drive, simplifying the home network system. Exploring options with the Leva system for a straightforward setup. 🖥️🔗💻
+
+🌐 Experimenting with home server units, considering alternatives to Umbrel due to persistent issues. Focusing on productivity outside of tech projects. Striving for a well-sorted data system and accomplishment in backup projects. 🚀💿
+
+
+📂 Organizing files on an 8TB drive. 🔄 Separating videos, photos, and 360 content. Working on categorizing downloads, documents, exports, and audio files. Need to finish and offload data from iCloud and Mac devices. Ready to dive into new projects using Pop 'n Cut and Lightroom. 🖼️🎬
+
+📸 Planning to edit 150,000 photos with a helpful tool. Considering making Beringer X-touch functional or selling it. Prioritizing productivity with photos and videos. 🤔💻
+
+⏳ Time getting complicated with software issues. Shifting focus to experimental projects, running Linux on a stable system. Exploring Snowflake mix installation on a thumb drive with a GNOME shell. 🐧💽
+
+🤔 Contemplating Linux distros, interested in MX Linux with Plasma desktop. Considering cross-platform compatibility and exploring options like Microsoft Teams on Linux. 🌐💻
+
+✨ The journey continues into the open world of technology. 🚀💻
+
+🖥️ Experimenting with Microsoft Teams via the browser for stability. Considering modern tools like Canva for graphic work through web apps. Prioritizing a productive workflow on the professional system. 💼🛠️
+
+📸 Testing photo editing tools, like DigiCam, on Linux for better performance. Contemplating a more straightforward approach by investing in high-quality photo editing software. Focusing on creating a jazz station for continuous play and organizing music libraries. 🎶🖼️
+
+🏡 Cleaning up the house for upcoming company. Prioritizing self-care with regular workouts and healthier eating. Addressing a recurring shoulder pain with physical therapy and anti-inflammatories. Exploring free-form journaling for better self-tracking. 🏋️‍♂️💊
+
+📝 Setting goals for the day, including cleaning, organizing, and tech projects. Planning hard drive backups and auditing Raspberry Pi projects. Outlining video topics for Marion County and working on the website. Addressing domain management and redirecting tasks. 📦💻
+
+✨ Progressing step by step through daily tasks and aspirations. 🚀💪
+
+
+
+
+
+
+
+
+
+
+———————
+
+
+
+
+I am starting a recording and today is Sunday January 28th, 2024.  24 is an easy one to say.  I may end up figuring it out most of the time.  Some of the years seems like the odd years, are easy ones for me to forget.  For me, it's 1147 am, I'm out of the shower, I'm taking off my robe, I'm in my bedroom,  and it's been too much sitting around.  I've been cautious about my diet and considerate about how much money I spend.  It's time to have some make and moves energy.  It's a benefit and I've been very focused this month.  It's going to be February now, I've been trying to be productive.  I've been doing some things that are good, healthy habits for me.  Linux distro, ISOs.  I haven't messed around with any of those.  I've been feeling back up to some stuff, like specific Linux Raspberry Pi modules and stuff.  I've been working a lot on some projects that I've been putting off since last year.  I've been bored since late January of last year.  I was just sitting in my truck and feeling kind of down about it for a while.  I didn't really feel up to mess around with technology stuff.  I've learned how to practice being a systems administrator on my weekends.  It seems kind of weird.  Really, I should be a guy with not enough friends should be out in the woods or something.  I guess what a guy with not enough friends does is my part of a take on it.  Then I have some time going out into the hills and doing some outdoorsy stuff.  I'd like to get out into the mountains more.  I want to try and balance that out a little bit more with my schedule through the week.  I guess there's that side of it for me too.  I have some time at my computer working on a Raspberry Pi board.  I want to try and get back there to shoot my 22.  I have a couple of speakers that were part of that PA system.  I want to get my stuff back from Grants Pass.  I want to get some audio stuff from down there.  I'd like to try and set it up and have a music station going, something like that.  I'd like to find a place I can drive out to up by the coast and go practice.  For a while, I think that would be kind of fun.  I'm interested in the idea of it, but it's also like, wow, what a project.  One more thing to try and put together, but hey, why not?  I should just spend $15 on some guitar hangers and some screws and nuts and bolts to hang up some picture cranes or something.  I have too much boxes and shit sitting around.  If that's what it is, it's $1.50 worth of staples, then I need to go get the staples.  I can put it together in here.  Here and there, I paid a couple, but I need to really pay out the bills.  but that's going to really cover the spread for a lot of stuff.  I still need to pay the bills that are on my list.  I need to still manage my life in some ways, and I definitely do need to do that.  I need to pay out my rent right now also.  I'm out of paychecks, so it's coming up to Bitcoin now, and it's coming up to unemployment,  but that's kind of where they cover the spread for a lot of stuff and I guess I'm gonna have to like  trim it back a bit for a lot of the lifestyle things that I've been up to and that could get  pretty dark pretty fast here you know if I don't keep my head on so I guess for those things yeah  I'm a little bit concerned I've been interviewing for jobs but I think I need to really take that  much much much more seriously and I need to be iterating on my resume faster it's been like one  expressing what I am well so I really have to rewrite those documents myself or by hand or with  month the same resume and I think it's really not even up to date and it's not clear that it's  GPT it was a couple three hour writing sessions you know I should do like an hour of writing like this  and then an hour drafting and then an hour of writing again and if I did that like three or  four times I would probably have a much better product but be ready to show myself to more people  I'm trying to get dressed right now I've been sitting around like I was saying too much I've  got black t-shirt blue jeans on right now I'll grab some socks here in a sec what shirt should  I go for today it's warm out I guess I'm a 60 degrees and you'll try  maybe I'll try  that messed me up no maybe not noticing these headphones are starting to go you know honestly  really I like the wired ones a little bit more I like the microphone dynamic a little bit more  does that mean I'm going to buy them again maybe it's a cheap you know but I'd rather spend 20  bucks than 120 bucks so that's got me and if I spend 120 bucks I've been thinking about my god  did I think I'd ever say this I'm thinking about getting a home pod I need to do some research to  make sure this matches up with the versions of Mac OS that I'm running right now does it work with  Catalina that's a question but I want to get maybe that or maybe just my iPhone 6s set up as a kiosk  station with speakers and have that be like a home base thing I don't know if that works though but I  need to look more into like the matter smart plugs to see if I can control those over the land without  a home base thing for Mac maybe I can use like a Mac Pro or you know like some my Mac or something  that's like plugged in at home all the time as the home kit station but probably not with that's  probably the answer is probably not with Catalina I probably have to have it upgraded to run home  kit stuff on the Mac so anyway yeah it was one of the ideas is always get some smart plugs in here  for more of the lights and stuff that are hung up around the house and I want to hang out more more  lights but yeah I'd like to have that I wanted to try and stay away from the echoes this time around  if I'm rebuilding if I have to rebuy I'd like to not buy those but I'm also frustrated that it's  like oh it's like $14 for an Amazon echo but it's like $100 for the Apple one yeah she that's a lot  so I'll try to figure that out you know but the big home pods just like 300 bucks you know those  aren't that's a lot I don't want to I don't even need that but so I want to get the tiny the tiny  so I'll try and figure figure that thing out see if there's a deal out there I might look around on  guy but that's like 80 bucks or something still so I don't know that might be like when it's on sale  so I think they are unpopular, as that goes. But it might be sort of my most clear option  So I'll try to figure that thing out and see if there's a deal out there.  I'm not sure how popular or unpopular they are. 
+
+
+I think they're not very good,  I might look around on the line. It might be hard to repurpose those home pod accessories.  for a voice assistant in the house. Maybe? I don't know how it works.  You know, just like all Siri's around. Hey Siri, does that do anything?  Not in this one at least. At least it does in the recording.  So yeah, I've got to try to figure that out. If it'll like react or something.  And then I'll say yeah, maybe I could just do all this with the iPhone 6s that I've already got around,  and have that be like a little jazz jukebox that plays over that big stereo that I set up.  That'd be fun. So I'm trying to figure that out right now.  Really, it's like how can I like download a bunch of jazz FLAC files,  put them on my old iPhone, and then mount that up and just have it play out the Bluetooth speaker,  like 24 hours a day, something like that. You know, so it's just like a speaker that plays all the time.  Maybe that'd be cool. So I was thinking about that.  It was like a little radio station kind of thing, and I was trying to think of some other stuff that might be cool with that.  I'm trying to set up like the home server thing so I could do it just out of the iPhone itself.  Which might be the most realistic for working, since it does seem to not work great all the time.  and then assign them a name through Siri, and hopefully that works well enough.  I'm trying to just do the like Home Assistant buttons on the kiosk to shut off the lights,  But I'm also trying to have it like work out a jelly fin, which is also a reason why I might not go with like a HomePod or something.  I don't know, maybe there's an option there, but I guess you have to have an Apple TV, an iPad, or a HomePod for the HomeKit thing to work.  But maybe that doesn't count with MATTER because you don't need a device kit to connect up.  Anyway, all that's just kind of stuff.  But I need to clean the house. I really need to sweep. I need to take out the trash.  I need to pick up the countertops.  I need to wash the dishes.  I need to do meal prep for the week.  I need to move tech items around, like monitor stand, power cables, unused Raspberry Pi elements.  I need to label a bag,  and categorize thumb drives by useful or unuseful.  I have a lot of drives that I'd like to put backups of, say, important photos or  all of my music could fit on just a thumb drive that I have sitting around somewhere.  And that could be a type of hard backup that I don't have a system for yet.  And since I'm sitting on a bag of  a bunch of 16GB cards, I'd like to put a lot of projects onto those cards,  like I would have CDs in the past.  And then put those in a bag and put them off somewhere so that I also have a backup in that  location too. I need to buy another hard drive. I've probably been putting that off for a while.  I picked up a few of them last year, so I've been working off of the new 1TB drive I have and the new  250 SSD that I've been working with. And that's really freed up a lot of that 1TB SSD that I used  to put as my storage drive on my MacBook Pro. I'd like to retire that 1TB drive and put that  into the NAS. And I'd like to probably replace it with the new 1TB SSD that I built into an enclosure  that I have sitting here. And I'd like to make a purchase of another drive that's more than 4TB  and hopefully as large as 10TB to be another large network-attached storage drive that can be  part of this home network system I'm trying to put together. I want it to be a very simple system.  Maybe it would maybe be best for it to just be Mac. You know, like I have it plugged into the  MacBook Pro over here or something like that. Preferably I'd like to make use of the Leva  system over here since it's a more full enclosed x86 system that could probably work as a simple  network-attached storage device to run a hard drive over USB 3. I also see USB-C there. And then have a  powered 10TB drive attached to it and have it connect over the network as a drive. So right now  I've been practicing with a couple different home server units like I keep talking about. I'm still  running these guys. They've been like an obsession almost. So I want to try and shift away from that  a little bit. And I need to really push through the like what am I producing out of this element. And  then I need to arrive at that. I've continually had problems with the Umbrel. That's the thing I hear  about that and its whole software system. So I should really take that as a flag of an issue and  then maybe try and find like some other system working around that. I'm not going to be like a  Docker Compose worker. So it'd be interesting to learn about but also I think maybe it's like an  appropriate time right now because I was trying to be productive. I really need to be productive  on things outside of this. I really just need like a cloud to store a server of files where I can get  through this backup project. And then I'll really arrive at like a few things, accomplish things  where I have my data that's now well sorted into documents and like a photo library all the time.  It's well sorted. I'm not like complete with it. And then I have like the four terabyte drive as a  preservation of the whole system.
+
+ Which I also think is good. And I'm trying to build that out  onto the eight terabyte drive now where I have the new files, categorization, document folders.  And then I have the complete 360 video and photo libraries stored there. And I think this is working  for me as a system right now. I don't want to mix the video and photo and 360 together even  with all the video files. I do want to organize the downloads and documents and the export  and the audio files. I think there are duplicates amongst them. I would like to organize those down  into documents and downloads, things I've created or things others have created.  Perhaps.  I need to finish doing this work so that I can offload information that's on  iCloud and on my Macbook Pro and Macbook Air and on my iMac so that those hard drive spaces are open.  And I need to be producing new projects with them and new media with them in Pop 'n Cut  and in Lightroom. And I need to be producing those projects now. I need to get to  a productive stage of working with photographs and videos. I need to see if I can make this  Beringer X-touch functional or profitable for me. And if not, perhaps consider selling it.  But I think really I should just edit photos. And I have 150,000 photos and I have a cool tool  that will help me do that really well. So I should put things to use as really the interior  of the floor. But time gets a little bit more complicated. I'm expanding it. I would feel like  a sister or something. It's one I like to do, given that's kind of fun to do. But also I'm kind of writing  a consideration of the stuff. I forgot to do it. I was just spending a lot of time writing software  out or like downloading a piece of an ISO, then writing that to a drive, then installing that onto  a computer system, then having it crash, then stopping and troubleshooting, then installing it  onto a computer system, then having it crash, then restarting from the download, then writing that  onto a new sound drive, then having it try to install and then work a bit in the live demo and  then crash again. So there's just been a lot of that kind of stuff that's been going on. So I think  that I'm going to try and prove it on some of the more experimental stuff that I do. I'll try to  move a lot of say configuration or document creation on some of these little live systems. But I also  think they're stable enough that I can probably just run, instead of a power outage, I can run Linux  and this like, I have this Snowflake mix installation running. And it's a nice setup and it's running  quite effectively off of this little thumb drive. It's a USB 2 thumb drive and a USB 3 port on this  levis system. It's a 1 gigahertz cell phone or something like that. Or maybe it's dual core. I  don't know. It's not this small, but it's really called console phone and it's got software in it.  It's like a GNOME shell and I'm pleased to work with it right now. So it's kind of a cool way to  now. It's kind of interesting moving around like a system like this, but it's like, oh, okay. Well,  yeah, I can just do this. This is fine. It's not a live install. So maybe I can get closer  to what I want. But yeah, just like, you know, 43 instead of a Vintoys persistent live boot with it.  Which I'm interested in doing, since I'm getting to understand how to get around Linux a little  better and how to kind of navigate things in this desktop environment a little better.  And this seems like a lot less to configure than a few of the other Linux distros that I've been  dropped into before. In fact, I really quite like this version of Snowflake that's come out.  And I'm probably unsure I would like things like Pop!OS or things that are a little bit more  high-performance. But yeah, there's a lot of them go. It's like, oh, this is fine. This is nice.  So I think I was like 43.  But I really appreciated how stable  and I'm wondering if I can get that configured with, say,  Plasma. I'll probably go with the Plasma desktop.  But if I can get MX Linux working with Plasma desktop  and clean it up a little bit and make a new install snapshot,  then I might try and make that into a second desktop environment that I run off of a  solid-state external drive for the Mac Pro. And if I can set up a working environment in Linux for  a few days. I was trying to figure out the best way to do that or the most cross-platform way to  do that. It's really strange how the companies compete with each other and what could be  delivered. Sort of why it seems like the open stuff is better. It's weird how their behaviors  shift over time. But I don't know this for certain, but it seems like either one, there's the option  of paying for some software or running Electron apps, something like that. Or running web apps,  really. If I want to do a lot of, say, email or cloud work, I was going to say Microsoft Outlook  and Microsoft Teams seem like good options if I want to work in the same environment on Windows.  And I can get Teams. I think that's what it is, is I can get Teams on Linux. And I think now you can  just get Slack. That was sort of the big holdup for a long time. Slack wasn't available on Linux.  But I think you can get the Teams app to run native on a Linux machine now.  It also will just run out of a..
+
+
+—-
+
+Continuing with the other one, I have teams running out of a browser on a lot of computers  and that seemed to work in a way that was more stable than trying to re-login from a  thumb drive or just from something booted up out of nowhere.  But if it was a more stable system, maybe I could get used to it.  I was trying to figure out graphic tools and it seems like also something like Canva through  a web app or I wonder, you know, like some other kind of web app tool might be the most  modern way of doing it there.  If you're doing like local editing for photos, I'm sure there's ways to do that.  I'm not sure what a good workflow would be with that.  That's the kind of thing that I think is too much weird time.  I should just make a productive workflow with the tools that I have on my professional system.  I shouldn't really make it.  You know, I can mess around with like, oh, like should I learn how to put email into  Thunderbird or whatever it is.  That's kind of like a fun little side thing because I'm not like an email guy, but I shouldn't  spend a lot of time really trying to figure out weird photo editing tools per se.  I'm interested in a few of them.  Like I was trying to check out DigiCam.  I put that on the Linux box.  I think it ran a lot better on the Linux box.  I don't know what was going on with it on the Mac.  That was pretty weird.  I should try and like look into what is doing that.  But it would just have like a really hard time like trying to like make the files.  So there must be some other thing going on with that.  I don't know what to do with those, like with the brew thing.  So, I'll try to remember that and fix it.  But yeah, that was going really slow.  But yeah, like DigiCam or some others, it's like, oh, it's foldering stuff, but I don't  really want to get into that.  I'd like to just sort of probably pay for really nice software to do my photo editing.  And then I think I'll have a much better experience.  I think that's like a more productive way of doing it, which is what I'm looking for.  Same private video.  You know, if I can show like there's some really great open options for video.  But yeah, I want to try and run Overseer and Crowler.  I want to try and organize some music libraries.  Maybe some video or movie libraries.  Maybe you know, music for sure.  I want to get this jazz station going.  That's really like kind of the goal with this to get like, are there like some ASMR or brown  noise sounds or like nature thunder sounds and make like a 24 hour station of that.  But it can put on an iPod or a Jellyfin server and a like a like a 24 hour station of jazz,  the classic jazz music stuff.  And I'd like to get that going.  Run it off of a thumb drive as a playlist over a speaker and then just have it kind of like  playing in the lobby the whole time sort of thing.  What a project, Bill.  Good job.  I need to clean the house.  I need to put away stuff.  I'm going to try and have company this week.  So I need to clean up my house like a person is going to have people over.  And you treat like that, like it's important to me, like I'm.  Maybe working to take care of myself every day.  And I'm doing a lot of stuff that's good and healthy for myself.  I need to keep working out and keep focused on that.  And I've been eating pretty well.  And I need to double down on the amount of like exercise that I'm doing.  I need to try and get out and do an element of calisthenics every day.  And I need to do double the weightlifting elements I'm doing.  You know, like I need to like break out the sets more and I need to do more.  More work on that.  I think overall, I can get care of myself pretty well.  I'm feeling good most of the week and stuff and having a good time.  What I need to yesterday, I had like a weird headache thing.  So I need to try and rehab my shoulder before I start getting a lot of like pain back in  my shoulder and neck.  And it's weird that it's been like, you know, 10 years now or something.  I've had this pain in my shoulder.  So I guess it'll, you know, I just kind of that sort of thing that lasts for a long time.  So yeah, it hasn't been there.  It hasn't been like giving me pain for a long time.  So I'll try and figure out like what's going on with that and be careful with it.  But I definitely need to continue to strengthen it with like some physical therapy, rehab stuff.  And I think if I keep up with that, with those motions every day, like opening up my shoulder  there, then that'll probably help me keep that zone relaxed.  But yeah, I'll try and do that and then keep up with like some anti-inflammatories and some  vitamins and stuff.  Yeah, see if I can get some progress on some of these physical things.  I think if I'm tracking them, I'll do a little bit better.  And doing this like free form journaling is like working pretty well.  It's also not clear yet that I'm able to do the appropriate text processing to really like  make this like a writing that's synthesized.  So I think that's just like my failure to complete the circuit of the process.  And part of it is that like I'm writing out like 7,000 words at a time or something like  that with these like long sessions of talking and stuff.  But it could be cool, you know.  Yeah, I could probably like figure out a way to like Pomodoro write myself into a book or  into at least like enough notes to script out a chat GPT, LLM based outline of a document.  That's pretty good.  So yeah, that's what I'm up to.  Today what are my goals?  My goals are to clean a lot of the living room and kitchen and move B items from my bedroom,  prepare for company as a beginning broadly for one hour.  I want to clean out my truck and take one step to complete that.  I want to go to a coffee shop.  It's almost one o'clock.  I want to wrap up some tech projects and move forward.  Hard drive backups, audit where I am with hard drives and hard drive backups on paper, audit  where I am with Raspberry Pi based projects and collect four main outcomes I want with  Raspberry Pis running and identify what's keeping me from having that completed and which route  I have to best succeed at that the fastest right now.  Those are some thoughts.  I need to write out notes for the videos I have to prepare for Marion County.  I should do a single note and writing session for the video topics and outlines of how I  will discuss those things in a video and then I should record those teams sessions.  I figure there will be something like one or two or less than five minute videos for each topic.  I'll try and get into a couple of the easy and difficult parts of it.  It should be something like ten to twenty videos and a lot of them should be something like  one or three minutes long.  Maybe one or two complicated sections should be five minutes.  I'll try and go through and write down those twenty topics of videos including the ones  Melissa sent over.  I should spend some time writing by hand the outline of the titles of the videos.  Then I should draft some ideas to text about those.  I should work on my website today.  I have billy.photo.  I need to work on my Bluehost information.  I need to get the backup of my billynewmanphoto.com information.  I need to put my domains to use.  I need to put WFOTO, WLMP, and OrbitOne to use.  I need to deprecate OrbitOne probably and I need to deprecate Christiansonscholarship.org  probably.  I need to redirect the Facebook and build out an analogous subpage on my site so that  there is still a page that exists.  I need to make sure that my billing for GoDaddy is stopped.  I need to get my new card.  I need to check my address I guess.  Interesting.  Yeah, that's everything for now.
+
+
+
+—-

@@ -1,0 +1,75 @@
+Title: William NewmanCreated: 2024-06-04 9:44:29 PMModified: 2024-06-04 9:44:45 PM--------------------------------------------------William Newman
+Portland, OR
+w@wnp.app
+(541) 441-4272
+LinkedIn: linkedin.com/in/williamnewmanphoto
+wnp.app
+
+As a Technical Project Manager experienced in managing high-profile projects for clients like Bose, Samsung, Intel, Google, and Rare Beauty at Outform. Skills include leading technical updates, managing cross-functional teams. As a Data Imagery Analyst for Apple, optimized 3D annotation processes. At Nike, managed digital assets for Digital Product Creation. As a Web Content Manager at 15Five, ensured brand consistency. At HHS, developed ADA-compliant web content. Expertise spans project management tools, digital asset management, and web content creation, with a background in photography and multimedia content production.
+
+Core Competencies
+Technical Project Management | Web Development | Content Management Systems (CMS) | Digital Publishing and Front End Web Design | Art Direction and Visual Design | Multimedia Production | Graphic Design
+
+Professional Experience
+
+Web Content Designer, Health & Human Services, Oregon (Contract Via ProKatchers) | July 2023 - February 2024
+- Led 2024 site relaunch with UI and graphic format.
+- Launched new HHS building and program websites with mobile responsiveness.
+- Managed SharePoint and front-end page design.
+- Coordinated with the Communications Director for production and content management.
+- Ensured ADA-compliant design for all tasks.
+- Utilized VS Code for HTML and CSS version control.
+
+Technical Project Manager, Outform (Contract Via LHH) | November 2022 - June 2023
+- Led technical hardware direction for Bose Quiet Comfort Super Bowl ad and app launch.
+- Directed technology design for Rare Beauty's Times Square product launch.
+- Managed software project management for Intel EU gaming PC.
+- Created Samsung LED surface sample display technology.
+- Implemented multi-monitor media playback solutions for ASUS ROG Ally at Best Buy.
+- Administered BrightSign scripting and language automation for media playback.
+- Directed technology for Meta Oculus display implementation.
+
+Data Imagery Analyst, Apple (Contract Via Apex) | September 2022 - December 2022
+- Managed 3D data projects for Apple Maps ensuring data accuracy and correcting deficiencies.
+- Optimized 3D annotation processes for improved product integration.
+- Utilized multiple GIS software to query internal municipal and national datasets.
+- Efficiently identified and corrected issues through meticulous annotation of 2D imagery.
+- Conducted comprehensive analysis and remediation of deficiencies in 3D generated data.
+- Leveraged advanced techniques to enhance the overall quality and accuracy of spatial information.
+
+Digital Creation Lead, Nike (Contract Via Mindlance) | March 2022 - August 2022
+- Project manage digital product assets with Nike Kids apparel design team in Adobe Illustrator.
+- Assign, track, and manage daily content management tasks with Wrike, Excel, Smartsheets, and Miro.
+- Troubleshoot clarifying questions with cross-functional design team members in Slack and Zoom.
+- Coordinating updates between product partners and studio image artists.
+- Manage analytical data to studio leads, managed deadlines for design team, and negotiated timelines with ops.
+- Directed database visibility project handoff and management tasks using Wrike, Excel, Smartsheets, workflows.
+- Advocate for team workflow needs when negotiating calendar gates with studio partners.
+
+Web Content Manager, 15 Five (Contract Via Planet Technology) | October 2021 – April 2022
+- Maintained digital assets in WordPress managing front-end web content projects.
+- Aligned website brand strategy and standards, worked with cross-functional remote teams.
+- Asana, WordPress, website localization, and web content creation.
+- Managed web content projects and proactively maintained the main brand site and subdomains.
+- Collaborating with internal content contributors and back-end development teams.
+- ADA compliant website content by supervising project management processes for new page creation using Asana.
+
+Digital Content Producer, Guaranty | September 2013 - March 2020
+- Led commercial image production for display marketing of recreational vehicles, ensuring high-quality visuals.
+- Managed digital assets and coordinated on-location production with precise digital asset management.
+- Oversaw visual marketing content, including web videos, retail billboards, social ads, and direct mail campaigns.
+- Developed VR and AR walkthroughs and virtual tour production workflows, enhancing customer experience.
+- Created and managed WordPress websites with HTML, CSS, and XML, ensuring seamless content integration.
+- Wrote and designed detailed seasonal onboarding print materials, optimizing customer engagement.
+
+Education & Professional Development
+New Media, Digital Communication Bachelor's Degree, College of Liberal Arts, Oregon State University, Corvallis, OR | June 2011
+
+Technical Skills
+Web Development: WordPress, SharePoint, HTML, CSS, XML
+Technical Project Management: Asana, Wrike, Excel, Smartsheets, Linux System Administration
+UI/UX Design: Figma, Adobe Illustrator, AEM
+Digital Publishing: Apple Books, Amazon
+Multimedia Production: Final Cut Pro, Adobe Premiere, Lightroom, Photoshop
+Graphic Design: InDesign, Canva
+Tools: GitHub, Visual Studio, Microsoft Office, BrightSign scripting

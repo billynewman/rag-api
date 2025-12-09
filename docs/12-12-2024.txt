@@ -1,0 +1,264 @@
+Title: 12-12-2024Created: 2024-12-12 7:12:54 AMModified: 2024-12-13 6:22:43 AM--------------------------------------------------12-12-2024
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+
+￼
+
+
+
+Personal Daily Routine and Tasks
+Morning Activities and Personal Organization
+Early morning wake-up (5:30 AM)
+Planned activities: a. Take a shower b. Take vitamins c. Clean the house d. Set up Christmas lights
+Digital and Computer Projects
+Data Management and Storage
+Hard drive cleanup efforts a. Scanning for duplicate files b. Identifying large video files c. Organizing Lightroom catalog d. Estimated 100 GB of duplicate files found
+Technology Exploration
+Linux and Operating System Experiments a. Exploring NixOS b. Investigating desktop environments - Plasma desktop - Hyperland - Cosmic desktop c. Challenges with Nix Flakes configuration
+Professional Development
+Job Search and Career Preparation
+Actively seeking employment a. Using LinkedIn b. Looking at job opportunities c. Applying to Robert Half d. Optimistic about job prospects in early January
+Personal Branding
+Resume and online profile updates a. Update resume b. Modify about/bio page c. Enhance online professional presence
+Personal Technology Interests
+Hardware Considerations
+Exploring potential computer purchases a. OWC Mac sales options b. 15-inch MacBook Pro (2015) at $350 c. Mac Pro with upgrades d. Potential use as Linux tinkering or home server machine
+Creative and Personal Projects
+Photography and Documentation
+Photography goals a. Self-portrait photoshoot b. Video recording project c. Organize wedding photo archive d. Update website portfolio
+Personal Reflections
+Feeling of being unsettled a. Many notes taken throughout the year b. Lack of published or completed projects c. Desire to consolidate and contextualize personal data
+Lifestyle and Personal Care
+Moderation and Health
+Attempting to reduce alcohol intake a. Limiting to one drink per day b. Switching to lower-alcohol options c. Personal health and moderation focus
+
+
+
+
+Summary:
+🌅 I woke up early at 5:30 AM and am planning a productive day of house cleaning and setting up Christmas lights.
+💻 I'm exploring various tech projects, including NixOS, different desktop environments, and cleaning up my computer's hard drives.
+🔍 I'm actively job hunting, using LinkedIn and applying to Robert Half, feeling optimistic about opportunities in early January.
+💡 I'm working on updating my resume, online bio, and professional portfolio to improve my career prospects.
+📸 I have photography goals, including taking self-portraits and shooting videos to document my projects.
+💾 I'm managing a significant data organization project, finding and removing nearly 100 GB of duplicate files across my drives.
+🖥️ I'm considering purchasing a used MacBook Pro or Mac Pro for Linux tinkering and potential home server use.
+🍺 I'm attempting to moderate my alcohol intake by limiting myself to one drink per day and choosing lower-alcohol options.
+📝 I've been taking notes throughout the year but haven't transformed them into published work, feeling a need to contextualize my accumulated information.
+🏡 I'm trying to create a more organized and purposeful approach to my personal and professional life.
+
+Action Items:
+2 💊 Take vitamins
+7 📄 Update resume
+8 🌐 Update online bio page
+9 📝 Complete bio page writing
+10 📷 Take self-portrait photographs
+11 🎥 Record a set of personal videos
+18 🌐 Update website portfolio
+19 💽 Validate documents folder contents
+20 🔒 Create backups of document files
+21 🗃️ Organize thumb drives
+22 💿 Check Seagate backup hard drive
+23 🐧 Explore NixOS configuration
+36 🌐 Update LinkedIn profile
+37 📆 Plan January job search strategy
+39 🗄️ Organize digital archives
+40 📸 Prepare wedding photo selections
+41 🖥️ Set up better snapshot systems
+44 🏠 Organize living space
+45 🔧 Troubleshoot computer configurations
+46 📝 Develop writing projects
+48 🗂️ Consolidate digital notes
+49 📅 Improve calendar management
+24 🖥️ Experiment with Plasma desktop
+25 🖥️ Test Hyperland desktop environment
+26 🖥️ Investigate Cosmic desktop
+27 📦 Troubleshoot Nix Flakes compilation
+29 📊 Organize year's worth of notes
+30 🗂️ Create context for accumulated data
+31 📝 Prepare for potential publishing
+38 💾 Remove unnecessary duplicate files
+42 💽 Validate data integrity across drives
+43 📊 Track job application progress
+47 💻 Explore new desktop environments
+50 🚀 Prepare for potential job offers in January
+16 🖥️ Investigate Mac Pro with upgrades
+17 📸 Organize wedding photo archive
+28 🍺 Limit alcohol intake to one drink per day
+32 💻 Install Nix package manager on MacBook Pro
+33 🔬 Research photo editing systems
+34 📂 Consolidate files across drives
+35 🖼️ Review and organize photo collections
+15 🖥️ Research MacBook Pro 2015 model
+14 📋 Submit application to Robert Half
+13 🔍 Apply to jobs on LinkedIn
+12 💻 Clean and organize computer drives
+6 📁 Move large video files out of Lightroom catalog
+5 💾 Scan hard drives for duplicate files
+4 🎄 Set up Christmas lights
+3 🏠 Clean the house
+1 🚿 Take a shower
+
+
+
+
+
+
+
+A Day in Personal Exploration and Growth
+🌅 Morning Rituals and Personal Organization Thesis: The early morning represents a pivotal time for personal planning, self-care, and setting intentional goals for the day. Supporting Details:
+Waking up early at 5:30 AM demonstrates a proactive approach to daily life
+Planned activities include personal maintenance (shower, vitamins) and home organization
+Intention to create a festive atmosphere by setting up Christmas lights
+Emphasis on structured morning routines as a foundation for productivity
+💻 Technology and Digital Exploration Thesis: Ongoing technological experimentation and system management serve as a pathway for personal learning and skill development. Supporting Details:
+Extensive work with NixOS and Linux desktop environments (Plasma, Hyperland, Cosmic)
+Challenges with Nix Flakes configuration highlight the complexity of technical learning
+Significant data management project involving:
+Scanning for duplicate files
+Identifying and organizing large video files
+Managing approximately 100 GB of redundant data
+Exploration of potential computer purchases as part of ongoing tech interests
+🚀 Career Development and Professional Growth Thesis: Active job searching and professional self-improvement are critical components of personal advancement. Supporting Details:
+Consistent use of LinkedIn for job opportunities
+Applying to Robert Half and other potential employers
+Updating resume and online professional profiles
+Strategic focus on job prospects for early January
+Desire to create a more compelling professional narrative
+📸 Creative and Personal Projects Thesis: Personal creative pursuits and documentation are essential for self-expression and personal growth. Supporting Details:
+Photography goals including self-portraits and video documentation
+Organizing wedding photo archives
+Updating personal website portfolio
+Desire to transform accumulated notes into meaningful content
+🧠 Personal Reflection and Life Management Thesis: Continuous self-assessment and intentional lifestyle choices drive personal development and well-being. Supporting Details:
+Reflection on a year of note-taking without substantial output
+Attempts to contextualize accumulated personal data
+Moderating alcohol intake (limiting to one drink per day)
+Balancing personal hobbies, technical exploration, and professional goals
+💰 Hardware and Technology Investment Thesis: Strategic technology investments can support personal and professional objectives. Supporting Details:
+Researching affordable Mac computers (MacBook Pro 2015 at $350)
+Considering potential uses:
+Linux tinkering
+Home server setup
+Productive computing environment
+Evaluating hardware options through OWC sales
+🔍 Data Management and Digital Organization Thesis: Effective data management is crucial for maintaining digital efficiency and personal productivity. Supporting Details:
+Comprehensive hard drive cleanup efforts
+Identifying and removing duplicate files
+Organizing drives and thumb drives
+Implementing better snapshot and backup systems
+🌐 Online and Professional Presence Thesis: Cultivating a strong online and professional identity is key to career opportunities. Supporting Details:
+Updating LinkedIn profile
+Refreshing online bio and resume
+Creating a more comprehensive professional narrative
+Preparing for potential job opportunities
+🏗️ Personal Development and Learning Thesis: Continuous learning and skill exploration are fundamental to personal and professional growth. Supporting Details:
+Experimenting with various Linux environments
+Exploring new desktop configurations
+Investigating technical systems and configurations
+Maintaining a curious and adaptable mindset
+🌈 Holistic Life Integration Thesis: Balancing personal interests, professional goals, and creative pursuits creates a fulfilling life experience. Supporting Details:
+Integrating technology exploration with personal creativity
+Maintaining flexibility in career and personal projects
+Embracing a approach of continuous improvement
+Finding joy in learning and personal growth
+
+
+
+
+
+
+Morning Reflections and Daily Intentions
+It's just past 9:29 in the morning, and I've been up since around 5:30. The day stretches ahead of me, filled with possibilities and tasks. My living room feels quiet, a canvas for the day's potential activities.
+My morning routine is taking shape. I'm planning to take a shower, grab my vitamins, and start cleaning the house. There's something therapeutic about tidying up, especially with Christmas approaching. I'm looking forward to setting up some festive lights, creating a warm and inviting atmosphere.
+Digital Organization and Technology Exploration
+My computer has become a workspace of ongoing projects and experiments. I've been diving into NixOS, though I'm struggling with some configuration challenges. The Nix Flakes aren't compiling correctly, and I'm wrestling with understanding its intricacies. I've been exploring different desktop environments like Plasma, Hyperland, and the Cosmic desktop, each offering unique perspectives on system design.
+Data management is my current focus. I've discovered nearly 100 gigabytes of duplicate files across my drives. The process of scanning, identifying, and organizing these files is both tedious and satisfying. I'm methodically moving video files out of my Lightroom catalog, creating a more streamlined digital ecosystem.
+Career and Professional Development
+Job hunting has become a strategic endeavor. I'm actively using LinkedIn, exploring opportunities, and applying to agencies like Robert Half. Despite the challenges, I'm feeling optimistic about potential job prospects, especially as we approach January. My resume needs updating, and I'm working on refining my online bio to present a more compelling professional narrative.
+Photography and Creative Projects
+Photography has become more than a hobby—it's a form of personal documentation. I'm planning a series of self-portraits and video shoots, aiming to capture moments and create a visual diary. My wedding photo archive needs organizing, and I want to update my website portfolio with fresh, meaningful content.
+Hardware and Technology Investments
+I've been researching potential computer purchases, eyeing some interesting options from OWC. A 2015 MacBook Pro at $350 catches my eye—potentially perfect for Linux tinkering or as a home server. The prospect of finding a versatile, affordable machine is exciting, representing both practical utility and technological curiosity.
+Personal Reflections and Lifestyle Adjustments
+This year has been a collection of notes and fragments, waiting to be contextualized. I've accumulated significant data but haven't yet transformed it into something tangible. My approach to personal habits is evolving too—I'm consciously moderating my alcohol intake, limiting myself to one drink a day and exploring lower-alcohol alternatives.
+As the morning progresses, I'm struck by a sense of potential. Each task, each digital file reorganized, each job application sent feels like a step toward something more defined. The day is about creating structure, pursuing goals, and remaining open to unexpected opportunities.
+The journey continues, one moment, one task at a time.
+
+———————————————————
+
+
+
+
+
+￼
+Hello, good morning. It's 929 in the morning right now. I've been up since like 530, something like that. This is recording of 254, and I'm in my living room. I'm trying to set up some stuff today. I need to take a shower here in a couple of minutes. And I'm going to find a...
+Take my vitamins. I'm going to try and clean the house a little bit. I'm trying to set up some Christmas lights and I'm going to try and do some other stuff that's kind of fun and christmasy here around the house and stuff. So it'll be fun. I've been trying to work on some stuff this morning. Getting some LinkedIn stuff every morning.
+Right now and I'm looking at some stuff to kind of get out of the house here. Figure out if it needs to move on or go to some of the kind of locations for something. I'm trying to figure out like what I can use for some of them. Maybe it's a good surge protector system. I had this battery backup, you know, I was like, I don't know.
+Okay.
+Big Badiz, you know?
+APCC.
+Yeah, big battery bay here. Yeah, so anyway, this thing is like six months now, I should just set this thing back to where I came, the trash, or whatever, yeah. Yeah, I was thinking about it, I was like, oh, okay, like this hasn't been useful to me at all. I guess it has like a two-port surge protector, I was like a two-part surge protector, uh, I wish would maybe be...
+Worthwhile to put the.
+Power on? I've been, I don't know if it's like really...
+Able to clean the power. The other stuff I need to do, I really need to go to clean my drives and stuff, get some hard drives stuff going. I think I have like a little bit in progress. Trying to find some duplicates right now, so I'm trying to find some large video files and move those files around. I think the best thing I can do is move the video files out of the Lightroom catalog if they're there, and then try to pull those over into the video.
+To update my resume and I need to update my resume online and I need to change the about page to the bio page and I need to finish that bio page so that the writing there is a little bit more complete and you do that using Clod a little bit I like to eat sicillin pizza the pizza yesterday little sausage and onion you know they had a Sicilian for a couple days that was pretty cool I like.
+I know he's got his own stuff you know so I'm glad he's able to hang with us and do some stuff I want treat nice and I want him to have a good birthday I think that was cool thinking about to some pizza today or something maybe if we get a chance I know it's pretty rainy though or it's like I'm trying to go low alcohol this week so it's kind of like a one drink a day or it's like I shift over to cheaper pre- you know not.
+Mix so less and stuff and that's been interesting to try to figure out. Let's see a little crow to write this down the calendar. I'm trying to give my calendar. I'm trying to get my calendar thing to get to, uh, recording,
+Thank you.
+I'm kind of, yeah, be a little better about like filling in my calendar stuff through the day so I can kind of do like a little time-craft stuff of it. But, yeah, I'm looking at some stuff, like what is this like visual designer? Looks like a good gig, fine gig.
+And.
+I'm hoping that these kinds of things can like figure out. I don't know, but I can get like some callbacks of stuff. I want to get a job, I need to do it in town here. And I need to do it in a way.
+I think I've done better at this before. I have good feelings about the first couple of weeks of January, but I really need to be putting that in progress right now, you know? I remember like getting like a job off, I feel like on the first of the year or something like that, so it's like, well, put that place, you know?
+Okay.
+Her own job offers in December 4.
+Right now I'm trying to feel like a little application for Robert Half and you know it's like man Computer is a strange thing, but it really seems like.
+It's in like.
+That's stupid. I'm not going to do this.
+Okay.
+You're here.
+Well, yeah, so I've been trying to work on like Nixo-S stuff. I've gotten a lot, but it's still paying any ass and I still don't really like it or understand it or perceive why I would need to do this I'm just like trying to like throw it together something that would be neat, but I can't get it to work though. So I can't get the flake to recompile correctly with my configuration. So it just doesn't do like in depth thing I'm talking to do like a back-end database program or does like SQL stuff. It's like, it's like, I would like, I would like, I would like, I would never mess.
+Really seeing like a huge amount of like reduction and stuff and a lot of the Lennox parts where it's just like oh it just needs a few packages to kind of connect the pieces together. Now there's a lot of software out there and it seems like there's cool pieces software to fill in those pieces or those parts if they had a good.
+Photo editing system.
+I would probably use them more.
+Verified email, but it doesn't seem like they do. So I've been trying to mess around with like the plasma desktop, which I do like, even though it's a little heavier weight. And...
+I do like hyperland but I haven't really been able to mess around it and it seems like it's too new to really mess around it so maybe it's not for me I'm also kind of I guess like figuring maybe something like.
+The Cosmic desktop that'd be kind of interesting to try.
+Thank you.
+I want to do this.
+Anyway, I've been trying to figure out the next stuff. I got into like a declarative next thing, but check out like a.
+Nix Flakes for determinants. So there's Flake Hub and Flabs. So there's, um, what's kind of interesting way to do it. I guess like look at the Flakes and stuff. Like I'm not, I'm trying to figure out. Flakes for Nix OS. I kind of forgot Nix OS. I put the Nix OS package manager on the MacBookbook Pro. I don't do anything that matters.
+A real.
+Computing me at this time and if I did I would solve it in another way so I need to like you move on from that kind of stuff you know like kind of settle all the bits of the 5th I can get a pretty nice well-set clean-running systems right now. I was looking online at like OWC the other world competing Max sale stuff. So I think everything I'd want. Once like each of the computers is about 350, I can get a 15 inch Macbook Pro 2015.
+With a terabyte hard drive 16 gigs of RAM. That'd be a sweet, Linux tinkering computer kind of a thing. Good with Mac OS, you know, good to be like productive and stuff in good shape. Has all the kind of old school ports and stuff I want, 350. Or I could go 350 in and get another Mac Pro. And that has all like the upgrades, you know, the hard drive stop, the processor stop, the RAM is 64 gig.
+Home Server, you know, it's just all this doesn't matter and like wouldn't really happen I guess kind of the other drag of it well.
+What am I doing?
+Thank you.
+So I'm getting bored of stuff, but it really doesn't matter. I think it's just that you shut stuff down. Not that I need to get into more stuff, you know. Like sure, I've been making a bunch of notes through the whole year, but I don't have a book, I haven't published anything, I haven't written anything, really. Just made a lot of data and I haven't been able to figure out the context of it.
+Oh gosh, there are weeks too, I haven't even though. I haven't dug into my Nikon project either, you know, so like, that's what I really got to shoot today too, is that shoot number one, so photographs of myself. Number two, I'm going to go through and try and shoot a set of videos for myself, and then try and go through and just do that daily, you know, but I'll try and like shoot the cards worth of the videos and I have to do, I have a lot of space on my drives. So if I can do that, I can do that, I can do that, then I can do that, then I can do that I can.
+Almost 100 gigs, duplicate files so far. So we'll kind of see what it's able to do after a little day. I'm going to take a shower and then.
+I'll check back in where this is a lot. But then I'll just try to like kind of work on that 100 gigabyte section there, it seemed like it's gone through a lot of photos. So maybe I should let it scan for a little bit, what I was hoping to do is get like kind of across like a lot of the drive, you know, and see if there's some stuff that we can kind of coalesce down a little bit. at the hard drive, at the, at least I got in there, coalesce down a little bit. So I'll kind of see where it's at now, see where it's kind of scanned, and then maybe I'll try and reset my plan a little bit. I think I need the output, you know, I need to like get a couple photographs from the wedding stuff I guess talking about, put them up in my website portfolio. I need to get a couple photographs, or I need to put those photographs on the hard drive. At least I got them there for the moment.
+I need to validate that I've got right kind of data in my documents folders and the stuff that I want there. And then I need to sort of move forward and I guess like make backups all the other document pieces that I've got, you know? Maybe I can do that now, you know, this one I know it's like this other black backup C-gate hard drive that I had here that has a bunch of the files on it.
+Export Image Wedding Photo Archive Mobile Snake.
+So there's a lot of stuff in here.
+A lot of stuff in here that I'll try and go through for sure. I think I got like a bunch of it.
+A bunch of the duplicates have been pulled out of it on the other one, you know, so that was kind of useful for me. And I know this is like for the Dallas folder for the documents folder. There's more here and this one than there were on the other ones. So maybe I can kind of go back to this one and see if I can kind of go back to this one and see that's probably a great idea for right now, but I can run that on this system.
+Well, you know, yeah, okay. Let's try what we'll do. A lot.
+Pull the drive.
+And I got too many thumb drives up here. I don't even know what this stuff is right now, you know, like too many distrows or something Kind of makes sense. She probably just get like a better unit, but it's kind of fun to try it out like this I guess learning stuff, you know, little hobbies.
+I should learn like you have to make better snapshot I think that'd be kind of cooler cooler set up some better snapshot systems or maybe that's well I don't know.
+I'm not sure yet.
+￼

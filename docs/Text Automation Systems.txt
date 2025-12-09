@@ -1,0 +1,2 @@
+Title: Text Automation SystemsCreated: 2025-04-18 9:34:08 PMModified: 2025-04-18 9:34:08 PM--------------------------------------------------Text Automation Systems
+Documenting proprietary text expander shortcuts used with LEAP and Microsoft 365 for form completion. **Date:** 2025-01-22 **Priority:** Medium #automation #productivity #legal 

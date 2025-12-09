@@ -1,0 +1,983 @@
+Title: 2-29-2024Created: 2024-02-29 11:41:24 AMModified: 2024-03-02 7:49:02 AM--------------------------------------------------2-29-2024
+
+Today is Thu, Feb 29
+
+🏖 The Weather Will Be
+🌤The weather is currently: 34.916°F
+🔥High: 49.622°F
+❄️Low:  37.274°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+Get outside
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Night Out
+
+———
+
+
+
+Gpt 4 
+
+——
+
+### Summary:
+👨‍💻 The author shares their journey of recording 90 writing sessions for Media Tech blog posts, focusing on various tech gear and computer technology applications, particularly their experiences with Raspberry Pi and Linux mini computers. They delve into the complexities of setting up home server devices and services, expressing both the challenges and intrigue in creating a home lab similar to setups used by system administrators. The narrative also touches on the use of Jellyfin, an open-source media server, as an alternative to streaming services, and the personal project of transitioning a jazz collection to digital format. The author appreciates the simplification brought by graphical user interfaces in managing home server services and mentions using Start 9 OS for a more accessible experience. They explore the concept of self-hosting and the desire to rely less on mainstream streaming services, indicating a broader interest in self-sufficiency and personal project development in the tech and media space.
+
+### Action Items and Considerations:
+- 📝 Record remaining writing sessions for Media Tech blog posts.
+- 💾 Explore more uses and applications for Raspberry Pi and Linux mini computers.
+- 🛠️ Continue building and refining home server devices and services.
+- 🎶 Transition jazz collection to digital format for Jellyfin media server.
+- 📚 Research and possibly write about the process and challenges of setting up a home lab.
+- 🖥️ Look into graphical user interfaces for easier management of home server services.
+- 🤔 Consider the implications of self-hosting versus using mainstream streaming services.
+- 🎥 Experiment with Start 9 OS for a user-friendly approach to home servers.
+- 📦 Investigate Docker and its utility in simplifying container creation for code packages.
+- 🕵️‍♂️ Stay informed about system administration trends and home lab setups.
+- 🔄 Evaluate the need for old PC towers and their potential uses in a home lab.
+- 📈 Assess skill levels and areas for improvement in tech and media projects.
+- 📖 Draft notes or blog posts to share insights and experiences with the tech community.
+- 🎧 Compare Jellyfin with other media servers like Plex and consider its benefits for personal use.
+- 🌐 Explore VPN services like Tailscale for remote access to home services.
+- 🎛️ Experiment with different operating systems and tools for home servers (e.g., Umbrel, Start 9 OS).
+- 🧩 Look into external hardware options for expanding storage and improving server reliability.
+- 🖼️ Consider the setup for a media player PC and its capabilities for file storage and backup.
+- 💡 Brainstorm creative uses for tech and media equipment beyond traditional applications.
+- 🚀 Plan and execute tech projects that align with personal interests and professional goals.
+- 🎤 Reflect on the artistic and creative process in tech and media projects.
+- 📱 Utilize social media and content creation tools effectively for engagement and project sharing.
+- 🛤️ Explore new content themes and formats for blogs, videos, and social media posts.
+- 🔍 Stay current with trends in tech gear, computer technology, and media production.
+- 🤖 Consider integrating AI and machine learning tools into projects for enhanced functionality.
+- 🌟 Aim for a balance between technical proficiency and creative expression in tech and media endeavors.
+- 🌍 Engage with the tech and media community for collaboration, learning, and inspiration.
+- 📸 Experiment with different photography and videography techniques for content creation.
+- 🔄 Revisit and refine ongoing projects for continuous improvement and innovation.
+- 🎓 Seek educational resources and training to enhance skills in tech, media, and content creation.
+- 📈 Monitor and adapt to changes in the tech and media landscapes to stay relevant and innovative.
+- 🌱 Cultivate a growth mindset and openness to new ideas and technologies in the tech and media fields.
+
+
+
+
+
+——
+
+
+I've been dedicating my time to recording 90 sessions on writing for Media Tech blog posts, delving into various gear ideas and recent advancements in computer technology. My focus has recently been on exploring the capabilities of the Raspberry Pi and other mini computers, particularly in running Linux, much like my projects a few weeks back. I aim to distill these experiences into coherent notes or blog posts, discussing the intricacies involved in setting up home server devices and services. Despite the complexity and the steep learning curve in configuring multiple devices and managing a range of services, I find the process fascinating.
+
+The concept of a home lab has always intrigued me, inspired by system administrators who replicate a professional network and server infrastructure at home using readily available computer equipment. This often involves repurposing old PC towers to run Linux and various services. Although I'm not as adept in managing and running these setups, especially with Docker simplifying the process by containerizing code packages, I appreciate the advancements in operating system tools that offer graphical user interfaces. This makes it significantly easier to manage self-hosted services, drawing me further into this hobby.
+
+One particular service that has caught my attention is Jellyfin, an open-source media server that, unlike Plex, doesn't require any subscription. It allows me to organize and access my media collection, including music, audiobooks, photos, movies, and TV shows, through a dedicated server or the Jellyfin app on various devices. This endeavor has been an enlightening experience, pushing me to explore alternatives to mainstream streaming services like Spotify, YouTube, or Amazon Music.
+
+Recently, I've been focusing on enhancing my jazz collection, sourcing high-quality digital versions of classic albums from the 1940s to the 60s. My goal is to create a rich, accessible library on Jellyfin, moving away from the constraints of commercial platforms. This journey into audiophilia and the nuances of sound quality and recording techniques has been both challenging and rewarding.
+
+In parallel, I've been experimenting with TailScale on every computer, including my Umbral node, to facilitate remote access to my self-hosted services as if they were part of my local network. This has proven invaluable for accessing my files and services from anywhere, seamlessly integrating with my home lab setup.
+
+As I continue this journey, I'm also exploring the potential of the Intel NUC as a mini PC for file storage and backup, despite its limitations with more process-intensive tasks. This exploration into the world of home servers, self-hosting, and personal media libraries is not just about the technology itself but about reclaiming control over my digital footprint and enjoying my media on my terms.
+
+Transitioning to my media tech projects, I'm contemplating the simplification of my content creation process. The rapid, almost instantaneous nature of platforms like Instagram and TikTok is appealing, pushing me to consider more efficient, one-take production methods. I'm also delving into the current landscape of social media tools, aiming to optimize my content for better engagement on platforms like Instagram, despite noticeable challenges.
+
+My focus extends to video editing tools like CapCut, which offer advanced features tailored for social media content creation. I'm evaluating various services, including JetBlue, CapCut, and Canva, to enhance my workflow and content quality. This exploration is about finding the right tools that align with my creative vision and the specifics of my projects, whether it's for WPhoto or more personal endeavors like a new Billy photo page.
+
+The journey doesn't stop at content creation. I'm also revisiting my home lab setup, experimenting with different installations of Ubuntu and Raspberry Pi systems to build a more robust home server. My aim is to replace some of the services I rely on, like Spotify or Amazon Music, with self-hosted alternatives like a Jellyfin music library. This effort extends to incorporating VPN services like Tailscale, ensuring secure and convenient access to my media, no matter where I am.
+
+However, challenges remain, particularly with the reliability of Raspberry Pi installations and the limitations of certain hardware configurations. My exploration of different operating systems, like Start9 Embassy OS, is driven by a desire for stability and functionality, even as I navigate the complexities of setting up and maintaining a home server.
+
+Beyond the technical aspects, I'm also contemplating the broader implications of my work. The transition from consumer to creator, from passive participant to active curator of my digital environment, is a profound shift. It reflects a deeper engagement with the technology that shapes our lives, a hands-on approach to understanding and controlling the digital tools and platforms that define our modern experience.
+
+In essence, my journey through media tech blogging, content creation, and home lab experimentation is more than just a series of projects. It's a reflection of a broader quest for autonomy, understanding, and creative expression in a digital age dominated by predefined platforms and services. As I navigate this landscape, I'm not just building servers or creating content; I'm crafting a digital existence that resonates with my values, interests, and aspirations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+——
+Use related Emoji symbols as bullet points. create a 3 sentence summary of this text with emojis and a list of things like action items, tasks, todos, 'I need to's' and 'consider" with emoji points.  do this for the next set of text sections I upload. ]
+
+Write the output in the format of the following example of text - 
+
+“
+**Summary:**
+🕢📅 Morning of January 19, 2024, 7:35 AM. Plumber scheduled 9-11 AM to fix kitchen sink. 🚿 Need to prepare, shower, take out trash, and clean apartment. ❄️ Cold, snowy, icy; expecting warmer weather but still dealing with slush and refreezing. 📋 Reflecting on unsuccessful interviews, considering refining resume for high-level positions, and exploring higher-paying job opportunities.
+
+**Action Items:**
+1. 🛠️ Await plumber between 9-11 AM.
+2. 🚿 Shower and get ready for the day.”
+————
+
+
+
+**Summary:**
+🖥️ Recording 90 writing sessions for Media Tech blog on diverse gear ideas and computer tech applications, focusing on recent Raspberry Pi and mini computer experiences running Linux. 🤖 Building a home server and service setup has been complex but intriguing, exploring the concept of a home lab akin to system administrators' personal networks. 🛠️ Utilizing operating system tools, like Umbral Node and Start 9 OS, for simplified management of self-hosted services, with a focus on running Jellyfin, a free and open-source media server similar to Plex.
+
+**Action Items:**
+1. 🎙️ Record and organize 90 blog sessions on diverse gear ideas and computer tech applications.
+2. 🖥️ Compile notes on Raspberry Pi and mini computer experiences running Linux.
+3. 🏠 Explore building a home server and service setup, considering system administrator insights.
+4. 🛠️ Investigate operating system tools like Umbral Node and Start 9 OS for streamlined service management.
+5. 🤖 Explore self-hosted services, focusing on Jellyfin for media server applications.
+6. 📝 Draft a blog post discussing the challenges and benefits of building and running home servers.
+7. 🤔 Consider researching more user-friendly alternatives to Docker for running code packages.
+
+**Summary:**
+📚 Exploring Jellyfin to build a media library with music, audiobooks, pictures, movies, and TV shows for convenient access. 🎶 Shifting from streaming services like Spotify to curate a jazz collection from the 1940s-60s using MeTube to download high-quality rips. 🎵 Creating playlists with old jazz albums, appreciating audiophile techniques for capturing tonalities and harmonics in high-quality digital recordings.
+
+**Action Items:**
+1. 📁 Organize media files into Jellyfin for easy access on various devices.
+2. 🎵 Curate a jazz collection from the 1940s-60s using MeTube to download high-quality rips.
+3. 📥 Transfer downloaded MP3s to Jellyfin library, creating playlists of old jazz albums.
+4. 🎧 Explore audiophile techniques for capturing tonalities and harmonics in digital recordings.
+5. 📝 Take notes on old records, understanding the nuances of recording versus performance.
+6. 📚 Reflect on the experience of consuming old records, considering insights from audiophiles.
+7. 🤔 Explore further ways to enhance the quality of digital recordings for a more immersive experience.
+
+
+**Summary:**
+🧠 Exploring and understanding audiophile insights, transitioning from streaming services to self-hosted setups like Jellyfin. 🎧 Preferring local media on a reliable media player device, acknowledging the convenience of centralized media sources at home. 🔗 Utilizing TailScale for VPN access to self-hosted services, enabling remote connectivity to Umbral node for applications like Jellyfin and cloud file library.
+
+**Action Items:**
+1. 🤓 Research and delve deeper into audiophile perspectives for a better understanding.
+2. 🔄 Continue transitioning from streaming services to self-hosted setups like Jellyfin for a centralized media source at home.
+3. 📲 Explore and ensure consistent functionality of local media on reliable media player devices.
+4. 🌐 Implement TailScale VPN for remote access to self-hosted services like Umbral node, evaluating its usefulness.
+5. 🚀 Test and optimize TailScale VPN for accessing Umbral services remotely, ensuring seamless connectivity.
+6. ⚙️ Evaluate the limitations of the current Intel NUC mini PC for running process-intensive services.
+7. 🛍️ Run errands and consider upgrading to a more capable media player PC for improved performance.
+8. 🎯 Prioritize application restrictions for better control and efficiency, aligning them with specific use cases.
+
+
+**Summary:**
+📝 Recording the 91st media tech blog session, planning to transcribe valuable insights for writing pieces on recent electronics projects. 🔄 Simplifying the content creation process with a one-take live-to-tape approach, inspired by the speed of Instagram and TikTok. 🛠️ Exploring Facebook business tools for efficient scheduling and content management, aiming to enhance Instagram engagement through strategic use.
+
+**Action Items:**
+1. 📚 Transcribe insights from the 91st media tech blog session for potential writing pieces.
+2. 🔄 Adopt a one-take live-to-tape process for quicker content creation and batching.
+3. 📱 Research and understand the best tools in Facebook business for scheduling and content optimization.
+4. 🤔 Investigate reasons behind reduced Instagram engagement and find ways to address them.
+5. 🛠️ Explore CapCut as a video editor for social media editing, focusing on its transcription and automation features.
+6. 🔄 Utilize paid services like JetBlue, JetBlue 4, CapCut, and Canva on burner accounts to identify effective tools.
+7. 📸 Organize base systems for main accounts, emphasizing effective photos, highlights, and stories.
+8. 🚀 Generate creative push for new content on WPhoto and explore possibilities for a new Billy photo page or portfolio.
+
+
+**Summary:**
+🔄 Considering creating impersonal content for a potentially new account to explore a different approach. 🛠️ Exploring CapCut as a tool for content creation, acknowledging challenges in building a new account. 🖥️ Focusing on media tech projects, experimenting with different Ubuntu installations and Raspberry Pi systems for a home server and dashboard. 🎵 Building a Jellyfin server to replace online music services like Spotify and Amazon Music, integrating Tailscale VPN for remote access.
+
+**Action Items:**
+1. 📱 Evaluate the feasibility of creating impersonal content for a potential new account.
+2. 🛠️ Learn and experiment with CapCut for content creation and potential account growth.
+3. 🖥️ Continue media tech projects, experimenting with Ubuntu installations and Raspberry Pi systems.
+4. 🏠 Develop a home server with a dashboard to replace or reduce reliance on external media and internet services.
+5. 🎵 Build and configure Jellyfin server on Raspberry Pi 4 for streaming music from a personal library.
+6. 🔒 Integrate Tailscale VPN for secure remote access to media files on the home server.
+7. 📈 Assess the effectiveness of Umbral software on the Raspberry Pi 4 for the initial setup.
+8. 🔄 Document the process and challenges faced during the creation of the home server and dashboard.
+
+
+
+**Summary:**
+⚙️ Encountering reliability issues with the initial Raspberry Pi 4 running Umbral, experiencing frequent crashes and service interruptions. 🖥️ Identified potential causes, including the limited power of the two-gigabyte RAM model, SD card reliability, and power supply/connection issues. 🔄 Transitioned to a second Raspberry Pi 4 running Start 9 Embassy OS, providing stability for Bitcoin-related services and expanding with self-sovereign tools. 🛠️ Recognizing the Start 9 team's deliberate approach, supporting a curated list of containers, including Nextcloud and Jellyfin.
+
+**Action Items:**
+1. 📉 Diagnose and address reliability issues with the initial Raspberry Pi 4 running Umbral.
+2. 🔄 Install Start 9 Embassy OS on the second Raspberry Pi 4 for stability in Bitcoin-related services.
+3. 🛠️ Assess the performance of the eight-gigabyte RAM model for potential improvements.
+4. 🚧 Investigate and resolve SD card reliability and power supply/connection issues.
+5. 🌐 Explore the curated list of containers supported by Start 9, focusing on Nextcloud and Jellyfin.
+6. 🔄 Collaborate with the technical savvy community to sideload containers and enhance system capabilities.
+7. 📈 Monitor the performance and reliability of the Start 9 Embassy OS setup for future adjustments.
+8. 🖥️ Document the experiences and insights gained from transitioning between Umbral and Start 9 Embassy OS.
+
+
+**Summary:**
+🚧 Evaluating the reliability of Start 9 Embassy OS for home server use, noting the absence of TailScale or VPN support in the current version. 🌐 Experiencing challenges with Tor services and slow external network access, hindering media playback and file serving. ⚙️ Opting to use Umbral system for the moment, leveraging TailScale and exploring services like Nextcloud, though facing difficulties in recognizing external hard drives and expanding disk space.
+
+**Action Items:**
+1. 🔄 Monitor Start 9 Embassy OS updates for the inclusion of TailScale or VPN services for improved accessibility.
+2. 🌐 Experiment with Tor services on Start 9 Embassy OS to address slow external network access.
+3. 📀 Investigate workarounds for improving media playback and serving larger files on Start 9 Embassy OS.
+4. 🖥️ Explore the upcoming releases and feature sets of the Start 9 operating system for potential enhancements.
+5. 💻 Research and understand the necessary steps to set up and run Bitcoin-related services on Umbral.
+6. 📲 Utilize Umbral for setting up a Nextcloud instance accessible via TailScale for mobile access.
+7. 🛠️ Troubleshoot and find solutions for recognizing external hard drives on Umbral, increasing available disk space.
+8. ⚙️ Learn terminal commands to effectively mount external drives on Umbral and potentially rebuild the system from an external hard drive.
+
+
+**Summary:**
+🖥️ Transitioning to a stable Intel NUC PC for home server purposes, leveraging fast I/O ports for a large cloud access drive and running services like Nextcloud and Mac backup. 🔄 Exploring the setup of a persistent Linux installation on a drive for tuning with AI programs, including O-Lama GPT and Whisper AI services. 🚀 Planning to configure a Linux distribution for efficient utility, focusing on faster voice transcript rendering and running O-Lama GPT system. ⚙️ Anticipating compatibility challenges with future Mac OS upgrades, aiming to maximize current technology benefits before transitioning to newer generations. 🛠️ Seeking reasons to keep the Mac Pro running constantly, considering tasks like transcoding video in Handbrake and rendering 360 videos in Final Cut for media engineering applications.
+
+**Action Items:**
+1. 🔄 Optimize the Intel NUC PC for efficient operation of large hard drives and services like Nextcloud.
+2. 🖥️ Investigate and set up the Backup My Mac service for efficient time machine backups on a network drive.
+3. 🛠️ Explore tutorials and configurations for setting up a persistent Linux installation tuned for AI programs.
+4. 🗣️ Experiment with Whisper AI services for faster voice transcript rendering on the Linux system.
+5. ⚙️ Configure a Linux distribution for versatile utility, integrating O-Lama GPT and other AI tools.
+6. 🚀 Maximize the use of Mac Pro for transcoding video in Handbrake and rendering 360 videos in Final Cut.
+7. 📈 Plan and execute a trip as a motivating and grounding activity for the future.
+8. 🔄 Stay updated on technology advancements and consider acquiring used materials to extend current setup capabilities.
+
+
+
+**Summary:**
+🚗 Planning a cost-effective trip using existing tools and a budget ranging from $500 to $1,000. 🧰 Outfitting the truck for camping, prioritizing a thorough cleaning, tune-up, and brake check. 🏞️ Preparing for winter camping with setups for power, media, and heat. 🗺️ Exploring travel destinations in Nevada, Arizona, New Mexico, Utah, and Colorado. 🌐 Managing errands, such as obtaining cash and paying bills, with the goal of closing a paid bank account. 💼 Seeking a new bank with preferable services and considering proximity to the current branch. 💰 Continuing to manage business affairs and hoping for continued success in the coming year.
+
+**Action Items:**
+1. 🚙 Prepare the truck for camping with a thorough cleaning, tune-up, and brake check.
+2. 🌄 Plan the trip route and explore camping opportunities in Nevada, Arizona, New Mexico, Utah, and Colorado.
+3. 🔧 Set up power, media, and heating systems for winter camping in the truck.
+4. 💸 Budget and plan the trip expenses within the range of $500 to $1,000.
+5. 📄 Manage financial errands, including obtaining cash, paying bills, and closing the paid bank account.
+6. 🏦 Research and choose a new bank with preferable services for future use.
+7. 📊 Continue managing business affairs and maintaining mild success throughout the year.
+8. 🔄 Stay adaptable and make adjustments to plans as needed for a smooth and enjoyable trip.
+
+
+
+**Summary:**
+🎨 Reflecting on the artistic process, acknowledging its time-consuming nature and the need for vulnerability and protection of creative elements. 🌌 Exploring the balance of solitude and integration within the creative journey, recognizing the spectrum of approaches. 🤔 Contemplating the desire to undergo visible changes as a marker of personal and artistic evolution. 💇‍♂️ Considering the symbolic nature of artists undergoing transformations, such as changing hairstyles and clothing, to signify new eras and creative endeavors.
+
+**Action Items:**
+1. 🕰️ Embrace the time-consuming nature of the artistic process, recognizing its inherent value.
+2. 🛡️ Find a balance between vulnerability and protecting the creative elements during the artistic journey.
+3. 🔄 Explore different approaches to solitude and integration in the creative process, finding what works best.
+4. 🌟 Consider the symbolic importance of visible changes as a marker of personal growth and artistic evolution.
+5. ✂️ Contemplate potential visual markers, like a new hairstyle or clothing style, to signify creative transitions.
+6. 📝 Express personal growth and self-discovery through written reflections and creative outputs.
+7. 🎤 Consider incorporating symbolic elements into artistic projects to communicate evolving perspectives.
+8. 🤗 Appreciate and share the creative journey with others, recognizing the importance of personal and artistic transformations.
+
+
+**Summary:**
+🌈 Embracing personal growth and self-acceptance, acknowledging the value of individuality and happiness. 🌧️ Finding joy in simple pleasures, like walks in the rain and savoring a bowl of soup, while appreciating financial stability. 🎨 Focusing on genuine art creation and maintaining control over personal endeavors for a positive outlook. 🚫 Letting go of the past, avoiding comparison and negativity, and shifting the focus towards self-discipline and clarity. 💪 Adopting a third-person perspective to approach life with objectivity and prioritize personal well-being. 🗣️ Cultivating positive self-talk and emphasizing the fun and positivity in life experiences. 🏋️ Acknowledging the challenges of personal improvement, like getting in shape, and recognizing the positive impact of such efforts. 🌐 Welcoming new relationships and opportunities with a fresh perspective, anticipating connections with people who appreciate individual qualities in unique ways.
+
+**Action Items:**
+1. 🌈 Embrace personal growth and accept oneself as a healthier and happier individual.
+2. 🚶‍♂️ Find joy in simple pleasures, like walks in the rain and enjoying comfort foods.
+3. 🎨 Focus on genuine art creation and maintain control over personal creative endeavors.
+4. 🚫 Let go of the past, avoid comparison, and resist negativity from external factors.
+5. 💪 Adopt a third-person perspective to approach life with objectivity and prioritize personal well-being.
+6. 🗣️ Cultivate positive self-talk and emphasize the fun and positivity in life experiences.
+7. 🏋️ Acknowledge and appreciate personal efforts for self-discipline, especially in endeavors like getting in shape.
+8. 🌐 Welcome new relationships and opportunities with an open mind, recognizing the potential for unique connections.
+
+**Summary:**
+🌧️ Evening of February 28th, 2024, walking up 24th street in the rain after enjoying tacos from a food truck. 🌮 Considering incorporating the taco truck experience into creative projects and treats. 💰 Conscious effort to reduce spending on the strip and reflecting on a $5 mocha purchase. 📅 Ran a bank errand to pay car insurance, connecting with parents, acknowledging life's struggles. 📸 Aspiring to maintain a consistent professional marketing appearance while infusing interesting, authentic stories. 🎬 Planning a creative push with film and photo projects, inspired by photographers capturing personal adventures in the wilderness. 🏞️ Expressing the desire to embark on trips, record footage using GoPro, phone, or DSLR camera, and build expressive content.
+
+**Action Items:**
+1. 🎥 Explore creative possibilities for incorporating taco truck experiences into content and treats.
+2. 💸 Continue conscious efforts to reduce unnecessary spending and budget effectively.
+3. 🏦 Stay on top of financial responsibilities, such as paying bills and running bank errands.
+4. 🤝 Maintain connections with family, offering support and acknowledging life's challenges.
+5. 📸 Plan and execute a creative push, focusing on film and photo projects with authentic and interesting narratives.
+6. 🌄 Plan trips to capture footage, considering the use of GoPro, phone, or DSLR camera for diverse perspectives.
+7. 🚗 Explore potential rental or purchase of a GoPro for dedicated filming during trips.
+8. 📹 Experiment with recording techniques, such as 4K footage, to enhance the quality of creative projects.
+
+
+**Summary:**
+📸 Considering selling Canon DSLR for a Nikon film body like F5 and an additional wide-angle prime lens for more flexibility in professional production.
+📹 Planning to capture photos on reels, TikToks, and shorts, showcasing outdoor work and gear. 
+📚 Aspiring to create organized photo monographs and ebooks for a self-employment project with WPhoto.
+💼 Applying for self-employment assistance, building a website, and creating a photo portfolio.
+🌐 Exploring automation tools like LinkedIn Easy ApplyBot for connecting with potential customers.
+📢 Strategizing content creation for organic and paid marketing on Facebook and Instagram.
+🎙️ Considering a podcast or a more structured format for sharing thoughts and material.
+🎙️ Contemplating practicing a four-pillar AM radio break style during walks for better communication.
+
+**Action Items:**
+1. 📷 Research and compare Nikon F5 and wide-angle prime lens options for potential purchase.
+2. 📹 Plan specific photo and video content ideas for reels, TikToks, and shorts, focusing on outdoor activities and gear.
+3. 📚 Outline a structure for organized photo monographs and ebooks, considering themes and topics.
+4. 🌐 Investigate self-employment assistance programs and eligibility for WPhoto project.
+5. 🖥️ Begin building a website for WPhoto, incorporating a clean and user-friendly design.
+6. 📊 Explore automation tools for LinkedIn, such as Easy ApplyBot, and experiment with sales navigator features.
+7. 📢 Develop a content creation strategy for Facebook and Instagram, focusing on consistent, engaging posts.
+8. 🎙️ Consider experimenting with a more structured podcast or content format for sharing thoughts and material.
+9. 🎙️ Practice a four-pillar AM radio break style during walks to enhance communication skills.
+
+**Summary:**
+🎙️ Reflecting on the importance of quantity over audio quality in podcasting, aiming for a radio-friendly format. 📝 Exploring methods to transition personal content into more professional and computer-focused topics. 🤔 Considering utilizing GPT for organizing thoughts, transcribing notes, and generating research for podcast episodes.
+
+**Action Items:**
+1. 📝 Outline podcast episodes with four key points for structure.
+2. 🎙️ Practice expressing thoughts in a radio-friendly format for 5-10 minutes.
+3. 🎧 Shift personal content towards professional and computer-focused topics.
+4. 🗒️ Utilize GPT for organizing thoughts, transcribing notes, and generating research.
+5. 🌌 Prepare for Night Sky podcast by outlining topics and utilizing GPT for additional information.
+6. 🎒 Explore methods to apply GPT for organizing thoughts in other podcasts like Media Tech and Outdoor Travel.
+
+
+**Summary:**
+🎤 Exploring options to reclaim a podcast name and convert it for use in various applications. 🔄 Considering the reutilization of past podcast feeds and tuning up existing podcasts for better streaming availability. 📈 Planning a systematic approach to configure podcast listings, SOX command, and bulk upload spreadsheet for a consistent once-a-week podcast schedule.
+
+**Action Items:**
+1. 🔄 Investigate the availability of reclaiming a podcast name and assess conversion possibilities.
+2. 🔄 Reutilize existing podcast feeds for potential reactivation without creating new feeds.
+3. 🎙️ Tune up listed podcasts for improved streaming, focusing on Podcasting 2.01 and direct site availability.
+4. 📝 Research and gather instructions for sending RSS feeds for new ASMR forest sound podcasts to iTunes Connect.
+5. 🚀 Configure SOX command for integrating individual audio files into new podcast clips.
+6. 📊 Prepare a bulk upload spreadsheet for the Relax with Rain and Billy Newman photo podcasts.
+7. 🌐 Reconfigure the spreadsheet with episode names and file locations for a systematic bulk upload.
+8. 🚀 Launch podcasts once configured for a consistent once-a-week schedule.
+9. 🎤 Record 50 new small audio clips covering photo news, tools, equipment, gear, and functions for future podcast content.
+
+
+**Summary:**
+📷 Planning to create diverse content by consistently recording daily outdoor takes, focusing on specific themes like Night Sky, Media Tech, and gear discussions. 🔄 Considering incorporating valuable stream-of-consciousness recordings, reminiscing about a past project of daily video logs on photo gear. 📘 Expressing gratitude for recorded memories and contemplating steering towards book recording or other documentation-based processes.
+
+**Action Items:**
+1. 🌌 Continue daily outdoor takes with a structured schedule, incorporating Night Sky, Media Tech, and gear discussions.
+2. 🔄 Explore the use of valuable stream-of-consciousness recordings for diverse content.
+3. 📚 Investigate options for book recording or other documentation-based processes.
+4. 🎙️ Experiment with a dual system setup, incorporating prompts to guide structured and organized thoughts.
+5. 🗣️ Push to speak about a subject until a natural topic change, allowing the synthesis of organized thoughts.
+6. 🎤 Reflect on recorded memories and appreciate the different chapters, seasons, and phases of life documented.
+7. 📆 Plan and schedule content creation sprints to ensure a consistent flow of diverse recorded material.
+
+
+**Summary:**
+🔧 Planning to achieve hyper-productivity by assembling old content into new, functional pieces, particularly focusing on eBooks and expressive photography monographs. 📘 Recognizing the need for a more engaging writing style for college essay format outlines, exploring a format that interconnects technical information with heartfelt narratives. 📝 Seeking better interview questions to generate meaningful words for photo essays and aiming to tell more compelling stories behind the photographs.
+
+**Action Items:**
+1. 📚 Assemble old content into new formats, specifically focusing on eBooks and expressive photography monographs.
+2. 📝 Experiment with a more engaging writing style for college essay format outlines, connecting technical information with heartfelt narratives.
+3. 🤔 Develop a set of thoughtful interview questions to enhance the storytelling aspect of photo essays.
+4. 🖼️ Curate a selection of photographs for the photo essay, ensuring a variety of compelling stories behind each image.
+5. ✍️ Work on improving writing blocks by exploring different perspectives, memories, and trite details associated with each photograph.
+6. 📸 Consider renting or repurchasing gear for a fresh perspective on photography projects, possibly exploring film cameras or alternative equipment.
+7. 🌟 Focus on expressing positivity and lessons learned in each photo essay, connecting the technical information with a hopeful outlook for future endeavors.
+
+
+**Summary:**
+📷 Considering options for film projects, contemplating whether to rent a Nikon F5 periodically or make a significant purchase for a creative phase. 💰 Evaluating the choice of buying a well-maintained Nikon F5 to match the D4S for a dual large body setup. 📸 Weighing the idea of renting specific lenses during creative sprints for optimal tools or investing in high-quality prime lenses like a 35mm for regular use.
+
+**Action Items:**
+1. 🔄 Research rental options for the Nikon F5 and assess costs and availability for weekend projects.
+2. 🤔 Evaluate the possibility of purchasing a Nikon F5 to complement the existing D4S setup for a dual large body configuration.
+3. 🧐 Explore lens rental options for specific creative sprints, considering the benefits of having optimal tools for short-term projects.
+4. 🛒 Investigate the market for a well-maintained Nikon F5 or similar film camera, keeping in mind the budget and requirements.
+5. 📷 Consider the purchase of prime lenses like a 35mm for regular use, emphasizing lightweight and cost-effective options.
+6. 🎨 Reflect on potential creative pushes and decide whether to invest in specialty lenses for unique projects.
+7. 📚 Plan the configuration of the camera kit, including prime lenses like 85mm, 50mm, and 35mm, along with considerations for both the D4S and the F5 film camera.
+
+
+**Summary:**
+📚 Exploring options for a new film camera, considering the idea of investing in a high-end film option or possibly revisiting classics like the Nikon F6. 💡 Drawing inspiration from David DuChemin's "Within the Frame" and reflecting on contemporary photographers to understand their industry participation. 🌐 Aspiring to secure a job that allows for creative growth, aiming to build a current creative portfolio and project while acknowledging the potential challenges and personal considerations.
+
+**Action Items:**
+1. 📖 Revisit David DuChemin's "Within the Frame" for insights into photography, creative living, and industry participation.
+2. 📸 Explore the current work of David DuChemin and other photographers to understand their approach and contributions.
+3. 🤝 Initiate conversations or meetings with individuals in the field to gather information on how they navigate their roles as creative or art directors.
+4. 💼 Focus on building a contemporary creative portfolio and project that showcases current skills and capabilities.
+5. 🌱 Embrace the challenge of a consistent creative effort, balancing it as a fun endeavor while being open to the possibility of personal growth.
+6. 🤔 Reflect on the potential joy and motivation in the creative process, recognizing the importance of genuine interest over external pressures.
+7. 🌟 Approach new creative pursuits with a self-care mindset, prioritizing personal well-being in the pursuit of professional growth.
+
+
+**Summary:**
+🏞️ Considering a five-day solo trip to a new location for camping and photography, aiming for a workshop-like environment for personal coaching and learning. 📚 Expressing concerns about career direction, seeking modern advice on photography, business, and new media production. 🚫 Recognizing the need to limit exposure to negative distractions, planning a focused content strategy for professional accounts and a separate personal account for limited, low-impact sharing.
+
+**Action Items:**
+1. 🌲 Plan a solo five-day camping and photography trip to a new location for a workshop-style learning experience.
+2. 📖 Dedicate time to review modern photography advice, business strategies, and content creation practices.
+3. 🚫 Implement a focused content strategy on professional accounts, minimizing exposure to negative distractions and irrelevant content.
+4. 📱 Create a secondary personal account with limited personal history, emphasizing a small portfolio of personal and professional photographs.
+5. ⚙️ Balance the use of accounts on different devices, keeping the focus on professional content on the primary device and personal updates on a secondary device.
+6. 📊 Assess the impact and traction of content over time, adjusting the strategy as needed without overwhelming personal involvement.
+7. 🌟 Approach the entire process as a fun project, allowing room for creativity and flexibility without unnecessary pressure.
+8. 🤔 Reflect on the overwhelming nature of multiple considerations and remind oneself of the ultimate goal: personal and professional growth.
+
+
+
+
+————
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors and context errors in the sentences and break  the text into paragraphs. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read and is well organized paragraphs of ideas in a conversational tone and is good writing but is in the same voice used by the writer . Use emojis at the start a paragraph that represents the theme or topic.]
+
+Write the output in the format of the following example of text - 
+“
+🌅 It's 7:35 in the morning on this chilly Friday, January 19th. I'm attempting to jot down some notes before hopping into the shower. Between 9 and 11 today, a plumber is scheduled to arrive to help me with my kitchen sink. First things first, I need to pull myself together, take a shower, and tackle a few chores, including taking out the trash and tidying up the apartment.
+
+❄️ The weather outside remains cold, with lingering snow and icy streets. Despite expectations of a warmer day, there was still some sleet yesterday. The temperature has hovered just above freezing, resulting in slushy conditions during the day and icy patches at night.”
+———
+
+🖥️ I've been recording 90 writing sessions for Media Tech blog posts, delving into various gear ideas and exploring different uses of computer tech. Just like a few weeks ago, when I recorded some material, I wanted to revisit the computer projects involving Raspberry Pi and other mini computers where I experimented with running Linux. My plan is to break down these experiences and eventually craft them into insightful notes or blog posts.
+
+⚙️ The process of building home server devices and configuring numerous services can be convoluted and challenging. Playing the role of a system administrator for various types of services is no easy feat. Despite the complexities, it has been an intriguing journey. I've long been fascinated by the concept of creating a home lab, a sentiment echoed by system administrators who set up computer networks and server infrastructures at home using available equipment. This mirrors the technology applications they use in their day-to-day system administration tasks.
+
+🖥️ Often, individuals repurpose old PC towers, running Linux to host specific services. Personally, I lack the expertise to smoothly set up and manage these packages on home servers, even with the simplification offered by Docker. It's a complicated process that I prefer to avoid. I've come to appreciate the ease provided by certain operating system tools, allowing a graphical user interface for many self-hosted home server services. My interest was sparked initially when working with an Umbral node and later with Start 9 and the Start 9 OS. This has proven to be an efficient way to handle packages and manage access to services.
+
+📦 The key services that have captured my interest are those offered by Jellyfin, an open-source and free media server. It's comparable to Plex, but without the need for any payment or subscription service.
+
+
+🎶 When it comes to your media files—be it music, audiobooks, pictures, or, of course, movies and TV shows—you can seamlessly integrate them into a media library. This library is accessible through your media server or a Jellyfin app, allowing you to enjoy your content on various devices, including your TV or a media center.
+
+📚 It has been quite an interesting experience for me so far. I'm in the process of using Jellyfin to replace some of the streaming services I typically use, such as Spotify, YouTube, or Amazon Music. Currently, I'm focusing on transitioning my jazz collection. Playing jazz through a speaker has been a recent preference, and I've been on a quest to gather the best jazz albums from the 1940s, 50s, and 60s. I'm scouring the internet for high-quality rips of these albums, often found on YouTube or other online platforms.
+
+🎬 To streamline this process, I've turned to a service called MeTube, a graphical user interface for a YouTube DL interface. This tool allows me to download YouTube videos in various formats, including MP3s. I've compiled a selection of these MP3s and transferred them to my Jellyfin library. Now, I have a curated playlist featuring new music that consists of old jazz albums, boasting high-quality recordings from modern stereo systems.
+
+🔊 It's intriguing to observe how some audiophiles engage with this content. They employ different techniques to discern various qualities, experimenting with specific systems and amplifiers to capture distinct tonalities and sonic qualities in a room. Some aim to replicate the experience of playing a record through a high-quality digital recording, resulting in a fine version of an analog copy.
+
+🎛️ While it may not reach a supreme or higher level, it offers a unique perspective on experiencing old records. I'm delving deeper into this realm, paying closer attention to the old records I consume. Taking notes on what stands out has become a part of my journey. I've come to appreciate how others, who are passionate about their hobbies, keep track of the number of books or records they go through. They delve into the nuances of recordings, differentiating between the creation of the recording itself and the essence of the song or the reality of the performance.
+
+
+
+🔍 When I listen to enthusiasts discuss these topics, it's fascinating. I'm making an effort to understand these nuances better and become more knowledgeable about it. I'm not deeply engrossed in these matters like many enthusiasts, but building the Jellyfin server is more about gaining experience with self-hosted solutions and moving away from platforms like Spotify, Amazon Music, and Apple Music. I appreciate having the majority of my media consolidated from a single source at home.
+
+📱 Additionally, I've noticed that I prefer having local media on a dedicated media player device. It consistently works well, a feature I find lacking in some instances. Returning to the self-hosted aspect, the Jellyfin experience has been quite cool. Another tool I use is TailScale, which is installed on every computer. It's particularly beneficial for self-hosted computers running services. For instance, I have it on the Umbral, where it functions as a VPN. This allows me to access Umbral services as if they were on my local network from anywhere. When at a coffee shop, I can connect to my TailScale VPN and access Umbral services seamlessly, like I would from home.
+
+🌐 TailScale's utility has proved itself a couple of times already, especially when accessing my cloud file library or the Jellyfin library remotely. It's an interesting setup, and I'm eager to explore its capabilities further. However, I've noticed that there are times when I want to limit certain applications to specific uses, which might be dependent on the computer I'm working with. Currently, I'm using an Intel NUC, a mini PC/media player unit that's suitable for file storage and backup. However, it's notably slow and doesn't handle more process-intensive services, such as those requiring facial recognition or categorization of photographs. For these functions, I rely on another computer. It's an interesting setup, but I need to wrap up now—I'm at the bank and need to attend to some tasks. [BLANK_AUDIO]
+
+
+📸 Recording 91 for my media tech blog, diving into the electronics projects from the past month. I've got a writing session and a video session that I should transcribe. I'm sure there's valuable information there, which I can break down into topics for new writing pieces. Perhaps I've been making this process too complicated; it might be better to aim for a single-take, live-to-tape approach.
+
+🎬 I admire the speed of platforms like Instagram and TikTok, where you can upload a clip almost instantly. I'm hoping to streamline this process using Facebook business tools and take better advantage of scheduling content. Exploring which tools work best for scheduling and Instagram engagement is on my to-do list. I've noticed a significant drop in engagement, likely due to a decrease in my in-app activity. I'm considering ways to address this and improve engagement.
+
+🎥 Spending time on CapCut as a video editor is essential. Whether online or on a phone, I need to understand the available tools and why they are effective for social media video editing, particularly for TikTok. CapCut seems promising with frequent updates and features like transcription and automation.
+
+💸 JetBlue, JetBlue 4, CapCut, and Canva are all paid services that could benefit me. I plan to experiment with them on multiple burner accounts to determine which works best before incorporating them into my main account. While I have content available, I need to structure it with base photos, highlights, and stories that are effective and interesting. There's a need for a creative push, especially for new content on WPhoto and specific portfolios, maybe even exploring a new Billy photo page or something similar.
+
+
+🖥️ Exploring a different approach to content creation, I'm contemplating creating content with a more impersonal touch, devoid of old friends or lingering connections. While I hope to build an account with new tools for this purpose, the likelihood is uncertain. The journey will unfold, and time will reveal the outcome. One tool in particular, CapCut, remains on my list of tools to master.
+
+💻 Returning to media tech topics, I've been immersed in getting various installations of Ubuntu to work and experimenting with different Raspberry Pi systems. As mentioned earlier, my home lab has been a focal point, aiming to set up a home server with a dashboard to replace some of the media and internet services I frequently use. While I'll continue to utilize certain online services, I'm striving to shift a significant portion of that traffic to my own services.
+
+🎵 Specifically targeting platforms like Spotify and Amazon Music, I'm building a Jellyfin server for my music library. This setup allows me to stream the music and discover new tracks whenever I want. Tailscale serves as the VPN service, enabling me to access my library beyond my local network. This means I can tunnel in from my laptop or phone to access the audio and media files I'm looking for.
+
+🍇 Originally, I assembled this setup using a Raspberry Pi 4, a 64GB micro SD card, and a thumb drive. This configuration allowed me to install the Umbral software correctly and kickstart my venture into building a home server.
+
+
+🔧 Initially, the Raspberry Pi 4 served its purpose well for my Umbral installation, but over time, reliability became an issue. The system would require frequent reboots, crash unexpectedly, or experience service failures. Despite not engaging in particularly system-intensive tasks, it wasn't running smoothly, likely due to the Raspberry Pi 4's limited power. This particular model had two gigabytes of RAM, and while an eight-gig model might have performed better, it seemed inadequate even for some basic services. Problems with the SD card and potential issues with the power supply or its connection on the Raspberry Pi board exacerbated the situation. Unfortunately, the Raspberry Pi fell short of the reliability I had hoped for in the Umbral installation.
+
+🚀 On the second Raspberry Pi 4, I opted for a different approach, installing the Start OS or the Start 9 Embassy OS. This allowed for a more stable environment when loading packages. Primarily designed for running a Bitcoin node and Bitcoin Lightning services at home, this OS provided a reliable foundation. It focuses on file management and some media management services, aligning with the Start 9 team's intention to offer self-sovereign tools on their marketplace. While they expand cautiously, there is currently a limited list of supported containers, including services like Nextcloud and Jellyfin, with the option to sideload other containers if you possess the technical know-how for Docker container setup. The emphasis remains on supporting self-sovereign tools, ensuring a gradual and controlled expansion of their marketplace.
+
+
+🌐 Although I find the Start 9 operating system to be more reliable, I haven't made it my primary home server yet due to its lack of support for TailScale or VPN services. Currently, it operates on Tor and the Onion router for accessing devices outside the local network. While it runs swiftly within the local area network, I've faced challenges with configuring Tor services correctly and achieving reliable access outside of my network. The speed hasn't been sufficient for media playback or serving even smaller MP3 files. I understand that the Start 9 operating system is in the 0.3 beta stage, and upcoming releases may include features like access to a flat network VPN service. However, for now, on the Umbral system, I find it easier to run TailScale and a few other services.
+
+💻 My Umbral system isn't used for Bitcoin or running a node, as these services haven't been necessary for my needs. However, I've been utilizing it for a computer science project to set up a Nextcloud instance accessible through TailScale on the go. While effective, I'm currently grappling with challenges in understanding how to configure the Raspberry Pi or, pardon me, the new mini PC computer to recognize an external hard drive. Presently, the Umbral installation recognizes only a small amount of disk space, and I haven't figured out how to expand it. There seems to be a straightforward solution involving terminal commands, but I'm not familiar with the process. Mounting external drives for Umbral has proven elusive, and I'm working to understand how to potentially rebuild the system from an external hard drive, making it the root drive for the Linux system to boot from.
+
+
+💻 Currently, I've transitioned to using a small Intel NUC PC, previously employed as a media player PC, which I find to be stable. Equipped with fast I/O ports, it's well-suited to operate a large hard drive functioning as a four-terabyte cloud access drive for services like Nextcloud. Another intriguing service I'm exploring is the Backup My Mac service, providing a straightforward setup for a Time Machine section on a network drive. This could serve as an efficient way to manage backups for my set of three Macs on a larger hard drive.
+
+🚀 Looking ahead, I'm contemplating setting up a drive for a persistent installation of Linux, specifically tailored for AI programs. I'm keen on incorporating the O-Lama GPT system and a couple of Whisper AI services. My goal is to configure a Linux distribution with a simplified utility structure, enabling quick access to services like Whisper voice transcription or running the O-Lama GPT system.
+
+💿 Recognizing that I'll eventually need to upgrade my Mac OS system, potentially causing compatibility issues, I aim to make the most of the current benefits for the next several years. I'm open to exploring new generations of technology down the line and may consider acquiring additional used materials in the meantime. While I may not frequently require a significant workstation computer, I'm actively seeking reasons to leverage computational capabilities, particularly with my Mac Pro. I envision it working on tasks like transcoding video in Handbrake or rendering 360 videos with new tools in Final Cut. The Mac Pro's prowess in 360 transcoding, coupled with my collection of original files, sparks ideas for planning new trips and exciting projects that contribute to my future endeavors. I'm eager to embark on this creative journey and find ways to stay engaged and motivated. 🌟
+
+
+
+🚗 I'm hopeful that everything will go smoothly, especially if I embark on a trip similar to one I did years ago. With my truck and tools, I can outfit it for a budget ranging from a strict $500 to a more flexible $1,000, or even less considering other costs. Planning to utilize sweat equity, I'll clean out the truck, prepare it for camping, and ensure it undergoes a tune-up or brake check to guarantee proper functionality. The goal is to set up power, media, and heat, exploring winter camping opportunities. Ideally, I'd take the truck south to places like Nevada, Arizona, or New Mexico, then venture up into Utah and Colorado, with hopes of exploring even further.
+
+💼 Currently back at my front door after running errands, which included getting cash and paying my insurance bill, I'm considering closing a bank account. While it served for additional financial services, I'm not keen on its paid account structure. I need to find another bank that suits my needs, but I appreciate its proximity to my location. Balancing the convenience with my preferences, it has served its purpose for a while, but I want to ensure I take care of myself and explore other options. Hoping for continued success this year as I manage my business with a steady approach. 🌟
+
+
+🎨 It's taken me quite a while, and I'm hoping to reach a point where there's a noticeable difference in the training, look, or work that I'm doing. This process seems akin to what artists often go through—a gradual journey where vulnerability is essential but must be balanced with the need to protect the precious aspects of creativity. As I navigate this creative space, I find myself wanting to retreat, to take time away from external influences and synthesize meaning independently before reintegrating it into my work. It's a delicate spectrum, a dance between solitude and collaboration.
+
+🤔 I'm pondering how to articulate the changes and self-discoveries I've undergone. Some artists undergo dramatic makeovers or shifts in their scene, marking new eras. It's intriguing how these external expressions, like a new haircut or style of clothing, can symbolize internal transformations. Perhaps, as I explore and evolve, I'll find thoughtful ways to communicate these changes—akin to artists donning a new look while releasing a new album. It's a tangible way of conveying what's going on within, and I find a certain appreciation for the material aspect of expressing the journey. 🌟
+
+
+
+🌈 It seems that people are accepting the changes well, and I'm striving to understand myself as a healthier, independent individual who finds joy in my own pursuits. Embracing the simplicity of enjoying a walk in the rain, savoring a bowl of soup, and appreciating the financial means to take care of myself has become a source of contentment. It's perfectly okay not to feel completely healed or to have followed a specific path over the last five years; instead, I'm learning to be content just being me.
+
+🎨 Focusing on the positive aspects of my life, the genuine art I create, and what I can control will be my anchor. It's crucial to resist the temptation of looking back or comparing myself to others online. The challenge lies in avoiding the pitfalls of competition, negative comments, and any form of negativity. I'm determined to view myself as a third person, working for my own well-being. Speaking positively about my life, reflecting on its joys, and embracing discipline, even when it feels challenging, are becoming integral to this mindset.
+
+🌟 Hoping to operate as someone dedicated to self-improvement, I aim to approach new relationships and interactions with a fresh perspective. These are opportunities to connect with people who appreciate me in ways I may not have experienced before. It's a source of happiness and anticipation for the future. 🌻
+
+
+
+🌧️ Recording 92 - Evening of February 28th, 2024. Walking up 24th Street, rain gently falls, creating a soothing atmosphere. Just indulged in two tacos from the lively taco truck stand—a spot I envision incorporating into my future treats. It's a budget-friendly $3 snack, perfect after a hike. Determined to cut down on spending, I ventured out for a bank errand and treated myself to a $5 mocha at Barista, where I had a pleasant chat with my dad. Updates on my mom and dad reveal they're doing okay, despite life's ongoing struggles.
+
+💼 While projecting an optimistic image, I acknowledge the underlying challenges that may not always be apparent. Striving for a consistent and professional marketing appearance, I intend to share authentic stories without artificially manipulating timelines. To achieve this, I recognize the need for more engaging and captivating narratives. Seeking activation, I contemplate whether I require direct inspiration or internal motivation.
+
+🎬 Qualifying myself as a producer, designer, and creator of film and photo projects, I aspire to embark on creative ventures reminiscent of the inspiring adventures I witnessed from photographers capturing personal journeys in the West. Planning trips to capture footage using GoPro, phone cameras, or my DSLR, I aim to build expressive projects that resonate with the essence of exploration and storytelling. 🌄
+
+
+📝 Recording 91. Continuing with my media tech blog writing session for some of the electronics projects I've been working on over the last month. I think I have that writing session and video session that I should take and transcribe, but I bet that there's some interesting information in there that I can at least break down into some topics and have some elements added for some writing pieces.
+
+🤔 I think I'm making this too complicated. I need to make just a single-take element, like a one-take live-to-tape type of process. I appreciate the speed of Instagram or TikTok where you can take the clip and have it be uploaded almost right away. So you could essentially, if you had those things ready to be batched, you could just put them together very quickly. That's what I'm hoping I can try and take better advantage of something like the Facebook business tools that are there.
+
+📊 I need to watch some media about which tools are working the best at this time for scheduling content and for making things work for Instagram engagement. I noticed that my Instagram engagement is like severely cut by like half if there's something up with the way that it works there. So don't know quite why that is. I mean, I'm sure it's just because my on-app activity has gone down by like threefold. So I might have some ways around this, but I'm not sure.
+
+🎥 I need to spend some time working in CapCut as a video editor, either online or on a phone. And I need to try and understand what tools are available there and why those tools are better for the services, social media, video editing that they're being used for for TikTok. Seems like they update a lot. It seems like they have a lot of transcription and automation features. And I'm appreciating that. And that's why I want to use it.
+
+💡 I think JetBlue, JetBlue 4, CapCut, and Canva are all paid services that I'd be smart to try and take advantage of right now. I need to do so on several burner accounts and I need to try and understand what is working best and move that over to a main account. I have the content available to me to have base systems, but I need to really create that so that building in my photo has its base photos, highlights, and stories that are effective and of interest.
+
+🖼️ Or maybe feel more free with a new Billy photo page or something like that. Or I can do a lot of the same content, but sort of with the hope that it's new and that there is no old friends or something hanging around and it's just kind of like more of a impersonal kind of performance. So I'm hoping that I can try and build some kind of account with tools I have for that.
+
+📱 But really likely it's very likely though that's just like not going to happen. So we'll kind of see what ends up occurring in time. But CapCut is one of the tools I need to try and figure out. So that'll be fine.
+
+🔧 Anyway, back to the media tech stuff. I've been working with trying to get different installations of Ubuntu working and I've been trying to work with different Raspberry Pi systems. I've been talking previously about my home lab and really just like a home server that I'm trying to get started with a dashboard that can try and replace some of the media or internet services that I try and access regularly.
+
+🎵 Some things I'm still going to use online, but there's a lot of things that I can effectively produce on my own or out of my own house or at least have a significant amount of that traffic yield over to my services instead of theirs. So I'm trying to target things like Spotify or Amazon Music and I'm trying to build out a Jellyfin server of my music library so that I have the music and new music that I want to listen to available to me streaming. And I'm also incorporating Tailscale as the VPN service so that I can access that outside of my local area network so that I can tunnel in from my laptop or from my phone to my local area network and get access to the audio files or the media files that I'm looking for.
+
+🖥️ The way that I put this together originally was on a Raspberry Pi 4. I had used a Raspberry Pi 4 and a 64 gig micro SD card along with the thumb drive and this installed the Umbral software correctly and it ran well at first but it started having some problems with reliability. I'd have to reboot it or it would crash on me or services would just stop working or I'd come into a system where it would halt probably like once every two days which was a type of which I wasn't doing anything like very system intensive on it either it just like wasn't a very clean running system.
+
+🤖 And I think that's really because the Raspberry Pi 4 is just not a powerful enough system to run what's required there
+
+
+
+
+📸 Considering selling my Canon DSLR and opting for a Nikon film body, like an F5, along with another quality wide-angle prime lens. This could provide a versatile photo kit for professional production. Targeting various photo formats, including reels, TikToks, and shorts. Exploring ways to capture clips of myself working outdoors or with gear, building a collection for potential ebooks.
+
+💼 Planning to apply for self-employment assistance with WPhoto, creating a website, and developing a photo portfolio. Intending to apply for work at 400 locations weekly for content creation or workshop services. Exploring automation possibilities, such as reconfiguring the LinkedIn Easy ApplyBot into an auto LinkedIn sales navigator bot. Utilizing tools on Facebook and Instagram to connect with potential clients for organic or paid content marketing.
+
+🎙️ Thinking about turning this into a podcast or structured content. Considering a more polished, four-pillar AM radio-style approach. Reflecting on the need to practice and improve the delivery during walks.
+
+
+
+🎙️ Reflecting on the challenge of structuring thoughts for a podcast, realizing the importance of having a few key points to guide the discussion. Acknowledging the focus on quantity and minutes over audio quality for a low-end podcast. Emphasizing that the content's personal nature, centering on internal emotions, may not align with the desired state of being or professional and computer work. Considering the possibility of shifting or clipping sessions to create podcast content.
+
+📝 Exploring ways to organize podcast thoughts through writing and notes using GPT. Contemplating discussing pre-planned notes, transcribing, and leveraging CHI-GPT to build research notes with additional information. Illustrating the example of talking about the constellation Scorpio, envisioning the tool listing out details or definitions related to the topic. Expressing the intention to implement this approach for various podcasts like Night Sky, Media Tech, or the Outdoor Travel podcast.
+
+
+
+
+🎙️ Exploring the possibility of reviving an old podcast name and navigating various tools to facilitate the conversion. Pondering the intricacies of this process while considering options from past podcasts that might still have available feeds. Contemplating the ease of creating new feeds in a single sprint, particularly for ASMR forest sound podcasts, aiming to make them accessible on different platforms like iTunes or through direct site streaming.
+
+📋 Planning to fine-tune existing podcasts by updating their configurations, emphasizing the preference for Podcasting 2.01 or direct site streaming. Considering the efficiency of this approach compared to the current status. Expressing the intent to review and work on the SOX command, touching base with it multiple times a day to boost production. Highlighting the need to kickstart the reorganization of clips, preparing titles and names for new renditions.
+
+🔄 Discussing the two essential sets required for the process—one focusing on integrating individual audio files into new podcast clips through the SOX command, and the other involving a spreadsheet for bulk podcast uploads. Describing the plan to adapt the Relax with Rain bulk upload spreadsheet, incorporating details from the Billy Newman photo podcast, including episode names and file locations post-upload. Anticipating the launch of podcasts by executing this method.
+
+🎙️ Envisioning a once-a-week podcast schedule for the next two years, aiming to record approximately 50 new small audio clips. Planning to cover diverse topics, including photo news, tools, equipment, gear, and their practical applications for photographers.
+
+
+
+
+
+
+
+
+——-
+Revise the following 10 sections of the transcript. Deliver output that captures the original context while maintaining brevity. Write in the first person, ensuring clarity and eliminating verbosity. Retain the original writer's voice, presenting concise sentences in well-organized paragraphs. Infuse the style of Jordan Peterson, Hemingway, and Hunter S. Thompson.
+———
+
+
+
+In my ongoing writing sessions for the Media Tech blog, I've been exploring various gear ideas and computer tech applications. Recently, I delved into my work with Raspberry Pi and other mini computers running Linux, aiming to distill my experiences into concise blog posts.
+
+Building home server devices and configuring a multitude of services has proven complex, akin to being a system administrator for a diverse array of devices. Despite the challenges, the process fascinates me. The concept of creating a home lab resonates with system administrators who set up network and server infrastructure at home, mirroring their professional setups.
+
+Many opt for repurposing old PC towers, running Linux and booting into various services. Personally, I lack the expertise for this intricate setup, even with simplified tools like Docker. I appreciate the convenience brought about by operating system tools that provide graphical user interfaces for home server self-hosted services.
+
+My journey into this realm began with experimenting with an umbral node and subsequently engaging with Start 9 and the Start 9 OS. These tools have simplified the process of obtaining packages and managing access to services, sparking my interest.
+
+Among the services, Jellyfin stands out—a free and open-source media server comparable to Plex but without subscription requirements. The ease of running such services with graphical interfaces has significantly enhanced my exploration of the home server landscape.
+
+
+
+
+Diving into the realm of media libraries, I've consolidated my music, audiobooks, pictures, movies, and TV shows, accessing them through my media server or the Jellyfin app, seamlessly streaming to my TV or media center.
+
+In the quest to replace mainstream streaming services like Spotify and YouTube, I've shifted my focus to curating a jazz collection, specifically delving into the rich offerings of the 1940s, 50s, and 60s. Leveraging a tool called MeTube, an intuitive graphical interface for YouTube DL, I extract high-quality rips of vintage jazz albums in MP3 format. These gems are then woven into my Jellyfin library, creating a playlist of meticulously curated jazz classics with modern stereo system renditions.
+
+Exploring the audiophile subculture, I'm intrigued by the pursuit of sonic nuances—varying techniques, specific amplifier setups, and room tonalities. While not reaching the pinnacle, the high-quality digital recordings capture a fine analog essence, offering a unique lens into the past.
+
+Immersing myself in this sonic journey, I aim to take notes on the intricacies of each vintage record. I'm drawn to the notion of individuals cataloging their experiences, akin to those who meticulously detail their reading or record-listening pursuits. It's about delving beyond the song, appreciating the intricacies of the recording process and the essence of each performance.
+
+
+
+Hearing enthusiasts delve into the intricacies of audio nuances is intriguing. While I'm only starting to grasp these subtleties, my venture into building a Jellyfin server stems more from the desire for a self-hosted experience than a deep audiophile interest. It's about breaking away from mainstream music platforms like Spotify, Amazon Music, and Apple Music, consolidating my media sources at home.
+
+I've noticed a preference for local media on a dedicated player device, ensuring consistent performance. Yet, the Jellyfin experience has its allure. Another tool in my self-hosted arsenal is TailScale, present on every computer. It adds a layer of convenience to my Umbral node, running a TailScale VPN. This setup allows me to access my Umbral services from anywhere, emulating a local network, a handy feature for remote access.
+
+During coffee shop excursions with my laptop, the TailScale VPN facilitates seamless access to Umbral services—be it my cloud file library, Jellyfin, or other offerings. It's proven useful in various scenarios, and I'm keen to explore its potential further.
+
+Yet, there's a realization that some services demand restrictions, tailored to specific computer capabilities. My current Intel NUC setup, while adequate for file storage and backup, falls short in handling more processor-intensive tasks, like facial recognition in image backups or running GPT functions. It's a trade-off between functionality and speed.
+
+As I wrap up this recording at the bank, my mind is already on the next adventure—running some errands and navigating the ever-evolving landscape of self-hosted tech.
+
+
+
+
+In this 91st recording for my Media Tech blog, I'm reflecting on the past month's electronics projects. Considering both the writing and video sessions, there's potential to transcribe valuable information and distill it into intriguing topics for new blog posts.
+
+Acknowledging a tendency to complicate the process, I'm contemplating a shift to a simpler, one-take live-to-tape approach. Inspired by the immediacy of platforms like Instagram and TikTok, I'm eager to leverage tools like Facebook's business tools for efficient content scheduling and better engagement.
+
+Examining a noticeable drop in Instagram engagement, I suspect it's linked to a decrease in on-app activity. Exploring solutions, I plan to invest time in CapCut, an online or mobile video editor, to understand its features and their relevance to social media video editing. Tools like JetBlue 4, CapCut, and Canva, though paid, seem promising with frequent updates and automation features.
+
+To navigate these tools effectively, I'm considering experimenting on burner accounts, identifying what works best before implementing changes on my main account. It's about establishing a solid content foundation with effective base photos, highlights, and stories. Additionally, I aim to infuse creativity into new content for WPhoto, focusing on the portfolio and potentially exploring fresh avenues like a Billy photo page. It's a strategic approach to enhance engagement and content quality across various platforms.
+
+
+
+
+Contemplating a shift, I'm considering producing similar content with a more impersonal touch, targeting an audience devoid of old connections. The hope is to build an account using available tools, yet the likelihood remains uncertain.
+
+Returning to the realm of media tech, my recent endeavors involve experimenting with various Ubuntu installations and exploring different Raspberry Pi systems. As part of my home lab, I'm crafting a home server equipped with a dashboard to replace or supplement online services I frequently use. While certain tasks will remain online, I aim to divert a significant portion of traffic to my own services, reducing reliance on platforms like Spotify and Amazon Music.
+
+Central to this endeavor is the construction of a Jellyfin server for my music library. This setup grants me streaming access to my preferred music, including new additions. Integrating Tailscale as the VPN service enhances accessibility beyond my local area network. This ensures that I can tunnel in from my laptop or phone, facilitating access to audio and media files.
+
+The initial architecture involved a Raspberry Pi 4, a 64GB micro SD card, and a thumb drive, successfully installing the Umbral software to kickstart this ambitious media server project.
+
+
+
+The initial Umbral installation on the Raspberry Pi 4 proved promising, but reliability issues surfaced over time. Frequent reboots, crashes, and service interruptions became common, occurring approximately every two days. Despite the system's light usage, it struggled, possibly due to the Raspberry Pi 4's limited power, particularly with a two-gigabyte RAM model. An eight-gig model might have fared better, but it seemed insufficient even for basic services. Problems with the SD card's reliability and potential power supply issues on the Raspberry Pi board exacerbated the situation.
+
+Undeterred, I turned to a second Raspberry Pi 4, opting for the Start 9 Embassy OS. This alternative brought stability to the system, allowing for seamless package loading. Primarily designed for Bitcoin-related functions, it offered robustness for file and media management, alongside additional services. Start 9's focus on self-sovereign tools, especially those related to Bitcoin, was evident. The platform's marketplace features a curated list of supported containers, emphasizing controlled expansion rather than open installation. While users can sideload containers with technical expertise, the supported services include Nextcloud, Jellyfin, and other simpler applications, aligning with their intentional, gradual growth strategy.
+
+
+
+
+While I acknowledge the Start 9 OS as a seemingly more reliable option for my home server needs, a crucial limitation has hindered its primary usage. Currently lacking support for TailScale or VPN services, it relies on Tor and the Onion router for external access. While it runs swiftly on a local area network, the Tor services present challenges, leading to unreliable external network access, particularly for media playback and even smaller-sized MP3 files.
+
+Understanding that the Start 9 operating system is still in its 0.3 beta stage, I anticipate upcoming releases to introduce features like flat network VPN service. Meanwhile, on the Umbral system, I've successfully implemented TailScale and other services with more ease. Although I don't utilize Umbral for Bitcoin or running a node, I've focused on setting up a Nextcloud instance accessible through TailScale, especially for on-the-go access.
+
+However, a current hurdle involves configuring the new mini PC to recognize an external hard drive for the Nextcloud instance. The Umbral installation currently only detects a small amount of disk space, and I'm grappling with understanding the terminal commands needed for mounting external drives. I aim to expand the available space or even consider rebuilding the system from an external hard drive, establishing it as the root drive from which the Linux system boots. It's a hurdle in the ongoing computer science project, urging me to delve deeper into the intricacies of Linux commands and drive configurations.
+
+
+
+Transitioning to a stable Intel NUC PC, formerly a media player, has proven reliable with its fast I/O ports. It serves well as the hub for a four-terabyte cloud access drive, particularly for Nextcloud and the straightforward Backup My Mac service, functioning as a Time Machine section on a network drive. This setup provides efficient backup management for my trio of Macs.
+
+Exploring possibilities, I contemplate configuring a drive for a persistent Linux installation, tailor-made for AI programs like the O-Lama GPT system and Whisper AI services. My goal is to create a Linux distribution with a utility structure, enabling swift rendering of voice transcripts and running the O-Lama GPT system.
+
+Anticipating future Mac OS upgrades and potential compatibility issues, I aim to maximize the current technology's benefits for the next few years before transitioning to a new generation. While exploring additional used materials, I've recognized that, outside specific media engineering applications, I often don't require a high-performance workstation. Nonetheless, I seek reasons to keep my Mac Pro operational, envisioning its role in tasks like transcoding video in Handbrake or rendering 360 videos in innovative formats with Final Cut.
+
+I envision using the Mac Pro for transcoding and rendering, especially in the context of planning new trips. It serves as a source of excitement and grounding, shaping my future endeavors. The prospect of diving into new projects and maintaining a considerate presence in my creative journey fuels my enthusiasm for the tasks ahead.
+
+
+I'm optimistic that my plans will unfold smoothly, reminiscent of a trip I undertook years ago. With my current truck and tools, I aim to outfit it on a budget, possibly around $500 or a bit more, and get it in top shape with a thorough cleanup, camping preparations, a tune-up, and a brake check. The goal is to set up power, media, and heat systems for comfortable travel and camping, possibly exploring locations like Nevada, Arizona, New Mexico, Utah, and beyond.
+
+As I return home, having completed errands, including cash withdrawal and insurance bill payment, I reflect on closing a bank account that no longer suits my needs. While convenient due to its proximity, I'm inclined to find a more suitable and cost-effective option for my banking needs. This marks a step in ensuring my financial management aligns with my preferences.
+
+Looking ahead, my focus is on self-care and business management, anticipating a year of continued success in the mild and steady progression of my endeavors.
+
+
+Embarking on this journey has been a prolonged endeavor, and I'm hopeful for a tangible transformation in my training, appearance, and work. The creative process, akin to the gradual evolution artists undergo, demands time and patience. It's a balance between vulnerability and protecting the essence of the work.
+
+Navigating the creative realm, there's a desire to retreat at times, to safeguard the precious aspects of the process. It involves a delicate dance between solitude and reintegrating insights into a creative piece. The spectrum of this experience is complex, marked by a need for both personal reflection and communal sharing.
+
+Acknowledging the necessity of change, there's a yearning to express newfound discoveries in a way that might resemble a dramatic makeover, marking a shift into a new era. It's intriguing how artists often adopt new styles or appearances when launching a new album, symbolizing the evolving nature of their work and identity. This material representation serves as a visual marker of internal changes, a way to share what's unfolding creatively.
+
+In contemplating this process, I find resonance in the thoughtful expressions of change – be it through a haircut, a shift in style, or other visual markers. It's a tangible way to convey the evolving narrative and creative direction. As I continue this journey, I aim to be mindful of these expressions, recognizing them as not just external changes but as reflections of an inner metamorphosis.
+
+
+
+Acceptance, both from myself and others, seems to be unfolding positively. I'm striving to understand myself as a healthier, independent person, content with my individual pursuits. It's liberating to embrace simplicity, finding joy in a walk, relishing the rain, savoring soup, and appreciating the financial capacity to care for myself.
+
+Reflecting on the past five years, I'm learning that it's okay not to feel fully healed or to conform to an image of a constant traveler, photographer, or dancer. It's acceptable to just be me – to find contentment in the ordinary moments. Focusing on the tangible art I create, the aspects I can control, is proving crucial. I've recognized the need to redirect my gaze from the past or comparisons, safeguarding against online negativity and the trap of perceiving others as competition.
+
+Navigating the challenges of maintaining a positive outlook, I strive to operate as a third person, advocating for my well-being. This involves disciplined self-talk, acknowledging the positive aspects of life, and committing to my physical health, even when it feels arduous.
+
+As I embark on new relationships and connections, I approach them with the recognition that these are fresh opportunities, distinct from past connections. There's potential for people to appreciate and connect with me in novel ways, bringing about a sense of happiness and anticipation for what lies ahead.
+
+Recording 92, February 28th, 2024. Evening stroll up 24th street, rain sprinkling, just savored two tacos from the stand – a delightful treat for a mere $3 after a hike. It's all about cutting down on strip spending. Ran a bank errand, indulged in a $5 mocha at Barista, had a chat with Dad. Mom and Dad are hanging in there, but life's a struggle, a reality I'm grappling with, even if it may not show. Optimism is key, but I also strive for a polished professional image without resorting to artificial storytelling. Yet, I'm craving activation – whether it's external inspiration or internal drive.
+
+I see myself as a producer, designer, a creative force behind film or photo projects, a vision inspired by past encounters with photographers capturing personal adventures in the wild west. I yearn to embark on similar journeys, armed with my camera and media toolkit, capturing expressive moments. Trips lie ahead, documenting the journey on a GoPro, phone camera, or my trusty DSLR, striving to craft something truly immersive and evocative.
+
+
+Contemplating a shift from my Canon DSLR to a Nikon film body, perhaps an F5, coupled with an additional quality wide-angle prime lens. A move aimed at creating a versatile photo kit tailored for professional production. My focus is on producing photos for reels, TikToks, and shorts, capturing clips of my outdoor endeavors, past and present. The plan is to organize these into a series of ebooks.
+
+Considering applying for self-employment assistance with WPhoto, building the site and accompanying photo portfolio, then launching a content or workshop business. Automation is key, exploring ways to adapt tools like LinkedIn Easy ApplyBot into an auto LinkedIn sales navigator bot. The aim is to connect with potential customers on platforms like Facebook and Instagram, either through paid marketing or organic outreach.
+
+The overarching strategy involves consistent daily content creation, acknowledging the challenges while chipping away at the goals. Reflecting on the volume of words produced, there's a consideration for a podcast or a more refined form of content, leaning towards a structured, four-pillar AM radio break style.
+
+The desire is to elevate the quality beyond the current rambling style, exploring the potential for improvement during these walks.
+
+
+
+Creating a structured podcast involves having a few key points or segments that provide a foundation for expressing thoughts over a span of five to ten minutes. While a basic "beginning, middle, end" structure suffices, the crucial aspect is consistent content creation, with audio quality taking a back seat to quantity.
+
+Acknowledging the personal focus in recent recordings, there's a realization that a podcast can shift into professional or computer-centric discussions. The challenge lies in balancing the free-form, stream-of-consciousness style with a more finely tuned expression for a podcast audience.
+
+Exploring ways to organize thoughts, one approach involves using GPT to generate research notes based on initial topics or loose ideas. For example, discussing the constellation Scorpio could be enhanced by CHI-GPT providing detailed information for reference during recording.
+
+This strategy is extendable to other podcasts, like the Night Sky podcast, where having structured notes on celestial elements can streamline discussions. The goal is to find a balance between free-flowing conversation and informed, organized content.
+
+
+
+I need to secure that name and explore the conversion process in various tools. Unsure of the exact procedure, I'll check the available options in different applications. I might find some old podcast feeds I created but haven't used for a while. If those feeds are still active, I can revive them without creating new ones. In a single sprint, I can figure out how to send RSS feeds for three new ASMR forest sound podcasts to my iTunes Connect account. I'll aim to get them into the iTunes directory and potentially other platforms, but I prefer having them in Podcasting 2.01 or directly on my site for streaming.
+
+While the existing one is working fine, tuning up the listed podcasts will significantly improve the current state. If I can get the configuration rolling, I'll revisit the SOX command, reviewing the command and notes. I'm maintaining a high-touch approach, checking it a couple of times a day. Accidentally trying it out may lead to more production than I've had in a while. I need to start reorganizing the clips for the new version, preparing titles and names. There are two sets needed: one for integrating individual audio files into new podcast clips using the SOX command and the other, a spreadsheet for bulk podcast uploads. Taking the Relax with Rain bulk upload spreadsheet, I'll reconfigure it with the Billy Newman photo podcast episodes, names, and file locations. Once built and uploaded, the podcasts will be ready to launch. With 50 new audio clips about photo news, tools, equipment, gear, or functions, I can have a weekly podcast set for the next two years, catering to photographers.
+
+
+I can generate a lot of content, including personal outdoor takes, by doing daily sprints. If I cover topics like Night Sky, media tech, or gear throughout the week, I'd end up with an abundance of valuable content. The stream-of-consciousness recordings, like the ones I did 10 years ago about photo gear, hold significant meaning for me now. It's like a glimpse into my younger self, talking about equipment and my work. I appreciate having recorded my past and preserved those moments.
+
+I hope my life moves in distinct chapters, seasons, and phases, and I aim to appreciate these transitions. Recording these voice notes and text recordings is essential for me, and I'm considering venturing into book recording or other documentation processes. It would be cool to explore that.
+
+While talking to myself, I find it challenging to prompt the right thoughts. Perhaps setting up a dual system where I can hear prompts and speak about them while recording could help. This method might allow me to time the duration of my talk on a subject until it naturally changes. I'm hopeful that this approach can unlock my capacity to produce organized thoughts through spontaneous language.
+
+
+
+Building and creating something new for myself is crucial, but I also aim for hyper productivity by assembling old pieces into functional, new content to be shared in different ways. I'm particularly keen on creating photography monographs with expressive photo essays. The college essay format I've been using feels too cold and lacks a conversational tone. I'm exploring different author outlines to integrate technical information with a heartfelt touch, creating a more engaging and positive narrative.
+
+I've identified a four or five-paragraph essay format that connects technical details with the human spirit, providing lessons and a positive outlook for future endeavors. To generate content for a photo essay, I'm developing a set of better questions for self-interviews. A compelling photo essay story will likely lead to more engaging content. Sometimes, recalling details about past photos can be challenging, but I'm eager to dive into my archive, make edits, and potentially explore new gear, such as a film camera, to enhance my creative output.
+
+
+
+Considering options for a film camera, I'm torn between renting an F5 for a weekend project or making a hard-fought purchase. The idea of having a well-matched Nikon F5 alongside my D4S with a couple of prime lenses sounds appealing. It's a good option, providing two large bodies for different needs. Another consideration is renting high-quality lenses during creative sprints for the ultimate creative toolkit without a long-term commitment.
+
+While I own a decent camera kit, I'm not actively engaged in professional shoots. Having a reliable camera and lenses is essential, and I'm contemplating investing in a higher quality wide-angle lens, like a 35mm prime 1.8, for everyday work. This, paired with an 85mm and 50mm lens, would create a versatile kit. I might explore specialty lenses for specific creative projects in the future. Additionally, considering an F6, although they're pricier now, would be fun, and I regret not buying one years ago when it was more affordable.
+
+
+
+Contemplating the film camera choice, the idea of investing in the highest-end film option crosses my mind. Recalling David Duschman's journey post-divorce, his book "Within the Frame" stands out as a valuable read. I plan to revisit it, along with exploring current works from various photographers and creators to understand their roles as creative directors in their fields.
+
+My focus is on securing a job that allows me to expand my creative skills, requiring a current and compelling portfolio. While enthusiastic about this endeavor, there's an underlying concern about potential failure or a lack of internal motivation. I've experienced instances where I struggled to find joy or genuine love for a pursuit, and now, with limited options, I aim to approach it with a newfound commitment, ensuring it aligns with my genuine interests.
+
+
+
+Considering a five-day solo expedition to an unexplored location, my focus is on self-care, camping, and capturing new perspectives through photography. I acknowledge the need for personal coaching in photography, reviewing contemporary advice and engaging with modern content creation practices, emphasizing digital-first approaches.
+
+As I age, concerns about my future loom, prompting me to concentrate on my journey. Amidst the noise of societal expectations, it's crucial to avoid distractions, especially negative comments on social media. To curate a more intentional online presence, I contemplate a content-focused primary account, complemented by a secondary personal one, offering glimpses into both my portfolio and personal life. This strategic shift allows me to balance my online interactions, fostering a healthier digital environment.
+
+
+
+
+
+——
+
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors, grammar and context errors in the sentences and break  the text into new paragraphs where the ideas are ordered and clear. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read like a book and is well organized in a conversational tone and is good writing but is in the same voice used by the writer . 
+——-
+
+
+
+
+I'm currently in the process of recording 90 writing sessions for Media Tech blog posts, discussing various gear ideas and exploring different uses of computer technology. Just like a few weeks ago, I recorded some material where I delved into my work with the Raspberry Pi and other mini computers, attempting to run Linux on them. My plan is to break down these experiences and eventually compile them into detailed notes or blog posts for discussion.
+
+Building home server devices and services has proven to be a convoluted process at times. Configuring numerous devices and serving as a system administrator for various types of services is a complex undertaking. Despite the challenges, it's been an intriguing journey. I've harbored an interest in creating a home lab for quite some time. I've heard from system administrators who set up computer networks and server infrastructures at home using available equipment. This is akin to the technology applications they have in their professional system administration roles, often involving repurposed old PC towers running Linux to host various services.
+
+Personally, I lack the expertise to proficiently build and run these packages on home servers, even with the simplification offered by Docker. Although Docker facilitates container creation for code packages, it remains a somewhat intricate process that I prefer to avoid. I've come to appreciate how much easier it can be with certain operating system tools that provide a graphical user interface for many self-hosted home server services.
+
+My interest in this area was sparked when I first worked with an umbral node, and later with Start 9 and the Start 9 OS. This has provided an interesting approach to handling package acquisition and managing access to services. Amidst the multitude of services available, a few key ones have captured my attention, particularly Jellyfin. This open-source and free media server is comparable to Plex, but without the need for any payment or subscription service.
+
+
+
+
+You have the flexibility to incorporate various media files, such as music, audiobooks, pictures, movies, and TV shows, into a media library. Access to this content is available through your media server or via a Jellyfin app. This allows you to enjoy your collection on your TV or media center for a seamless viewing experience. The journey with Jellyfin has indeed been interesting.
+
+In my attempt to transition away from certain streaming services like Spotify, YouTube, or Amazon Music, I am currently focusing on migrating my jazz collection. Specifically, I aim to play jazz through a speaker, sourcing the best albums from the 1940s, 50s, and 60s. My approach involves finding high-quality rips on platforms like YouTube or other online sources, using a service called MeTube. This service serves as a graphical user interface for YouTube DL, enabling the download of videos in various formats, including MP3. I'm curating a selection of these MP3s and transferring them to my Jellyfin library, creating a playlist of old jazz albums with top-notch recordings from modern stereo systems.
+
+What intrigues me is the dedication of audiophiles who employ different techniques to appreciate these recordings. They experiment with specific systems and amplifier setups to capture distinct tonalities, sonic qualities, and harmonics in a room, aiming to preserve these nuances in high-quality digital recordings. While some may argue it doesn't reach a supreme or higher level, it does offer a fine version of an analog copy of a record. Exploring this avenue allows for a unique way to experience vintage records.
+
+As I delve deeper into this endeavor, I hope to pay more attention to the old records I'm consuming. I aim to take notes on aspects I appreciate, drawing inspiration from those who discuss the number of books they read or the records they go through. Developing a keen interest in this hobby involves understanding the various facets of a recording, distinguishing it from the song itself or the reality of the performance.
+
+
+
+It's intriguing to listen to people discuss their perspectives on these matters. I'm gradually working on understanding these intricacies and becoming more savvy about them. I'm not deeply immersed in these considerations, but building the Jellyfin server is partly an exploration of self-hosted options and a move away from reliance on Spotify, Amazon Music, and Apple Music. I appreciate the convenience of having most of my media accessible from a single source at home. Additionally, I've noticed my preference for local media on a dedicated player device, which tends to offer consistent performance.
+
+Returning to the self-hosted aspect, the Jellyfin experience has been enjoyable. Another tool in my repertoire is TailScale, which is installed on every computer. It proves beneficial on my self-hosted machines, such as the Umbral node. Running a TailScale VPN on the Umbral allows me to access it from anywhere as if it were on my local network. This means I can be at a coffee shop with my laptop, connect to my TailScale VPN, and access Umbral services seamlessly, just as if I were at home. This functionality has proven useful on multiple occasions, providing easy access to my cloud file library, Jellyfin library, and other services.
+
+I'm curious to see how this tool evolves in various scenarios. Notably, I've observed that there are instances where I prefer to limit an application's usage to specific purposes. This preference can also be influenced by the capabilities of the computer in use. Currently, I'm working with an Intel NUC, a mini PC, suitable for file storage and backup. However, it exhibits limitations in handling more processor-intensive services, such as those offered by certain image backup services involving facial recognition and categorization of photographs. Additionally, it doesn't support GPT functions. While it serves its purpose, the NUC's performance limitations prompt consideration for future adjustments.
+
+As for now, I'll wrap up; I'm currently at the bank, and I'm about to run some errands.
+
+
+
+
+Recording 91 – Continuing my media tech blog writing session, delving into the electronics projects from the past month. I realize there's value in transcribing both my writing and video sessions; there might be insightful information that can be broken down into distinct topics for future pieces.
+
+I sense that I might be overcomplicating things. Simplifying the process to a one-take, live-to-tape approach, akin to the speed of Instagram or TikTok, seems appealing. The ability to quickly compile and upload batches of content is advantageous. I'm considering leveraging Facebook business tools for this purpose and exploring which tools are currently most effective for scheduling and enhancing Instagram engagement.
+
+Observing a significant drop in my Instagram engagement, I suspect it's linked to a decline in my on-app activity. While I might have some workarounds, I need to invest time in understanding the nuances and features of video editing tools like CapCut, both online and on my phone. This exploration is crucial for optimizing social media video editing, particularly for platforms like TikTok, which seem to have frequent updates and useful transcription and automation features.
+
+Considering that JetBlue, JetBlue 4, CapCut, and Canva are paid services, it would be wise to explore and take advantage of them. This experimentation will occur on several burner accounts to discern the most effective tools before implementing them on the main account. With content readily available, establishing base systems for photos, highlights, and stories is the next step. There's a need for a creative push, especially for WPhoto and the new portfolio items. Perhaps exploring a new Billy photo page could offer more creative freedom in generating engaging content.
+
+
+
+
+Alternatively, I can generate similar content with the hope of presenting it as new, offering a more impersonal performance without the presence of old friends or connections. While I aspire to build an account with this approach, it's realistic to anticipate that it may not materialize as intended. Time will tell, and I'll observe how things unfold. Nonetheless, exploring tools like CapCut is on my agenda, and I look forward to navigating its features.
+
+Shifting back to the realm of media tech, my recent focus has been on working with various installations of Ubuntu and experimenting with different Raspberry Pi systems. As mentioned earlier, my home lab is essentially a home server with the aim of creating a dashboard to replace some of the media and internet services I regularly access. While certain online services remain indispensable, there's a considerable portion of traffic that I believe I can effectively generate from my own house.
+
+Specifically, I'm targeting services like Spotify and Amazon Music. I'm in the process of building a Jellyfin server for my music library, ensuring that the music and new additions are available for streaming. Additionally, I'm integrating Tailscale as the VPN service to enable access beyond my local area network. This means I can tunnel in from my laptop or phone to access audio and media files.
+
+The initial setup involved using a Raspberry Pi 4, a 64-gig micro SD card, and a thumb drive. This combination allowed me to install the Umbral software successfully, forming the foundation for the envisioned home server.
+
+
+Initially, the Raspberry Pi 4 served well for my Umbral installation, but over time, reliability became a significant issue. I encountered frequent reboots, crashes, and service failures, often experiencing halts in the system every two days. Despite not engaging in highly system-intensive tasks, the Raspberry Pi 4's performance was not up to par. The specific model I used had only two gigabytes of RAM, and while an eight-gig model might have performed better, even basic services were not running smoothly. The problems extended to reliability issues with the SD card and potential power supply connection problems on the Raspberry Pi board.
+
+In response to these challenges, I opted for a second Raspberry Pi 4 and installed the Start OS, specifically the Start 9 Embassy OS. This choice provided a stable platform for loading packages, with a primary focus on running a Bitcoin node and Bitcoin lightning services at home. While the Start 9 Embassy OS is geared toward Bitcoin-related functions, it also offers file management and some media management services. Notably, it does not support a broad range of Docker containers, and there's a curated list of supported containers available for sideloading. The Start 9 team seems to prioritize self-sovereign tools on their marketplace, gradually expanding their offerings with caution. Users with technical expertise can sideload containers as needed, with supported services including Nextcloud and Jellyfin.
+
+
+The reason I haven't transitioned to using Start 9 as my primary home server, despite recognizing its seemingly superior reliability, is the lack of support for Tailscale or VPN services. Currently, it operates on Tor, utilizing the Onion router to access devices from outside the local network. While it performs well within a local area network, I've faced challenges with Tor services and inconsistent access from outside the network. The speed is insufficient for media playback or serving even smaller-sized mp3 files. I'm exploring workarounds, but I'm aware that the Start 9 operating system is in its 0.3 beta stage, and upcoming releases may include features like access to a flat network VPN service.
+
+On the Umbral system, I've found it more convenient to run Tailscale and a few other services. Although I don't use Umbral for Bitcoin or to run a node, I plan to delve deeper into these aspects in an upcoming computer science project. Currently, I'm using Umbral to set up a Nextcloud instance accessible through Tailscale on the go. However, I'm encountering difficulties configuring the new mini PC computer, specifically understanding how to make it recognize an external hard drive. Presently, the Umbral installation only sees a small amount of available disk space, and I'm unsure how to expand it. There's a rumored simple solution involving terminal commands, but I lack the expertise. I'm working towards resolving this issue and exploring the possibility of rebuilding the system from an external hard drive, designating it as the root drive for the Linux system to boot from.
+
+
+I'm optimistic that everything will go smoothly for me, and I'm considering embarking on a trip reminiscent of one I did years ago. With my current truck and available tools, I believe I can outfit it on a budget, perhaps something strict like five hundred dollars or a broader scope of a thousand dollars. I may even aim for a more economical approach, considering other costs. I plan to invest some sweat equity in cleaning out my truck, preparing it for camping, and conducting a tune-up or brake check to ensure it's in proper running order.
+
+My goal is to set up a system for running power, media, and heat, and explore camping opportunities in the winter. Ideally, I'll take the truck, well-prepared, to destinations like Nevada, Arizona, New Mexico, and onward to Utah and Colorado. I'm in the process of figuring out the best setup for this journey, and I believe I'm making progress.
+
+Currently, I've just returned to the front door of my house after running errands, which included getting some cash and paying my insurance bill. I've decided to close a bank account that I may not use for upcoming direct deposits. While it offered additional financial services, I wasn't pleased with the associated fees. I'm now on the lookout for another bank that aligns better with my needs. On a positive note, the current bank branch is conveniently close to my home.
+
+Taking care of myself is a priority, and I'm hopeful for a continued measure of success in managing my business throughout the year.
+
+I hope I can reach out to anyone for guidance. The journey has taken quite a while, and I'm anticipating a noticeable shift in the training, appearance, or work I'm engaged in. This process resembles what artists often go through, a prolonged endeavor that requires patience. I'm learning to understand better how to safeguard the precious aspects of it. Vulnerability is essential, yet there's a need for protection.
+
+In the realm of creativity, there's a delicate balance. There are times when I want to retreat, avoiding antagonistic influences, and immerse myself in solitude to synthesize meaning independently. Later, I reintegrate these insights as a creative piece. This process varies across a spectrum, and I'm still grappling with its intricacies. It might not always make complete sense.
+
+Expressing change and self-discovery in writing is a desire. Perhaps it manifests in a noticeable way, akin to those dramatic makeovers marking new eras. It's intriguing to observe how artists adopt new looks and styles when launching a new album—a tangible representation of their evolving journey. I find appreciation in these material expressions, providing a visual cue to signify shifts and growth.
+
+
+It appears that people are accepting my current journey well, and there's a lot of positive aspects to acknowledge. I'm striving to perceive myself as a healthier individual, capable of independent and fulfilling existence. I want to explore materials created by others and reflect positively on the idea that it's okay not to feel completely healed or well over the last five years. It's okay not to be constantly on the move, photographing, dancing, or coast hopping. It's okay just to be me.
+
+I find joy in simple pleasures—taking a walk in the rain, savoring a bowl of soup, and appreciating the ability to care for myself with the resources I have. Moreover, I'm discovering new connections with people who appreciate and care about me, which is a valuable and unexpected gift. If I focus on these positive aspects and concentrate on the real pieces of art that I create and control, I believe I'll be fine.
+
+One challenge I need to protect myself from is the tendency to look back or compare myself to others, especially online. Comparing myself to others as competition can be detrimental, and I hope to overcome this challenge by staying disciplined and focused on my own growth. Operating as a third person, detached but caring for myself, involves speaking positively about my life, reflecting on its positivity and fun aspects, and maintaining discipline, even in activities I find challenging, like getting in shape.
+
+I aim to adopt a similar perspective in my interactions with new people and the relationships I'm forging. Recognizing that these connections are with individuals detached from my past experiences opens up new opportunities for people to appreciate me in ways I haven't encountered before. This prospect brings me happiness and excitement.
+
+
+
+
+Contemplating whether to sell my Canon DSLR and acquire a Nikon film body, like an F5, along with another quality wide-angle prime lens. This potential shift in equipment could offer a more flexible photo kit for my professional production needs. I'm considering aligning my photo work and production for platforms like reels, TikToks, and shorts. The idea is to capture clips of myself working outdoors, using gear, and building a set of organized photos and monographs, possibly as a set of ebooks.
+
+This presents an opportunity to apply for self-employment assistance with WPhoto, develop the accompanying portfolio, and launch a content or workshop business. The plan involves automated processes, exploring tools like LinkedIn's Easy ApplyBot for job applications and sales navigator capabilities. Additionally, utilizing Facebook or Instagram to connect with potential clients through paid or organic marketing efforts.
+
+The goal is to produce a significant amount of content daily, focusing on marketing strategies. While I've discussed the challenges of content creation in the past, the intention is to tackle it methodically. The notes here, while extensive, serve more as a reference and may not be used as content. Considering the podcast format for discussing various materials, I aim for a more structured and refined approach, akin to a four-pillar AM radio break style.
+
+Perhaps incorporating this into my walks could serve as a useful practice to enhance the quality and coherence of my presentations.
+
+
+I need to check if I can still secure that name and explore the conversion on various tools. The process is a bit unclear to me at the moment, but I'll investigate what options are available across different applications. I might have a couple of podcast options from the past, though unused for a long time. If the feed is still accessible, I can tweak it and potentially revive it without creating entirely new feeds. This is manageable within a project, and in just one sprint, I can handle it.
+
+I'll look for instructions on how to access my iTunes Connect account and send them the RSS feeds for three new ASMR forest sound podcasts, ensuring they get into the iTunes directory. There might be possibilities to get them into other directories as well, but I prefer having them in the podcasting 2.01 format or directly available on my site for streaming. This approach has worked well for the existing one, and hopefully, it will for the others.
+
+Fine-tuning the podcasts I already have listed will significantly improve their status compared to where they currently stand. Once I get the configuration rolling, I need to revisit the SOX command and review both the command itself and my notes. I find myself engaging with it frequently, looking at it a couple of times a day. I'll try out some accidental approaches and aim to achieve more production than I have in a while.
+
+I need to initiate the reorganization of the clips for the new rendition. I've got two sets in mind—one where the SOX command is ready to integrate individual audio files into new podcast clips and another that prepares a spreadsheet for the bulk upload of podcasts. Taking the existing Relax with Rain bulk upload spreadsheet, I'll reconfigure it with the Billy Newman photo podcast episodes, their names, and the file locations once they're built and uploaded. This process will pave the way for launching the podcasts.
+
+Executing this plan will allow me to have a once-a-week podcast set for the next two years, provided I record around 50 new small audio clips. These clips will cover topics ranging from photo news and tools to equipment, gear, and their functions, exploring how photographers can make effective use of them.
+
+
+As I delve into this, I can engage in it extensively. I can incorporate a lot of personal outdoor content, something I should consistently pursue daily. After a significant sprint, maintaining a daily routine, like capturing photos of the night sky, delving into media tech, or exploring various gears throughout the week, could result in a surplus of content, almost overwhelming in quantity.
+
+The other content, the stream of consciousness, direct-to-tape recordings, remains highly valuable to me. Reflecting on a practice I initiated about a decade ago—where I pretended, tested, and eventually discontinued recording daily videos discussing photo gear—it's now a precious record. It captures the younger version of myself, passionately discussing photo equipment, detailing my endeavors, and providing a glimpse into who I was at that time. Preserving such elements has proven worthwhile, and I'm glad to have held onto these aspects of my journey.
+
+I aspire to witness my life unfold in chapters, seasons, and phases, hoping to appreciate each turning point. The recorded past, particularly the clips featuring my voice, is something I cherish. I aim to retain these voice notes and the associated text recordings. Looking forward, I'm considering venturing into book recording or exploring more documentation-based processes—a prospect that excites me.
+
+Navigating the challenge of prompting myself to articulate thoughts during solo conversations can be eased with a dual system. Hearing prompts while simultaneously expressing my thoughts during recording could provide an interesting method to manage the duration of discussion on a particular subject. Pushing myself to speak until the topic naturally shifts could yield a synthesized, organized thought process uniquely shaped by my perspective. I'm optimistic about unlocking this capacity for productive self-expression.
+
+
+It indeed seems feasible, especially when actively working on it. My definite focus lies in creating something meaningful, either by building something new or refurbishing existing elements into a fresh expression of my capabilities. My aspiration is to achieve hyper-productivity through the assembly of these old pieces into functional, valuable content shared across new platforms and locations. The concept of ebooks resonates with me, and I'm eager to craft photography monographs featuring expressive photo essays.
+
+As I explore this avenue, I've observed that the college essay format outline I currently employ feels cold, uncomfortable, and lacking in conversational elements. I sense the need for a more enjoyable and heartfelt approach to convey the informational content I aim to produce. In studying outlines by various authors, I've identified a writing structure involving the interconnection of informational and heartfelt components—a blend that encompasses the human spirit. This structure serves as a valuable lesson, presenting technical information while infusing positivity and an outlook for future endeavors with effort.
+
+I'm intrigued by the four or five-paragraph essay format and am eager to experiment with generating similar structures around photographs from my past. Writing in these concise blocks might offer an engaging way to communicate. To enhance this process, I recognize the need for a better set of questions to guide my self-interviews within the outline, thereby generating the words for the photo essay. Improving the narrative of my photo essay stories is essential; a more compelling story will invariably yield better results.
+
+At times, recounting the details of a photograph becomes a challenge. Whether it was merely a preference for the color purple or an experience from eleven years ago, such moments create blocks in my storytelling. There are instances where I feel a slight regret for not recalling specifics. On the flip side, some memories are clearer, touching on trite details or the project's approach. The goal is to delve into these photographs, make necessary edits, and consider experimenting with rented or repurchased gear, possibly exploring film cameras or other creative tools. This multifaceted approach aims to breathe new life into my photographic endeavors.
+
+
+Renting an F5 for around thirty or fifty bucks for a weekend presents an appealing opportunity. I could embark on both a hard film and digital project, exploring diverse locations in Oregon or nearby areas. Alternatively, I could invest a considerable sum to purchase a film camera, a companion throughout my creative phase. The idea of adhering to the Nikon Everywhere system appeals to me, considering acquiring a Nikon F5 in good condition to complement my D4S. This setup, comprising two substantial bodies—one for film and one for digital—paired with a couple of prime lenses, emerges as an attractive option.
+
+Contemplating lens options, I've considered the prospect of renting one or two during specific creative sprints. This allows me to wield a top-tier creative tool for those intensive periods while maintaining my usual, comfortable toolkit for the remainder of the year. I've acknowledged the underutilization of certain equipment, such as the wide-angle lens, valued at around $400. While it's an asset if I can generate income from it, I am not keen on pursuing more professional shoots actively.
+
+Reflecting on my sporadic involvement in professional shoots, I recognize the importance of being equipped with a camera and lenses. I aim to ensure the 35mm or 24mm lens functions at a high level. While considering alternatives, I weighed the possibility of acquiring a higher-quality wide-angle zoom lens like a 16-35mm. However, my inclination leans more towards the lightweight and cost-effective 35mm prime 1.8, anticipating it to serve me well and capture enjoyable images.
+
+For added versatility, I might explore specialty lenses for specific creative pushes. However, for everyday work, I find immense satisfaction in relying on a few prime lenses—an 85mm, a 50mm, and a 35mm. Paired with my D4S and an F5 film camera, this kit holds significant appeal. While I fantasize about an F6, I acknowledge the escalated costs now. Hindsight prompts a wish for having purchased an F6 years ago when it was more affordable, though it remains a nostalgic thought, given the financial constraints at that time.
+
+
+Considering the prospect of investing in the highest-end film option, I'm reminded of a story involving David DuChemin. Following a divorce, he sought a creative opportunity to build his photography business. His journey was chronicled in the book "Within the Frame," a piece that resonates with me. I find it worthwhile to revisit and explore not only that book but also his recent works and those of other photographers and creators who intrigue me. Understanding how these individuals navigate the industry, especially in roles like creative director or art director, captivates my interest. I aim to take notes, reflect, and engage in informational conversations with these professionals.
+
+However, my primary focus is on securing a job that allows me to expand my creative skills. This involves delving into the task of building a current creative portfolio and project. I anticipate this endeavor to be both challenging and enjoyable, requiring a consistent and dedicated effort. Despite my enthusiasm, there's a lingering concern about the possibility of failure. I've experienced instances where I struggled to find the creative spark or derive joy from endeavors I initially pursued with enthusiasm.
+
+The pressure of feeling chased or cornered by limited opportunities and options drives me to consider undertaking this venture. It's not about replicating past experiences, such as a trip taken years ago. Instead, I aspire to embark on endeavors where I can take care of myself and be more intentional about self-exposure and growth. The goal is to step out and embrace new challenges, avoiding a recurrence of past struggles while fostering a genuine connection with my creative pursuits.
+
+
+I'm contemplating the idea of taking a five-day excursion to an unfamiliar location, allowing myself to camp and embrace solitude while capturing stunning scenes in a fresh and exciting way. It's akin to a professional workshop experience, a self-coaching endeavor where I delve into reviewing teachings, modern advice, and practical insights about photography. This involves not just content consumption but explicit training in books, writing, and media, focusing on the nuances of the digital-first era and the practices of contemporary individuals in the field.
+
+As I navigate the journey of getting older, there's a growing concern about determining my path forward and making it work. Amidst the myriad distractions and illusions, I realize the need to center my focus on myself. The "don't look at the comments" advice becomes crucial, recognizing that negative comments and social media exposure can impact my mental state. I'm contemplating a strategic shift, embracing a company-focused content approach for public viewing. Simultaneously, I aim to create a secondary personal account with minimal data impact, showcasing a selective set of portfolio and personal photographs—striking a balance between visibility and privacy.
+
+At 35, this signifies a breakaway event from the conventional, emphasizing a company-centric narrative while maintaining a separate personal space. It involves managing multiple accounts—one for broader content distribution and the other for more intimate, personal reflections. The intention is not to delve into the overwhelming world of constant content creation and interaction. Instead, I aim to create a couple of well-curated accounts, steering away from the complexities inherent in managing an excessive online presence. It's a nuanced project, acknowledging the potential challenges and the innate craziness that accompanies such endeavors.
+
+——
+
+
+
+
+
+I'm recording 90 writing sessions for Media Tech blog posts talking about different gear  ideas and different uses of computer tech recently.  Similar to what I've been doing a few weeks ago when I had recorded some material, I wanted  to go over some of the computer stuff that I had been working on with the Raspberry Pi  and with some of the other mini computers that I was trying to run Linux on.  And I thought that I could break that down and eventually build that into some kind of  notes or blog post to discuss it.  The process of building these home server devices and services has been convoluted at times and  it is complicated to perform the configuration for this many devices and to be a system administrator  for this many types of services.  But it has been interesting.  I've been interested for a while in the idea of creating a home lab and I hear that from  system administrators who set up a type of computer network and server infrastructure  at their home with computer equipment that they have available or around.  Similar to some of the technology applications that they have with their server infrastructure  that they use in their system administration day job.  A lot of the time it's like people using old PC towers that they run Linux on and boot into  some services.  I'm not really skilled enough to work in building up and running these packages on home servers  and even with Docker which makes it much simpler to create a container for those code packages.  It's still a complicated way that I don't like to run myself.  So I really appreciated how much easier it's been made with some of the operating system  tools that allow you to work a graphical user interface for a lot of the home server self-hosted  services that you might be interested in.  And that's how I got interested in it is by first working with an umbral node and then  working with Start 9 and the Start 9 OS.  And that's been an interesting way of trying to handle dealing with getting the packages  and managing access to those services.  But the key services that I think have been interesting to run for me have been Jellyfin.  That's a media server that's open source and free.  It's similar to Plex if that's something you've heard of.  But it doesn't require any kind of payment or subscription service.  
+
+
+You can take any of your media files, music, audiobooks, pictures, and then of course movies  and TV shows and apply those into a media library.  And you can have access to those on your media server or in a Jellyfin app that accesses that.  So you can get it onto your TV or a media center if you want to watch movies from there.  But it's been an interesting experience so far.  So I've been trying to use that to replace some of the use I have with some of the streaming  services that I might use, something like Spotify or YouTube or Amazon Music.  Currently I'm trying to shift over a jazz collection.  I've been trying to play jazz off a speaker.  So I wanted to get some of the best 1940s, 50s, and 60s jazz albums.  And I've been trying to find rips of those that people put up on YouTube in high quality  or other rips online of full albums.  And I'm trying to use a service called MeTube, which is just like a graphical user interface  for a YouTube DL interface to download a YouTube video in a format.  So I can download the MP3 or a video if I want.  And I'm trying to grab just a grouping of those MP3s and I'm moving them over to my Jellyfin  library and now I have a playlist of new music that's old jazz albums with high quality recordings  from modern stereo systems.  Interesting how some people, some audiophiles are kind of into it with different kind of  techniques of trying to hear different qualities or play it through a certain system and amplifier  set up so that you get certain tonalities in a room, certain sonic qualities and harmonics  in a room and try and capture those with a high quality digital recording.  Some of it's kind of, it's okay.  It's not like a supreme or a higher level, but it's a fine version of an analog copy of  a record, but it's kind of an interesting way to go about experiencing some of those  old records.  And so I'm trying to get into that more and try and pay attention to some of the old records  that I'm consuming a little bit more, see if I can take notes on those things I liked.  I hear people that would talk about the number of books they'd read or the number of records  that go through.  And people had notes on those things and that they sort of took their interest in that hobby  of listening and consuming records and music and understanding like the different ways  that a recording was created versus the song itself or the reality of the performance.  
+
+It's interesting when I hear those people talk.  So trying to understand those types of things a little more and become savvy to it.  I'm only barely a person to really attend to those things in much of the way, like a lot  of the stuff for to build the Jellyfish server is just to kind of have the experience of doing  some self-hosted stuff and to move away from using Spotify and Amazon music and Apple music.  And I like having the option to have the most things from just like one source of media  that I have at least at home.  And then really, I'm also noticing that I do prefer having local media on a media player  device with me too.  That's something I'm noticing and just seems to always like work consistently, which I still  run into.  But back to the self-hosted things, that's kind of like the Jellyfit experience.  That's been cool to use.  The other one is tail scale, which I have on every computer.  That's what kind of makes it a benefit to put on your self-hosted computer that's running  your services.  So I have it on the Pi-hole, or excuse me, I have it on the Umbral.  I'm running a tail scale VPN on the Umbral node.  And that allows me to access it like it's on my local network anywhere I go.  So I can take my laptop out to a coffee shop and put them on my tail scale VPN, then I  can access any of my Umbral services from the address just as I would if I were at home,  which has been pretty cool.  So I can pull up a DNS address and have a shortcut to it.  And then I can go to my cloud file library, or I can go to my Jellyfin library, or I can  access some of the other services.  So that's already come in useful a couple of times for applications.  So I'm interested to kind of see how that works.  But part of it is there's a lot of services that I've also noticed that sometimes I want  to kind of restrict my application so that it's kind of limited to a few types of uses.  And I think that's also kind of computer dependent too.  Currently I'm working with sort of an Intel NUC, sort of a mini PC, media player PC type  unit that's fine for file storage and backup.  But it is really quite slow and it doesn't run some of the more process intensive services  like what's offered in some of the image backup services where it'll do facial recognition  and categorize things in your photographs.  But my computer will do that.  It also won't really run the GPT functions.  So it's fine.  It's interesting.  But I'm going to go now.  I'm at the bank and I'm going to run some arrows.  [BLANK_AUDIO]
+
+
+
+Recording 91. Continuing with my media tech blog writing session for some of the electronics  projects I've been working on over the last month. I think I have that writing session and video  session that I should take and transcribe, but I bet that there's some interesting information  in there that I can at least break down into some topics and have some elements added for  some writing pieces. I think that much of this I'm making too complicated. I need to make just a  single take element, like a one take live to tape type of process. I appreciate the speed of Instagram  or TikTok where you can take the clip and have it be uploaded almost right away. So you could  essentially, if you had those things ready to be batched, you could just put them together  very quickly. That's what I'm hoping I can try and take better advantage of something like the  Facebook business tools that are there. I need to watch some  media about which tools are working the best at this time for scheduling content  and for making things work for Instagram engagement. I noticed that my Instagram  engagement is like severely cut by like half if there's something up with the way that it works  there. So don't know quite why that is. I mean, I'm sure it's just because like my on app activity  has gone down by like threefold. So I might have some ways around this, but I'm not sure.  I need to spend some time working in CapCut as a video editor, either online or on a phone.  And I need to try and understand what tools are available there and why those tools are  better for the services, social media, video editing that they're being used for for TikTok.  Seems like they update a lot. It seems like they have a lot of transcription  and automation features. And I'm appreciating that. And that's why I want to use it.  I think JetBlue, JetBlue 4, CapCut and Canva are all  paid services that I'd be smart to try and take advantage of right now.  I need to do so on several burner accounts and I need to try and understand what is  working best and move that over to a main account. I have the content available to me to have base  systems, but I need to really create that so that building in my photo has its base  photos, highlights and stories that are effective and of interest. And I need to have  a focus on generating a creative push on new content for WPhoto  and specific some of the new portfolio stuff. Or maybe feel more free with a new Billy  photo page or something like that. 
+
+
+Or I can do a lot of the same content, but  sort of with the hope that it's new and that there is no old friends or something hanging  around and it's just kind of like more of a impersonal kind of performance. So I'm hoping  that I can try and build some kind of account with tools I have for that. But really likely  it's very likely though that's just like not going to happen. So we'll kind of see what  ends up occurring in time. But CapCut is one of the tools I need to try and figure out.  So that'll be fine. Anyway, back to the media tech stuff. I've been working with  trying to get different installations of Ubuntu working and I've been trying to work with  different Raspberry Pi systems. I've been talking previously about my home lab and really just like  a home server that I'm trying to get started with a dashboard that can try and replace some of the  media or internet services that I try and access regularly. Some things I'm still going to use  online, but there's a lot of things that I can effectively produce on my own or out of my own  house or at least have a significant amount of that traffic yield over to my services instead of  theirs. So I'm trying to target things like Spotify or Amazon Music and I'm trying to build out a  Jellyfin server of my music library so that I have the music and new music that I want to listen to  available to me streaming. And I'm also incorporating Tailscale as the VPN service so that I can access  that outside of my local area network so that I can tunnel in from my laptop or from my phone  to my local area network and get access to the audio files or the media files that I'm looking  for. So the way that I put this together originally was on a Raspberry Pi 4. I had used a Raspberry Pi  4 and a 64 gig micro SD card along with the thumb drive and this installed the  Umbral software correctly . 
+
+and it ran well at first but it started having some problems with  reliability. I'd have to reboot it or it would crash on me or services would just stop working  or I'd come into a system where it would halt probably like once every two days which was a  type of which I wasn't doing anything like very system intensive on it either it just like wasn't  a very clean running system and I think that's really because the Raspberry Pi 4 is just not a  powerful enough system to run what's required there. I think this model was a two gigabyte of RAM  model where an eight gig model would perform much better but I think that even for some of  the simple services it wasn't working well and I think there were some issues with the reliability  of the SD card that was used and I think there's issues with the power supply or the power supply  connection on the Raspberry Pi board I had itself. So anyway it resulted that the Raspberry Pi wasn't  ultimately as reliable as I'd hoped for that Umbral installation. However on the second Raspberry Pi 4  I installed the Start OS or the Start 9 Embassy OS that allowed me to work in a very stable way  of loading in those packages and really that one is I think primarily directed toward Bitcoin  running like a Bitcoin node at home and running like Bitcoin lightning services at home. So there's  not that many additional services other than like file management services and some media management  services. I think there's like an intent behind the Start 9 team to have specifically self-sovereign  tools available on their marketplace so they're trying to expand very slowly and they don't really  let you openly install any Docker container you want. I think right now there's supported  list of containers that you can sideload whatever containers you want to if you have this technical  savvy of understanding how to set up a Docker container. The services that they support are  things like Nextcloud or some kind of more simple services. Jellyfin is also on there.
+
+ The reason that  I haven't begun using the Start 9 as a primary home server even though I do consider their  OS system to be what's seemingly more reliable. What I've noticed is that they don't have support  yet for the up tail scale or for VPN services. It currently works on Tor and using the Onion router  to access the devices from outside of your local network. So on a local area network it seems to run  fast but I've really not been able to get the Tor services routing correctly and I'm not able to  get access reliably outside of my network and it's not fast enough for media playback or serving even  mp3 files of smaller sizes. So I'm trying to find workarounds for this but I understand that like  I really the Start 9 operating system is like in 0.3 beta stage so apparently it's one of the  feature sets that will be provided in an upcoming release to access the  something like a flat network VPN service. But on the Umbrol system I am able to run  tail scale and a few other services a little bit more easily and so that's where I've kind of  shifted into using that. I do not use my Umbrol for Bitcoin or to run a node. Those services just  haven't seemed to be necessary to me yet but I should do more research in this. It's a computer  science project that is upcoming but I have been using it to try to set up a next cloud instance  that I can access from my phone or on the go through tail scale and this will be effective  but currently I am having problems understanding how to have the Raspberry Pi  or pardon me the new mini PC computer run the software and have it recognize an external hard  drive. So right now I have a very small amount of disk space that the Umbrol installation sees as  available. I don't know how to change this. Apparently there's an easy way to do this  by going into terminal and entering a bunch of disk commands which I don't know how to do.  So I have not been able to get the external drives mounted for Umbrol. So I'm trying to figure out how  that'll be and how I can like maybe even rebuild the system from an external hard drive so that it  sees that as the root drive that the Linux system is booting from. 
+
+
+Now I'm using a small  Intel NUC PC that was used before as a media player PC and I think this  is stable. It's got fast I/O ports and so it'll be fine to operate a large hard drive that I use  as like a four terabyte cloud access drive for like a next cloud type of disk. Also one of the  other services that's interesting is the backup my Mac service. Just a simple way to set up a time  machine section on a network drive. And that might be a good way to provide backup management on a  larger hard drive for my set of three Macs. I am trying to consider what I can do to set up a drive  to run a persistent installation of Linux where I can specifically tune it with software packages  for AI programs. So I want the O-Lama GPT system and I want a couple of the Whisper AI services  on there and I'd like to try and configure maybe along with the recommendation of some tutorial  online but I'd like to try and configure like a Linux distribution to have a simple utility  structure to it where I can open in either the Whisper voice transcript and have that render out  faster transcripts of my voice recordings onto the computer or have it run an O-Lama GPT  system. I think that is an interesting idea too. I'm recognizing that sooner or later I'll have to  upgrade my Mac OS system to a newer version and this will cause some compatibility issues  as I roll into the future. I'm hoping that I can receive the benefits of this  while I can for the next several years and then roll over to a new generation of  technology after a while but I think I'm trying to make some of these things work for as long as I can  and I might try and pick up a couple other used materials for the time. I'm noticing that outside  of specific applications for media engineering I do not need a significant workstation computer  a lot of the time. However, I'm trying to find reasons to have those computational requirements.  Specifically, I'm trying to find reasons to have my Mac Pro running all the time. I'm hoping that I can  have the Mac Pro working and transcoding video in Handbrake or working to render 360 video  in a new format or with new tools in Final Cut.  It's a good computer to do 360 transcoding and I have all those original files.  It might be interesting for me to  start the plan of a new trip and I think some things like that might help excite me or  give me grounding and a considerate presence to what I'll be doing here in the future.  So I'm very interested in trying to do that.  
+
+
+I am hoping that this can all go pretty smooth for me but I'm hoping I can try and do something like  a trip that I did years ago and if I'm getting out now I can really do a lot of material  with the truck I have and with the tools that I have. I can outfit for a budget of something strict  like five hundred dollars or something broader like a thousand dollars or really something less if I'm  trying to be considerate about other costs but I think I can do some sweat equity and I can  clean out my truck, prepare for camping, prepare some parts of it with a tune-up or a brake check  and make sure that it's in proper running order.  And I will try and set up a way of running power, a way of running media, a way of running heat  and I'll try and set up some other camping opportunities for me in the winter but the  hope is that it can go out and take that truck in good working order south to somewhere like  Nevada or Arizona or New Mexico and then travel up into Utah and into Colorado  along with the hope of being somewhere further off. So I'm trying to figure out a way to  make the best things that I can and I think I'm making some progress on that.  I'm just now arriving back to the front door of my house. I've been able to run the errand of  getting some cash, paying my insurance bill,  I need to close that bank account.  I don't think it's what I'm going to use for any direct deposits coming up but it was nice to have  a bank account around if I needed some of the other additional financial services  but I do not like that it's a paid account. I need to find another bank that will have me.  But I do like that it is a bank  branch that's just up the road from here. That's kind of nice. So it's been fine for a little bit  of it but I want to try and take care of myself well with what I'm doing. I'm hoping that I can have  some continuation of success for the year just mildly kind of managing my business.  
+
+I hope that I can really ask anybody. My goodness you know it's taken me so long  that there should really be a time here where  where there's some strong  influential or palpable difference to the training or look or work that I'm doing.  So it seems like a process. Maybe it's like the  the type of process that they talk about artists going through where it takes a long time.  It's okay.  But the artistic process does take a long time. I'm trying to understand better like how  how to protect what's precious about it and there's a lot of like vulnerability needed in it but  there's also like a lot that like needs to be protected. I'm noticing about like some of the  creative stuff. Yeah like what does that mean? It's like  it's sort of like yeah for a while like I want to like hide out and I want to not be around  people that are antagonizing me or like as an artist it's like I want to try and  I want to try and like leave the group and synthesize meaning kind of alone and on my  own and then and I bring that in in some reintegrated way as like a piece of creativity but  that's sort of like a spectrum of what's considered but I don't  I don't know about that. It doesn't make a lot of sense.  Yeah I want to just like say in writing that I'm changed and have discovered myself in a new way  and maybe it looks like that in some ways you know like some people kind of have like dramatic  like sharp makeovers in their in their scene and I think that's like sort of to mark like new eras  so it's interesting how that works. I'll try be thoughtful of that.  I see like artists do that when they're putting on a new album is look at a haircut and wear a  new style of clothes now that they're marketing a new album but yeah it makes sense you know like  it's like a material thing to just kind of show people what's going on. I sort of appreciate it.  
+
+It seems like people are able to accept it well enough and there's a lot of good in it too and  I'm trying to like understand myself as like a healthier person that exists on my own and  independently and happily and with opportunity to do my own things but I want to try and like look at  some material of some other people and I want to try and reflect positively that it's okay  like not to not feel healed or to not feel well over the last five years or to not be  island hopping, coast hopping, photographer, dancer. It's okay to just be me. It's okay to just kind of  like go on a walk and enjoy the rain and enjoy some soup and enjoy that I have a little bit of  money to take care of myself and enjoy that there might be some people that like me or care about me  that I hadn't known before and I think if I kind of stay focused on those things and focus on the  real pieces of art that I am doing and that I can control I'll be fine and I really need to stop like  looking back or looking at competition which is something I want to try and protect myself from  online. I think like looking at competition and looking at comments or looking at like negativity  will be something that's a challenge for me specifically just like looking at other people  as competition but I'm hoping that I can do this in a way where it makes me well and  gives me enough like clarity that I can be disciplined and do what's best to help me.  I'm hoping that I can operate myself like a third person who's just sort of doing things for me  and so I think a part of that is like talking and acting well and saying that things are going well  and that I need to reflect on like the positivity of my life and sort of the fun of it and definitely  like one that I'm like disciplined and getting in shape even though it doesn't like feel good  you know it's like I don't like it. It's a lot to do. It's a lot to maneuver through but it's  something occurring to me and that's a good thing and that's also like how I should probably look at  a lot of the other variables that I'm considering with the way that I'm interacting with new people  or the new types of relationships that I'm going to start making is that they're new people  disconnected from anyone else that I've kind of known before and there's different  opportunities for people that are going to like me in ways that I haven't experienced before so  I'm happy about that.
+
+Recording again.  Recording 92.  Evening of February 28th, 2024.  I'm walking  up 24th street.  It's raining, sprinkling.  I just ate two tacos  at the taco truck stand.  That's a fun spot. I think I will like  the way I can incorporate that in some of  my treats. I think that is a  good one to have.  I can rely on for a $3 snack after a hike.  That is a fun thing to pocket.  I'm trying to reduce the spending  I do on the strip here. I went out  for a bank errand  to pay my car insurance and  I ended up picking up a $5 mocha  at Barista. I enjoyed  myself and I got to talk to my dad. My mom  and dad are doing okay. But life is a struggle.  And with whatever veneer  it isn't one that I really have much  comparison for. I've been trying  but not really everything is so good. Even though  it may look as though it's consistent  but I like people trying to be optimistic.  For some stuff though I want to try and have  a consistent  professional marketing appearance.  I think I can do that  without directly  time-shifting stories that seem artificial.  However I do need to  occupy myself and my time with more interesting  stories if this is to be the case. I need  some activation. I don't know if I need  direct inspiration or if I just need internal gumption.  I need to qualify myself  a producer, a designer, a creator  of a film project or a photo project  that I'm able to produce. And I want to do this  as a creative push like I'd seen years ago  when I'd seen inspiration from  photographers going out setting up  camping trips or remote wilderness trips and  capturing interesting footage of personal  adventures in the west.  I want to be doing something like that with the camera  and new media toolkits that I have available to me. I want to try and  build something expressive like  that also. So I'm hoping to go on some trips and  really just record a lot of footage  a lot of the time either on GoPro  that I rent for that trip which would be great  or  purchase or a  secondary means of using  something like my phone camera  and recording 4K  and recording off of my  DSLR camera that I have too. 
+
+Trying to figure  if I should sell off  my Canon  DSLR and pick up a  Nikon film body  like an F5 and  one more quality wide-angle prime lens.  This might be  a good way for me to have  a flexible photo kit  for some professional production. I need to try and target  the type of photo work and production I  am doing and output for  that. I am thinking about  photos on  reels and TikToks and shorts and  how I can get clips of myself  and clips of  me in the past working  outside or outdoors or with gear  and I am hoping that I can  do that in a way where  I can build something like a set of ebooks  what I would like to do is a set of organized  photos and monographs. I think this is an  opportunity for me to apply for self employment assistance  with WPhoto, build the site  and then build the photo  portfolio to accompany it  and then apply work  to 400  locations a week for  a content or workshop business.  Undo this  in a way  that is automated, perhaps  see if there is a way I can reconfigure  the LinkedIn Easy ApplyBot  to also be an  auto  LinkedIn sales navigator bot  that connects me to  potential customers  that I am searching for along  with tools in Facebook or  Instagram  to connect me with potential clients that I am  paying to market to or organically marketing to  by content  the goal would be  a lot of content every day so I won't even get into that  since I've talked about the pain of it so many times  but it would also be something that can perhaps  get chewed away at it again. So like this I produced  thousands of words of content already but this won't really be  used as content, this will be used as just like notes or whatever so  this probably should be a podcast or it should be something like content  you know something where I'm just going through and talking about different  material. I'd like to have it be just a little better than this  rambly and I'd like to do that  four pillar AM radio break style  I should really try that. I don't know why I don't practice just when I'm on  these walks. 
+
+It's hard to think about is really the truth of it  I need to have like four points about something  that I can remember that I'm going to  I can just be like beginning, middle, end sort of a thing is fine  enough but you know like some basis for that  and then over the course of like five to ten minutes  I need to express myself really similar to the way that I am now  and in a radio friendly format where my  addiction and voice is somewhat appropriate but really it's just for like a  very low end podcast so honestly this is  fine you know. The truth of the matter is the quantity  and the number of minutes is just so much more important than  the audio quality or whatever I'm thinking that issue might be  so really it's like so much more important that I'm just recording  content. Like I recorded an hour earlier this morning. I recorded  stuff this afternoon. So the only problem with it  being a podcast or being what it was is that  it's maybe like too personal  focused about like my internal emotions and feelings and not about like my state of being or my  professional work or my computer work which you certainly could just shift into  or like one of those sessions could shift into that and that could just be  clipped as podcast audio content but  for that the transcript is just so  free form and stream of consciousness  that it's a little different than the state of the podcast which would also  need to be free form, stream of consciousness  but they would need to be a little bit more  of a finely tuned expression there in that podcast  but I'm also trying to think of ways I can  organize some of those thoughts in writing or  in notes using GPT. Like maybe I can  talk about a couple notes that I have in advance  talk loosely about stuff that I  want to do in a podcast, transcribe it  and then have CHI-GPT build out some research notes for me  that have additional information like I want to talk about  the constellation Scorpio and then  I can have it list out  all the details for this thing here that I want  to talk about or list out the  definition for this kind of  solar period and I can have that information  a little bit more accessible to me while I'm recording  so I can totally do that for the Night Sky podcast  I can certainly assist myself in doing that  with the other podcasts like Media Tech or  the Outdoor Travel  podcast.
+
+
+ I need to see if I can still get that name and see if I can make that  conversion on the various  tools. I'm not sure how that works exactly  but I will try to see  what is available to me out there  in the different applications  I may have a couple options of like  podcasts that I maybe created in the past a long time ago  but I haven't used in a long time so if that feed is still available  I can adjust it and I might be able to reignite it  without having to make a lot of new feeds but that's easy enough in a project  in just one sprint I can make up. I can find the instructions on how to  get in my iTunes Connect account how I can send them  the RSS feeds for three new  ASMR forest sound podcasts and how I can get  that into the iTunes directory. I might be able to get  it into the other ones too but I like it being in the podcasting 2.01 or just available  on my direct site for streaming. It's been fine I think so far  for that one. Maybe some of the other ones will be fine too  but yeah if I tune up just the podcasts that I do have listed  I think it will be so much better off than where I'm at right now  then yeah if I can get that configuration rolling  I need to open up that SOX command and sort of review  the command and review the notes and then  I think I'm just at a high touch point with it  like looking at it a couple of times a day. I'll try it out accidentally  and get more production done than I have in a while. I need to  either just begin the reorganization of the clips that I can  use in the new rendition where I have  the appropriate titles and names prepared  and I think there are two different sets. I need one  where the  SOX command is prepared to integrate  the individual audio files into new podcast clips. I also need  a spreadsheet that is prepared  for the bulk upload of  podcasts. So  I need  to take that Relax with Rain bulk upload  spreadsheet and  reconfigure that with the  Billy Newman photo podcast  episodes and their names and  the file locations once they're built and it is uploaded  and then I need to  have those uploaded so that the  podcasts are launched. I can do this  and have a once a week podcast  set for the next two years if I record  something like 50 new small audio clips  about photo  news or tools or equipment or gear or functions  and how they can be used by photographers.
+
+
+  So if I'm getting into that I can do that a lot. I can also have a lot of  personal outdoor takes and stuff which I should be doing  also and I should continue doing it where I'm doing it daily.  I should do a big sprint and then I should continue daily doing  like if I did a photo at  Night Sky and a media tech or  a gear one through the week just a couple  minutes here and there then I'd have so many pieces of content I wouldn't even really know what to do with it.  All the other ones are just stream of consciousness  direct to tape and I'm willing to use those again even because they're so  valuable to me. Like I was talking about I think 10 years ago I just  pretended through some testing that I ended up quitting on like some  record video of myself talking about photo gear everyday.  That's precious to me now. It's like me as a younger man 10 years ago still talking about  photo gear and equipment and what I was up to and how I was working  with stuff and it's fun to see that and see who I was  and I'm glad that I  held on to as many of the things that I was able to.  I hope that it doesn't get too different. I'm hoping that I can  see my life kind of move in chapters  and seasons and phases and I'm hoping I can appreciate  the turning of it all. But I do appreciate  having the past recorded and I appreciate having the clips of me  recorded like my voice here. I hope to keep these voice notes  and I hope to keep the text recordings that are produced out of it.  And I'm hoping I guess also to steer into like book recording or you know some more  documentation based  process. So man that'd be cool.  I'm hoping that can happen. I don't know why it's like difficult just talking to  myself to be like prompted to say the right stuff. Maybe there's like a  way I can do that if I have the you know the dual system  set up where I can hear some prompt and then also  speak about it while I'm recording for a while. That might be  an interesting way to kind of time  the amount of talking that I can do about something. If I can push myself to just speak on that subject  until the topic change then I'll produce language  about it. That can be rounded down into some synthesis of thought  that's sort of organized by me.  So I'm hopeful that that's  a capacity of something that I have available to me  to produce.
+
+
+ It sure seems like it is if I'm really  like working on it. And I know definitely I want to focus  on something that I really like build and make like nice  or make new for myself as like a new expression of what I'm capable of.  But I really want the hyper productivity of assemblage  of all these old pieces into useful  functional new pieces of content shared in new ways and  new locations. And I'm hopeful that I can  generate  that and put that out. Like I've been talking about  like ebooks. I really want to have like some photography monographs with  some  expressive photo essay. I'm noticing that the  college essay format outline I have is too  cold and uncomfortable and un-conversational  and I need a more fun  and  heartfelt way of expressing  the informational  work I want to get to.  I'm looking at different outlines by authors to  interconnect an informational piece with  a heartfelt piece of writing  of the human spirit and of reintegrating  that through the information as a lesson  in learning the technical information  and then an outlook of positivity  for future endeavor in that task  with effort. There's some kind of format in  that writing structure that I am seeing that  is like a four or five paragraph  essay format and I'm interested in trying to  generate something like this around photographs  that I've taken in the past and see if  writing in these blocks can be interesting enough  to communicate. I need a better set of  questions to interview myself on in the outline  to generate the words for the photo  essay. I think if I have a better  photo essay story that I want to express  I will do better. Sometimes it's a real block of like, I don't know,  it was purple and so I liked it and it was eleven years ago  so I don't remember. So sometimes it's kind of like that  and I feel a little bad  I guess in that sense.  Sometimes it's also like, well, you know,  I do remember a lot of what it was  and I remember a lot of trite stuff and I remember a lot of it can be about  like where it is or how it was approached as a project  so that's a good opportunity too but I really  want to get in there and grab a bunch of those photographs that I have  and make some edits but then I also really want to  jump out with some rented gear if it's that way  or  some  I guess like bought and repurchased gear or something and get a film  camera or get a  something else.
+
+
+ I can rent an F5 for like  thirty or fifty bucks for a  weekend let's say and I could go out and shoot like a  hard film project and digital  project driving around in a location  in Oregon or somewhere nearby  or I can pay out  some hard-fought amount of cash and  make purchase of a type of film camera that I'll use  through my creative phase.  I like this Nikon Everywhere system  so I like the idea of getting a  one good shape Nikon F5 to match my D4S  so I just have two large bodies, one film, one digital  along with like a couple prime lenses  that's totally a good option for me. I've also  thought about  just renting a lens or  two during a couple creative sprints  so that I have the creative tool at the highest degree with me  and then I just have my kind of more normal  comfortable tool kit around the rest of the year  because a lot of it I remember it goes just so unused  the wide angle is like $400 in the bag which is fine  in a lot of ways if I'm able to make some bucks it's like I got a lot of that around the house  but I'm not trying to do more of that  and even still I know this like I bought this camera but I'm not like really active in  doing professional shoots. I'm glad I had it for the opportunity  of shoots that came up and I need to be a person that has a camera  and has lenses and I'd like to have the  35 or 24mm lens  functioning in a high level way  and the other  chance option in that was to pick up something  like a  higher quality wide angle zoom lens  like a  16-35mm would be  fine but I'm also I think more interested in the lightweight  and lower cost of a 35mm prime  1.8 and that would I think service me  fine and provide me a lot of fun images  if I'm interested I could  try and grab some kind of some specialty lens  for a creative push that I do but I think  for a lot of the day's work that I do  I'm very happy with  a few prime lenses  like an 85mm, a 50mm and a 35mm  would be I think a fun kit to work with  given a D4S  and an F5 film camera. I'd consider  it an F6. I know that they're more money now. I wish I bought an  F6 years and years ago. I would have never had the money for  that purchase at that time but it was $600  or something but it would be fun.
+
+
+  I think they made those more recently so  that's another option too I was thinking about is just like paying up the money to get the  highest end film option  but I'm remembering back to the David Duschman thing where  I think he was out of a divorce and trying to look for a creative opportunity  he wanted to build his photography business. He'd written his book  Within the Frame  and I talked about working and living  and photography and I consider that's a good book for me to reread and also probably these other  books or blogs. I know Within the Frame was a  book that was well appreciated  and  probably contained more of the writing and image style that  I would respond to today. So I'm interested in trying to  look back at that book and then also look at some of the current work from him as well as  some other photographers and creators  that I'm interested in and seeing how they're participating in the industry  and I want to try and take some notes on this and reflect on  it and try and talk or  meet with people informationally about how they're participating  as a creative director or art director in  their field of work.  So  I'm interested in how  all that will kind of come together for me but really I'm very  interested in trying to get some kind of job  where I can expand myself and my creative skills.  I need to really dig in and have a current  creative portfolio and project which I can do with  a consistent  amount of effort that  will be a challenge to me but it would be a fun  consistent amount of effort to try that out. I'm also concerned  that it might be a failure too. I might not have the creative  spark or I might not find any joy in it.  I've kind of found that a couple times where I'm trying to get into something and it's hard  for me to really dredge up internally the motivation  or focus to be out or to enjoy it or to really think it's the love  of the thing that I wanted to do the most. Now because  I'm chased or it's like I'm  hounded down. I don't have a lot of opportunities or options left. I should  do it because I wanted to get out and expose myself a little more.  I don't want to do it like I did years ago where I went on that trip  but I would like to do things where I take care of myself.  
+
+
+I can leave for five days to a location that I've never  been before and take care of myself  in a manner where I'm able to camp  or  be out and  be alone and photograph some  beautiful fun places in a new way  that I've never seen. I'd like to do some things  that would be  like a professional working in a workshop  or working  in a learning environment.  I need to spend more time  coaching in photography for myself like  reviewing some teachers or reviewing some modern  advice on the tools or the ways that people are working.  Some of that could be content but I think some of that really is very much  just like explicitly training in content but  training in books or writing  or media about  photography, about business in photography,  about work  and very like practical like  specific one-to-one terms of a modern individual doing it and not people from  the 90s or even the early 2000s during that transitional period  but very much like digital first  new media web producers for video  and photo content and how to kind of engage  with that as a business practice.  So definitely  I think I've got a lot of concerns about as I'm getting older  of like what am I going to do, how am I going to make this work  and I really got to focus on myself  you know there's like all these like how come, what about, what's going on with  and it's just a distraction you know it's like it's an illusion  I know and it's a distraction.  And so like I think for me like that's going to be the  don't look at the comments advice  is I am a person  who is going to get negative comments  or feel a negative way about my exposure to  social media and things on Instagram if I am  looking up and seeing content  being posted that I don't want to see  from people that I've known here  or people in the past or whatever it is  and so as much as I want to have some communication with the friends and family element  I want to try and have a breakaway event  now that I'm 35 so I have  something more company focused  as content that I'm putting out  with the intention for it to be  seen and to get attention  and then I want to have a secondary personal account  that has a  low data impact like there's not many  photos available to see on it or a lot of  personal history  but  that there's a set of  some photographs  like portfolio photographs but also like personal photographs  that's sort of more like personal photos of Billy and who he is  and what's going on and that one might be like the account that I  focus my attention on now where I have  like an account logged in on my phone  that'll be the old one and then my dad can see it  or  I can have  the account on my new phone  or whatever device and that'll be the one  that has the reels and  the new videos and we'll kind of see if any of that gets any traction  over time which I do not  really consider it will unless I'm putting out like  many pieces of content and  communicating with accounts in a certain  type of way which is also something I don't want to even do  I really just want to build a couple of accounts. See what I'm talking about?  I was talking about like a million different things already that are overwhelming  and it could just be like a fun project that I start to work on  you know what I'm saying? So, shoot. What is that?  Am I crazy? Yes.
+
+
+
+

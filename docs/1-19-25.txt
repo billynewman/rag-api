@@ -1,0 +1,406 @@
+Title: 1-19-25Created: 2025-01-19 4:04:51 PMModified: 2025-04-22 7:37:45 AM--------------------------------------------------1-19-25
+
+
+Today is Sun, Jan 19
+
+🏖 The Weather Will Be
+🌤The weather is currently: 36.878°F
+🔥High: 42.26°F
+❄️Low:  28.076°F
+
+📅 Today's Calendar
+
+
+
+
+🎯 PRIMARY GOAL:
+Secure Stable Professional Income
+
+⭐ SUPPORTING GOALS:
+💼 Master Technical Project Management
+🚗 Complete Vehicle Repairs $400
+💻 Automate Office Systems
+📷 Launch Photography Masterclass
+🌐 Build Professional Website
+🎓 Develop Software Integration Skills
+
+
+
+
+
+
+📈Due Today:
+
+📉Overdue:
+Read a photo book and transcribe notes
+Bills Rent electric gas parking
+complete showcase page min viable product.
+2025 pass set up
+Write a prompt that will reproduce this format of essay writing style with a new topic.
+
+
+
+
+1. CURRENT SITUATION
+   a. Time/Location: 3:31 PM, walking from 21st to 23rd Street
+   b. Previous Activity: At Prince Cosby
+      - Worked on Macbook Air
+      - Had conversation about traffic laws and parking
+
+2. TECHNICAL PROJECTS
+   a. AppleScript Development
+      - Using Z writer with Claude AI
+      - Making edits to automate resume attachments
+      - Exploring automation possibilities
+   b. Comparison with Other Tools
+      - AppleScript vs Apple Shortcuts
+      - Considering Automator options
+
+3. PROFESSIONAL GOALS
+   a. Job Search Activities
+      - Sending resumes to recruiters
+      - Acknowledging potential "dead ends"
+   b. Career Development
+      - Need for professional direction
+      - Interest in creative/technical project management
+      - Photography/media aspirations
+
+4. IT WORK PROJECTS
+   a. Office Configuration
+      - Set up 5 computers
+      - Implemented auto text features
+   b. Future Plans
+      - Training on LEAP software
+      - Learning corporate office plugins
+
+5. CREATIVE ENDEAVORS
+   a. Writing Goals
+      - Travel essays (500-600 words)
+      - Photo essays
+      - Influenced by Steve Brunella and David Duesheman
+   b. Content Organization
+      - Using Zettelkasten method
+      - Setting up knowledge base in Notion/Obsidian
+
+6. PERSONAL INFRASTRUCTURE
+   a. Computer Setup
+      - Raspberry Pi consideration
+      - Screen configuration needed
+      - Linux options (Pop OS)
+   b. Website Development
+      - Minimal design planned
+      - Professional name considerations (William C.A.D. Newman)
+
+7. TRANSPORTATION ISSUES
+   a. Car Problems
+      - Starting issues
+      - Need for repairs ($400 estimate)
+      - Insurance considerations
+   b. Maintenance Needs
+      - Spark plugs
+      - Rotors and cables
+
+8. FINANCIAL SITUATION
+   a. Current Status
+      - Lost money
+      - Limited flexibility
+   b. Income Sources
+      - Office work
+      - Potential for month's rent/bills
+
+9. FUTURE BUSINESS IDEAS
+   a. Content Creation
+      - E-book about photography
+      - Video editing with Cap Cut
+   b. Service Business
+      - Website design
+      - Data migration
+      - Internal organization
+
+10. IMMEDIATE CONCERNS
+    a. Daily Schedule
+       - Woke at 9 AM
+       - Considering food options (pizza vs curry)
+    b. Tasks
+       - Contact Matthew about IT work
+       - Professional development prerequisites
+
+
+
+
+I'll proceed with organizing the summary and action items by priority, based on urgency and importance revealed in the text.
+
+Summary:
+💼 "I know right now I need to have a job, I know that I've lost all my money."
+🔧 "I need to perhaps spend somewhere around $400 by getting this into a shop and having to work on this problem."
+💻 "I need to really like take a serious responsibility of that instead of just like having money that gets spent."
+📊 "Creative management or technical project management... would be something that I'm very interested in."
+🎯 "I'm going to need to focus on some kind of career development prerequisites."
+📱 "I need to dig into like a content creation stuff some AI stuff."
+💾 "I was able to configure the five computers in the office."
+📝 "I'd like to sort of narrate what's going on... in the photos by the dates of the locations."
+🌐 "Maybe I should have like a better, more formal, William C.A.D. period Newman sort of name out there."
+📈 "I should use AI for this, perhaps perplexity and some of the search function features."
+
+Action Items (from explicit text quotes):
+
+Immediate Priority:
+1. 🚗 Fix car starting problems - estimated $400 repair
+2. 🔧 Replace spark plugs, rotors, and cables
+3. 💼 Contact Matthew about IT work projects
+4. 🚘 Address car insurance situation
+5. 💰 Complete office work for month's rent/bills
+6. 💻 Configure LEAP lawyer software
+7. 🖥️ Train on corporate office plugins
+8. 📱 Set up auto text feature for 5 office computers
+9. 📊 Apply for technical project management positions
+10. 📈 Develop creative management skills
+
+Career Development:
+11. 🎯 Create professional website at WMP.APP
+12. 💼 Register formal business name (William C.A.D. Newman)
+13. 📝 Look up W.C. Newman domain options
+14. 💻 Learn AppleScript automation
+15. 🤖 Integrate Claude AI with AppleScript tools
+16. 📊 Master Z writer for code editing
+17. 💾 Study LEAP software integration
+18. 🖥️ Learn Automator tools
+19. 📱 Explore Cap Cut for video editing
+20. 🎨 Develop photo editing masterclass
+
+Content Creation:
+21. 📸 Organize 360 videos by date and location
+22. 📝 Write 500-600 word travel essays
+23. 📷 Create photo essays in Steve Brunella style
+24. ✍️ Develop David Duesheman-inspired content
+25. 📊 Build out blog content structure
+26. 📱 Set up Zettelkasten note-taking system
+27. 💻 Configure Notion knowledge base
+28. 🗂️ Organize Obsidian database
+29. 📈 Use AI to generate blog post titles
+30. 📝 Create travel location documentation
+
+Technical Setup:
+31. 🖥️ Configure Raspberry Pi Unit
+32. 💻 Set up Pop OS on main PC
+33. 🎮 Reorganize screen setup
+34. 🔧 Configure fireplace silver TV setup
+35. 💾 Install Linux desktop environment
+
+Website Development:
+36. 🌐 Design minimal website layout
+37. 📧 Create email contact system
+38. 🎨 Develop photo portfolio section
+39. 📝 Write professional bio
+40. 🔗 Organize CV links section
+
+Business Development:
+41. 📊 Research competitor analysis
+42. 💼 Create Photo.co business plan
+43. 🎯 Develop website design services
+44. 💾 Plan data migration services
+45. 📈 Create internal organization system
+
+Documentation:
+46. 📝 Document eastern Oregon photo locations
+47. 📸 Catalog high desert school photos
+48. 🎥 Archive Grim Rock footage
+49. 📊 Create weather/location database
+50. ✍️ Write gear documentation
+
+Additional Tasks:
+51. 🏢 Research office environment opportunities
+52. 📱 Explore media company positions
+53. 📊 Create e-book pricing strategy
+54. 💰 Set up payment processing system
+55. 📈 Develop marketing plan for photo services
+
+
+
+
+
+🌆 The Urban Context
+Portland's Northwest district serves as a backdrop for deep contemplation about technology, career development, and creative pursuits. The area between 21st and 23rd Streets buzzes with conversations about urban planning and traffic laws, while local establishments like Prince Cosby provide space for both work and reflection.
+
+💻 Technical Evolution
+Recent experiments with AppleScript automation demonstrate the ongoing evolution of personal workflow systems. Through iterative development using Z writer and Claude AI, these scripts handle everything from resume attachments to email automation, though questions persist about their effectiveness compared to newer tools like Apple Shortcuts.
+
+🔧 Professional Implementation
+Success in configuring office IT infrastructure proves the practical value of technical skills. The implementation of auto-text features across five computers, serving everyone from office managers to remote workers, opens doors to explore advanced systems like LEAP software and corporate plugins.
+
+📷 Creative Vision
+Artistic aspirations take form through planned photo essays and travel writing. Drawing inspiration from Steve Brunella and David Duesheman, these 500-600 word pieces aim to capture location-specific narratives and artistic self-discovery, organized through Zettelkasten methodology and modern knowledge management tools.
+
+🖥️ Infrastructure Decisions
+Technical choices about computing infrastructure require careful consideration. Decisions regarding the conversion to Pop OS, utilization of Raspberry Pi units, and screen configuration optimization will significantly impact both productivity and creative capabilities.
+
+🚗 Practical Challenges
+Immediate practical concerns demand attention, particularly vehicle maintenance. With repair costs estimated around $400 for spark plugs and rotor replacements, plus ongoing insurance considerations, transportation logistics present significant challenges to overcome.
+
+💼 Career Development
+The path forward in creative management and technical project management leverages existing experience with office systems and creative tools. However, success requires careful attention to professional development prerequisites and continuous skill enhancement.
+
+🌐 Digital Presence
+A minimalist professional web presence under the formal name William C.A.D. Newman requires development. The clean design should showcase essential elements: CV, links, bio, and a curated photography portfolio, establishing a strong professional identity online.
+
+💡 Business Opportunities
+Potential ventures in website design, data migration, and content creation offer promising directions. Educational materials in photography and digital media, particularly through e-books and masterclass-style offerings, could provide valuable revenue streams.
+
+⚖️ Balance and Progress
+Success hinges on effectively balancing immediate practical needs with long-term aspirations. Maintaining momentum in both technical skill development and creative expression while ensuring stable income remains the central challenge to overcome.
+
+
+
+
+
+
+
+
+A Day in Portland: Reflections on Technology, Career, and Creative Pursuits
+
+Walking through Northwest Portland, between 21st and 23rd Streets, the city pulses with its usual afternoon energy. The journey begins at Prince Cosby, where conversations about urban planning and traffic laws blend with the aroma of coffee and the gentle hum of laptops.
+
+Recent experiments with AppleScript automation have shown promising results. Through multiple iterations using Z writer and Claude AI, the scripting process has become more refined. The system efficiently handles tasks like resume attachments and email automation, though questions remain about its broader applications compared to Apple Shortcuts or Automator tools.
+
+The IT infrastructure project at the local office demonstrates practical applications of these technical skills. Five computers now run smoothly with configured auto-text features, benefiting everyone from the office manager to remote workers. This success opens doors to explore more advanced systems like LEAP software and corporate office plugins.
+
+Creative aspirations take shape through planned photo essays and travel writing. The vision encompasses 500-600 word pieces influenced by the styles of Steve Brunella and David Duesheman, focusing on location-specific narratives and artistic self-discovery. A structured approach using Zettelkasten methodology and knowledge management tools like Notion or Obsidian could help organize this creative content effectively.
+
+Technical infrastructure decisions loom on the horizon. Questions about converting the main PC to Pop OS, utilizing Raspberry Pi units, and optimizing screen configurations require careful consideration. These choices will impact both productivity and creative workflow capabilities.
+
+The professional landscape demands attention to practical matters. Vehicle maintenance issues - from spark plugs to rotor replacements - require immediate addressing, with repair costs estimated around $400. Insurance considerations add another layer of complexity to transportation logistics.
+
+Career development takes center stage as financial realities press forward. The path toward creative management or technical project management offers promising directions. Experience with office systems and creative tools provides a foundation, but further professional development prerequisites need attention.
+
+A minimalist professional web presence emerges as a priority. The domain should reflect a more formal presentation - perhaps under William C.A.D. Newman - with a clean design featuring just the essentials: CV, links, bio, and carefully curated photography portfolio.
+
+Looking ahead, business opportunities in website design, data migration, and content creation present themselves. The potential for developing educational materials, particularly in photography and digital media, could provide additional revenue streams through e-books and masterclass-style offerings.
+
+Throughout these professional and creative pursuits, the fundamental need for stable income and career advancement remains paramount. Success requires balancing immediate practical needs with long-term aspirations, all while maintaining momentum in both technical skill development and creative expression.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+
+
+
+
+￼
+
+￼
+￼
+
+
+￼
+
+￼
+￼
+￼
+￼
+
+
+
+￼
+It is 331 in the afternoon. This is recording number 27. I'm walking on the street. I've been toward 23rd Street from 21st Street. I left Prince Cosby about five minutes ago, where I drank a street block day and I worked on my Macbook Air, and I talked with a.
+Guy who is a regular at function and a friend of Sares and has now spent some time with us at Grandma Secret and talked to us the other day about his thoughts on traffic laws and cars and parking and his interest in strict government edicts to remove parking spaces to encourage public transit transit and parking.
+Apple script.
+I was using.
+After three or four rewrit, I was able to get pretty close. Z writer was pretty good at this of getting the first Apple script out of Claude AI putting that into Z. And then using the Z- AI piece to work on editing it. So I could go into different sections of it and tell it to edit pieces of the code.
+I'm going through and making some very simple edits to it like tasting in a attachment of my resume.
+I have also for that project is setting up the Clyde AI Apple script tool. I'm trying to find out tools of working that are better or easier or more super functional for me. I don't know if that's a real thing now, but I'd hope that I could do something that I could have.
+Productive Apple scripts that in.
+Produce an automation for me. And I don't know if there's a lot of jobs that I have to do regularly, or if there's types of jobs I could do regularly that I have selected not to, because it's too difficult. If there's an AppleScript automation.
+I could do for that? Maybe, maybe not, but it seems like AppleScript or maybe perhaps some tools in Automator.
+Are still more programmable than what has been made available so far in Apple shortcuts. I don't have access to Apple shortcuts at this time, cross platform, so on the Mac it seems like it's the best option to use the tool of AppleScript. Perhaps we're even building a backscript. Might be interesting, but this time I think it's cool to use just the scripting method and Z to automate these things.
+That will have my.
+My email address and my resume and you know my new contact information stuff to the recruiters.
+Yeah, this is one way.
+Pieces of interest.
+So tell me what's going, I'm glad I'm getting this kind of stuff done. I was a MRI. It was one of my goals, taking a whole new bunch of those recruiters and some resume, but really already in advance, I know that a lot of.
+To really be used for anything super useful. It seems like a lot of them are going to just go kind of dead end.
+So it's okay. seems like it does go cut dead ends.
+Thank you.
+Okay.
+Okay.
+Today is sunny. I have enjoyed some of the sun. I woke up around nine today. I got sweets from five, six, seven, eight, nine o'clock. Hold up, just in a couple hours. And I got home pretty late. I got home. I got home. It was only the right choice for me.
+I just do like an hour or so later. Uh, uh...
+And I didn't need to not worry about it because it's nothing of what I want to be doing. And I really need to be caught the bogus stuff. Today I need to contact Matthew and I need to find out from him. He's still interested and committed to trying to do some more IT work projects through the day tomorrow at his workplace. We were able to configure.
+You're not.
+The five computers in the office so I was able to make sure that Matthew's computer.
+His mom's computer, the office manager's computer, and the remote workers' computer, and his brother Tim's computer are all directly configured to use the auto text feature in the time system, so I'm hoping that that is.
+Something that is useful.
+Seems like it was able to be configured correctly. The other thing I'm going to do is try and put in some hours to train on software systems and plug-in integration for LEAP, the lawyer software. This is probably a useful. Ask a skill for me to develop. And I use some of the corporate office plugins.
+A lot of the time I was singing about.
+Trying to use similar I can find out. Leat and about it's sort of a strange data working. I understand why it's sort of a slow program. I'd like to try to use a software platform. We sort of created it. I think that I should use AI for this, perhaps perplexity and some of the search function features would be best for me to try to use at this time to get some live search function.
+Blog post and a well worded app.
+Type of social posts title or headline.
+So that I can title a post in a 500 to 600 word to re-paragraph. Essay, that would be a type of type travel essay.
+Focus on the location and the writing. I'd like to do this in a style of like the Steve Brunella formatting and the type of David Duesheman, light finding yourself through arts, creating creativity, type of photo essay. So I'd like to take a couple of those writing samples that are specific to the Yeah,
+Creative work that I see in two of these writing styles with some of the.
+Category details I'm trying to speak about in my daily journal writing and I'm going to try and have this build out and do some more Complete.
+Documents for a blog or for a book or for some photo essays. This is where I would like to be able to go through some old 360 videos just to watch them, and talk about them. So if I'm able to do this, I'd like to sort of narrate what's going on, but I've seen...
+In the photos by the dates of the locations you know like oh I'm in eastern Oregon there's a lot of Grim Rock seeing the high desert school and then sort of like name like the date that in there and the type of weather that it is sort of the location stuff that I'm doing that's at the gear that I'm almost kind of based on the photos stuff that goes around.
+And then perhaps there's enough like a wide activity, then perhaps there's enough like context from it and even from a couple photographs to build out a.
+A usefully context-based piece of writing. So I'd like to try to have it where a really large piece of words like this gets like script down into a shorter piece. So I might try augment some of the writing that is built out of journal prom number four. Do be a new type of prompt that builds a type of three paragraph. That is built out of journal prompt.
+Photo.
+I'm more based on that. I'm also trying to find if I can set up a Zettle-Kasten or some kind of like for note-taking out of clips so that I can take some of the notes and like a contextual clips and build them out into a knowledge base. I wonder if that's like a formatting thing I should do, you know, should like take those like build them out to.
+Tags can AI process through some of the text and then also write out some of the headline titles and tags that I should use if I'm trying to set up a notion or any type or.
+Obsidian knowledge base. I'm trying to see if that might help or make sense. It seems like I have a lot of these to-do items that have been generated over here. I wonder if they have been approached.
+I'm crossing one of the final blocks of 24th of Thurman before I end up back home. Coming down here.
+To the cut-off, but I'll probably go down to the hotel and then walk over to the side. I'm thinking about going over to get it.
+I'm thinking right now that I'll probably go over to eat a piece and get a slice. However, I was thinking about walking over to see if I could get a...
+Bowl of food at Poquette Cafe. However right now I think I should wait until a week a day to try it out. Now remembering that I have office responsibilities during the day. This is a drag even for a few hours a day, even though it is like a need for me to deliver a type of really functional work, but it does inspire me that I need to.
+I could be a professional as other people would have to be a professional to do something also and to move their career ahead and to have ownership of it. What do I have to do to have ownership of my career? What do I have to do to have ownership of what my earning is? Money's not going to make itself. How do I make it from people with ownership of my career? What do I have to do to have ownership of my career? What do I have to have ownership of my earning is? it? There's all sorts of different ads?
+Web.
+
+
+Design so I know what I should but is all going to make like it sense?
+And arriving back from the top.
+Just get back up a time.
+Yeah, I had an idea for a month, we're going out and maybe eating curry. And maybe eat curry.
+Like,
+A lot of pizza recently.
+Right now the time is 350. I don't even know if the place I like it is open back up, you know. But if they are...
+I'm thinking I need to green in the house in a way that I haven't yet. I have a lot of screens up I need to remove and set them up correctly. I have the two screens over there that can definitely run the Raspberry Pie Unit. I was also wondering if maybe I should just switch the fireplace silver to the TV as a Raspberry Pie 4-7 which is a thick video. I don't know I'm going to do the best.
+Believe in the main PC to be a other Linux computer? I don't know. Yeah, maybe it being like a, just a desktop that runs Pop OS is a better outcome for it than just being a fireplace. Also maybe not, you know, who knows? So that's a call for now. 20 minutes in and stuff, yeah, I'll try to get that. I'm also kind of interested, I'm interested, I'm.
+Where it's just white and just some text with kind of just the most minimal sets of things I can. So you know, maybe like...
+CV links bio.
+And have that kind of be it on the first page and have it go to an email or something like that. And then have it go into a couple things that are a little thicker about what I am or what I offer. That sort of thing, but maybe I have access to the photo portfolio. And maybe it being like the most complicated thing, the bio and the links and the email I guess would be like kind of the stack of the four things.
+W.M.P. dot APP. Which is probably a good idea, you know? I should also like look up like W.C. Newman. I like a W.N. or W.C. D.N. if I guess I can't get there. There's like my initials or something like that. I like the idea of having them, like a better, more formal, you know, William C. A. D. period. Newman.
+Sort of name out there. It's like a professional publishing name, you know. You know, I've always wanted that, but yeah, it's kind of like a foolishness of last someone's like, kind of spurring me to do that. It doesn't, it's like, it's like, it's worth it just kind of used like colloquial pen name sort of stuff. That's all my hot name, I don't know, I don't know, I don't know, but I don't know about much, but I'm not much, but I'm not much, so much, I'm not much, so much, I'm , like a problem, like a problem, like a problem with a problem. type of problem that will escalate and so I've already probably saved a couple hundred bucks.
+Not having insurance over a period of time. While I haven't really been driving a lot, but I would like to be in a spot where I'm able to go to places or to be using the car in a safer way to get from two different places across town.
+I think this is going to be important to me throughout the year.
+Also right now I'm not having a hard time getting my car to stay on at all times. I am concerned about this becoming a larger problem on a freeway or on some other kind of road. I need to perhaps spend somewhere around $400 by getting this into a shop and having to work on this problem. Before in the past it seemed to be something like spark plugs, rotors, and cables and a element of them if I can repeat this step, I hope it will help my car run more consistently and I am hopeful.
+That I can't have a truck running in better shape. This is a concern for me.
+Moving forward I really need to find a way to.
+Railway Solution.
+I have to dig something up, you know, it's like this thing of like what business I'm talking about. It's like I'm 35. There's no like further point where I'm going to understand. I need to be an adult. I need to be an adult.
+Find a way to like manage and deal with my interiority and my outcomes of how much money you make or what kind of professional category at working.
+I know right now I need to have a job I know that I've lost all my money. I know that this is something that's not giving me a lot of flexibility and I'm very fortunate to have access to a network that is providing me a little bit of time option to help out. But I know it's a small time office and that I'm actually kind of a cost to them if I'm not like it's very helpful. So I understand it's going to be no like, like, it's very helpful.
+Maybe enough work today from maybe.
+Bills or a month of rent, which is going to be certainly very, very helpful. And I need to be moving faster with more direction to apply to some stuff at a higher level. I'm going to do this while I'm working.
+I'm going to need to focus on some kind of career development prerequisites. So if I can get some kind of.
+Direction or understanding of the tool set that I want to approach. Maybe there's like a.
+Breakaway thing like what happened here soon. It seems like the correct direction here is.
+Creative management or technical project management.
+I've read like the execution of like director of photography for creative projects in a more specialized kind of role there's something there's not many opportunities for or that they're looking to me to feel that sort of the thing even though I was really good.
+In some kind of private field in you.
+Uh, uh, the.
+Work environment, or any kind of like, office environment in a tech company, a creative, media company would be something that I'm very interested in. But I'm really noticing that something about I have to make some money. But I'm really noticing that something that I have to make money. So I need to really like take a serious responsibility of that instead of just like having money that gets spent. just to it. So it's like, I guess, like, you know that a lot of things.
+So what, an e-book, a e-book about photography. It's something like you're a e-book about photography. It's sort of something like you're a master class about how to do photo editing for a couple hundred. And then you get five people a year to buy it, so you make 600 bucks. That does seem to be the thing though, you know, just people like very seriously marketing.
+I don't know. Maybe I should have posted a lot of clips, you know. Maybe I should have been using a cap cut for the last two years. So I need to like probably dig into like a content creation stuff some AI stuff. I need to probably start a company either WMP.1. I'm gonna to get some writing about this maybe they can find a competitor doing this. There's some people that are a little bit more advanced than me and their careers that have something like really kind of do do type of.
+What is that music? Like, something like what I want to have a business, like that would be a photo.co thing, where it's like, where I put together website design stuff for internal care point pieces of data doing like migration stuff and organizing material.
+All that's stuff are going to be things I like to do. Like an interesting kind of ways of people are and what if people have around here. So anyway, I'm going to leave the dance, but I thought I'm going to try and run to this out and then it took.
+￼
+￼

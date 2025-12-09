@@ -1,0 +1,2 @@
+Title: Speed of Editing as a Key MetricCreated: 2025-04-24 1:10:38 PMModified: 2025-04-24 1:10:38 PM--------------------------------------------------Speed of Editing as a Key Metric  
+Speed in raw editing—especially with modern GPUs—has become a major competitive metric. Software like Capture One leverages speed to outpace Lightroom’s older CPU-based architecture, reshaping expectations in professional workflows. #Date: 2025-04-24 #Priority: High #softwareperformance #editing #workflow 

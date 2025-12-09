@@ -1,0 +1,687 @@
+Title: 10-16 12:00pm Tech Team Meeting / AJCreated: 2024-10-16 2:30:09 PMModified: 2024-10-16 2:30:09 PM--------------------------------------------------10-16 12:00pm Tech Team Meeting / AJ
+
+Project Status and Action Items
+Summary: 📝 "We'll be running through, I guess, all of our all the different work that we have going on." The purpose of the meeting is to review progress and discuss next steps on various projects. 💡 "There's been a big focus on getting the Q4 flight plan figured out." Finalizing the Q4 plan is a major priority for the team. 🌟 "I feel like it's not a priority. Um it seems like like the main priority is like getting our workflow stabilized like having render check be you know running um stably and and getting that like 95% first pass yield." Stabilizing existing workflows and achieving a high first pass yield takes precedence over migrating to Blender 4.2.
+
+
+Summary: 📝 We reviewed our current projects and their progress, aiming to finalize the Q4 flight plan soon! 💡 Some project updates sparked discussions on how to improve workflows and address potential issues early on. 🚧 Blender 4.2 update is on hold to prioritize stabilizing the current workflow. 🔄 Several tools, including batch tools and the burnishing script, are being evaluated for their relevance and potential updates. 🐛 Debugging efforts are underway for gold sample issues, while the filmic converter is also receiving updates to enhance its functionality and address specific concerns. 🛠️ The development of a new fur file generation tool is being considered for potential time-saving benefits. 🗃️ Documentation for various tools and processes, including the bedding visualizer and filament converter, are in progress or pending completion. 🔄 The texture generation handoff process is being discussed and planned for a smooth transition. 🔍 The team identified the need for separate scenes for color approval and geometry debugging in the bedding visualizer, leading to plans for a dedicated geometry debug scene. 🌟 By proactively addressing issues, brainstorming improvements, and keeping communication open, the team strives for a streamlined and efficient workflow.
+
+Meeting Summary and Project Updates
+The meeting begins with the speaker joining the call and explaining the purpose of the meeting. a. The speaker shares that the main focus is on finalizing the Q4 flight plan. b. They want to ensure everyone is on the same page and understands the priorities for the upcoming quarter.
+The speaker starts by reviewing the current work in progress, beginning with Reb’s tasks. a. Reb is currently working on organizing documentation and production tool stuff. b. They have a meeting scheduled with the Lighting team to discuss batch tools.
+Reb provides an update on the elevated render project, stating that they are waiting on QC to provide information on upholstery and leather textures. a. There is a discussion about the top-down view issue in elevated render, and Ronaldo will be providing more information about that. b. There are also issues with asset floating, but that has been resolved in the Photoreal scene. c. The speaker and Reb agree to prioritize the top-down view fix and then address the production tool documentation.
+Next, Caleb provides updates on his work. a. He has fixed the perspective issue and has been working on submitting work orders. b. Work order B is still in progress, and he is currently issuing jobs for it. c. The speaker and Caleb discuss timelines and priorities for the remaining work orders, with Work Order F being the priority.
+The speaker then moves on to Brian, who provides updates on his work. a. Brian has been working on debugging gold sample issues with Jing Jing and is currently testing an update. b. He has also been working on updating Filmic Converter, specifically adding a feature to prevent indirect lighting adjustments from affecting image contrast. c. Brian is also preparing documentation for real-time update features.
+The conversation shifts to Allison's work, with a focus on automated AR texture jumping. a. There are many tickets assigned to Allison, but she is unsure what textures are included in those tasks. b. The speaker and Allison agree to clarify with the Texture team.
+Allison provides an update on the bedding visualizer, stating that they will be moving forward with the web version and that she is creating documentation for it. a. The speaker and Allison discuss different use cases for the visualizer, including modeling and texture use cases. b. They decide to create a geo debug scene for the modeling team to check transparency and UV sets.
+The conversation continues with a discussion on the Photoreal project, where Allison has been scoping out the work involved. a. Allison explains that they can utilize the existing process and tools and will be focusing on fabrics and leathers. b. The speaker and Allison decide to create subtasks for different clients, with PBM being the main focus.
+Further discussion revolves around the PBM project and the differences in shaders used for this client. a. Allison explains that they are consolidating leather shaders but not all shaders, and there are some outlier fabrics like suede and velvet. b. The speaker and Allison discuss the consolidation of velvet shaders and whether to use the pre-existing ones for PBM or update them to the new ones used for other clients.
+The meeting concludes with a summary of outstanding items. a. The team is waiting on a timeline for the PBM swatch texture overhaul and for confirmation on the texture generation handoff process. b. They agree to follow up with Carmela on these items.
+
+
+
+Action Items:
+📅 Finalize Q4 Flight Plan: Complete the Q4 flight plan by the end of the month.
+🔍 Confirm Upholstery and Leather Textures: Reb needs confirmation from QC regarding the specific upholstery and leather textures they prefer for draft checks in the elevated render project.
+📌 Address Top-Down View Issue (Priority): Prioritize resolving the floating asset issue in the top-down view of the elevated render project.
+📅 Production Tool Documentation and Cleanup: Reb to wrap up production tool documentation and cleanup tasks, including archiving unnecessary tools, by tomorrow.
+➕ Add Missing Tools: Reb to create a list of missing batch tools to add to the directory by tomorrow.
+🔄 Modelers to Organize Additional Tools: Create a task for the modeling team to organize and add any additional tools they may have.
+📅 Scope Out Top-Down View Fix: Assess the scope of the fix needed for the top-down view issue in the elevated render project.
+🕵️ Determine Fur File Generation Tool Impact: Evaluate the impact of the fur file generation tool on upcoming fur work and identify when it would be most beneficial.
+🕵️ Gather Fur Work Details: Determine specific details about upcoming fur work, including timelines and potential challenges, to assess the need for the fur file generation tool.
+🕵️ Assess Google Script Updater Impact: Brian from the CCT team to assess the impact of the Google script updater on their workflow, particularly in the context of their automation goals.
+⏱️ Estimate Time Savings: Calculate the estimated time savings the Google script updater would provide for the CCT team.
+⏱️ Estimate Development Time: Estimate the development time required to create the Google script updater.
+🧮 Calculate ROI for Google Script Updater: Determine the return on investment (ROI) for the Google script updater based on the estimated time savings and development costs.
+✅ Review Elevated Render Tool Overhaul Tickets: Review the tickets related to Caleb's overhaul work on the elevated render tool, ensuring they accurately reflect the completed work.
+📅 Establish Timeline for Work Order F: Define a clear timeline for the completion of Work Order F, considering its priority status.
+⏱️ Estimate Timelines for Remaining Work Orders: Caleb to provide estimated timelines for the completion of the remaining work orders after receiving feedback on Work Order F.
+💡 Determine Next Steps for Caleb: After Caleb completes the current work orders, determine and assign his next tasks based on project priorities and available resources.
+➕ Create Ticket for Gold Sample Debugging: Create a Jira ticket for the gold sample debugging work being done by [Messed up on] and Jing Jing.
+🔗 Link Jing Jing's Ticket: Link Jing Jing's existing ticket for the gold sample issue to the newly created ticket.
+📌 Categorize Gold Sample Ticket: Assign the gold sample debugging ticket under the appropriate category in Jira, either "General render check workflow improvements" or "Imager."
+📝 Add Detailed Description to Gold Sample Ticket: Provide a comprehensive description for the gold sample debugging ticket, specifying the issue, the feature being tested, and the desired outcome.
+➕ Create Ticket for Filmic Converter Update: Create a new Jira ticket for the latest update to the filmic converter, specifically addressing the indirect lighting overlay function.
+📝 Document Filament Converter Update: Create documentation for the latest filmic converter update, including the fix for the indirect lighting overlay function, once it's implemented.
+➕ Document Look Setting Update: Create a Jira ticket for the look setting update in the filament converter and ensure it's documented.
+📝 Outline Real-Time Update Features: [Messed up on] to collaborate with Tim and Emanuel to create an outline of documentation for all planned real-time update features.
+🕵️ Determine Overarching UV Task: Verify if there is an existing overarching Jira ticket assigned to [Messed up on] for the UV-related work being done with Tyler and Simon.
+🔄 Update UV Preservation Task: If necessary, update the Jira ticket for preserving furnishing UVs to reflect its status and potential move to Q4.
+📝 Add Descriptions to Q3 Visualizers Tickets: Add detailed descriptions to all the tickets under the "Q3 Visualizers and Experiences" category, including those for UV preservation, lighting updates, and material quality updates.
+👥 Assign Responsibilities for Q3 Visualizers Tasks: Clearly define and assign responsibilities for all tasks under the "Q3 Visualizers and Experiences" category, including who will be handling the UV updates, baking tasks, and other related work.
+📅 Set Timeline for Filament Converter Documentation: [Messed up on] to provide a timeline for completing the filament converter usage documentation after meeting with Tim and clarifying the real-time feature implementation plan.
+🔄 Update Filament Converter Documentation: Ensure the filament converter documentation is updated to reflect the new features and functionalities, including the indirect lighting overlay function, once they are implemented.
+📅 Set Timeline for Documentation Completion: [Messed up on] to aim for completing the filament converter documentation within the next two weeks, if possible.
+📝 Clarify Automated AR Texture Jumping Tasks: Allison needs clarification from the texture team on the specific textures included in each automated AR texture jumping ticket assigned to her.
+👥 Determine Responsibility for AR Tasks: Clarify with Carmela whether Allison will continue to be responsible for the AR texture jumping tasks or if the responsibility will be shifted to someone else.
+📅 Schedule Meeting with Carmela: Schedule a meeting with Carmela as soon as possible to discuss the bedding and AR texture jumping workflow and responsibilities.
+📝 Create Bedding Visualizer Documentation: Allison to finalize documentation for the web version of the bedding visualizer color calibration testing scene, including instructions on using the viewer, plugging in textures, and following the established process with Chris.
+➕ Create Geo Debug Scene Ticket: Create a new Jira ticket for the geo debug scene for the bedding visualizer, specifically for addressing transparency issues and UV set checks.
+⚙️ Configure Transparency Settings: Configure the transparency settings in the geo debug scene to match those in the web version of the bedding visualizer.
+📦 Explore Prefab Options: Investigate the possibility of setting up prefabs for the geo debug scene to streamline the process for modelers.
+📝 Document Bedding Visualizer for Texture Team: Create specific documentation for the texture team on how to use the bedding visualizer for color approval purposes.
+➕ Create Subtask for PBM Photoreal Textures: Create a subtask under the photoreal texture implementation ticket specifically for PBM to track the progress and specific requirements for this client.
+➕ Organize Subtasks by Client: Create subtasks for all clients under the photoreal texture implementation ticket to maintain organization and track progress individually.
+🕵️ Clarify Velvet Shader Consolidation: Allison to clarify with Carmela how they want to approach velvet shader consolidation for PBM, whether to consolidate them with the pre-existing PBM shaders or update them to use the new shaders for West Elm and Rejuvenation.
+🔄 Address Filament Converter Version Differences: Consider the potential impact of different filament converter versions on the velvet shader implementation for PBM and develop a solution if necessary.
+🔄 Update PBM Shaders: If necessary, adjust the new velvet shaders to match the original look of PBM fabrics while still leveraging the consolidated shader approach.
+📅 Confirm Timeline for PBM Swatch Overhaul: Confirm the timeline for the PBM swatch texture overhaul with the relevant team or individual.
+🔄 Update Textures for PBM: Once the new swatches for PBM are available, Allison will generate side-by-side comparisons using the updated shaders for review and approval.
+📅 Schedule Texture Generation Handoff Discussion: Schedule a follow-up meeting with Carmela tomorrow to finalize the plan for the texture generation handoff process.
+📝 Document Texture Generation Handoff: Document the agreed-upon texture generation handoff process once it's finalized, ensuring all team members have access to the information.
+🔄 Communicate Updates Regularly: Maintain consistent communication within the team, providing regular updates on task progress, challenges encountered, and any changes to timelines or plans.
+
+
+
+Action Items:
+Reb's Tasks 🔨
+📅 Today: Finish adding batch tools to the directory.
+🤝 Schedule Meeting: Meet with the Lighting team to:
+a. Go over batch tools in their directory.
+b. Determine if any of Reb’s previous tools (e.g., burnishing script) are still in use.
+🔍 Investigate and Scope: Determine the extent of fixes needed for the top-down view issue in Elevated Render.
+🔄 Follow Up: Check with QC on which upholstery and leather textures are used for draft checks.
+📥 Receive Update: Get update from Ronaldo regarding the top-down view issue.
+Caleb's Tasks 🖥️ 6. 📅 Today: Issue jobs for Work Order B. 7. 📅 Today: Begin work on Work Order F. 8. 🔄 Provide Feedback: Provide feedback on Work Order F once it is received. 9. ⏳ Timeline Estimation: Estimate timelines for remaining work orders after receiving feedback on Work Order F.
+Brian's Tasks 🐛 10. 🎫 Create Ticket: Create a ticket for testing and integrating the gold sample feature, specifically for the background swapping functionality. 11. 🔗 Link Ticket: Link Jing Jing's ticket to Brian’s ticket for gold sample feature testing. 12. 📌 Categorize Ticket: Place the gold sample ticket under the "Imager" category in Jira. 13. 📅 This Week: Complete the update for Filmic Converter's indirect lighting overlay function. 14. 📝 Document: Create documentation for Filmic Converter's new indirect lighting overlay function after the update is complete. 15. 🤝 Attend Meeting: Participate in a meeting with Tim and Emanuel to outline real-time update features. 16. 📝 Document: Create an outline of documentation for the planned real-time update features. 17. ⏳ Timeline Estimation: Determine a timeline for completing Filmic Converter documentation after the meeting with Tim and Emanuel.
+UV and Visualizer Tasks 🧵 18. 🎫 Create Ticket: Create an overarching ticket for Brian for the UV updates. 19. 📅 Q4: Update UVs to preserve furnishing UVs. 20. 📝 Add Descriptions: Add descriptions to the newly added tickets for Q3 visualizers and experiences. 21. 🤝 Assign Tasks: Assign tasks and responsibilities to the team members (Brian, Tyler, Simon, and Allison) for the Q3 visualizers and experiences project. 22. 🔍 Research and Develop: Explore ways to set up prefabs for the geo debug scene to streamline the process for the modeling team. 23. ⚙️ Update: Update the desktop version of the bedding visualizer with preset transparency settings to match the web version. 24. 🎫 Create Ticket: Create a ticket for a "Geo Debug Scene" to address transparency and UV set issues in the bedding visualizer. 25. 📝 Document: Create documentation for the bedding visualizer, specifically for the color and texture aspects (web version).
+Allison's Tasks ✨ 26. 🔄 Follow Up: Follow up with the Texture team to get clarification on the specific textures included in the automated AR texture jumping tickets. 27. 🤝 Discuss: Discuss the plan for automated AR texture jumping with Carmela, including responsibilities and workload distribution. 28. 📝 Document: Create documentation for the web version of the bedding visualizer, outlining how to use the viewer and plug in new textures. 29. 🤝 Present: Present the bedding visualizer process and documentation to the team responsible for bedding.
+Photoreal Project and Texture Handoff 📸 30. 🎫 Create Ticket: Create a subtask for the PBM Photoreal project within the main Photoreal ticket. 31. 🎫 Create Subtasks: Add subtasks under the PBM Photoreal project to track specific texture generations. 32. 🔄 Check In: Check in with Marcela to stay updated on the timeline for the texture updates for the Photoreal project. 33. 🎨 Generate Side-by-Side Comparisons: Create side-by-side comparisons of the real textures and the production textures for the Photoreal project once Marcela begins the updates. 34. ⚙️ Tweak Shaders: Make necessary tweaks to existing shaders to accommodate the new textures for the PBM Photoreal project. 35. 🤝 Discuss: Discuss velvet shader consolidation with Carmela. * a. Determine if existing PBM velvet shaders will be used or if they will be updated to the new shaders used for other clients. * b. Consider potential adjustments to velvet shaders to maintain the original PBM look. 36. 🔄 Await Update: Wait for an update on the timeline for the PBM swatch texture overhaul. 37. 🤝 Follow Up: Follow up with Carmela on the texture generation handoff process.
+General Q4 Planning ✈️ 38. ➡️ Move Task: Move the Blender 4.2 task to the Q1 plan for next year. 39. ➡️ Move Task: Move the UV preservation task to the Q4 plan. 40. ➡️ Move Tasks: Review all remaining tasks and move any Q4 items to the Q4 project plan. 41. 🔎 Identify Next Steps: Determine what tasks should be queued up after the current work orders are completed for Caleb.
+Meeting Logistics 📞 42. 📝 Meeting Transcript: Create a transcript of the meeting. 43. 🎫 Review Tickets: Review and update the information on existing Jira tickets to ensure accuracy and alignment with current priorities and timelines. 44. 🗣️ Communicate: Ensure that all team members are aware of the finalized Q4 flight plan.
+Potential Issues ⚠️ 45. 🤔 Workflow Stability: There is a risk that moving to Blender 4.2 will disrupt the workflow and impact the first pass yield goal. 46. 🤔 PBM Shader Discrepancies: Using different Filmic Converter versions for PBM and other clients might lead to inconsistencies in shader output.
+Pending Information ❓ 47. 🤔 Texture Generation Handoff: The specific plan for the texture generation handoff process needs to be determined. 48. 🤔 Automated AR Texture Jumping: The specific textures included in the automated AR texture jumping tickets need to be clarified. 49. 🤔 PBM Swatch Texture Overhaul: The timeline for the PBM swatch texture overhaul is yet to be confirmed. 50. 🤔 Velvet Shader Consolidation: The approach to consolidating velvet shaders for PBM needs further discussion and a decision.
+
+
+
+🚧 Project Priorities and Roadblocks
+The team is currently focused on solidifying existing workflows and achieving a high first-pass yield for renders. This emphasis on stability has led to the decision to postpone the transition to Blender 4.2 until later, likely mid-next year. This delay is due to concerns that such a major software update could disrupt the current workflow and negatively impact the team's render efficiency goals. The top priority at the moment is to address issues and inefficiencies within the existing pipeline, as exemplified by the urgency surrounding render check stability and the need to achieve a 95% first-pass yield.
+🗂️ Organization and Documentation
+The meeting highlighted a recurring need for meticulous organization and documentation across various projects. Reb emphasized the importance of a well-structured directory for production tools, including both his own creations and those maintained by the Lighting team. There are also pending tasks related to archiving and updating tools for compatibility with Blender 4.2, although this work is not currently prioritized. The discussion underscored the value of maintaining comprehensive and up-to-date documentation, particularly for tools like Filmic Converter and the bedding visualizer, to ensure clarity and ease of use for all team members.
+🔎 Troubleshooting and Debugging
+Several ongoing projects involve troubleshooting and resolving technical issues. For example, Ronaldo reported issues with an asset appearing to float in the Elevated Render process, traced back to using an older scene file. Similarly, a recent update to the gold sample feature introduced a bug affecting the background swapping functionality, prompting Brian and Jing Jing to collaborate on testing and integration. These instances illustrate the ongoing need for meticulous testing and debugging to ensure the smooth functioning of various tools and workflows.
+🔄 Collaboration and Communication
+Effective communication and collaboration are crucial for coordinating the diverse range of projects. Reb's initiative to organize documentation for batch tools and clarify tool usage with the Lighting team exemplifies this principle. Additionally, the ongoing discussion about the automated AR texture jumping process highlights the need for clear communication between Allison and the Texture team to ensure a smooth handoff and well-defined responsibilities. The meeting also included plans for Brian to meet with Tim and Emanuel to outline real-time update features, further underscoring the value of collaborative planning and information sharing.
+🔮 Future Planning and Potential Roadblocks
+Looking ahead, the team acknowledged the need to prioritize and schedule tasks for the upcoming quarter. The Q4 flight plan is under development, with tasks like updating UVs and potentially revamping velvet shaders for PBM slated for inclusion. However, potential roadblocks exist, such as the uncertainty surrounding the timeline for PBM's swatch texture overhaul and the need to clarify the velvet shader consolidation approach for PBM. Additionally, there are concerns about potential inconsistencies arising from using different versions of Filmic Converter for PBM compared to other clients. Addressing these potential issues and solidifying plans for future projects will be essential to maintain progress and achieve the team's goals.
+
+
+
+📑 The meeting begins with a brief introduction and a mention of the Q4 flight plan, which is a major focus for the team. The speaker then suggests reviewing ongoing Jira tasks, starting with Reb.
+🔧 Reb's main focus is on organizing documentation and production tool-related tasks. Reb is working with the lighting team to review batch tools for processes like auto-dims, which involve Photoshop. There's a need to check if older tools like the burnishing script are still in use. Reb is also waiting for QC to confirm the upholstery and leather textures used for draft checks for the elevated render project. There are ongoing discussions about a floating asset issue, which has been resolved in the photoreal scene but persists in the top-down view. The priority is to fix the top-down view issue, and then the production tool documentation and archiving can be completed. The team decides to prioritize the top-down view fix and postpone the Blender 4.2 update to a later quarter.
+⏳ Next, they discuss new tool requests, including a fur file generation tool and a Google script updater for the CCT team. The fur file generation tool is deemed quicker to implement as it aids in setting up fur files, potentially saving significant time. The Google script updater, requested by Vanessa, aims to automate data updates in the West Elm asset tracker list. Brian, from the CCT team, suggests the tool's impact might be limited due to ongoing automation efforts. It's agreed to estimate the tool's time savings and development time to assess its priority.
+➡️ Moving on to Caleb, his focus is on resolving issues with the elevated render tool, particularly the perspective issue which he has fixed. Caleb has completed several work orders and is working on the remaining ones. Work order F is ready for review, and timelines for the remaining orders will be determined after feedback is received.
+✅ Next is an update from [Messed up on] who is debugging gold sample issues with Jing Jing, focusing on a feature that broke gold sample, and testing its integration. They're also working on updating the filmic converter, particularly the indirect lighting overlay function to address contrast issues. Collaboration with Tim and Emanuel on real-time update features is also mentioned. The discussion shifts to UV-related tasks with Tyler and Simon, particularly preserving furnishing UVs.
+➕ Lastly, Allison provides an update on automated AR texture jumping tasks, where clarity is needed on the specific textures included in each ticket. The bedding visualizer color calibration testing scene is progressing, with documentation being created for the web version. The team discusses the need for separate scenes for color approval and geometry debugging, with Allison offering to provide a pre-existing version for the latter. The conversation then turns to photoreal textures, with Allison outlining the scope of work and the need to wait for timelines from Marcela. The team also discusses updates to velvet shaders and the need to clarify with Carmela how to proceed with consolidation. Finally, there is a mention of the texture generation handoff, with plans to discuss it with Carmela the following day.
+
+
+
+🎯 The team discusses current priorities and timelines for various projects, including the Q4 flight plan and several Jira tasks. The Q4 flight plan is a major focus, and the team wants to wrap it up this month. The team then reviews ongoing Jira tasks, starting with Reb's work on organizing documentation and production tools. Reb is also collaborating with the lighting team to review batch tools, including older ones like the burnishing script, to determine if they're still useful.
+🚧 The team addresses several issues related to ongoing projects, with a focus on prioritizing fixes and updates. For example, Reb is awaiting confirmation from QC regarding the upholstery and leather textures used in draft checks for the elevated render project. Additionally, there's an ongoing discussion about a floating asset issue that has been resolved in the photoreal scene but still persists in the top-down view. The team decides that addressing the top-down view issue should be a priority. They also choose to postpone the Blender 4.2 update to a later quarter since it could disrupt workflow stabilization efforts.
+💡 The team brainstorms potential new tools and improvements, considering their impact and priority. They discuss a new fur file generation tool and a Google script updater for the CCT team. The fur file generation tool, which would help with the tedious process of setting up fur files, is considered a quicker implementation with a potential for significant time savings. However, the team needs to assess the upcoming fur work that would be affected by this tool and determine when it would be most helpful. The Google script updater was requested by Vanessa to automate data updates in the West Elm asset tracker list. While Brian from the CCT team acknowledges its potential usefulness in the short term, he points out that their ultimate goal is to automate everything, making the tool's long-term benefit uncertain. The team agrees to estimate the time savings and development effort for the Google script updater to determine its priority.
+🔨 The team then shifts focus to individual team members' updates, starting with Caleb, who has been working on resolving issues with the elevated render tool, including fixing a perspective issue. Caleb has also been busy completing several work orders. Work order F is ready for review, and he'll provide timelines for the remaining orders once he receives feedback.
+🐛 [Messed up on] details their recent work, including debugging gold sample issues with Jing Jing. Their main focus has been a feature that was inadvertently breaking gold sample, and they're currently working on testing its integration. [Messed up on] is also involved in updating the filmic converter. A recent update expanded its functionality, but the lighting team requested a further fix. The current task is to improve the indirect lighting overlay function to prevent contrast issues caused by adjusting indirect lighting levels. Additionally, [Messed up on] is collaborating with Tim and Emanuel to document planned real-time update features.
+🧵 The discussion continues with updates from [Messed up on] regarding ongoing collaborations and projects. They are currently involved in UV-related tasks with Tyler and Simon, specifically addressing the preservation of furnishing UVs. [Messed up on] is also working with Simon on baking-related tasks.
+✨ Allison gives updates on several projects, primarily focusing on automation, bedding visualization, and texture generation. Allison is currently working on a large number of automated AR texture jumping tasks but requires clarification on the specific textures included in each ticket to effectively manage these tasks. She is also developing documentation for the web version of the bedding visualizer color calibration testing scene. The team recognizes the need for separate scenes for color approval and geometry debugging for the bedding visualizer and discusses providing a pre-existing scene for geometry debugging.
+📸 The conversation concludes with a focus on photoreal textures, texture generation handoff, and future planning. Allison outlines her progress on implementing photoreal textures, noting that she can utilize existing processes and tools. She also explains that the scope of this project currently focuses on fabrics and leathers. While a plan for the texture generation handoff is in place, it's pending further discussion with Carmela.
+
+
+
+
+Today’s meeting kicks off with a quick reminder about the Q4 flight plan. It's a big priority and needs to be finalized this month! To get everyone on the same page, the team reviews current work in Jira, starting with Reb’s tasks.
+Reb has been busy organizing documentation and handling production tool tasks. Reb is also collaborating with the lighting team on batch tools, including those that are a bit older, like the burnishing script. They’re checking to see if those tools are still useful and need to be updated. There are also some lingering questions about which upholstery and leather textures QC prefers for draft checks in the elevated render project. On that same project, there’s a known issue with a floating asset. It’s already fixed in the photoreal scene, but it’s still a problem in the top-down view. The team decides to tackle the top-down fix first. They also agree to put the Blender 4.2 update on hold because it could shake things up while everyone’s trying to get the workflow stabilized.
+Moving on to new tool requests, the team discusses a fur file generation tool and a Google script updater for the CCT team. The fur file generation tool seems like a quick win because it would help with the tedious task of setting up fur files. This could potentially save a lot of time, but the team needs to consider the upcoming fur work and when the tool would be most helpful. The Google script updater was requested by Vanessa to help automate data updates in the West Elm asset tracker list. Brian from the CCT team thinks the tool's long-term impact might be limited because their goal is to automate as much as possible. To assess the priority, the team decides to figure out roughly how much time the tool would save versus how long it would take to develop.
+Next up is Caleb, who has fixed the perspective issue in the elevated render tool. He’s also finished a bunch of work orders and is chipping away at the rest. Work order F is ready for review, and he’ll set timelines for the remaining orders once he gets feedback.
+[Messed up on] chimes in to share that they’ve been working with Jing Jing to debug some gold sample issues. The problem seems to be a feature that was added a while back, which has been breaking gold sample. They’ve reverted to an older version for now, but they still need to figure out how to implement the new feature without breaking things. They are also working on updating the filmic converter. The lighting team asked for a fix after the last update, so the current focus is on the indirect lighting overlay function. Apparently, if the indirect lighting is adjusted too much, it messes with the image contrast, so this update aims to prevent that. On top of that, [Messed up on] is getting together with Tim and Emanuel to outline all the real-time update features that need to be documented.
+In addition to those tasks, [Messed up on] is also collaborating with Tyler and Simon on UV-related work, particularly preserving furnishing UVs. Simon is also helping out with baking-related tasks.
+Finally, Allison updates the team on the automated AR texture jumping tasks. There’s a bit of confusion about which textures are included in each ticket, so that needs to be sorted out. The bedding visualizer color calibration testing scene is moving along, and Allison is working on documentation for the web version. The team discusses the need for separate scenes for color approval and geometry debugging for the bedding visualizer. Allison offers to share the version she already has set up for geometry debugging. For photoreal textures, Allison can use the same process as before and take advantage of the updated tools. The initial focus is on fabrics and leathers, and Allison will generate side-by-sides as needed. Lastly, the team needs to figure out the plan for the texture generation handoff with Carmela..
+
+
+
+
+
+
+
+
+for our different workflows and um so I just want to get more I guess collaboration happening
+
+um
+
+I'm going to make a transcript of the meeting today
+
+so you guys are aware
+
+you have joined the call but you are the only one here
+
+you want me to join the call so you're not all alone
+
+um I I I'll actually join um just to share screen. Anyways, um wait. Oh, shoot. No, I think I screwed up.
+
+Call the number.
+
+Yeah, I that was the the earlier meeting. Okay. Um let me do this right. Welcome to Google Meet. Thank you.
+
+You're joining a call with one other person.
+
+Hey. Hey. Sorry, Caleb. Uh I I joined the wrong uh meeting earlier, but got to figure it out. Okay. Um Oh, wait. Share screen. Um Okay. So, we'll be running through I guess all of our all the different work that we have going on. Um I also wanted to mention that I think I've I think I've already mentioned to all of you already at this point, but um there's been a big focus on getting the Q4 flight plan figured out. Um, so that's what we're trying to get, you know, all wrapped up this month so that we know what the plan is for Q4. Um, so we've been making lots of uh tickets and organizing our our work there. Um, but let's start by going over our Jira um what we have going on in Jira right now. Start off with the reb Um okay. So um here we have I guess the work that you're you've got going on. What what is the main thing that you're focusing on right now?
+
+So main thing right now uh has been just uh working on organizing documentation as well as the production tool stuff. Um I have a meeting set up with lighting team to just go over batch tools. um for things outside of Jesus's tools, things that might be in their their lighting team like folder directory um that tech team hasn't really touched at all. Um that can include things like the auto dims that requires or that goes through like Photoshop
+
+process.
+
+Yeah. Stuff like that. Um so that's for and also to check to see if there's any tools that like I've made in the past that like they still use like burnishing script or anything like that. So going to do going to check in with them on that. Um that's kind of like the main main thing. Um because elevated render is I'm waiting on QC to tell me what um upholstery and leather texture they use for their draft. checks.
+
+Okay. I was Yeah, I was just talking to Ronaldo about that, too. Um,
+
+because Ronaldo told me that he doesn't know and I was like, okay.
+
+Yeah. I mean, I feel like that's something that modeling and QC need to figure out.
+
+Yeah. Figure out amongst themselves because they're the ones who are workflow. So, I I did just talk to Renado and I I let him know like um he should talk to both Carmela and Cat because Carmela knows the textures and the cat knows what they want to see. So,
+
+Exactly. Um but yeah, and then and then I I also just mentioned um we did see one issue with the top down. Um so he's going to send that over.
+
+Okay.
+
+Um and then the other thing because he had he had pinged me this morning that he was having issues. It was um
+
+the issues that he was calling out was that the the asset was floating. Yes. Um but that was just
+
+was sinking.
+
+Yeah. Well, it was because he was running it on not photo real um which was an older scene. Um, but the photo real scene doesn't have that issue. So,
+
+um,
+
+okay.
+
+Yeah, it's I I just I set it to run through faulty scene and it fixed that problem.
+
+But there's still the top down the top down issue. Okay. That he'll he's going to send you.
+
+Gotcha.
+
+Um, okay. But for the um the production tools struct documentation um Okay. Um yeah, because this one I know we set an earlier date. Um, can we set a date for when we can have this when I guess
+
+Oh, the fur file generation.
+
+No, the the director of documentation.
+
+I guess we need to figure out where this fits with um because you will need to prioritize the um the work for the elevated crowd rendering fixes.
+
+Yeah.
+
+Um Okay. So, I guess maybe can do some scoping out. Um I guess how yeah how big of a fix that looks like it's going to be for the top down view because that needs to be priority.
+
+Okay.
+
+And then we can um
+
+yeah here's hoping that it seems or sounds like it might be quick. Um after that um
+
+yeah I guess how much work is remaining in this um production tool? Um, I think we're pretty much done with documentation. It's now going to be like cleanup work. So, like archiving tools. Um, or we can focus on archiving later. And I think the next phase would be like going through each of the tools, testing them out in 4.2 or sorry, not testing them out, but repair or like updating them for 4.2. Okay.
+
+And then making sure that they
+
+Yeah. I mean, that's going to be a later thing. This was just adding in the missing tools.
+
+Yeah. So, so is that
+
+technically? Yes.
+
+Okay. So, you have all of those like Manny's tool and whatnot.
+
+Jesus is yes. Not Manny's. If he's made anything that I'm unaware of,
+
+um, then in that case, I would say like give me until tomorrow and I should have at least like a list of things to add to the D. and then get that done like over and that's just for batch tools.
+
+Okay. Um yeah, I mean add-ons we should already have unless there's something in modeling but I guess have you checked with one of them?
+
+I asked Revel to um just do a double check through um in terms of of tools that need to be archived or updated or things that you know his team should be using. Um I think he hasn't really gotten back to me since then. I think we were talking about it of like just uh getting a list which I think there was some update on the yearly add-on tracker that I sent. pretty much everyone that during that one meeting we had with model. So I just need to double check and make sure like okay is this exact like you want this archive even though it's been used like so many times so and so like that.
+
+Well let's I guess let's just plan to have this task wrapped up tomorrow and then um you know we can we can assign a task to modeling to you know if they have additional stuff you know, they can organize um they can do some work to organize it, but let's just
+
+let's just get this wrapped up. Okay.
+
+Um as far as like additional Blender 4.2 stuff, I I know that this had started out as you know a requirement for us moving to 4.2 because we need to scope out everything that we need to overhaul.
+
+Um but talking more about 4.2, I feel like it's not a priority. Um it seems like like the main priority is like getting our workflow stabilized like having render check be you know running um stably and and getting that like 95% first pass yield and this is going to be a big disruption to that obviously if we move everything to a new version of blender um so it's going to have to be a later thing
+
+probably like mid next year
+
+yeah probably something like that
+
+all good we can just put it on hold is there an on old option.
+
+Um, no. I mean, we'll I think we'll have to
+
+it'll need to be moved to the quarter five or quarter five, quarter one next year, probably.
+
+Yeah. Um, I don't know. I I think we can we can price the market as obsolete and then open a new um kind of plan
+
+for it later. But let's just get this one last thing wrapped up first.
+
+Okay. Um, Other than that, next thing that kind of next few things are that new tool request for the Google script configure for cct. Um, and then the fur file generation tool. Um, the fur file generation tool seems the quickest to get done because it's basically a add-on to to help set up for a file. That way they can do all the manual work and then get the renders out. Um, and it sounds like just the setup tends to be pretty tedious as it is. So this would cut probably cut down like quite a bit of time that whole process.
+
+Yeah, I I guess we we should scope out um because we need to figure out priorities. So we need to see I guess how crucial or what impact we Yeah, both have. So, um, so I guess we need to see like what is the upcoming fur work that would be affected by this? Um, when do we need this by or when would this be most helpful by?
+
+Um, and then for the CT team, um, Google script updator, Brian, do you know about this?
+
+I'm just about looking it up. Okay, sorry. Um, let's see. Who did you mention?
+
+Vanessa had requested Um, enter an assets list. Enter a status worker name sheet key into the script. Have it update the corresponding data columns on the dock. Oh, and the West Elm asset tracker list. Okay. Um, yeah, I guess maybe Um maybe Brian, you can help figure out um help us to figure out what the impact is for this one.
+
+Um I would say it's limited. We're we're going through like a big RV cleanup process for West and some other stuff like that. So it would be helpful while we're going through that. Um but I mean ideally we're doing most of this work automation anyways. So I don't know how long term of a benefit it would be. Um, if it's something that we could pump out in like a couple of days, I'm sure my team would use it a lot in the next little bit for cleaning stuff up. But yeah, if the ultimate goal is to get everything work automation, then I don't see it as a super high priority.
+
+Okay. Um, yeah, I guess if we can have an idea of like if we can just put together some rough estimates run like how much time would it save and If you can put some estimates around like how much time would it take to develop then that would help us to like
+
+then we can put together an ROI and assess um whether it's worth pursuing or priority and that sort of thing.
+
+Okay,
+
+cool. Um so anything else on your end before we jump over to someone else? I think those are the main priority things. So, this talk about
+
+Oh, yeah. And then I already mentioned, but I put together this Q4 um version. So, we can just start moving anything that we're going to be doing in Q4, we can just start moving through here.
+
+Okay. Q4 starts in November.
+
+Uh yeah.
+
+Um these changes All right. Um, so maybe we can jump over to Caleb. Um, so it sounds like you had fixed the what was it the perspective issue.
+
+Yep. So that is working fine. Um, from the tests that I've done now. I batch submitted all of the recorders that aren't done yet um to push them to review. The one that was priority I already said to review yesterday and today um and I'm sitting on the holiday orders today. Um and then once they're done, I'm just going to check them and see if there's any like recurring issues that I can try and like tweak values for or automate. Um Um, and if not, I don't know. It'll just be working on the work orders and getting them done.
+
+Okay. Um, so I think I think we didn't update this. We probably haven't updated this for a little bit. Um, so this info might be wrong. Um, so we had it as elevated cell dimension automation tool updates and fixes for work order B. Um, is this What what's the status of quarter B?
+
+Uh that one is still in progress. Um I didn't mention that one at all in the like priority order that she gave me. So I was I kind of issuing jobs for that today.
+
+This this was the original one or the first one that you were working on, right?
+
+Yeah, I think so. Okay. Um, interesting. Yeah, I'm surprised that one's not like the highest priority, but um Okay. Oh, yeah. I guess did we um or maybe you might have already closed out the tickets. Did we have tickets to capture those uh the overhaul work you had done?
+
+Uh yeah, the screen ticket for the screen space overall of specifically the elevated render tool which I just marked as done. Um yeah and then the other work orders as well that are complete.
+
+Okay. Um All right. Uh yeah I guess I don't know exactly how all of these fit in terms of of timeline and and priority. But um I know Fon was mentioning which one was um oh work order F was the one that she had mentioned she wanted. Um oh yeah I mean she she had mentioned that cat I want to work with first. So, um I guess this this is the one that we should probably um put together some kind of timeline for. Um you you you had already issued all of work order F, right?
+
+Yeah. Work order app is ready for
+
+Oh, it's ready for you. Okay.
+
+I'm just waiting. Yeah, I'm just waiting on Jamie on the train. Okay. Um, so I'll just Yeah, I guess we don't know how much is going to come back, but um, it seems like it should probably be wrapped up relatively soon.
+
+Yeah, it'll definitely take a lot. I don't think it'll take long at all, frankly.
+
+Okay. Um, yeah, I guess once we have an idea for that one. If you can uh throw down some timelines for the remaining ones for for what you think um that like time to to complete them is um that would be helpful.
+
+Yeah. Once I get a lot of feedback from that idea of what I'm working with so I can do that as soon as I get feedback. Okay, cool. Um, all right. And, uh, I guess you don't have anything else, um, on your plate, do you, Caleb?
+
+Yeah, I don't have any like scripting now.
+
+Okay. Um, yeah, I guess we'll need to figure out what to queue up next after these work orders are closed out, but um, yeah, we we'll talk about that later. Um, all right. So, jumping over to um messed up on.
+
+All right. Um, yeah. What are the the main tasks that that you we're working on right now.
+
+Right now, I just picked up a bunch of stuff yesterday. Um, so I've been helping Jing Jing debug uh some gold sample issues that we've been running into. Uh, we just figured out it looked like it was some sort of problem with a update that she pushed a long time ago. Um, and we've reverted back to an old one and it seems to work, but um, we still need that update. So, I'm helping her test actually getting that update implemented right now.
+
+Okay. Do we have tickets for that work?
+
+Uh, I think Jing Jing has a ticket assigned to her for it, but there's nothing assigned to me.
+
+Okay. Do you have remaining work to do on it?
+
+Yeah. So,
+
+yeah. All right. If you could link it in. So, I guess what what rendering deliverables does that affect? Um, it's
+
+Well, it's for gold sample, right?
+
+Yeah. Yeah.
+
+So, it's going to affect what I composer.
+
+Yeah. Probably ensemble as well. Yeah.
+
+Okay. Um
+
+Um I guess where we want to organize this. I mean, if it affects all of those different workers, maybe we just put it under general
+
+general render check workflow improvements. It's technically a combo tool thing. So, if there's something specifically for combo tool,
+
+um,
+
+and that would probably be the best place to put it.
+
+I don't know if we I don't know if we have we have imager and then we get 360s.
+
+Um, I'll put it under imager personally.
+
+It'll affect both so we could link it if we want, but I'll put it under imager because that's
+
+right. Um, and so this is gold sample. Um, what is the work you need to test?
+
+Uh, I need to So she added a feature a while ago. Turns out it was breaking gold sample and so we need to like add it back and have it not fix not break gold sample. So it's just like gold sample. feature testing integration
+
+specifically the background if you want to say what it is specifically.
+
+Um background is it like swapping or
+
+Yeah. Yeah.
+
+swapping.
+
+Yeah.
+
+Okay. Um I'll just assign this to you and then you can link Jing James to it. For sure. I'm also working on updating filmic converter as well. Uh I pushed an update the other day just to expand the functionality and um lighting team asked me to to make another fix for it. Um
+
+okay.
+
+Yeah.
+
+Um
+
+uh Wester implementation home documentation.
+
+Is that this one?
+
+Uh no that One's already done. Yeah. But we should probably add one for this final feature. Um because it'll probably be the last thing that I'm going to get implemented into filament converter for hopefully a long time.
+
+But uh the filament converter uh indirect lighting um overlay function. um functioning other function. Wait, so is this the this is different from the uh the other update you were showing me or the um what's it called for the the curves adjustment and the inverse curves adjustment?
+
+Yeah, that that one's different. That one I already pushed. I'm done with that one.
+
+Okay. Oh. Oh, this was the other one you showed me.
+
+Yeah.
+
+Where Yeah. Right now um if they adjust the indirect lighting too much. It changes the contrast of the image a little bit.
+
+So, this will not do that.
+
+Okay. Because yeah, you you wrapped up the other one, the low setting.
+
+Yeah. And as soon as this one's done, I don't want to touch filmic converter for a long time. I think it'll be in a very stable place as far as like the output quality goes. Um, so hopefully I'll be able to get back on the documentation after this and not have to immediately update it again.
+
+Okay. Um, and did you already uh did you already have a task for the the look setting update?
+
+No, I did that one super quick because
+
+it was work done. And then um I also picked up yesterday too the um I'm having a meeting with uh Tim and Emanuel later today and we're outlining all the um basically real time update features that we want to plan to get implemented. So I'm getting together sort of an outline of all that documentation.
+
+Okay. Yeah.
+
+Wait. Oh. Oh, other Tim.
+
+Yeah. Yeah. Yeah.
+
+And those are sort of my main things right now. We also still have the UV stuff happening with um with Tyler and Simon. Those are still those tickets are assigned to them. I think right now I don't know if there's an overarching one that's assigned to me.
+
+I think I think you were assigned at the high level. Um
+
+I forget what it's called. Was it Q? free visualizers and experiences. Yeah, it's under that.
+
+Yeah.
+
+Uh AR texture generation handoff material update. That one's done. The room planner lighting and material quality updates.
+
+This one.
+
+Yeah. Signing testing. Burnishing. That one's done as well. the the one that's assigned to Simon.
+
+Oh, this one.
+
+Um, what were the results of this?
+
+Yeah, we can do it. We just need to like update the UVs. Basically,
+
+update process to preserve furnishing UVs.
+
+Yeah.
+
+Um, I think we should
+
+leave this open until that can get implemented. That'll probably need to be moved to Q4.
+
+Okay, we can Yeah, we can move this further or we can do it, I think. This is experiences. I don't know if there's better way to this, but I always just navigate to the other ticket and then it will pop up there.
+
+Oh, because it shows up like the recent Okay. Um, so we have that key for
+
+Yeah. Cool.
+
+Yeah. I need to add a description to all of these.
+
+Oh, okay. You you added all of those.
+
+Yeah, I added these yesterday and today.
+
+Okay. Um, Um, do you know who's going to be doing it all? Is it
+
+not yet? Um, probably me for a lot of the stuff. Um, the UV stuff, um, is basically the stuff that I already got Tyler and Simon started on. Um, and Simon's also helping me with a lot of the baking stuff, so he may also be helping me look into that as well. So, it'll be split between us three and probably Allison as well. Let's see what else we got going on. Um I mean so there's also the filament converter usage documentation.
+
+Yeah.
+
+Um when do you think we can have that one done by?
+
+As soon as Well, I actually I want to do it as soon as I'm done with this this next feature um that I'm getting implemented. But as soon as I'm done with the next feature, I'm going to get pulled into more real time stuff. So here, let me have the meeting later today. okay with Tim and I can probably figure out a better timeline after that.
+
+Okay.
+
+Yeah.
+
+But um Okay. But it sounds like at the very least it's going to be dependent on the um
+
+Yeah.
+
+What was it?
+
+Wherever we put it. You may need to like refresh this page or But yeah, right now we have the old documentation, but it's like pretty out of date right now.
+
+Uh oh, this this one the photo cover. indirect lighting overlay function.
+
+Yeah, because this is going to change some of the a little bit of the functionality for it.
+
+Okay. Um and then this one is going to wrap up
+
+hopefully this week.
+
+Hopefully today if I can get it done today.
+
+Okay. All right. And then documentation. I'm hoping we can get it done sometime. I don't know,
+
+next week. hopefully in the next two weeks.
+
+Okay. Um I guess anything else on your plate that we should go over?
+
+Uh those are the main things for now. Um that and just the stuff that I'm uh me and Allison are working on.
+
+Okay. Yeah, we can jump over to Alison. All right.
+
+So, uh,
+
+yeah, I recently got assigned like a bunch of like automated AR texture jumping. So, that's why there's so many.
+
+Um,
+
+yeah, we need to clean that up a bit because I don't know what is springing. what it was summer like they just like have tickets in there and I'm like okay um but I'll talk to texture team about that
+
+you don't know what is spring what summer oh because like when you're looking at the the task specifically
+
+yeah they just have like automated texture assigned to me but I don't know what textures are under that so I don't know when I can close this out um close any of these out anyways um
+
+but I think that's just something that maybe texture team can just let me know but um Is it also going to be you doing all of this work? Because I know we were planning on
+
+switching that over.
+
+So, until we talk to Carmela and see what the plan is for that, then all of these tasks will either be off my plate or I'll be a part of it, but hopefully on my plate.
+
+Yeah, we were hoping to talk to Carmela today about this and the bedding, but she's out today.
+
+Okay. Okay.
+
+We have bedding and AR stuff all planned out like workflow wise. We just need to kind of present it to them. Um, so we just got to wait. Yeah, we need to see who they have in mind for actually doing all this stuff too because
+
+Yeah. Okay. Yeah, we should definitely get that um going. This is
+
+Yeah.
+
+So, my main thing right now is the bedding visualizer color calibration testing scene. Um so, we are going to be moving forward with the web version. Um, and I'm just like kind of creating a documentation for that right now on like how to use a viewer, how to plug in new textures and stuff like that. Um, I think Chris and I, we have like a process set. Um, now it's just like also just presenting it to whoever is doing vetting stuff and um, moving forward with that process.
+
+Okay. Yeah. Um, so I think I was I was talking to Revel and Chris a little bit about this um because it sounds like there's maybe two different use cases. There's like the modeling use case um which would be the desktop version and then they would just check to see if there's transparency or stuff like that. Um
+
+and then there's the the texture use case which is going to be on the what version.
+
+Okay.
+
+And it's purely just to see if the color looks right, but like not necessarily like the scaling and whatnot. I mean maybe for scaling, but there's some things that we kind of have to, you know, hash out. Okay. So, um
+
+so we may want to add like because we have the color approval scene, but we may need like the geo uh debug scene as well. And because
+
+it's not separate.
+
+Okay.
+
+Yeah. I was talking to Rebel yesterday about it and they just want a scene that they can import their geo into and see it
+
+in the real time engine even if the color doesn't match. So, we can just set up the desktop version for them.
+
+Oh, I can probably just send them up the version that I just made. Yeah, that's exactly what I was thinking.
+
+We'll want to There's one thing that we'll need to update for that and that's the um we'll need to make sure we have all the transparency settings preset for
+
+to to match the web version.
+
+Um and we can go over that.
+
+Okay.
+
+Yeah.
+
+Okay. Um but we do need a new ticket for um instead of visualizer color, we'll have I guess geo approval scene or
+
+Yeah. Or geo geo debug scene. I don't think they're going to use it for approvals cuz like 90% of things should go through 90 most things should go through um just fine. This is for like the weird transparency outliers and like so they can check you know UV sets and stuff like that.
+
+Okay. And this is something that you I guess can do.
+
+Yeah, I have it pretty much set up.
+
+Yeah.
+
+Yeah. We'll need to go over the the transparency and Then
+
+yeah, it's I'm trying to think the best way for us to do it to we may even be able to set up like some prefabs for them so they can just like
+
+Yeah, they can drop most of the bed in and then just swap out the part that they need or something like that.
+
+Yeah, we we'll look into it.
+
+Yeah.
+
+Um and then do we have a ticket for the you mentioned you're putting together documentation as well?
+
+Um no, I have not.
+
+So Ben, and this is specific Basically for the color.
+
+Yeah. Only for texture. Um, so that's betting visualizer. Anything else on the bedding visualizer?
+
+Uh, nothing else for the AR stuff. Um, I'm looking into the photo real thing. And I kind of scoped out like how much work that would be. Um, if you open that ticket up, I kind of put like a little update description.
+
+I think
+
+I forgot where it was.
+
+Yeah, I think it's not in here.
+
+Is it for Yeah. Was it?
+
+Yeah.
+
+So, in this I kind of put an update of like what needs to be done. So, it seems like we can use the same process of how we're doing things now and like also using utilizing the update of the tools that I need. Um, so I guess the scope of it would be They're only focusing on fabrics and leathers right now. So, I already have those shaders built out for the color calibration. So, all I have to do is like make a few tweaks and then I should be able to run all 215 textures that are coming in. Um, Marcela has not started any of the updates because I think they're also still scoping out the timeline for when they want to make this update. So, I guess I will just like check in with them whenever things get approved. I can just like generate side by side with them. and we should be able to use it for real textures and not the regular production textures.
+
+Okay, that's awesome.
+
+Yeah,
+
+that's really great.
+
+So, um I guess we should probably maybe we should make this a little more specific. So, this was um
+
+specifically for PBM.
+
+Yeah, I mean I'm wondering if we should create a subtest for PBM um because
+
+so that we can have all of the different brands organized here. I mean, PBM is going to be the big one that we're doing.
+
+Yeah, they'll probably all need to be a little bit different regardless, but um but yeah,
+
+but yeah, we can probably split it based on clients and then there I can like kind of put in subtasks of like what I'm generating as I'm like doing them.
+
+Yeah. And say and PVM is going to be the big outlier one I think too.
+
+Is it? Okay.
+
+It's like Yeah, it's going to be pretty different because
+
+we're using the standardized shaders for like all the all the other clients, but PBM was the one we're just sort of
+
+we were winging it. I remember.
+
+But I thought we're doing a whole new revamp of the swatches though.
+
+We are for the swatches, but not all the shaders. We're only consolidating the leather shaders. Remember,
+
+but for fabrics, are they all just using fabric shaders?
+
+Yeah. Yeah.
+
+And I think that should be
+
+Yeah.
+
+If it's like split like fabric spec and whatnot, then that would
+
+Oh, yeah. There are some outliers like the suede. We have like two different suedes and two different few different velvets and like a there's a few upholstered ones like there's the
+
+regular upholstered then the mohare one
+
+right so for I don't know if Carmela mentioned it yesterday but she also wants to ask you about like how we want to do velvet consolidation
+
+so if that's the case then we can do it with this revamp and then that way everyone can use like those shaders
+
+yeah if that's the case then we'll just move over to
+
+to the new one and then just kind of categorize everything like suede is lit and so on.
+
+They may need a little bit of an adjustment to maintain the original look that we had for PBM, but it should be fine
+
+the maps, right?
+
+Wait, so for velvets, um, so we're going to be updating the velvet shaders for PBM. Is that
+
+consolidating them?
+
+Say um or um I don't know. I'll need to talk to Carmela about that if she just wants to consolidate them to the pre-existing ones that we have for PBM or we want to update it to use the
+
+yeah the new one that we're using for west element rejuvenation
+
+is there's not going to be an issue with the fact that they're on different filament converter versions
+
+no um you know we'll still have the same limitations that we were running into with PBM currently but it won't like cause any new issues
+
+but yeah that's also just up in the air seeing how we want to move forward with that All right. So, okay. Sorry. Um, so for PV main, um, we're wait we're just waiting on, I guess, timeline for, um, when they'll be
+
+doing the the swatch texture overhaul.
+
+Yeah.
+
+And I think they're still waiting on the swatches to come in. So,
+
+okay. Um, so that's that one. Um, anything else?
+
+Those are the two things.
+
+Okay. And then I think we touched a little bit on the texture generation handoff. So, it sounds like we're trying to get that I guess get a plan tomorrow or
+
+Yeah, just next time I can talk to Carmela, which yeah, hopefully it'll be tomorrow. And I think she's on vacation. next week. Um, so, but we'll figure it out.
+
+Okay, cool. Um, all right. I guess that's about it. Um, anything else? Anyone have anything else? Cool. All right. Yeah, thanks everyone.

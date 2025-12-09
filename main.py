@@ -25,6 +25,11 @@ from typing import List, Optional
 import time
 from rag_core import RAGSystem
 import uvicorn
+import os
+
+# Configuration
+DEFAULT_PORT = 8000
+RAG_PORT = int(os.getenv("RAG_PORT", DEFAULT_PORT))
 
 # Initialize FastAPI application
 app = FastAPI(
@@ -345,4 +350,5 @@ def ingest_documents():
 if __name__ == "__main__":
     # Run the application with Uvicorn ASGI server
     # For production, use: uvicorn main:app --host 0.0.0.0 --port 8000 --workers 4
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    print(f"🚀 Starting RAG API on port {RAG_PORT}...")
+    uvicorn.run(app, host="0.0.0.0", port=RAG_PORT)

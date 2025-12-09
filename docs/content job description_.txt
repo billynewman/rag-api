@@ -1,0 +1,741 @@
+Title: content job description.Created: 2024-11-04 9:10:33 PMModified: 2024-11-05 6:37:48 AM--------------------------------------------------content job description.
+
+
+
+Eight Impactful Technical Sentences Describing Project Management Roles and Responsibilities
+Tracked project tasks, deadlines, and progress in Jira to ensure on-time delivery for clients like West Elm and Pottery Barn.
+Documented project plans, meeting notes, and key decisions in Confluence to facilitate team collaboration and knowledge sharing. [This point infers the use of Confluence based on common industry practices, as the sources don't explicitly mention it. You may want to verify its applicability to your situation.]
+Led daily stand-up meetings, utilizing Agile methodologies to track progress, identify roadblocks, and foster communication within the team.
+Supervised the 3D asset creation team, providing guidance and support during daily stand-ups to address issues and maintain project momentum.
+Managed the production of photorealistic 3D content, resolving technical issues like incorrect bed rotations in West Elm upholstery renders to ensure high-quality deliverables.
+Optimized the "burnished" asset workflow in Auto by implementing a new process using masks, demonstrating innovation and leadership in streamlining content creation.
+Communicated potential risks to West Elm regarding Spring deliveries due to texture reference delays, showcasing leadership in managing client expectations.
+Prioritized rendering fixes for 130 assets on current Western holiday imagery orders, demonstrating leadership in making critical decisions to meet project deadlines.
+
+
+Reframing Project Management Experience with Jira, Confluence, Agile, and Blender 3D
+The provided project descriptions can be rewritten to emphasize your skills in Jira, Confluence, Agile methodologies, technical content project management, and Blender 3D. While the sources don't explicitly mention Blender 3D or Confluence, the tasks and responsibilities you describe strongly suggest their applicability.
+Here's how you can rephrase your experiences to highlight these skills:
+Jira and Agile:
+"Improved West Elm Spring D1 'elevated color swap' deliveries by identifying and resolving texture reference delays in Jira, adjusting the project timeline, and leading daily stand-up meetings to keep the team aligned and the project on track." This combines your actions in resolving delays, using Jira for project tracking, and conducting Agile stand-up meetings.
+"Managed 3D asset creation workflows for William Sonoma Home 'elevated color swap' scenes, using Jira for task management and ensuring timely delivery ahead of the target launch date through daily stand-ups and close monitoring of progress." This emphasizes Jira for task management within a project, while connecting it to daily stand-ups for Agile progress tracking.
+Technical Content Project Management:
+"Tracked rendering progress using Job Master, anticipating potential bottlenecks, and proactively reallocating resources to maintain consistent delivery of Pottery Barn photorealistic texture updates." This highlights your proficiency in managing a rendering pipeline, identifying potential issues, and adjusting resources to meet deadlines.
+"Resolved critical rendering issues for West Elm upholstery, collaborating with the modeling team to implement a script-based correction for incorrect bed rotations, ensuring the quality and timely delivery of 130 assets for Western holiday imagery." This showcases your technical problem-solving skills within a 3D asset creation pipeline, demonstrating your ability to work cross-functionally to resolve issues.
+Blender 3D and Confluence:
+"Streamlined the creation of 'burnished' assets, implementing a new workflow in Auto using masks to improve efficiency and consistency. This process was documented in Confluence for team reference and future onboarding." This connects your process improvement initiative with Confluence, assuming its use for documentation. It also highlights your experience with Blender 3D, assuming that "Auto" refers to an automated process within Blender.
+Communicated potential risks to West Elm's Spring deliveries due to texture reference delays, proactively managing client expectations and documenting key decisions and communication in Confluence for transparency and future reference." This again incorporates Confluence for documentation, while highlighting your client communication skills in managing expectations.
+It's important to note that associating Blender 3D and Confluence with these tasks is an inference based on your descriptions and common industry practices. The sources themselves do not explicitly mention these tools. You should ensure these assumptions align with your actual experience and adapt them accordingly.
+
+Here are eight impactful technical sentences that describe the project management roles and responsibilities based on the provided notes:
+Oversaw project progress and identified potential delays for "elevated color swap edits" using Jira reports to visualize in-progress items.
+Standardized project structure in Jira by defining phases like modeling, texturing, rendering, and quality control.
+Prioritized resolving delays for "western holiday imager" orders impacting holiday deliveries, such as those for Pottery Barn.
+Communicated project delays and solutions to stakeholders including the team, leadership, and Ryan regarding "elevated color swap edits".
+Investigated discrepancies between Jira and work automation systems, specifically for schemes in "ready for issue" status, to ensure information consistency.
+Clarified expectations with West Elm regarding reference delivery timelines and communicated potential impacts of late references for Spring Deliverables.
+Optimized the upholstery workflow and considered implementing a quality control tool for improved efficiency.
+Enhanced Jira for granular task tracking of assets by creating subtasks, checklists, or custom fields.
+
+
+
+Technical Project Management Descriptions with Source References
+Implemented a new workflow for "burnished" assets in Auto using masks to improve efficiency and consistency.Optimized First Pass Yield (FPY) by resolving technical issues like incorrect bed rotations in West Elm upholstery renders. Led daily stand-up meetings, facilitating communication and problem-solving within the 3D asset creation team.Managed 3D content projects, tracking tasks and deadlines in Jira to ensure on-time delivery for clients like West Elm and Pottery Barn. Oversaw the production of photorealistic content for West Elm, adhering to strict deadlines for Spring D1 deliveries. Communicated project updates and potential delays to clients, maintaining transparency and fostering collaboration. Streamlined content creation processes by implementing standardized naming conventions for 3D assets to improve organization. Collaborated with the modeling team to prioritize and resolve issues impacting "western assets" for holiday imagery orders.
+
+read the text, it is a workers notes from a project management job. use the notes to create 8  description points that are very technical. Augment the details with the reference in the notes directly.  describe in this priority 1 jira 2 confluence, 3agile, 4 stand up team management west elm photo real ,  5 content project management for blender 3d modeling render team. 6 innovation and leadership. Write out 8 sentences. make each sentence 14,15, or 16 words. start each sentence with a powerful word like Achieved
+Administered
+Advised
+Analyzed
+Assembled
+Boosted
+Built
+Captured
+Championed
+Completed
+Conducted
+Constructed
+Cultivated
+Decreased
+Designed
+Developed
+Directed
+Drove
+Eliminated
+Engineered
+Expanded
+Facilitated
+Generated
+Guided
+Implemented
+Improved
+Initiated
+Increased
+Influenced
+Launched
+Led
+Maximized
+Mentored
+Minimized
+Negotiated
+Operated
+Optimized
+Orchestrated
+Oversaw
+Planned
+Produced
+Programmed
+Promoted
+Reinforced
+Renovated
+Resolved
+Reorganized
+Secured
+Spearheaded
+Standardized
+Strengthened
+Streamlined
+Supervised
+Surpassed
+Trained
+Transformed
+Upgraded where correct . do you understand ?
+Here are some additional powerful action verbs to enhance your resume:
+
+- **Achieved**
+- **Administered**
+- **Advised**
+- **Analyzed**
+- **Assembled**
+- **Boosted**
+- **Built**
+- **Captured**
+- **Championed**
+- **Completed**
+- **Conducted**
+- **Constructed**
+- **Cultivated**
+- **Decreased**
+- **Designed**
+- **Developed**
+- **Directed**
+- **Drove**
+- **Eliminated**
+- **Engineered**
+- **Expanded**
+- **Facilitated**
+- **Generated**
+- **Guided**
+- **Implemented**
+- **Improved**
+- **Initiated**
+- **Increased**
+- **Influenced**
+- **Launched**
+- **Led**
+- **Maximized**
+- **Mentored**
+- **Minimized**
+- **Negotiated**
+- **Operated**
+- **Optimized**
+- **Orchestrated**
+- **Oversaw**
+- **Planned**
+- **Produced**
+- **Programmed**
+- **Promoted**
+- **Reinforced**
+- **Renovated**
+- **Resolved**
+- **Reorganized**
+- **Secured**
+- **Spearheaded**
+- **Standardized**
+- **Strengthened**
+- **Streamlined**
+- **Supervised**
+- **Surpassed**
+- **Trained**
+- **Transformed**
+- **Upgraded**
+
+These words are action-oriented and convey a strong sense of responsibility and impact. Let me know if you need any tailored suggestions based on a specific job role or skill set!
+Review each webpage to ensure content accuracy, visual consistency, and optimal formatting.
+Update page titles and meta descriptions, utilizing the keyword research provided by the Marketing Managers to enhance search engine visibility.
+Make minor edits in HTML/CSS as needed for formatting adjustments.
+Rebuild and update approximately 50-75 forms in Kentico and TNEW.
+Identify outdated forms based on the last usage data and coordinate their removal of archiving.
+Ensure that forms related to donations or product registrations (such as Art Travel) are correctly migrated to TNEW.
+Must Haves
+
+Strong CMS skills
+Moving content from one place to another
+Website rebuild project experience
+Understand HTML / CSS- should be able to edit
+Role Overview:
+Join our innovative PX Team at Ring, where we’re pioneering new digital spaces with a dedicated focus on web-based projects. This role will support high-demand projects, collaborating closely with UX Design (UXD) and UX Writing (UXW) teams, as well as various digital content creators. You will play a key role in building out processes for managing incoming work and will work extensively with websites, requiring familiarity with web development languages (HTML, CSS, JavaScript).
+ 
+Key Responsibilities:
+Manage and oversee a variety of digital and web projects, driving high-quality outcomes in a dynamic, high-volume setting.
+Collaborate cross-functionally with UXD, UXW, and digital content teams to support Ring’s expanding digital needs.
+Develop and implement program management processes from the ground up, ensuring project efficiency and timely delivery.
+Utilize JIRA for project tracking and workflow management.
+Contribute to the PX Team’s objectives, offering strategic insight on digital UX needs and areas for program improvement.
+ 
+Typical Day in the Role:
+Daily Rhythm: Standard M-F schedule, flexible with start and end times as long as work is completed.
+Primary Tasks: Program management, coordinating digital content projects, and collaborating with various teams.
+Interaction Level: High interaction with UX and digital teams, working within a collaborative environment.
+ 
+Environment: Remote-friendly with flexible work options and potential for extension or permanent conversion based on performance and project needs.
+ 
+What Makes This Role Compelling:
+ 
+Early Growth Opportunity: Be a foundational member of an emerging program, shaping processes and strategies for managing web projects.
+Cross-Functional Exposure: Gain experience working with UX and digital content teams, enhancing your digital content expertise.
+Innovative Digital Space: Work in a rapidly growing digital arena, with a focus on creating impactful online experiences for Ring.
+ 
+Candidate Requirements:
+ 
+Leadership Principle: Strong ownership in managing projects and driving outcomes.
+Experience Level: 6+ years in program management, particularly in mass-produced goods or electronics.
+Education: Bachelor’s degree in Design, Communications, or equivalent experience in the industry.
+ 
+Skills Required:
+Program Management Experience – Expertise in large-scale program management, ideally within a digital or web environment.
+JIRA Proficiency – Comfortable using JIRA for project management and team coordination.
+Digital Content Experience – Background working with or managing digital content, particularly web content.
+ 
+Preferred Qualifications:
+Experience in web development (HTML, CSS, JavaScript).
+Previous experience building projects or programs from the ground up.
+Demonstrated success in collaborating with cross-functional teams.
+ 
+This role will be a key contributor to the field intranet, creating and refining content to ensure sales teams have quick, easy access to essential information. Working within a central content strategy team, you’ll maintain and streamline content, oversee updates, and enhance usability to deliver a cohesive, user-friendly experience. The position calls for a candidate with 3-6 years in UX writing or content strategy, ideally with large corporate experience, and a Bachelor’s degree in a related field. Success in this role relies on strong copyediting, organizational, and writing skills, plus a collaborative, problem-solving mindset, with experience in content strategy, data analytics, or SEO as a bonus.
+Web Software Developer is responsible for software programming for new software, production support, and maintenance of existing software, as well as ad-hoc support of key departmental business areas and tools which drive business functions. Using the industry's best practices for software development along with a solid working knowledge of the system development life cycle and Agile Methodology, the Senior Web Software Developer focuses on continual improvement for application development of web technologies. The culmination of skills, technique, experience, and teamwork will be utilized in supporting a collaborative work environment between users, team members, and business partners. The Senior Web Software Developer ensures internal and external customers' requirements are met by developing product functionality based on product requirements and specifications.
+The main function of a Technical Program Manager is to provide successful definition, implementation and delivery of complex programs that require cross-functional collaboration and interdependencies across a group of projects and/or related activities. This function requires experience with SoC, IP and Silicon Development. Familiarity with Design, Verification, Architecture with skills like Logic Design, Simulation, DFT, PD, Timing analysis is highly recommended
+
+Job Responsibilities:
+• Deliver programs within the constraints of scope, quality, time and budget and under circumstances involving multiple moderate-probability, moderate-impact risk factors.
+• Program-level strategic planning, interaction with executive level management, complex issue resolution, excellent communications and team building skills.
+• Manage a group or groups of internal exempt and matrixed employees and contractors that serve on the project(s) to deliver systems and systems enhancements that meet specified requirements.
+• Oversight of project scope definition and management, requirements gathering and documentation, time estimating, project schedule development and tracking, project budget management, project status reporting, issue and risk management, contingency planning, customer interaction, and communications across multiple organizational levels.
+
+Skills:
+• Project estimating, project scheduling & tracking, customer interaction and management, implementation planning in large organizations
+• Proven people management and team building skills
+• Demonstrated ability to be flexible/ adaptable in exercising judgment in a changing environment and to manage competing priorities
+• Proven ability to learn business processes quickly and to work well with business partners at different levels within the organization
+• Strong ability to assess risk and apply management principles to technology applications/products and business functions
+• Experience delivering technology and business application solutions in a large-scale, multi-platform systems environment
+• Experience with software development lifecycle
+
+Education/Experience:
+• Bachelor's degree in a technical field such as computer science, computer engineering or related field required. MBA or other related advanced degree preferred.
+• Experience in Silicon Development, SoC and IP. Familiarity with Design, Verification, Architecture with skills like Logic Design, Simulation, DFT, PD, Timing analysis
+• PMP or PMI certification
+
+3+ years of graphic design with a strong portfolio demonstrating impactful visual content.
+Proven track record in designing for social, OOH, paid media and branded merchandise.
+Strong proficiency using Figma and other relevant design tools.
+Ability to work independently, efficiently and manage multiple projects.
+
+experienced Program Manager with a strong background in technical program management to lead a large-scale, international program. This role involves overseeing strategy, project execution, and cross-functional collaboration while managing budgets, vendor relationships, and ensuring alignment with business goals. 
+Key Requirements: 
+* 10+ years of relevant experience, including technical program management 
+* Experience with JIRA, Confluence, Microsoft Suite 
+* Strong leadership and communication skills 
+* Agile & CRM certification (preferred, not mandatory) 
+* Nike experience (a plus) 
+excel in leadership roles, thrive in consultative environments, and have a knack for facilitating impactful workshops. This role offers the exciting opportunity to travel globally and collaborate with some of the world's largest brands. At Nagarro, our dynamic, global, and non-hierarchical work culture fosters fresh perspectives and enables you to create products people love.
+
+Responsibilities:
+
+Lead and facilitate structured workshops, ensuring active participation.
+
+Develop workshop agendas and materials tailored to client needs.
+
+Conduct pre-workshop consultations to understand client challenges.
+
+Employ interactive activities and small group discussions for engagement.
+
+Manage both in-person and virtual workshop environments.
+
+Document and communicate workshop outcomes.
+
+Build strong client relationships to ensure satisfaction.
+
+Lead the design process for digital products, including user research, usability testing, and prototyping.
+
+Collaborate with development teams to ensure design implementation aligns with the user experience.
+
+Qualifications:
+
+6+ years of experience working on a wide variety of complex digital products and services.
+
+Excellent knowledge of the product life cycle, product design, and UX principles.
+
+Strong problem-solving skills with a human-centered, data-driven approach.
+
+Proficiency in design tools like Miro, Figma, and FigJam.
+
+Exceptional communication and presentation skills.
+
+Ability to work remotely and in person(when needed) and drive initiatives independently.
+
+Proactive and self-driven with a commitment to delivering high-quality work.
+ Operations Analyst who has a proven ability to work in a fast-paced, results-oriented environment. To excel in this role, you will need to have strong organization skills and the ability to prioritize multiple tasks. You also can take initiative, follow-through on requests until completion, and utilize a keen attention to detail. You have the capacity for planning in the short, medium, and long term, and have a creative attitude with strong presentation development skills. During a typical day/week, you will attend several cross-functional program / project status meetings, you will work independently curating research and resources, and you’ll obsess execution of our leadership events and priority projects.
+
+WHAT WILL YOU WORK ON?
+Within this role, you'll perform a wide range of duties supporting the operations of the Technology team, focused on:
+• managing leadership events, including planning and production
+• producing, editing, and reformatting documents, including briefs and other communications being sent to executives
+• assisting with the project management of team initiatives
+• supporting the development of strategic and operational plans for the department
+• curating resources and conducting internet-based research
+• creating mechanisms for the tracking of team metrics
+
+WHO WILL YOU WORK WITH?
+As an Operations Analyst, you will partner extensively with teams throughout Global Technology as well as with client. This role includes consistent touchpoints with leadership.
+
+REQUIREMENTS:
+• Bachelor’s degree, preferably in business or communications-related discipline
+• Minimum 5 years of relevant professional experience with an Client in operations or project management
+• Experience utilizing PowerPoint is required
+• Proficiency in Excel and Microsoft Outlook is required
+• Ability to work and communicate effectively with a variety of personalities including senior level executives
+• Proven ability to work in a fast-paced, results-oriented, team environment with sometimes high levels of ambiguity and independence’
+• Experience handling sophisticated partner engagements, leading projects with multiple contributors/influencers, facilitating meetings, and delivering presentations to senior leadership
+• Ability to work independently, balancing multiple deliverables with tight deadlines
+
+REQUIRED:
+5+ YEO with business operations management
+Track data Analysis for business operations and defined org metrics
+Project management - tracking down deliverables, updating stakeholders on progress, can write content for executives
+Some strategic planning, can focus on fine details
+
+IDEAL CANDIDATE:
+Helping with logistical side, event planning for meetings, organizing meeting content from multiple stakeholders
+Very dynamic and can make quick changes and loose structure
+Deliver high quality AEM, templated, page builds according to brand and design standards, and BP requirements.
+Strive to follow and implement the Digital Experience best practice production process.
+Communicate project status to your Project Manager according to established milestones. 
+Adhere to timelines and deadlines set out. 
+Be proactive and therefore anticipate and rectify issues at project outset before they become a problem.
+Identify, manage, and mitigate against project risks at all times. 
+Be a valued team member and enjoy working with people from different disciplines.
+Ensure administration tasks are maintained to the same high standard as the rest of your work.
+Ensure your time keeping is accurate and allocated.
+ 
+Skills:  
+Minimum 1-2 years’ experience in Adobe Experience Manager (AEM), specifically with page builds leveraging templates and components. 
+Attention to detail
+Excellent communication skills 
+Excel Skills
+Ideally working knowledge of Workfront
+Knowledge of SEO
+Good organizational and time management 
+Ability to work under pressure 
+Confidence and comfortable working in a fast-paced environment  
+A professional attitude and flexible working approach 
+Self-motivated, working with little supervision 
+Discrete about all confidential and personal information 
+Driven, proactive, helpful, and collaborative team player
+ 
+Education:  
+• Degree in related discipline (Marketing, Business Management, ect) and/or equivalent work experience
+ Associate's Degree (Community College, MBO)
+ 
+Skills Required
+DIGITAL MARKETING, HTML, CONTENT MANAGEMENT SYSTEM (CMS), TIME MANAGEMENT, EXCELLENT COMMUNICATION SKILLS
+ 
+Additional
+PRODUCTION PROCESSTEAM PLAYERSELF MOTIVATEDEXCELSEARCH ENGINE OPTIMIZATION
+ Manage the day-to-day implementation of all sections of the settlement depending upon the scope and complexity of the work and as delegated by the Special Advisor on ADA
+• Serve in the capacity of the Special Advisor on ADA in their absence
+• Direct other managerial, professional and support staff in the delivery of services in the assigned units and program areas of DHHS as their duties pertain to the Olmstead Plan and TCLI Settlement, and act with full delegated authority
+• Develop goals and objectives collaboratively with team leads from the various divisions within the DHHS and among external partners involved in the TCLI
+• Transition team requirements as outlined in the TCLI Settlement
+• Work within a complex matrix of resources, including both personnel and monetary and pre-determined requirements to fulfill the settlement agreement
+• Provide day to day leadership in developing and maintaining involvement and cooperation with both the public and private sector components of the delivery system
+
+
+
+Position duties include but are not limited to the following:
+
+• Provide leadership in managing a large scale, complex project using best practices.
+• Knowledge and competency in the project schedule building process, including techniques for estimation, developing contingency.
+• Manage the critical day-to-day operational elements of assigned project including: project goals/objectives, financials, scope, quality, schedule, resourcing, vendor management, dependencies, risks, status reporting, stakeholder engagement, business readiness/organizational change management, value realization necessary to deliver specified requirements, objectives and value.
+• Document the project charter, roles, tasks and measures of success.
+• Provide leadership by facilitating project definition, planning, budgeting, scheduling and resource planning to accomplish project objectives while managing applicable scope, quality, time and cost constraints.
+• Provide leadership and support for both project team and business partners while working cross-functionally to solve problems and implement changes and ensure appropriate and professional communication among stakeholders.
+• Manage projects throughout the project lifecycle. Evaluate progress and quality, manage issue resolution process and take corrective action, as necessary.
+• Ensure adherence to DHHS IT Division Project Management Office and other applicable state/federal policies and procedures.
+• Develop quality business relationships so that client needs can be anticipated and addressed.
+• Proactively develop innovative approaches, risk mitigation strategies and quality control.
+• Actively engage in development or oversight of the development of all documentation for project.
+
+Deliver high quality AEM, templated, page builds according to brand and design standards, and BP requirements.
+Strive to follow and implement the Digital Experience best practice production process.
+Communicate project status to your Project Manager according to established milestones. 
+Adhere to timelines and deadlines set out. 
+Be proactive and therefore anticipate and rectify issues at project outset before they become a problem.
+Identify, manage, and mitigate against project risks at all times. 
+Be a valued team member and enjoy working with people from different disciplines.
+Ensure administration tasks are maintained to the same high standard as the rest of your work.
+Ensure your time keeping is accurate and allocated.
+ 
+Skills:    
+Minimum 1-2 years’ experience in Adobe Experience Manager (AEM), specifically with page builds leveraging templates and components. 
+Attention to detail
+Excellent communication skills 
+Excel Skills
+Ideally working knowledge of Workfront
+Knowledge of SEO
+Good organizational and time management 
+Ability to work under pressure 
+Confidence and comfortable working in a fast-paced environment  
+A professional attitude and flexible working approach 
+Self-motivated, working with little supervision 
+Discrete about all confidential and personal information 
+Driven, proactive, helpful, and collaborative team player
+ moving data from all their systems (ie Oracle, Salesforce, ecommerce, etc…that all the data matches when it goes in and out)…Pimcore is the MDM that they are going to use.
+ 
+Role Details:
+•             A strong project manager with over 10 years of experience in enterprise MDM implementations.
+•             Strong experience in MDM implementation like Customer, Organization and Product master.
+•             Strong experience in setting up and executing MDM programs from scratch.
+•             Preferred tool background PimCore MDM.
+•             Good to have an understanding of different delivery methodologies (Agile, Waterfall)
+•             Should have a background in data integration projects and hands-on experience in managing risks and interdependencies with upstream and downstream applications.
+•             Strong communication and stakeholder management skills are a must.
+•             Is accountable for project workstream deliverables and oversees project timelines, scope documents, and other project documentation.
+•             Has oversight for project execution plan, collaborating with project sponsors and stakeholders on project definition, resources, risk assessment, and planning as required (needs to have experience in planning and managing project budgets).
+•             Reviews status of the project and prepares/updates status reports for Director level stakeholders.
+•             Communicates progress and escalates key decisions, issues, risks, and opportunities as required to achieve project objectives and deliverables.
+•             Work closely with the Sponsor, and management/functional leaders to overcome obstacles to project success
+C/Printer field break/fix position provides a wide range of hardware support and related services specifically to PC Products customers. Products include Laptop, Desktop, RPOS, and Workstation products. Printer knowledge is a huge plus. A fast paced, constantly changing environment that requires positive approaches and demonstrated success at handling multiple stressors. Candidates must be self-contained, resourceful and determined for success.
+
+This is a team based group of self-starting, technical/mechanical delivery professional. This ever changing environment presents each team member with various daily events that educate customers about the technology, manage critical service events, and interact with multiple levels of both and customer management/teams. These teams are responsible for completely satisfied customers and helping to grow business in a profitable manner and within budget. It is imperative that the Field Service Rep. understands the financial aspects and business impact of what they deliver, how and why. Typical types of reactive, on customer site, service events include, but are not limited to: Configuring hardware, software and simple network components, install, unit repair, and working with escalation personal performing and assisting in technical action plans to remediate pc/print issues.
+
+Demonstrated core competencies of success in this position are:
+• Strong mechanical aptitude, working with tools and various alignment apparatus.
+• Alignment with customer’s business needs while maintaining contractual commitments.
+• Ability to logically and systemically technically/mechanically troubleshoot various hardware problems on printers. May also involve third party software, networks and switches.
+• Able to balance and prioritize multiple activities and issues.
+• Successful cause and effect understanding of financial perspectives on the business.
+• Strong interpersonal verbal/written skills; especially in person, on a customer site. This is critical to relationship building and expectations.
+• Attention to detail and commitment to administrative responsibilities.
+• Exercise solid business based decision making skills, taking appropriate risk to insure that both and the customer’s business need are met.
+• Independent thinking while adhering to standard technological/mechanical and business procedures.
+• Industry / company knowledge that provides solid technology solutions and options to the customer.
+• Ability to quickly and accurately evaluate a technical situation while managing the operational challenges.
+• Working independently and able to re-prioritization of tasks/events/commitments quickly based on contract, customer and business situations. Highly skills at prioritization, planning, working independently all within standard policies and business standards.
+
+Requirements:
+• Availability to work both scheduled and unscheduled overtime.
+• Participate in assigned work during non-traditional workdays, holidays and shift work.
+• Onsite customer facing experience.
+• Technical/mechanical hardware repair experience.
+• Demonstrated technical/mechanical aptitude for learning new technology.
+• High School diploma or equivalent, plus additional hardware technology training. College preferred.
+Deliver high quality AEM, templated, page builds according to brand and design standards, and BP requirements.
+Strive to follow and implement the Digital Experience best practice production process.
+Communicate project status to your Project Manager according to established milestones. 
+Adhere to timelines and deadlines set out. 
+Be proactive and therefore anticipate and rectify issues at project outset before they become a problem.
+Identify, manage, and mitigate against project risks at all times. 
+Be a valued team member and enjoy working with people from different disciplines.
+Ensure administration tasks are maintained to the same high standard as the rest of your work.
+Ensure your time keeping is accurate and allocated.
+ 
+Skills:  
+Minimum 1-2 years’ experience in Adobe Experience Manager (AEM), specifically with page builds leveraging templates and components. 
+Attention to detail
+Excellent communication skills 
+Excel Skills
+Ideally working knowledge of Workfront
+Knowledge of SEO
+Good organizational and time management 
+Ability to work under pressure 
+Confidence and comfortable working in a fast-paced environment  
+A professional attitude and flexible working approach 
+Self-motivated, working with little supervision 
+Discrete about all confidential and personal information 
+Driven, proactive, helpful, and collaborative team player
+Department of Human Services (DHS). OIS provides the technology systems and services that support more than 18,000 OHA and DHS agency staff at local offices and facilities around the state. These systems and services help the two agencies determine client service program eligibility; provide medical, housing, food and job assistance; provide addiction, mental health, vocational and rehabilitative services; protect children, seniors and people with physical and/or developmental disabilities; process claims and benefits; manage provider licensing and state hospital facilities; and promote and protect the state public health.        
+SB 972 requires OHA to transition the Oregon Health Insurance Marketplace (OHIM) from a state-based marketplace using the federal platform (SBM-FP) to a state-based marketplace (SBM) using its own technology in time for open enrollment for plan year 2027. Specifically, OHA is required to procure and administer an information technology platform or service and call center, separate from the federal platform and call center, to provide electronic access to the health insurance marketplace in this state by November 1, 2026. 
+OIS seeks an experienced Business Systems Consultant Manager IV to serve as a “Health Insurance Exchange Transition Consultant” who will provide technical expertise and guidance to the state of Oregon during this transition. This role requires in-depth knowledge of health insurance marketplace platform capabilities, CMS (Centers for Medicare & Medicaid Services) and IRS (Internal Revenue Service) security requirements, and the ability to review and recommend improvements to Request for Proposal (RFP) requirements. 
+Contractor’s Key Person under this WOC will provide expertise throughout the various phases of the project. Contractor’s Key Person shall be responsible for:
+          Platform Assessment: Evaluate the existing SBM-FP policies and identify technical capabilities, limitations, and areas for improvement. Understand the nuances of the CMS Federal Data Services Hub (FDSH) integration, and transition tasks and timelines. 
+          CMS Security Compliance: Ensure that the transition adheres to CMS security requirements, including data protection, access controls, and privacy standards.
+          RFP Review: Analyze RFP documents related to the transition project, identifying gaps, ambiguities, and inconsistencies. Provide recommendations to align RFP requirements with best practices.
+          Service Level Agreements (SLAs): Assess and suggest enhancements to SLAs, ensuring that they are clear, measurable, and align with the state's and CMS' expectations for the new SBE.
+          Technical Recommendations: Provide technical guidance and recommendations to enhance the state's chosen SBM platform, optimizing its efficiency, scalability, and user-friendliness.
+          Stakeholder Collaboration: Collaborate with state agencies, vendors, and CMS to facilitate a smooth transition process, addressing concerns and challenges effectively.
+          Documentation: Create comprehensive technical reports and documentation outlining the transition plan, security measures, RFP revisions, and SLA recommendations.
+Required skills and experience:
+          Bachelor's degree in a relevant field (e.g., Computer Science, Healthcare IT, or related).
+          Extensive experience (3+ years) in health insurance marketplace platforms, preferably with exposure to SBM go-live activities.
+In-depth knowledge of CMS & IRS security requirements and compliance standards.
+          Proven experience in reviewing and revising RFPs and SLAs for complex technical projects.
+          Strong analytical and problem-solving skills, with the ability to make data-driven recommendations.
+          Excellent communication and interpersonal skills to work with diverse stakeholders.
+          Project management skills to ensure timely delivery of transition milestones.
+      Policy & standards analysis and implementation (7-9 years of experience)
+      Consolidation planning and management (10+years of experience)
+Lead and facilitate structured workshops, ensuring active participation.
+
+Develop workshop agendas and materials tailored to client needs.
+
+Conduct pre-workshop consultations to understand client challenges.
+
+Employ interactive activities and small group discussions for engagement.
+
+Manage both in-person and virtual workshop environments.
+
+Document and communicate workshop outcomes.
+
+Build strong client relationships to ensure satisfaction.
+
+Lead the design process for digital products, including user research, usability testing, and prototyping.
+
+Collaborate with development teams to ensure design implementation aligns with the user experience.
+
+Qualifications:
+
+6+ years of experience working on a wide variety of complex digital products and services.
+
+Excellent knowledge of the product life cycle, product design, and UX principles.
+
+Strong problem-solving skills with a human-centered, data-driven approach.
+
+Proficiency in design tools like Miro, Figma, and FigJam.
+
+Exceptional communication and presentation skills.
+
+Ability to work remotely and in person(when needed) and drive initiatives independently.
+
+Proactive and self-driven with a commitment to delivering high-quality work.
+
+
+Coordinates, develops and maintains web sites that provide valuable information and tools and serve internal and external customers.
+·         Ensures a quality presentation of written and graphical web content, a positive web visitor experience and a competitive web presence in the marketplace.
+ 
+Duties:
+·         Coordinates the technical creation of innovative written, visual and audio content for internet pages so that the web site is appealing, informative and satisfying to the visitor and is competitive in the marketplace.
+·         Manages and publishes web content by interacting with marketing groups, legal, other divisions and the enterprise to maintain current and relevant product and service information.
+·         Analyzes existing data and content (print, electronic, survey data, etc.) to ensure that when used on the web, the content conveys a consistent tone and credible message to the online audience.
+·         Provides guidance and supports business partners and external vendors in the creation of web technologies and content to ensure that and industry web standards are met in delivering a functional and dynamic site.
+·         Communicates with internal stakeholders to ensure the needs and goals of web projects are met.
+ 
+Specific Position Requirements:         
+Description:
+·         Coordinates, develops and maintains web sites that provide valuable information and tools and serve internal and external customers.
+·         Ensures a quality presentation of written and graphical web content, a positive web visitor experience and a competitive web presence in the marketplace.
+ 
+Required skills:
+·         Experience with content management system tools, such as Adobe, TeamSite, or WordPress – MUST HAVE
+·         Experience with Product Information Management (PIM) tools (Akeneo, InRiver, Plytix, etc…) – MUST HAVE
+·         Demonstrated experience with website creation and development – MUST HAVE
+·         Proficient in Microsoft™ Office (Word, Excel, PowerPoint, Outlook, Teams, Planner, OneNote)
+·         Ability to handle and track multiple projects and/or tasks
+·         Experienced in user experience best practices, with a focus on accessibility, web layout, web writing, and search engine optimization – not required highly desired
+ 
+Stand out skills:
+·         Strong communication skills including writing, grammatical usage, persuasive copy, and style
+·         Experience creating and implementing training on digital tools and processes
+·         Project management experience
+·         Experience working and communicating within a fast-paced team environment
+·         Experience with Siteimprove, Acrolinx, or similar website optimization tools
+·         A digital publishing background is helpful
+·         Brand management/marketing experience is helpful as well
+·         Experience with Agile Kanban Methodology
+Salesforce – must have, but if they worked on large project working with CCaaS, they can reconsider Google Cloud 
+– plus Smartsheets (plus) MS Project (plus) JIRA (plus) 
+-Clinical Healthcare preferred, but open to any industry 
+-Forecasting & budgeting experience 
+The Program Manager, Partner Engagement, will spearhead initiatives to enhance the partner ecosystem with a focus on GenAI capabilities. This role involves close collaboration with interdisciplinary teams to deliver effective partner enablement resources and fill knowledge gaps in selling and implementing Now Assist products. The successful candidate will be instrumental in creating and executing global enablement strategies, driving partner engagement through comprehensive project management, and ensuring the delivery of impactful resources and training.
+Key Responsibilities:
+
+Develop and implement a global partner enablement plan specific to Gen AI within the Partner Experience GenAI plan framework.
+Collaborate with partner-oriented teams to enhance partner skilling efforts.
+Manage projects effectively through their entire lifecycle, ensuring timely completion and stakeholder satisfaction.
+Conduct thorough data analysis of enablement programs to measure impact and identify improvement areas.
+Identify knowledge and process gaps and work with leadership to rapidly deploy necessary training and tools.
+Must-Have Skills:
+
+Proven AI/GenAI knowledge and experience.
+Strong project management capabilities with a focus on scaling partner knowledge.
+Demonstrated success in stakeholder management and cross-functional teamwork.
+Bachelor’s degree required; MBA or advanced degree preferred
+Industry Experience Required:
+
+Minimum 5 years in partner ecosystem organizations within the IT or software domain, with a track record in executing successful enablement programs.
+responsible for managing the deliverables and launch of a large-scale, web-based platform. We're looking for someone with a strong technical background, experience launching websites, and excellent Asana project management skills. You'll play a critical role in ensuring smooth collaboration and timely project delivery
+Individuals with successful project management experience limited to projects of small scope, limited risk and complexity and/or of short duration. Individuals at this level will typically be assigned to manage projects under the direction of a State supervisor or manager. Individuals with this level of experience are suitable for small Client Agency projects with clear, achievable outcomes, or in assignment as project support on larger projects. Individuals at this level can also be used to in the capacity of a Project Controller, provided that they can satisfy the basic requirements of that position. Advanced level: Individuals with a mastery of project management skills, qualifications and experience. This individual shall function effectively with very little supervision, while maintaining a high professional standard. They are assigned to extremely complex and/or high risk projects that reflect the highest priorities of state government. These individuals are comfortable working with the highest levels of state government and are able to contribute to the furtherance of the states’ objectives. These individuals have the necessary skills and experience to assist in statewide project portfolio management and/or IT Investment Management.
+Apply project management principles and techniques as defined in the Project Management Body of Knowledge (PMBOK).  Manage project budgets, schedules, timelines as well as report on progress and status deliverables.   Full responsibility for scope management, configuration management, including change control issues logs, testing, verification, and validation of new systems. Coordination and oversight of all project resources including IS technical staff, customers, and contract personnel. Ensure adherence to project management, development, testing, and documentation standards of the ISD division.  Coordinate the implementation of applications with the assigned LSA.  Manage resource allocation and project team capacity to ensure project work is accomplished. Project communications, regular “stand up” project meetings, and coordination with the Configuration Management Specialist and Database Administrator. Control and monitor all out-sourced tasks.
+ Product Content Lead
+Location: San Bruno, CA (Hybrid)
+Duration: 6 Months
+Pay Rate: $31.50/hr. Employee benefits include, but are not limited to, health insurance (medical, dental, vision), 401(k) plan, and paid sick leave (depending on work location).
+          
+Job Description:
+Overall Responsibilities:
+Create and deliver scaled help content with direct guidance. Assist with identification of appropriate presentation format, style, and design and ensure content accuracy, execute content strategies based on data analytics and understanding of best practices.
+Create and deliver end-to-end content with direct guidance; including, mock designs for A/B experimentation, training LLMs with Q/A pairs, and non-GTM updates. Assist with identification of appropriate format, style, and design and ensure content accuracy.
+Develop base level knowledge across all Consumer product areas. Take direction from Comms Strategists, Vertical Lead, and Content & Innovation to execute content changes throughout the consumer product life cycle.
+Mandatory Skills/Qualifications:
+Firm grasp of HTML and CMS (Content Management Systems)
+1+ years of practical experience in writing and copyediting.
+Copyediting
+Project Management
+Product Development
+UX Content Writing
+Preferred qualifications:
+Proficiency in required content authoring tools.
+1+ years of practical experience in writing and copyediting.
+Awareness of YouTube consumer product areas. 
+Excellent project management skills and attention to detail, with ability to prioritize and work well in an environment with competing demands.
+Excellent written and verbal business communication skills
+Tooling proficiency for content production (ex. Figma, Composer, Asana, Pulse)
+
+Title:  Project Manager GIS  (don’t send random Project manager)
+
+Must Have Valid Linkedin
+
+Experience: 10+ years
+
+Location: Remote
+
+In-person work at the Client Offices in Tumwater, WA 98501 for up to a week at a time as often as every three months to understand manual processes and information resources
+
+Occasional travel to other Client locations may be required
+
+Job description:
+
+Project Description and Background This exciting position will serve as a Expert Level Technology Services Project Manager for Client Technology Services Division (TSD) supporting the Multimodal Planning and Data Division’s efforts to modernize the agency’s Roadway Inventory and Linear Referencing System data system and Highway Performance Monitoring System reporting tools. This role will utilize their Expert Level knowledge, extensive experience, and expertise in managing projects involving Geographic Information System (GIS) technology and process modernization. The current system is limited to data on state routes and is a tabular database on a mainframe platform. The project goal is to migrate to GIS technology and integrate data for all public roads that are available from multiple sources
+
+Mandatory:
+
+• Expert Level experience, (minimum of ten years), as a Lead Project Manager with direct, personal, experience in the creation and maintenance of IT project PMBOK documentation deliverables for enterprise-scale information Technology system acquisition and implementation projects.
+
+• Expert Level experience, (minimum of eight years), in agile project management methodologies leading cross-functional teams, managing and executing sprints, engaging business owners, and ensuring the successful delivery of projects within scope, time, and budget.
+
+• Expert Level experience, (minimum of six years), directly managing projects implementing enterprise-level geographic information system technology solutions.
+
+• Expert Level experience managing projects that migrate manual processes to digital systems, port data between systems using APIs or other data integration or interoperability solutions.
+
+• Excellent verbal and written communication skills.
+
+• Expert PM Level of experience in Microsoft Office applications, MS Project, including Visio.
+
+ 
+
+Desirable:
+
+• Prior IT Project Management experience leading a project requiring Washington Technology Solutions (WaTech) oversight, providing all gated funding documentation and meeting WaTech’s IT standards, policies, and guidelines.
+
+• Prior IT Project Management experience managing projects involving modernizing a transportation agency’s Linear Referencing System with ESRI’s GIS technologies
+
+• Prior IT Project Management experience with Client IT projects.
+
+• Prior experience in the creation of Request For Information (RFI), Request For Proposal (RFP), and Request For Quotation (RFQ) solicitations
+
+• Prior IT Project Management migrating applications to a more modern, vendor hosted Software as a Service (SaaS) or Commercial Off The Shelf (COTS) solution.
+
+• A current certification as a Project Management Institute – Project Management Professional (PMI-PMP).
+
+• Lean Six Sigma Green Belt certification is desirable.
+
+ 
+
+For these submissions we require a Resume, a Signed Right to Represent Form, Available Start Date, Interview Availability for Next Week, & a Cover Letter addressing the following points:
+
+ 
+
+Cover letter from your candidate with the following information: Expert Level experience, (minimum of six years), directly managing projects implementing enterprise-level geographic information system technology solutions.
+Expert Level experience managing projects that migrate manual processes to digital systems, port data between systems using APIs or other data integration or interoperability solutions.
+Prior IT Project Management experience managing projects involving modernizing a transportation agency’s Linear Referencing System with ESRI’s GIS technologies
+
+
+ 
+Expert Level experience, (minimum of ten years), as a Lead Project Manager with direct, personal, experience in the creation and maintenance of IT project PMBOK documentation deliverables for enterprise-scale information Technology system acquisition and implementation projects.
+
+• Expert Level experience, (minimum of eight years), in agile project management methodologies leading cross-functional teams, managing and executing sprints, engaging business owners, and ensuring the successful delivery of projects within scope, time, and budget.
+
+• Expert Level experience, (minimum of six years), directly managing projects implementing enterprise-level geographic information system technology solutions.
+
+• Expert Level experience managing projects that migrate manual processes to digital systems, port data between systems using APIs or other data integration or interoperability solutions.
+
+• Excellent verbal and written communication skills.
+
+• Expert PM Level of experience in Microsoft Office applications, MS Project, including Visio.
+
+ 
+
+Desirable:
+
+ 
+
+• Prior IT Project Management experience leading a project requiring Washington Technology Solutions (WaTech) oversight, providing all gated funding documentation and meeting WaTech’s IT standards, policies, and guidelines.
+
+• Prior IT Project Management experience managing projects involving modernizing a transportation agency’s Linear Referencing System with ESRI’s GIS technologies
+
+• Prior IT Project Management experience with Client IT projects.
+
+• Prior experience in the creation of Request For Information (RFI), Request For Proposal (RFP), and Request For Quotation (RFQ) solicitations
+
+• Prior IT Project Management migrating applications to a more modern, vendor hosted Software as a Service (SaaS) or Commercial Off The Shelf (COTS) solution.
+
+• A current certification as a Project Management Institute – Project Management Professional (PMI-PMP).
+
+• Lean Six Sigma Green Belt certification is desirable.
+
+ 
+
+For these submissions we require a Resume, a Signed Right to Represent Form, Available Start Date, Interview Availability for Next Week, & a Cover Letter addressing the following points:
+
+ 
+
+Cover letter from your candidate with the following information: Expert Level experience, (minimum of six years), directly managing projects implementing enterprise-level geographic information system technology solutions.
+Expert Level experience managing projects that migrate manual processes to digital systems, port data between systems using APIs or other data integration or interoperability solutions.
+Prior IT Project Management experience managing projects involving modernizing a transportation agency’s Linear Referencing System with ESRI’s GIS technologies
+Job Title: Senior Content Designer: 24-02791
+Requirement #: 24-02791
+Location: Bellevue-WA (Hybrid)
+
+Job Description: 
+Primary Skills: Content Design (Expert), UX Writing (Intermediate), SEO (Intermediate), Data Analysis (Intermediate), Creativity (Expert)
+Contract Type:  W2 Only
+Duration:  3+ Months with Possible Extension
+Location: Bellevue, WA (Hybrid 3 Days a Week)
+Pay Range: $60 - $65 per hour on W2
+
+JOB SUMMARY:
+We are seeking a Senior Content Designer for client's Live, who will play a pivotal role in shaping the live content experience for our users. This person will be tasked with creating engaging content strategies, optimizing content for SEO, and using data analytics to guide content decisions. The ideal candidate will bring a mix of creative prowess and analytical skill to drive content excellence on our platform.
+
+JOB RESPONSIBILITIES: 
+Develop and execute innovative content strategies for client's Live experiences.
+Optimize live content for search engines while maintaining user engagement.
+Analyze content performance data to inform strategic decisions and improvements.
+Collaborate with cross-functional teams to ensure content aligns with user needs and business goals.
+Create compelling UX writing that enhances user interaction with cleint's Live.
+JOB REQUIREMENTS: 
+Profound expertise in Content Design and UX Writing.
+Strong understanding of SEO best practices.
+Ability to analyze data to guide content decisions.
+Industry Experience: Prior experience in e-commerce or live streaming platforms preferred.
+We need someone with strong accountability and cross-functional leadership, highly developed business and analytical skills, and experience with product marketing websites, SEO, and online acquisition and activation activities.
+ 
+Responsibilities:
+Manages and administers product planning, design, development, documentation, and execution throughout the product lifecycle.
+Gathers and prioritizes product and customer requirements, and works closely with R&D, engineering, marketing, design, and content to conform to the company's quality system procedures for design control and to ensure revenue and customer satisfaction goals are met.
+Ensures that the product, and possibly the marketing efforts, supports the company's overall strategy and goals.
+Delivers product requirement documents and marketing requirement documents with prioritized features and corresponding justification.
+Responsible for creating project plan, making sure customer experience is seamless, updating documents, weekly status updates, and removing any blockers for team.
+ 
+Required Skills:
+Experience in digital marketing and public websites
+Experience with Jira, Smartsheets, Figma
+Experience collaborating with/managing cross functional teams

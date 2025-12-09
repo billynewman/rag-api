@@ -1,0 +1,137 @@
+Title: 4-7-25Created: 2025-04-07 6:21:02 AMModified: 2025-04-08 1:10:47 PM--------------------------------------------------4-7-25
+
+
+Today is Mon, Apr 07
+
+🏖 The Weather Will Be
+🌤The weather is currently: 47.876°F
+🔥High: 56.156°F
+❄️Low:  47.57°F
+
+📅 Today's Calendar
+
+
+
+
+
+
+
+
+
+
+8:43 AM. I am at home. I have been up since about 6 AM. I made a cuppa coffee. I need to do more work on my computer. I have been on to Croeni have listened to a chapter of revelations. Worked on some complex job applications to three good jobs. I am going to take a shower next that I will get ready for some work at the law office then I will carry bags of equipment to clear it off for the day. Then I will work on Writing a email post to go to Twenty Four 7 talent and the job at TriMet. I have a plied to. I want to write out a post about my good experience with a DANWCGA level AA. I also want to express how this is connected to my work experience at Health and Human Services, and at 15 five and that I am familiar with editing code and working with ADA compliant validation and with project managing Large, website transitions like this. 
+
+
+
+10:12 AM. Out of the shower. Sitting at the couch near the heater. Waves of sleepiness. Grabbing a computer to reset and leaving for the law office soon. 
+
+First, I hope to go to the coffee shop and get a drink. My throat is sore. I am coughing. I seem to have caught some type of throat cold. Some coughing bronchitis in the lungs. I hope that I do OK. I will come you to the law office and work on one old computer and one laptop.
+
+
+
+
+
+📅 Calendar
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+💡State Story Strategy
+☀️Weather
+🌱 Today
+
+
+
+
+
+
+
+
+Follow-up Email: TriMet Web Specialist Position
+Subject: Follow-up Information Regarding ADA Experience - Web Specialist Position
+Dear Dave,
+Thank you for taking the time to interview me for the Web Specialist position at TriMet. I appreciated our conversation and wanted to provide additional information about my experience with ADA compliance and web development that we didn't have time to fully explore.
+
+During my tenure at William Sonoma International, I implemented ARIA landmarks (role="navigation", role="main") and semantic HTML5 elements to ensure screen reader compatibility across product information pages. I regularly audited pages using WAVE and axe DevTools, reducing accessibility violations by 68% across the content management system.
+At the Maryland County Health Department, I implemented specific WCAG 2.0 Level AA compliance measures for mchelthy.net, including:
+Providing accurate alt text for all informational images while marking decorative images with alt=""
+Ensuring all form elements had properly associated labels and error messages
+Maintaining color contrast ratios of at least 4.5:1 for normal text and 3:1 for large text
+Creating properly structured heading hierarchies (H1-H6) that never skipped levels
+Implementing keyboard navigation with visible focus indicators (outline: 3px solid #4D90FE)
+Adding skip navigation links at the top of pages to bypass repetitive content
+At 15.5, I managed the implementation of WCAG 2.1 success criteria, specifically focusing on 1.4.11 (Non-text Contrast) and 2.5.3 (Label in Name). I created documentation templates for developers to ensure all interactive elements had touch targets of at least 44x44 pixels and that all form controls passed programmatic name verification tests using Chrome's Accessibility DevTools.
+My development environment includes VS Code with the webhint and axe accessibility extensions, NVDA screen reader for testing, and color contrast analyzers. I use GitHub Actions to automate accessibility checks in our CI/CD pipeline, preventing non-compliant code from being deployed.
+What differentiates me as a candidate is my systematic approach to remediating accessibility issues. For example, at the Health Department, I created a JavaScript solution that automatically detected and fixed missing table headers and scope attributes, significantly improving screen reader compatibility for data tables containing schedule information.
+I'm excited about the possibility of bringing these specific technical skills to TriMet and contributing to your team's important work. Please let me know if you need any additional information.
+
+Best regards,
+[Your Name] [Your Contact Information]
+
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

@@ -1,0 +1,93 @@
+Title: 8-25-25Created: 2025-08-25 4:15:52 PMModified: 2025-08-25 4:21:40 PM--------------------------------------------------8-25-25
+Today is Mon, Aug 25
+
+🏖 The Weather Will Be
+🌤The weather is currently: 87°F
+🔥High: 87°F
+❄️Low:  66°F
+
+📅 Today's Calendar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+🌱 Today
+
+
+
+
+
+
+
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+
+//////
+
+
+Hi Carolyn,
+
+Thanks for asking about the blue circle icon on the folder in LEAP. That icon means there’s a LawConnect attachment in that folder.
+
+LawConnect is a secure online portal built into LEAP that lets us share and view legal documents safely instead of using email. LawConnect is a partner with Leap Desktop and will be seen on some icons in LEAP.
+
+So the good news is the files are synced and available as usual. The icon just shows the document is a LawConnect encrypted attachment, nothing extra for you to do. 
+
+
+
+
+
+Subject: Checking in about the move & VPN test**
+
+Hi Joanna,
+
+I hope you're having a great August. I know your move is coming up soon and wanted to see if there is anything I can do to help support you with the technology you are moving and setting up.
+
+I remember you have the office printer we discussed. I'm happy to help organize what's needed to either get it back from you or assist in getting it to your destination. Since the move is in the next few weeks, please let me know how I can best support you.
+
+Also, thank you for working with me to test out the Tailscale VPN setup. What has your experience been with it this past week? I've noticed it seems to be up and down, and I suspect it might be because the computer is shared and is turned on and off more often than I originally understood. If this has been an issue, let me know, and I will work on a solution.
+
+Thank you
+
+
+\\\\\\\\
+
+
+
+

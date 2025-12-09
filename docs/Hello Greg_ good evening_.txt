@@ -1,0 +1,24 @@
+Title: Hello Greg, good evening.Created: 2023-02-10 7:19:48 PMModified: 2023-02-10 7:54:51 PM-------------------------------------------------- 
+ 
+Hello Greg, good evening.
+
+I wanted to follow up with you today about the blog site outage that occurred today. 
+Thank you for working with me to get the page back up so quickly. 
+Here is some information about what happened.  
+Yesterday, I created an Asana task assigned to Habib to launch the redesigned front page of the blog. The task is set as due Monday. With the intent, we would launch this page late night Sunday, or early Monday. 
+Today some part of the blog front page update was initiated at some time early Friday Morning by dengun.  
+According to Dengun “The reason for the error was in some theme files when we sent them to production, some settings conflicted with the production environment settings.”  
+I will get more details about what theme files conflicted and how they can be fixed on Monday. 
+I will also confirm that this theory is correct and accurate. 
+
+How long was the blog down?
+I believe it lasted between 12 PM ET to 1:49PM ET. 
+What did we do to restore?
+Marcello worked quickly to revert to the last backup save point. Communication with the team occurred quickly over slack. Andreia acted quickly to coordinate a solution technically. I believe Habib was offline.  
+
+Next steps for troubleshooting, redeploying the project, and de-risking for the future
+
+We are looking into the WP engine reports, this log will report faulty files in the transfer. we will fix the faulty files pointed out by it, and this will fix the issue experienced today. I consider that Habib should oversee this launch to review that the page is ready. And that the state of the site overall is ready to deploy from Development to Staging to Live. The launch of a new page should occur early AM Monday or Tuesday so that site traffic is low. And at a time when Habib Andreia and Marcello have time to address any issues and communicate together given the spread time zones. I will be available at this time too.
+
+Please let me know if you have additional questions and I will try to answer them with more technical details. Thank you for joining the call this next Wednesday. I have paused any code edits on the live site for the time being.
+ 

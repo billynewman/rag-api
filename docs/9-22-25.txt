@@ -1,0 +1,210 @@
+Title: 9-22-25Created: 2025-09-22 4:06:16 AMModified: 2025-09-24 3:05:36 PM--------------------------------------------------9-22-25
+
+Today is Mon, Sep 22
+
+🏖 The Weather Will Be
+🌤The weather is currently: 50.324°F
+🔥High: 74.318°F
+❄️Low:  50.594°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+BNp podcast publish  feed
+Photo slideshow, or a video feed?
+Law off ice docs let’s edit 
+Home walk time outside. 
+
+
+
+
+
+
+
+8:01 AM. I am tired. See in the head. I stayed up very late for a.m. Spreadsheet book important podcast project.  This was good to do. It is uploaded. About 40 podcast have been completed.
+
+I had to troubleshoot and figure several custom field out. 
+I will try to add more podcasts. 
+
+The Sox render did work.  
+Maybe ffmpeg 
+
+My state story strategy. I am in Oregon in Portland. It is cloudy. It was clear out at 4 AM. I think it is near the end of September and I think a lot of things are changing. My story is I’m tired and groggy. I want to shower I want to wear a suit I want to go on a walk. I want to go out and be active. Gotta go to the mansion I want to take a picture I want to go to the trail I want to feel alive. 
+
+
+
+
+
+
+
+📅 Calendar
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📸 Photos.  
+📝 Transcript
+🎙️ Voice Note 
+☀️Weather
+💡State Story Strategy
+🌱 Today
+
+
+
+
+
+
+
+
+
+-
+Morning Workflow Outline - Voice Recording 91
+1. Daily Context and Environment a. Recording 91 captured morning of 22nd b. Fall weather conditions: cloudy, overcast c. Trees showing early color change d. Seasonal transition period noted
+2. Morning Routine Completion a. Walked to Barista Coffee location b. Observed traffic patterns in area c. Comfortable spot for settling and reflection d. Ready to transition to next activities
+3. Recent Work Accomplishments a. Completed batch of approximately 40 tasks b. Content pipeline now fully developed c. Significant improvement over previous year's output d. Ongoing refinement throughout current day
+4. Technical Content Management Issues a. Post scheduling system malfunction identified b. Automatic import/posting occurred instead of scheduled release c. Required manual deletion and individual reposting d. System workflow needs troubleshooting and repair
+5. Content Pipeline Organization a. Nearly one year of posts prepared and ready b. Streamlined approach producing positive results c. Similar systematic method needed for specialized content: - Outdoor media posts - Technology-focused articles - Night sky photography content
+6. Blog Content Development Strategy a. Zettelkasten note system requires implementation b. Notes will serve as blog post foundations c. Content needs proper outlining and structure d. Previous year's writing material available for repurposing e. Writing style consistency needs verification
+7. Technical Tool Exploration a. Notebook LLM experimentation under consideration b. Zed editor for local file editing needs mastery c. Inline edit function limitations identified: - Effective for small code sections - Inadequate for large code processing d. Google model CSV processing slower than expected
+8. Development and Domain Planning a. Groq platform exploration if still available b. Domain name purchase consideration c. Budget constraints affecting both investments d. Strategic communication needed for business decisions
+9. Financial and Invoice Management a. Comprehensive monthly invoice creation planned b. Complete billing statement preparation required c. Payment timeline optimization: - Invoice by 29th-30th of month - Target payment by 1st-3rd of following month - Quick payment processing essential
+10. Creative Writing Project Concept a. Focused writing session methodology proposed b. Read-talk-write approach for chapter development c. Twelve-day commitment would produce: - Twelve complete chapters - Full rough draft completion d. Manageable approach for larger writing projects e. Current location consideration: potential Sauvie Island visit f. Weather improving as fog breaks up
+
+
+
+-
+
+
+
+Summary:
+🍂 I captured this morning's voice recording during a fall walk to Barista Coffee, observing seasonal changes and traffic patterns while transitioning from routine to productive work.
+💪 I completed approximately forty tasks in my recent focused push, achieving finished content that surpasses most of my previous year's output quality.
+⚙️ I encountered technical scheduling failures where my posts imported and published simultaneously instead of following planned schedules, requiring manual deletion and individual reposting.
+📚 I developed nearly a full year's worth of ready posts through streamlined systematic approaches that need replication across outdoor media, technology, and night sky content areas.
+✍️ I need to implement Zettelkasten note-taking systems as blog post foundations while repurposing accumulated writing material from the past year.
+🔧 I discovered limitations in inline editing functions for large code sections and found Google model CSV processing unexpectedly slower than token-by-token analysis methods.
+🚀 I'm considering Groq platform exploration and domain name purchases but face budget constraints requiring strategic communication about business investments.
+💰 I plan to create comprehensive monthly invoices and optimize payment timelines by invoicing on the 29th-30th and securing payments by the 1st-3rd.
+🌤️ I observed morning fog breaking up, creating possibilities for location visits like Sauvie Island before day's end.
+📖 I conceptualized a twelve-day writing methodology combining reading, talking, and writing to produce a complete twelve-chapter rough draft.
+
+Action Items:
+📝 Set immediate posts to pending review status
+🔧 Fix scheduling system that imports and posts simultaneously
+🗑️ Delete incorrectly posted content from system malfunction
+📤 Individually repost deleted content with proper scheduling
+🎯 Continue working on remaining tasks from forty-item batch
+📊 Apply streamlined approach to outdoor media content
+🌌 Systematize night sky photography post development
+💻 Organize technology article content pipeline
+📋 Implement Zettelkasten note-taking system
+✏️ Create blog post outlines from Zettelkasten notes
+📚 Review last year's accumulated writing material
+🎨 Verify writing style consistency across archived content
+🔍 Experiment with Notebook LLM tools
+⚡ Master Zed editor for local file editing
+🐛 Address inline edit function limitations for large code
+📈 Optimize Google model CSV processing methods
+🚀 Research Groq platform availability and features
+🌐 Purchase identified domain name
+💬 Develop strategic communication for business decisions
+📋 Create comprehensive monthly invoice template
+📊 Build complete billing statement system
+⏰ Schedule invoicing for 29th-30th of each month
+💰 Establish payment collection by 1st-3rd of following month
+📞 Implement quick payment processing procedures
+🌅 Plan potential half-hour location visit before day ends
+🏝️ Consider extended drive to Sauvie Island
+📖 Design twelve-day writing session framework
+🗣️ Develop read-talk-write chapter methodology
+✍️ Commit to twelve consecutive days of writing sessions
+📑 Structure twelve-chapter rough draft outline
+🎯 Transform voice recordings into written chapters
+📝 Put together supportive blog content narrative
+🔄 Repurpose existing writing material effectively
+💡 Enhance writing style consistency verification
+🛠️ Troubleshoot content scheduling workflow issues
+📱 Prevent automatic import/posting system errors
+🔍 Research alternative scheduling platforms
+📊 Track content pipeline completion rates
+🎯 Optimize forty-task completion methodology
+📅 Establish daily task continuation schedule
+🌐 Secure budget for domain name investment
+💼 Evaluate Groq platform cost-benefit analysis
+📈 Calculate ROI for technical tool investments
+💰 Assess current budget constraints realistically
+📞 Schedule strategic business investment discussions
+🎯 Prioritize high-impact technical improvements
+⚡ Test token-by-token CSV processing efficiency
+🔧 Identify inline editing alternative solutions
+📊 Compare Google model performance metrics
+🌤️ Monitor weather conditions for outdoor location work
+📍 Research Sauvie Island accessibility and timing
+🚗 Plan transportation logistics for location visits
+📖 Schedule dedicated writing session time blocks
+🎯 Set twelve-chapter completion deadline
+📝 Create chapter development tracking system
+
+
+
+
+
+-
+
+-
+🍂 This morning's voice recording captures the essence of productive routine within seasonal transition. Recording 91 from the morning of the 22nd finds me surrounded by fall's cloudy, overcast atmosphere, with trees just beginning their color transformation. The walk to Barista Coffee provided the perfect backdrop for reflection, offering a comfortable spot to settle and observe the world's subtle traffic patterns before transitioning into the day's work ahead.
+💪 Recent productivity has reached a satisfying milestone that sets a new standard for my creative output. Completing approximately forty tasks in a single focused push has given me genuine satisfaction - the kind of accomplishment that feels substantive rather than merely busy. This batch of work represents completed content, not half-finished projects, putting me in a significantly better position than most of what I managed to produce throughout the previous year.
+⚙️ Technical systems continue to present frustrating obstacles that demand immediate attention and strategic solutions. The post scheduling malfunction perfectly exemplifies these challenges: instead of honoring my carefully planned release dates, the system imported and published everything simultaneously, forcing me to manually delete posts and laboriously repost them individually. These kinds of technical hiccups eat away at productive time and highlight the need for more reliable workflow systems.
+📚 Content pipeline organization has evolved into a streamlined approach that's yielding impressive results across multiple platforms. With nearly a full year's worth of posts prepared and ready for publication, I've discovered the power of systematic content creation. This same methodical approach needs to be applied to my specialized content areas - outdoor media, technology articles, and night sky photography posts - each requiring their own dedicated development strategies and consistent publication schedules.
+✍️ Blog content development represents the next frontier in my creative expansion, requiring both strategic planning and systematic execution. The Zettelkasten note-taking system offers a promising foundation for transforming scattered ideas into structured blog posts, but this requires proper outlining and coherent content organization. I have a year's worth of accumulated writing material waiting to be repurposed, though I need to verify whether my writing style has maintained sufficient consistency to support this ambitious content creation goal.
+🔧 Technical tool mastery has become essential for scaling my creative and business operations effectively. Experimentation with Notebook LLM and achieving fluency with Zed editor for local file editing represent immediate learning priorities. The limitations I've discovered in inline editing functions - effective for small code sections but inadequate for processing larger code blocks - highlight the need for more sophisticated technical approaches. Even surprising discoveries, like Google model's slower CSV processing compared to token-by-token analysis, provide valuable insights for optimizing my workflow efficiency.
+🚀 Development opportunities and strategic investments require careful evaluation of both potential returns and current budget constraints. The possibility of exploring Groq platform capabilities, combined with securing important domain names, represents significant business development potential. However, both investments require financial resources that aren't readily available, making strategic communication and planning essential for moving these initiatives forward without overextending current resources.
+💰 Financial management optimization has become crucial for maintaining consistent cash flow and business sustainability. Creating comprehensive monthly invoices and establishing complete billing statements will enable faster invoice processing when each month concludes. The key to financial stability lies in perfecting the payment timeline: invoicing by the 29th or 30th of each month and securing payments by the 1st through 3rd of the following month, minimizing the gap between work completion and compensation.
+🌤️ Environmental observations continue to inform both mood and creative possibilities throughout each day's progression. The morning fog breaking up suggests potential for sunny conditions later, opening possibilities for location-based creative work. A half-hour visit to a single location before day's end, or perhaps an extended drive to Sauvie Island, could provide the change of scenery and inspiration that often catalyzes creative breakthroughs and fresh perspectives on ongoing projects.
+📖 Creative writing project development offers an exciting framework for transforming daily voice recordings into substantial literary achievement. The proposed methodology - combining reading, talking, and writing to develop complete chapters - presents a manageable yet ambitious approach to book creation. Committing to this process for twelve consecutive days would yield a complete rough draft of twelve chapters, demonstrating how consistent daily practice can accumulate into significant creative accomplishments without overwhelming time commitments or unrealistic productivity expectations.
+
+
+-
+
+This is recording 91 for my morning voice notes, captured on the morning of the 22nd. It's a fall day here, cloudy and overcast, with some color beginning to show up in the trees. I just finished a walk up to Barista Coffee, lingering there for a while where there's supposed to be some sort of traffic pattern. The trees don't really need to do that right now - it's not really that kind of season yet - but the atmosphere feels safe and settled, and I'm done with that part of my routine.
+I'm pleased with the batch of work I completed recently. I managed to get about forty things finished, and I'll continue working on them a little bit throughout the day. It seems like I have a manageable amount left to tackle. The content is actually complete now, which puts me in a better position than most of what I accomplished last year.
+I need to set my immediate posts to pending review because, even though I scheduled them, the system doesn't really honor that setting. Instead, they imported and posted all at once, forcing me to delete them and then go back to repost them individually. It's just one of those frustrating technical glitches you have to work around.
+I'm trying to figure out a better system, and hopefully I can get this sorted out over the next little while. The streamlined approach feels nice - I should have it simplified soon. Looking at my content pipeline, it seems like I've got almost a year's worth of posts ready. I should apply this same systematic approach to my outdoor media, tech, and night sky blog content.
+For all the blog posts I should be writing, I need to go through and put together some Zettelkasten notes that would serve as good foundations for blog content. I need to have them outlined and put that material together so it reads like polished written pieces. Hopefully, I can use some of the writing I've been accumulating over the last year for this purpose. I think it should have enough stylistic consistency, though I'm not entirely sure it does yet.
+I wonder if I should experiment more with Notebook LLM or similar tools. Perhaps if I understood how to use Zed better for editing local files, that might be a productive direction. I'm noticing that the inline edit function works well sometimes, but when I need to process a very large section of code, it doesn't seem as effective for inline processing.
+Interestingly, it appears slower when using the Google model to analyze an entire CSV file at once, compared to processing it token by token, which surprised me. But that's fine - I'm still learning how to approach different types of coding challenges more effectively.
+Maybe I'll try working with Groq if that's still available. I should seriously consider that option because I'd also like to purchase that domain name. Both of those investments make sense, though they're not cheap, and that's where I run into budget constraints.
+I need to start communicating more strategically about these kinds of business decisions. I'm planning to create my invoice soon and build it out comprehensively so I have a complete billing statement ready for the upcoming month. This way, I can invoice quickly at month's end and try to get my bills paid faster. Ideally, I want to get paid by the first, second, or third of the month, which means I need to invoice by the 29th or 30th and hope for quick payment processing.
+I'm about halfway through my walk now, with another block left before I head home. The fog is just starting to break up - interesting how the dew point shifted. It will probably be sunny later, though it's cloudy right now. If I get cleaned up and head out, I could probably visit one location for about half an hour before the day ends. Maybe I could drive all the way out to Sauvie Island and make that happen, though I'm not sure if that would really advance my current projects.
+I'm considering organizing a focused writing session where I read, talk, and write my way through a chapter, similar to what I'm doing right now. If I committed to doing this twelve days in a row, I'd have a twelve-chapter rough draft completed. That's actually a pretty manageable approach to tackle a larger writing project.
+
+
+-
+
+
+
+This is recording 91 for voice smell of the next, the morning of the 22nd. This is a fall cloudy overcast day here, some color up in the trees. This guy finished with a walk up to Berista coffee, some for sure a while, where it's supposed to be some sort of traffic. And trees don't really need to do that right now. Not really that kind of thing, but safe, bad, and done. And that's just you promise with that batch that I did, but I got like 40 things done. And I'll work on them a little bit through the day. Seems like I got like a little bit of the thing to do. It's content that's actually done, so it's better than most of the stuff that I've done last year. I need to set the immediate posts to pending review, because they will even though they sent it scheduled. They don't really hold to that. And so they imported and posted all at the same time. And then I had to go and delete them and then go back to repost them. So anyway, it's just kind of like a dumb thing. So, trying to figure something out out. And hopefully I can get that kind of sorted out over the next little bit. Last half, and I'll pre-shoot. So nice to have it kind of simplified. To some stuff, it seems like I've got almost a year of posts on that. I should do almost the same with outdoor media tech night sky. And all of the blog posts that I should write, so I should go through and put together some Zettle casting notes that would be good props for blogs. And I need to have them outlined. And I need to put that content together. So it looks kind of like a written piece there. Hopefully I can use some of that material that I've been writing over the last year to do that sort of thing. I think it should have, I hope, enough writing style stuff, but really it doesn't seem to. I wonder if I should do something more with notebook LLM or another tool that's like that. Perhaps if I understood how to use Z better to edit local files, there might be a good idea. I'm noticing that the inline edit area function is sometimes good, but really if I had to do a very large section of code, it doesn't really seem to be as good at inline processing. Oh, it seems to be slower using the Google model to look at an entire CSV. Once was a lot faster than having it go through token code. There's something other. So I was kind of surprised at that part of it, but that's okay. I'm trying to learn how to do more types of coding stuff. Maybe I'll try a GROC if stuff's still going. And I should kind of think about that because I'd also like to buy that domain name. Both of those things aren't food, and that's where I'm in trouble. So I will start communicating. I guess about those kind of things. I'm going to make my invoice here pretty soon. I'll build that out so that I have like a full invoice for the upcoming month. And that I can invoice at the end of the month quickly. And then I can try and pay my bills out faster. I mean, I try and get paid by the first second, third of the month. So I need a really invoiced like of the 29th and 30th. And then I need to just kind of hope that I can get that paid to me quickly. So I don't know. I'm on my best home. I've got like another block of this walk left. I'm going to go live this bit. Oh wow, the fog is just starting to break up. So the new stuff in here, whatever the dew point was. I'm still probably sunny later, but it was cloudy now. If I get cleaned up and I take off, I could probably get out to one place for a half hour before the end of the day. Maybe I could drive all the way out to Saudi Island and do that. I don't know if that would really help everything. I'm thinking about doing a writing session and doing a thing kind of like this, where I kind of read, talk and write forward a chapter. If I do that 12 days in a row, I'll have a 12 chapter, rough draft. So that's a pretty easy kind of thing to do. It's a nut. 
+
+
+
+
+/////
+
+
+::::::
+
+
+
+
+
+
+M
+￼
+￼
+￼

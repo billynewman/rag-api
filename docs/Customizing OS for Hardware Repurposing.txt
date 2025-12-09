@@ -1,0 +1,2 @@
+Title: Customizing OS for Hardware RepurposingCreated: 2025-04-26 12:32:19 PMModified: 2025-04-26 12:32:19 PM--------------------------------------------------Customizing OS for Hardware Repurposing  
+I installed Arch Linux—dubbed “Air-bags Lenix”—on an older gaming PC to revitalize its potential. Customizing operating systems for specific hardware breathes new life into aging machines. Repurposing PCs with lean Linux distros extends device lifespans and unlocks fresh use cases. #Date: 2025-05-25 #Priority: Medium #linux #hardware #repurposing 

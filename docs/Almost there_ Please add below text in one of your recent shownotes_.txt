@@ -1,0 +1,9 @@
+Title: Almost there. Please add below text in one of your recent shownotes…Created: 2022-02-06 9:10:46 PMModified: 2022-02-06 9:10:49 PM--------------------------------------------------Almost there. Please add below text in one of your recent shownotes, wait some minutes and do the same command to check.
+
+CLAIM=3ebd322dd096e0c5f4c2c45b08db4dc503128809=CLAIM
+
+If you waited some minutes, try the exact same command (/claim RSSURL) again to verify.
+
+Type /help if you need help!
+
+Do /checkfeed RSSURL if you want to check your feed's properties

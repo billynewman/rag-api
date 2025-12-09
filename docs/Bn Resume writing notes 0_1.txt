@@ -1,0 +1,176 @@
+Title: Bn Resume writing notes 0.1Created: 2024-06-03 11:45:55 AMModified: 2024-06-03 6:34:40 PM--------------------------------------------------Bn Resume writing notes 0.1
+
+William Newman
+Cell Phone: (541) 441-4272
+Email: w@wnp.app
+Links: https://wnp.app
+
+Oregon State University New media communications digital communications arts Bachelors degree complete 2011 
+
+HHS
+-sharepoint
+-front end development and design. 
+Ada compliance
+Communications director PM 
+Asana pm 
+Html css design 
+New has site launch 2024 accomplishment
+New media opening has building Salem
+Responsive format/ graphic UI UX content design.
+Indesign / figma design
+
+Outform
+Bose pm - super bowl add launch app update
+Rare Beauty time squere TPM launch 
+Intel EU PM software qa
+Asus rog ally product launch 
+Meta oculus tech direction
+Digital mannequin ar tpm dev 
+Samsung phone display micro led demo tpm hardware sample dev
+
+
+Apple 
+GIS Data Analyst Apple Maps
+Pm 3d data to Apple Maps locations. 
+Annotation of map product data 
+Software PM work ? / content management 
+Annotated GIS and 3D imaging data to improve Apple Maps quality assurance.
+Used Quip and Wrike for project notes and task management.
+Contributed to 3D augmented area view for Boston, Massachusetts.
+
+
+Digital Creation Lead Nike, Kids Apparel 
+Managed digital product creation using Adobe Illustrator and project management tools.
+Coordinated with color designers and image artists for high-quality product designs.
+Launched seasonal designs for multiple collections; managed project changelog.
+
+
+Web Content Manager 15-5 
+Managed a team of developers to make code edits to a custom WordPress theme.
+Coordinated with stakeholders for blog and communication updates.
+Ensured timely project deployment of new web pages and managed weekly developer meetings.
+
+
+Guaranty
+2013-2020
+
+Content producer
+Cms photo manager
+Web dev wordpress
+Marketing segmentation . Print digital channel
+Management of creative projects. In house content dev. 
+Photo/ video/ web cms/ marketing/ project ? 
+
+
+
+
+
+
+
+
+
+
+
+Web Design: HTML, CSS, SharePoint, WordPress
+Graphic Design: Adobe InDesign, Photoshop, Illustrator
+Project Management: Asana, Wrike, Airtable, Miro
+Multimedia Production: Video Editing, Technical Deployment
+Languages: Multilingual website support (Spanish, Russian)
+Tools: Microsoft Teams, Slack, Quip
+
+———————
+
+
+
+
+
+
+
+
+
+
+
+William Newman
+Phone: (541) 441-4272 Email: w@wnp.app Website: wnp.app
+
+Education
+Oregon State University Bachelor's Degree in New Media Communications and Digital Communications Arts, 2011
+
+Skills
+Web Development: WordPress, SharePoint, HTML, CSS, XML
+Technical Project Management: Asana, Linux System Administration
+UI/UX Design: Figma, Adobe Illustrator
+Content Management Systems (CMS): AEM
+Digital Publishing: Apple Books, Amazon
+Multimedia Production: Final Cut Pro, Adobe Premiere, Lightroom, Photoshop
+Graphic Design: InDesign, Canva
+Tools: GitHub, Microsoft Office, Amazon Alexa Developer
+
+Professional Experience
+Web Content Designer
+Health and Human Services, Oregon (Contract Via ProKatchers) Jul 2023 - Feb 2024
+Developed SharePoint site initiatives to enhance user experience
+Leveraged InDesign for web content creation
+Ensured ADA compliance in web page designs
+Applied advanced SEO techniques for content optimization
+Managed projects using Asana
+Conducted front-end development and site rebuilding
+Launched a new HHS site in 2024 and opened new media content for the HHS building in Salem
+Created responsive format and graphic UI/UX content design
+Technical Project Manager
+Outform (Contract Via LHH) Nov 2022 - Jun 2023
+Led the development and implementation of all technical project updates
+Assisted with project management for Intel and Google
+Managed launches for Rare Beauty in Times Square, META Oculus, ASUS ROG Ally, and Samsung fold phone app displays
+Conducted software TPM development for Intel EU
+Created SOP documentation for Google
+Managed Digital Mannequin AR TPM development
+Provided technical direction for media and display implementations
+Maintained complex remote systems as a Linux system administrator
+Troubleshot media player network issues and managed content on the Brightsign platform
+Facilitated communication between clients, APAC project teams, and external vendors for issue resolution
+Demonstrated strong technical expertise in software development tools and frameworks
+Data Imagery Analyst
+Apple (Contract Via Apex Systems) Sep 2022 - Nov 2022
+Managed 3D data projects for Apple Maps
+Optimized 3D annotation processes for municipal and national datasets
+Ensured data accuracy through meticulous annotation of 2D imagery
+Analyzed and corrected deficiencies in 3D generated data
+Utilized Quip and Wrike for project notes and task management
+Communicated effectively in Slack with a remote team to increase productivity
+Digital Creation Lead
+Nike, Kids Apparel (Contract Via Mindlance) Mar 2022 - Aug 2022
+Managed digital product assets using Adobe Illustrator
+Coordinated content management tasks with Wrike, Excel, Smartsheets, and Miro
+Addressed cross-functional design team queries via Slack and Zoom
+Coordinated updates between product partners and studio image artists
+Managed deadlines and negotiated timelines with operations
+Advocated for team workflow needs and managed database visibility projects
+Launched seasonal designs for multiple collections
+Developed database visibility projects and SOP documentation with partners to resolve change-log errors
+Web Content Manager
+15 Five (Contract Via Planet Technology) Oct 2021 – Apr 2022
+Managed front-end web content projects in WordPress
+Designed and aligned website brand strategy using Figma
+Managed web content creation and localization
+Collaborated with internal content contributors and back-end development teams
+Ensured ADA compliance for website content using Asana
+Maintained digital assets and managed web content projects proactively
+Worked with cross-functional remote teams for content updates
+Oversaw end-to-end project management processes for page updates and new page creation using Asana
+Demonstrated proficiency in Slack, Figma, Asana, WordPress, website localization, and web content creation
+Media Specialist | Marketing Media Editor | Digital Content Manager
+Guaranty Sep 2013 - Aug 2018
+Managed commercial image production for display marketing of recreational vehicles
+Coordinated on-location production and digital asset management
+Oversaw visual marketing content including web videos, retail billboards, social ads, and direct mail
+Developed 360-degree VR and AR walkthroughs and virtual tour production workflows
+Managed WordPress website development and content management
+Conducted copywriting and layout design for seasonal print materials
+Experienced with Canva Pro, Affinity Photo, Facebook Creator Studio, WordPress, Twitch, and OBS
+
+Notable Projects
+2024 Site Relaunch: Managed UI/UX and graphic formatting for a mobile-responsive site launch for Health and Human Services' new building and programs.
+Bose Super Bowl Ad: Directed technical project management for Bose's Super Bowl ad and app launch, including media player scripting and hardware integration.
+Intel Cube Project: Led software project management and technology direction for Intel's European Union gaming PC display.
+Nike Digital Creation: Managed digital product creation and content coordination for Nike Kids Apparel.

@@ -1,0 +1,200 @@
+Title: 8-19-25Created: 2025-08-19 1:46:46 PMModified: 2025-08-19 4:01:25 PM--------------------------------------------------8-19-25
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+-
+
+Perfect 👍 I’ll build the 10-paragraph structured outline for you, with short summaries, sub-points (a, b, c…), reordered for clarity, and expanded with details/examples from your transcript.
+
+Structured Outline of Transcript
+
+1. 📸 Morning Setup and Intentions
+Key Idea: Starting the day with practice shooting.
+Summary: Out walking with Nikon D2H, focusing on manual practice.
+a. Time: 10:39 AM, Tuesday, August 18, 2025.
+b. Location: Portland, walking past Pro Photo Supply.
+c. Goal: Experimental practice shots, working fully manual.
+d. Skills in focus: manual metering, manual focus, composition.
+e. Comparing Nikon metering with Canon controls.
+
+2. 🎯 Focus on Technique and Control
+Key Idea: Improving technical control of images.
+Summary: Challenges with framing, backgrounds, and clean lines.
+a. Wedding revealed weaknesses: parallel lines, edge framing.
+b. Testing autofocus lock, auto exposure lock, button mapping.
+c. Nikon menus are cumbersome for manual shooters.
+d. Sony/Fuji’s computational tools excel, but Nikon forces discipline.
+
+3. 💍 Lessons Learned from Wedding Shoot
+Key Idea: Reflecting on strengths and mistakes.
+Summary: Good results overall, but missed opportunities.
+a. Should have directed people outdoors for better light.
+b. Relaxed approach limited control of moments.
+c. Shot list helped, but weddings require multiple layered lists.
+d. Certain ceremony/entrance shots lacked dynamic coverage.
+e. Second shooter would have added value.
+
+4. 🔁 Approaches to Exposure and Bracketing
+Key Idea: Balancing technical efficiency and recovery.
+Summary: Debating bracketing vs. post-processing recovery.
+a. Bracketing wastes card space unless high-risk.
+b. Recovery in post often handles ±2 stops.
+c. Priority: producing “hero shots” while capturing expressions quickly.
+
+5. 🖼️ Editing Strategy for Large Photo Sets
+Key Idea: Managing overwhelming number of wedding photos.
+Summary: 530 photos need editing, but not all worth deep work.
+a. Split collection into top 120 (polished edits) and supporting 400.
+b. Top 120 → Luminar for noise reduction, Photoshop for healing/dodge/burn.
+c. Supporting 400 → light batch adjustments (auto tone/enhance).
+d. Trim ~100 weak shots that don’t add value.
+e. Goal: balanced package, polished core + wide gallery.
+
+6. 💻 Workflow and Editing Tools
+Key Idea: Rethinking the editing process.
+Summary: Multiple programs slow progress; wants streamlined setup.
+a. Currently bouncing between Luminar, Lightroom, Photoshop.
+b. Considering dedicated Mac editing station with only creative tools.
+c. Offline, distraction-free, optimized for media production.
+d. Could batch-process archive through Luminar, though impractical.
+
+7. 🔧 Technical Testing and Limitations
+Key Idea: Pushing editing software for noise/sharpness recovery.
+Summary: Selective fixes better than global adjustments.
+a. Luminar can save extreme cases: ISO 10,000 noise, soft focus.
+b. Not practical to spend 20 minutes per image.
+c. Best strategy: selectively fix ~100 risky shots.
+d. Rest of gallery gets only essential Lightroom tweaks.
+
+8. 🚶 Morning Photo Walk Practice
+Key Idea: Capturing casual practice shots in Portland.
+Summary: Street photography mixed into the day.
+a. Locations: from home to Prince Coffee, street art along the way.
+b. Practicing manual exposure/focus.
+c. Wearing a summer shirt—casual, fun mood.
+
+9. 🏙️ Reflections on Life in Portland
+Key Idea: Looking back on settling in.
+Summary: Two years since moving; now more rooted but restless.
+a. Early days: discovering bars, adjusting to city life.
+b. Present: comfortable, but seeking more purpose.
+c. Financial strain: relying on friend Matthew too much.
+d. Realization: need steady income, want more independence.
+
+10. 🙏 Balancing Faith, Work, and Aspirations
+Key Idea: Daily rhythms of study, work, and hope.
+Summary: Blending faith, photography, and career goals.
+a. Morning Bible study in Psalms 110 + 115.
+b. Edited photos, applied to jobs, added notes to Zettelkasten.
+c. Dream: steady wedding gigs + part-time job = sustainable life.
+d. Desire: real business, billable creative work.
+e. Ongoing effort: practice, edit, apply, move forward.
+
+✅ This outline now flows logically: Gear & practice → technique → wedding lessons → editing workflow → photo walk → personal reflections. It keeps your voice but makes it organized, concise, and structured for easy use.
+Would you like me to expand this into a polished “chapter draft” (around 2,000 words, using this outline as the backbone), or keep it in this note-outline style for now?
+
+
+-
+
+
+Summary: 📸 I’m out at 10:39 AM with the Nikon D2H to practice manual shooting and composition. 🎯 I’m drilling manual metering, manual focus, and cleaner edges with parallel lines. 🔁 I’m comparing Nikon metering and dial directions with my Canon to standardize controls. 🎛️ I’m mapping AE-L/AF-L and other buttons so the camera fits how I shoot. 💍 The wedding went well, but I should’ve produced more outdoor moments with better light. 📝 I need layered shot lists, front/back coverage, and possibly a second shooter for key sequences. 📐 I’ll skip bracketing unless high-risk and expose for files I can recover by ~2 stops. 🖼️ From 530 images, I’ll polish the best 120 deeply and lightly tune the rest for a cohesive package. 🧪 I’m testing selective Luminar denoise/sharpen plus Photoshop healing while keeping time per image tight. 🚀 I’m logging notes, applying for work, tightening finances, and building a steady life around weddings and a part-time job.
+Action Items: 1 📷 Shoot today in full manual with the Nikon D2H on the Pro Photo–Prince Coffee route. 2 🎯 Practice aligning parallel lines and clean edge framing on street scenes. 3 🔧 Compare Nikon and Canon metering; note any exposure bias differences. 4 🔁 Confirm dial directions match between bodies; adjust muscle memory notes. 5 🎛️ Program AE-L and AF-L to back buttons for thumb access. 6 🧩 Customize function buttons for quick ISO, metering mode, and focus mode. 7 🧭 Test autofocus lock vs manual focus in the same scene; decide default. 8 🧪 Meter a high-contrast scene; log spot vs center-weighted vs matrix results. 9 🧱 Shoot a mini series focused only on background control (clutter vs clean). 10 🧵 Practice single-lens discipline; restrict to one focal length for the walk. 11 💍 Draft a layered wedding shot list: must-haves, nice-to-haves, venue specifics. 12 ☀️ Add “move subjects outside for good light” to the pre-ceremony checklist. 13 🔄 Build a “key sequences” list with front/back coverage for entrances and vows. 14 👥 Define a second-shooter role: angles, lenses, and timing for each sequence. 15 🎬 Create a moment-director prompt list to proactively place people in light. 16 🧮 Decide bracketing policy: use only for high-risk backlit or time-critical shots. 17 📐 Set exposure to allow ~2 stops recovery when needed; test on sample frames. 18 🗂️ Cull the 530 images; flag unsalvageable soft/out-of-focus frames. 19 🏅 Select the top ~120 hero images for deep edits. 20 ✨ Batch denoise/sharpen the 120 in Luminar; export 16-bit TIFFs. 21 🩹 In Photoshop, run healing/clone on the 120: skin, distractions, small artifacts. 22 🔦 Dodge and burn the 120 to shape faces and key details. 23 🔍 Perform final capture sharpening on the 120 for print-ready output. 24 🎚️ Apply light global adjustments (auto enhance/auto tone) to the supporting ~400. 25 🎨 Do targeted color recovery on ~100 images that need hue/exposure help. 26 🧹 Trim ~100 boring/duplicate frames from the set; remove “drips.” 27 🏷️ Batch-apply IPTC/EXIF: photographer copyright, event name, date, location. 28 📁 Keep edited TIFFs alongside RAWs; maintain folder structure for round-trips. 29 🧪 Test denoise recipe: cut sharpness/detail to zero; increase denoise to retain needed detail. 30 ⏱️ Cap time per image; avoid 20-minute edits except on required recovery shots. 31 🧬 Create Lightroom virtual copies for the ~100 risky images before Photoshop. 32 🔗 Reimport finished TIFFs to Lightroom; keep catalog links intact. 33 🧭 Apply a consistent look preset to supporting images to match the hero set. 34 🧪 A/B test recovery vs bracketing on a controlled scene; document result. 35 📦 Define the “wedding package product” as the curated 120 best. 36 🧰 Evaluate the $30 Peltmade plugin; confirm controller connects to the Mac Pro first. 37 🖥️ Sketch the dedicated editing base-station plan (apps only: Luminar, PS, LR, FCP, HandBrake). 38 🔌 Plan for air-gapped/offline operation on the editing station to reduce drift and distractions. 39 🏗️ Pilot a batch job in Luminar on a small archive subset (e.g., 1,000 frames). 40 📏 Set quality bar for print: artifact-free skin, controlled noise, natural color. 41 🔎 Spot-check the supporting gallery for color/exposure consistency. 42 🚦 Tag any remaining “risk photos” for one more targeted recovery pass. 43 📤 Prepare exports: full-res JPEGs and web-size versions with embedded metadata. 44 🧾 Create a one-page SOP of the end-to-end editing pipeline for future weddings. 45 📒 Log today’s tests and results into day notes and Zettelkasten. 46 🧱 Archive this transcript; link it to the day’s photo sets and edits. 47 📜 Note Psalms 110 and 115 reflections in the journal entry for context. 48 💼 Submit at least two job applications today; record positions and dates. 49 🤝 Identify one contract lead for photo work; send an inquiry at a billable rate. 50 💸 Plan repayments to Matthew; set a schedule to stop relying on his support. 51 📊 Set a target: one wedding + one part-time job per month for baseline income. 52 🥩 Buy better meat and essentials; reduce pizza/beer this week. 53 🚶 Schedule the next manual-practice walk; repeat the Prince Coffee loop. 54 🧭 Add “entrance area coverage—front and back” to venue-walkthrough checklist. 55 🧱 Add “edge cleanup / parallel lines” to the shot-review checklist. 56 🗺️ Pre-plan outdoor portrait spots at each venue with sample frames. 57 🧪 Re-test Luminar settings on bright-light “straight down the pipe” images. 58 🧾 Create metadata templates (copyright, event, contact) for one-click batch. 59 📚 Build a small portfolio set of the 120 best; note before/after examples. 60 🗓️ Block two focused edit sessions over the next couple of days to finish core work. 61 📨 Draft a delivery plan for the package: hero set + cohesive supporting gallery. 62 🧭 Add “push subjects into good light” as a verbal cue on shoot day reminders. 63 🔄 Review the “produce more” mindset; list three ways to create outdoor moments. 64 🧠 Write a postmortem on this wedding: what worked, what to change, next steps. 65 🧱 Create a compact “risk-recovery” checklist: noise, focus, exposure, color, artifacts.
+
+
+
+-
+
+
+📸 Thesis: I’m out on a Tuesday morning practice walk with the Nikon D2H to sharpen manual shooting. I started at 10:39 AM on August 18, 2025, passing Pro Photo Supply without stopping—today’s about reps, not gear. I’m chasing experimental frames and getting comfortable with full manual: exposure, focus, and composition all on me.
+🎯 Thesis: I’m drilling composition discipline—clean edges, parallel lines, and intentional backgrounds. A recent wedding reminded me how easy it is to let clutter creep into a frame. I’m slowing down, watching edge framing, straightening lines, and composing with purpose so subjects pop and scenes read clean.
+🔧 Thesis: I’m standardizing controls across Nikon and Canon to reduce friction while shooting. I’m comparing metering behavior and dial directions, mapping AE-L/AF-L to my thumb, and assigning key functions—ISO, metering, focus modes—to custom buttons. The goal: identical muscle memory, fewer menu dives, faster decisions.
+🧭 Thesis: Modern cameras help, but I’m choosing deliberation over automation to strengthen craft. Sony and Fuji’s computational assists can be brilliant, but this Nikon forces intention. It’s slower, yes, yet it teaches me to read light, meter well, and land focus without leaning on software magic.
+💍 Thesis: The wedding went well, but I should have produced more outdoor moments and directed light. I was too easygoing about letting events unfold in flat or messy light. Next time I’ll move people into good light, work a layered shot list, and plan front/back coverage of key sequences like entrances and vows.
+🎥 Thesis: A second shooter and a smarter shot list would level up coverage and storytelling. Some entrance and ceremony angles weren’t as dynamic as I wanted. A second shooter could split angles and lenses while I anchor the hero shots. The shot list needs tiers—must-haves, nice-to-haves, and venue-specific sequences.
+📐 Thesis: Bracketing stays situational; I’ll expose for recoverable files instead of spraying variants. With careful exposure, I can usually recover around two stops in post. Bracketing eats time and card space unless it’s truly high-risk or backlit. I’d rather nail one intentional frame than juggle triplicates.
+🖼️ Thesis: I’m splitting the 530 wedding photos into a polished core and a cohesive supporting gallery. About 120 images get deep edits—noise reduction in Luminar, healing and dodge/burn in Photoshop, print-level sharpening. The rest get tasteful batch adjustments for consistency, and I’ll cut roughly 100 that don’t add value.
+🧪 Thesis: Selective recovery beats blanket fixes; I’m reserving heavy lifts for risky frames. Luminar can rescue soft focus and ISO 10,000 noise, but twenty minutes per image isn’t viable. I’ll target the ~100 “risk” photos for denoise/sharpen, keep the rest in Lightroom for quick tonal/color polish, and match the look.
+🗂️ Thesis: Metadata, round-tripping, and file structure matter as much as edits. I’m batch-applying IPTC/EXIF—copyright, event, date, location—so the set is legally clean and searchable. TIFFs live beside RAWs for round-trips; Lightroom virtual copies keep the catalog intact as Photoshop outputs return.
+🖥️ Thesis: I’m sketching a dedicated, stripped-down editing station to speed delivery. A lean Mac with only Luminar, Photoshop, Lightroom, Final Cut, and HandBrake—offline when possible—would cut distractions and drift. I might test a small archive batch through Luminar, but I know mass denoise would take ages.
+🚶 Thesis: Daily practice, honest reflection, and steady work will build a sustainable creative life. I walked to Prince Coffee, shot street details, and logged notes. I’m settled in Portland now but need income I own—no more leaning on Matthew. Faith anchors me (Psalms 110, 115), and the plan is simple: practice, edit, apply, and line up real gigs—one wedding and a part-time job each month as a baseline.
+
+
+-
+
+
+
+
+#82 – August 18, 2025
+It’s 10:39 on a Tuesday morning, and I’m out walking with the Vekon D2H slung over my shoulder. I just passed Pro Photo Supply. Didn’t need to stop in—no gear today—this outing is more about practice shots, experimenting, and working on technique.
+Lately, I’ve been forcing myself to stay in full manual mode. Not just exposure, but also manual focus and composition. At that wedding I shot recently, I realized how much I still struggle with background control and edge framing. Getting clean parallel lines, lining up horizons, pulling subjects out of clutter—that’s where I know I need to improve. So today is about training my eye and hand: dialing in focus, testing Nikon’s metering, and comparing it against what I know from the Canon body. I want to get more fluent with things like autofocus lock, auto exposure lock, and custom button mapping.
+The Nikon is good, but it sometimes feels overdesigned for casual shooters. If you want everything automated, it’s fantastic. But when you want to control every setting, the menus and dials can actually get in the way. Sony and Fuji are leaning hard into computational features now, and honestly, those cameras produce some incredible outcomes. But with this older Nikon, I’m forced to slow down and get deliberate. Maybe that’s exactly what I need.
+
+Lessons from the Wedding Shoot
+Looking back on the wedding, I’m happy with the overall results. Still, I see where I could have done better. If I had pushed more people outdoors, I could have worked with better natural light. I was too easygoing about letting moments unfold wherever they happened, instead of producing situations that worked photographically.
+I did stick to my shot list, but weddings really demand multiple lists: priority zones, must-have sequences, product-like images that need to deliver. I see now that certain “entrance” or “ceremony” shots lacked the dynamic angles I wanted. A second shooter would have been invaluable for front-and-back coverage of those moments.
+Bracketing crossed my mind, but it still feels inefficient when I can recover two stops of exposure in post. Unless it’s a high-risk situation, bracketing just clogs the card with unnecessary duplicates. My real challenge is balancing between producing polished “hero shots” and moving quickly enough to capture fleeting expressions.
+
+Editing the Mountain of Photos
+Here’s the real challenge: 530 photos. That’s too many. The truth is, not all of them are worth delivering. Some are unsalvageable without heavy noise reduction or focus sharpening. Others need only subtle corrections to shine.
+My plan now is to split the work:
+The Top 120: These are the best images. They’ll go through Luminar for noise reduction, then into Photoshop for healing brush, dodge and burn, and skin tone corrections. These become the final “wedding package.”
+The Supporting 400: These don’t need deep edits. A light batch adjustment—auto enhance, auto tone—should carry them to a solid baseline. Maybe I’ll trim another 100 that just don’t contribute.
+That way I can deliver a balanced set: polished feature shots plus a wider gallery that still feels professional.
+
+Workflow and Editing Setup
+Editing this many files has me rethinking my whole workflow. Right now I’m bouncing between Luminar, Photoshop, and Lightroom, and it’s too slow. I’ve considered setting up a dedicated editing station—a stripped-down Mac running only photo and video tools. No accounts, no music apps, no distractions. Just pure editing horsepower, maybe even offline for reliability.
+In theory, I could have that machine batch-process my entire archive—tens of thousands of old images—through Luminar’s noise reduction. In practice, that would take ages. Still, the thought of a lean, air-gapped editing system appeals to me.
+For now, I’m testing how far I can push Luminar’s denoise without killing detail. It works for extreme cases—an out-of-focus shot, or a noisy ISO 10,000 frame—but it’s not practical for every image. Spending 20 minutes per photo isn’t sustainable. The real move is selective edits: pull the riskiest 100 shots back from the brink, then let Lightroom handle the rest.
+
+Practicing and Moving Forward
+This morning’s photo walk gave me some good material—street art, little Portland corners, a stop at Prince Coffee. Manual practice shots, some casual summer vibes. It reminded me how long I’ve been here now. Two years ago, I was still settling into Portland, finding my spots. Now, I’m rooted but restless—ready for the next step.
+I need more work. I can’t keep leaning on Matthew to cover my bills. A couple weddings a month plus a part-time job would build a decent life. That’s the tension I’m living in: part creative freedom, part financial necessity.
+Still, today had its wins. I studied Psalms 110 and 115 this morning. I took photos. I edited. I made progress on job applications. And I’m logging this transcript into my notes, making it part of the record.
+What I want is simple: real gigs, real business, real billing for creative work. The photo thing could be that. It’s work I enjoy, and it’s work I can deliver at a professional level.
+For now, I’ll keep practicing, keep editing, keep moving toward that. Because if I can lock in even just a wedding and a side job each month—well, that could be a life.
+
+
+
+
+
+
+-
+
+
+
+
+///////
+
+
+
+
+(upbeat music) - Reporting number 82. Right now it's 10.39 in the morning. It's Tuesday. It's August 18th, 2025. I've got the Vekon D2H on me. I'm walking around, I'm hanging out. I'm walking past Pro Photo Supply pretty much now. I don't really need anything there. Just kind of try to go out today to take some practice photos, more experimental photos. I'm like getting used to shooting in manual mode all the time, kind of a thing. Maybe even like better focus, manual mode, or kind of whatever that like knack of composition. I know I said a bit at the wedding that I had a hard time. Just sort of like getting the right background and getting the right edge framing for stuff, like getting lines to be parallel in the right aspect. So, just trying to think about that a little bit. So I've been trying to go around, take some manual focus pictures, and really I just kind of like manual metering. Trying to get used to like the Nikon metering stuff, and then I should really kind of like cross that with what I have available on that Canon camera to see if it's the same setup. If I have the same like dial direction, that sort of a thing. And then also I guess if there's just some stuff around like auto focus or other like camera performance stuff, probably like auto exposure lock, auto focus lock, as a button, or some other like setting stuff that might be what I like about using the camera. I should probably try and get that like dials in a little better so that I have that like ready for me. It's a little too fashionable right now. It's kind of like one of the other problems like that the couple of those like Nikon cameras or some of those newer Fuji cameras. It's like, it's kind of like, it's good if you don't want to do everything manually, but it's really not that good if you're trying to do that. Now, now with some of like the computational stuff that you get with the new Sony's or maybe the new Fuji's, it's probably great. Probably like really good outcomes with that. But with this kind of thing, yeah, kind of shooting a little, the Nikon single lens thing. I'm trying to get a little tighter with the relationship to those tools, but I shot the wedding pretty good. I'm pretty happy with the stuff that I got there. I think I could have done better probably only if I had, well, I mean, really like it would have been just like being outside more, producing more people to be in outdoor spaces. That's probably one thing I could have done. You know, like get people into a spot with good light is what I should have been doing. I shouldn't have been so easy going. So yeah, I should produce more and I should produce to a shot list. I did a really good job with the fluctuating shot list that I have. There's different priorities of different shot lists. So that's also a chill, but kind of getting better with the weddings to sort of perceive that there's certain zones that have to be done right and certain products that have to be generated. And so I want to try and be clever about that. Like even now I'm looking at the product that I built and I have some good photos of the entrance, but not really incredible or stellar photos. This is where having something like that to really deliver on those like key sequence moments from front and back side coverage is like probably the thing that I'm noticing I don't really have a lot of. And that's what the second shooter thing is good for. That's what the benefit I guess of trying to double shoot was. And so I think that worked pretty well. I could see in some circumstances maybe if I was like better with or more familiar with working with bracketing for this, but really that just seems like a way of wasting half of the images, especially if I can really probably do a recovery of about two stops per image. So unless I, you know, in that sense, I should just try to dial my exposure down to something that I can recover. Thinking about like working with like flattening, which I am interested in, but I'm also like a flattened rhyme. It seems like a lot more work in some ways, you know? So I'm not really sure exactly how to round trip this yet, but that's what I've been trying to practice. And I think honestly, it's just taking too much time. Mostly what I'm discovering is that I need to do edits selectively. Probably 530 photographs is too many. That means that I have to go through and select images that need to be that are unsellable. Unless they have noise reduced and focus sharpening recovery and not just generic edge sharpening, but like real like, oops, I missed the shot, but it's a required shot. So I have to get it and deliver it. So I have to get something to make for them. And so that's going to be generating a collection of photos that is less than the total 530 that are the images that I should do. Noise reduction and focus sharpening in luminar today and a batch edit. I'm going to go back and see where we're at with this generation of TIF images. Then the idea would be that I would take those images that were made as TIFs and I will put them into Photoshop and do some Photoshop healing brush work and some dodge and burn work. A lot of this almost sounds like too much though, you know, really? So it's like, this is where I'm kind of getting to that point where it's like, okay, maybe this is why I should put, this is where like, I'm trying to cut corners. Like, okay, what can we do to get this done in the next couple of days? And it's like, I can try to sort of quickly batch add the minimal but proper details about the IPTC EXIF data, like photographer copyright data and event data, and then apply that to all of the photographs in the wider collection and then do a color adjustment to recover colors on the hues of another 100 or so images. Probably reduce about 100 images from the final set, perhaps, goes through like one more time and like reduce like, you know, real drips, real boring pictures should probably be dropped. Or what should I say, like consider like the package. What's the package of photographs? I'm actually gonna spend time on, as in like, I'm gonna open these 120 TIFF files in Luminar and then also in Photoshop and apply specific attentive healing brush edits and color correction skin edits. And then apply and deliver as a photo package product. That is like the 120 best. But then I also need these 500 to sort of match that. That's probably where I'm gonna use something like auto enhance and like auto tone. And I can do that probably in Luminar. And it might be worth it just in like dollars per hour away of making the purchase of the $30 Peltmade plugin. However, it is a difficult gamble if the controller does not connect more readily to my Mac Pro. Considering over time an idea to make a stripped down editing base station where I have perhaps Luminar and Photoshop and Lightroom and Final Cut running on an editing PC that is set up to be a editing PC almost exclusively where almost all other client apps are deleted from the PC so that it's like Vanilla Mac OS and then delete, subtract and uninstall services and utilities unrelated to three specific tasks of creation of certain types of media. So there's like no internet accounts or like no other software. There's no note apps, no pages apps, no music app, TV app. It's all just like DLC, handbrake. Kind of like a custom run Mac. And then the other idea I guess on top of that was that it would just be like run offline so that when it was up and running as an editor, it was like air gapped. I guess this was mainly for like the Luminar thing so that you just like run it all the time without having a whatever. And if I was trying to process up or those are the photographs that I have and just sort of like a machine learning way, I could probably have that machine, you know, like one of those Mac Pros just like spending all the time running Luminar, doing the noise edit on 100,000 old photos and exporting them. Yeah, that would take forever. So I don't know if it'll really do that for me and any of these plans really ever work out. So what can I see? I'm gonna get back home here with you. And we'll see actually if this noise edit has helped. Some of this research that I just did says cut the sharpness, cut the detail totally and then just like pull back the noise, the de-noise until you have all the detail that you want but are at least getting rid of some of the noise and then we'll kind of see where we're at. If I'm not really getting any better result there, other than just kind of like, well, so far it seems like kind of a short-term trick, you know, like for a couple specific recovery situations, I can get back and out of focus picture. I can get back like a blown out 10,000 ISO noise picture. But for a bunch of these like, straight down the pipe and the bright light stuff, it's fine without a different, without like spending 20 minutes in Luminar on each image. So I hope that's kind of what I can do. Is go through, kick, the problem, you know, problem, there's a lot of problem images where they do, they have to have sharpening or they're really like unprovidable, like they're so out of focus, good expression about out of focus. So I need to go through to a noiseless render, a sharpening render and then what I get will be an improvement 'cause it's like a real risk photo. And then for all these ones that are pretty good, I need to give them a light room and then apply some stuff to them kind of only if it's really required. And then what's the other thing, like trying to get all 500 of them adapted to be a little better. It's like, maybe that's an option, you know? We'll see if that's like working much faster, but I think right now it's really not working fast enough. For me to really think that's the right path to go. So I think I'd have to get through another strong color edit round on the 530 photographs that I have. And then I'd have to get through another pretty strong, effective recovery round to get back those 100 photos that are a little bit out of scope, out of focus, too noisy. And then probably what's best is just to take those 100 photos and then add them, do like the specific edit to them then add them back into light room as a copy, a virtual copy. And then carry those over into Photoshop and do the final healing brush edits on those TIFF files. And then perform like final sharpening for export. And really to have them be like ready for print photos, they're gonna have to be like pretty artifact-free. They're gonna have to have like weird noise stuff cut out except for like a few limited ones that were problems. But it can't just be all the photos that are going to be out of focus. So I think that's the best way to do that. And then I'd have to get through those but it can't just be all the photos get like a weird noise problem. So we'll see if that works, you know. I'm hoping that that's okay. I hope you did today though, going around and took a bunch of pictures this morning and stuff. I got pictures from here to like Prince Coffee, some little street art stuff, some little down the road stuff, practicing some manual stuff like I was talking about earlier. We're in a fun summer shirt. Two years ago I was here in Portland. Two years ago I was a, what was I doing? I was setting up pretty well then. Getting kind of used to the first couple of weeks, months here in Portland and stuff. I just started going up to that bar and then I like that was two years ago, you know. So I'm pretty settled into like where I'm at now I guess. And I'm also kind of looking forward to like roll around, you know, I want to keep some friends around and stuff but I also need to get a job. Need to stop putting my friend Matthew out for so much money every month. Yeah, he shouldn't really be covering my bills. And then, and then more than that, it's like, yeah, I want to get to a place where I'm doing something. Yeah. So, I guess in that way it's like, sometimes I am used well, sometimes I am not. And today it's sort of like that. So I guess I can kind of rejoice in whatever I do have here. I feel really well, I went through a Bible study of Psalms 110 and then like one, the lower at 115 and took some photos already today. I've edited some photos today. I'm going to apply to some jobs. I'm going to render this transcript. I'm going to add it to my day notes. I'm going to have some to-dos. I'm going to have some good explanation as a photo so I have some good settle cast notes. Oh, that's pretty good. I need that better nutrition. I need better meat, having fun eating pizza and beer and going out to some old stuff. It's nice to have that wedding to really cover the difference there. Man, if I had a wedding and a part-time job every month, I could make a life. You know, what is a life? Why can't I have one? I don't get it. Anyway, so I need to like work a lot more to get some of this to sort itself out. But I'm trying to make some W photo stuff happen, trying to apply to some jobs and I need to try and find some like contract kind of type of work to do some stuff. Hopefully I can do more real business. That's what I'd like to be doing, trying to build people for some real gigs. Photo thing would be fun, man. I could do this at like a real billable rate. Just fine. (car engine revving) 

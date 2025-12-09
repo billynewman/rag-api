@@ -1,0 +1,181 @@
+Title: Today is Fri, Jan 26Created: 2024-01-26 11:50:34 AMModified: 2024-02-20 9:14:17 PM--------------------------------------------------
+Today is Fri, Jan 26
+
+🏖 The Weather Will Be
+🌤The weather is currently: 43.394°F
+🔥High: 49.136°F
+❄️Low:  42.278°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+Get outside
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Night Out
+Bed Time @ 6:30 AM
+6:45 AM
+
+☑️ Today's Tasks
+📈Due Today:
+Check relax with rain @ 8:00 AM
+Edit voice notes @ 10:05 AM
+Clear Mac book air files @ 11:00 AM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Order sweat block
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Buy supplements
+HHS build homepage
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+Download a shell app for Shortcuts
+Tissue recovery - trigger point massage
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Read the war of art
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+1 Image
+Whisper waas
+Get steak
+Pi hole configure
+Buy NDR7506 headphone muff
+Morning page Jan 2 2024
+Auto Pay Verizon ~ $136.00
+Snap raid hdd
+Don’t get distracted
+CITI COSTCO CARD Payment Due Date
+——
+
+
+**Summary:** 📅 It's January 26th, 7:30 AM, and the day begins. Still employed, tasks include editing web pages, making instructional videos with Microsoft Teams, and researching self-hosted options. Reflects on the previous day's achievements, outlining plans for SSD hard drive enclosures, house cleaning, and resume rewriting.
+
+**Action Items:**
+1. 🖥️ Edit web pages and create instructional videos with Microsoft Teams.
+2. 📚 Research self-hosted options and focus on Microsoft Outlook.
+3. 💽 Rebuild the Umbral node and organize data.
+4. 📆 Create a backup of files and set up Umbral on the lever computer.
+5. 🧹 Clean the house and go to a coffee shop for focused work.
+6. 📝 Rewrite the resume focusing on the last five years.
+7. 🎞️ Update portfolio reel to match the revised resume.
+8. 🚶‍♂️ Take a walk and rest for a while.
+
+**Summary:** 📽️ Planning to create a 30-second video showcasing a work-specific portfolio for the website, including a resume, cover letter, and LinkedIn link. Reflecting on the importance of a well-structured resume for job applications and considering A/B testing different resumes using an auto-applier. Facing the upcoming end of a contract, emphasizing the need to engage in a creative sprint, work on photography business portfolios, and manage domain names effectively.
+
+**Action Items:**
+1. 🎥 Create a 30-second video portfolio for the website.
+2. 🌐 Build a webpage with resume, cover letter, work portfolio, and LinkedIn link.
+3. 📝 Rebuild the Billy Newman photo CV page on wmp.app or create a new CV page.
+4. ✉️ Set up auto-applier with different LinkedIn accounts for A/B testing resumes.
+5. 📄 Focus on restructuring and improving the resume for better outcomes.
+6. 🤔 Consider a more targeted job search approach for specific career-oriented roles.
+7. 💻 Prepare for the end of the contract by engaging in a creative sprint for wphoto.co.
+8. 🏠 Set up home automation using HomeKit for lights and possibly other smart features.
+9. 🗂️ Organize and manage domain names (billy.photo, wmp.app, billynewmanphoto.com).
+10. 📸 Work on portfolio content for photography business and update relevant domains.
+11. 📊 Evaluate and prioritize domain names based on professional categories and personal brand.
+12. 📚 Consider implementing a white noise machine or home automation for added comfort.
+13. 📝 Focus on productive data processing, working on paper, and using text editors efficiently.
+
+
+**Summary:** 📸 Planning to incorporate daily photographs into journal entries, focusing on personal captures for reflection. Considering renting a wide-angle lens for weekend photography. Reflecting on the need to use a D4S camera more actively, exploring the potential of voice-to-text for journaling, and contemplating building a computer to run large language models. Expressing gratitude for personal growth, overcoming challenges in 2023, and looking forward to future opportunities.
+
+**Action Items:**
+1. 📸 Integrate daily photographs into journal entries for a more visual and reflective experience.
+2. 📷 Rent a wide-angle lens from Profoto Supply for weekend photography.
+3. 📷 Regularly use the D4S camera, focusing on capturing and editing pictures for personal growth.
+4. 🗣️ Experiment with voice-to-text for journaling and utilize voice apps for capturing thoughts.
+5. 💻 Explore building a computer to run large language models (LLMs) with sufficient RAM and processing power.
+6. 📚 Research querying Obsidian notes as a database for efficient information retrieval.
+7. 📝 Dedicate time to reading and refining the resume and focus on structured topic-focused speech-to-text notes for book projects.
+8. 🏡 Continue working on personal development, including a clean and organized living space, calendar, and tasks.
+9. 📖 Investigate journaling prompts and instructions to enhance the quality and content of journal entries.
+10. 🙏 Practice gratitude journaling, expressing thanks for personal achievements, opportunities, and positive aspects of life.
+11. 🎉 Celebrate personal growth, overcoming challenges in 2023, and maintain a positive outlook for the future career-wise.
+
+
+
+
+
+
+🌅 Woke up at 7:30 AM today. Still employed, got web pages to edit, and videos to make—specifically, instructional ones with Microsoft Teams. 📹 Researching self-hosted options and Microsoft Outlook. 🖥️ Planning to rebuild the umbral node today as it seems faulty.
+
+📆 Yesterday, edited WIC pages, worked on data projects, and organized iCloud backups. Need SSD enclosures, chores await, and data cleanup on Mac devices. 🚶‍♂️ Took a walk, visited K-Steady Gogi, added blue banners, and chilled at Grandma's Secret. 🍹 Limited alcohol to two drinks, emphasizing responsibility.
+
+💤 Fell asleep setting up things around 1:32 AM. 🛌 Today's goals: rest a bit, ensure a solid backup of files, set up an umbral on the lever computer, and rewrite the resume. 📑 Focusing on a one-page resume highlighting the last five years of experience. Planning to craft a portfolio reel emphasizing work aspects.
+
+📚 Reflecting on the gratitude journal, acknowledging personal growth, and overcoming challenges in 2023. 🙏 Ready to tackle the day, balancing personal and professional development.
+
+
+📝 Considering a work-specific portfolio for tech projects. 🖥️ Aiming for a concise 30-second video on my website featuring resume, cover letter, and LinkedIn link. 🎥 Planning to enhance auto-applier for A/B testing different resumes.
+
+💼 Reflecting on job search efforts, exploring structured job application strategies. 🤔 Contract ending, exploring new business avenues. 💰 Navigating unemployment, focusing on creative sprint for wphoto.co. 📸 Preparing portfolio photos and a one-page wedding portfolio on wphoto.co.
+
+🌐 Managing domains, considering billy.photo, wmp.app, and business categories. 🛠️ Rebuilding w.photo for professional photography, w.mp for work portfolio, billy.photo for personal brand. 🌐 Exploring home automation, contemplating smart features and being conscious of data usage. 🏠 Considering a white noise machine and working on paper alongside digital notes.
+
+📱 Setting up home kit for lights and device charging automation. 🤖 Considering additional smart features like a camera or temperature sensor. 📝 Conscious of data privacy and streamlining information. 🗒️ Focusing on generating text, considering Chuck EPD for assistance in journal building.
+
+
+📸 Considering adding daily photos to my journal and notes app for a more focused and artistic approach. 📷 Exploring a wide-angle lens rental for an immediate project, aiming to enhance my photography skills. 📚 Reflecting on using large language models, pondering the setup of a powerful computer for efficient work.
+
+💻 Interested in using language models to query Obsidian notes as a database, exploring the potential of such a system. 🤔 Contemplating the importance of a clean and organized life, from a neat apartment to streamlined digital data. 📓 Embracing gratitude journaling and acknowledging the positive aspects of life, from technology to personal growth.
+
+🎯 Focusing on personal development, acknowledging the need for a job, self-care, and maintaining a clean lifestyle. 🤝 Grateful for past experiences, expressing gratitude for opportunities and personal growth. 🚀 Aiming for a productive and focused future, embracing challenges with resilience and appreciation.
+
+
+
+
+
+
+——
+
+Today is Friday. It's 7 39 in the morning.  It's January 26th.  2024.  It's 7 30 in the morning and I'm just getting up.  I still have my job.  I have web pages to edit.  Today I have videos to make. I need to make instructional videos on...  I need to make instructional videos with Microsoft Teams.  I need to research a bit about...  self-hosted options that I haven't checked out yet.  Microsoft Outlook.  Today I would like to...  I need to research a little bit about...  [silence]  Today I'd like to rebuild the umbral node because I think that is the drive that does not work.  I think I'll try and put that on the...  Yesterday the things that I did...  leave a mini PC.  Yesterday was a good day.  I woke up early. Around 6 6 30 I think.  I did not meet with Melissa because she was busy with something else.  I worked on editing...  WIC pages.  I worked on a lot of data projects here. I worked on...  getting backups of my iCloud documents and data onto a backup hard drive.  I've been working on setting up a folder of documents and data to one hard drive so that...  things are sorted out and that I have the right data in one spot.  I need SSD hard drive enclosures.  I need two of them for the two drives that I have.  I need to clean the house today.  I need to do a couple chores as jobs.  I'd like to clear the data on the Mac Pro, on the MacBook Pro, and on the MacBook Air.  I have cleared a lot of data off of the Mac Pro.  I will continue this process on the MacBook Air and in iCloud.  Then I hope to go through those documents and transfer back over a catalog that is the most  important, not the total archive.  I set up my laptop there and I worked on the WIC pages.  Yesterday I packed my laptop in a bag and I walked up to K-Steady Gogi.  I worked on navigation and links and I worked on adding blue banners.  I finished K-Steady.  I walked home.  I worked here at my house for a little while.  I ate dinner last night and I went on a short walk.  I like walking up the street.  I walked up 23rd.  Then I walked over to Grandma's Secret.  I like hanging out with my neighbor.  I walked up 23rd.  Then I...  I went in, I sat down, and I got two drinks.  I had a good time hanging out.  Got to sit with Devin for a while  and make some jokes and talk for a bit.  It was cool.  Then I walked over to Grandma's Secret.  [silence]  and move around a little bit.  It was good for me to get out and talk with some people  I should try and watch how much I drink alcohol.  I'm just responsible.  I don't really have more than two drinks a night ever.  I don't have more than two drinks nowadays, but...  But yeah, having two drinks is still a lot.  It could still be enough to be calories that make me get fat  or that pull away from my lean gains.  It could still be significant.  [silence]  [silence]  [silence]  [silence]  [silence]  [silence]  (sighs)  I set some things up here at the house.  Then I started to fall asleep. I went to bed.  I finished the day I came home.  Around 1.32 a.m.  I'm just getting up and I feel well.  computer maintenance task.  I want to make sure I have a  Today, what are my goals?  Maybe I'll try and rest for a little while.  finish a  I want to  solid backup of files by the end of today.  backup of Pro and MacBook Air  I'd like to make sure I have a  I want to set up an umbral on  the lever computer.  by the end of the day.  cleaned up and well managed  go to a coffee shop that I've been to  A new umbral.  I want to rewrite my resume.  I want to do a session on  rewriting my resume, even if it's like this  where I just read my resume  out loud  and come up with some ideas  I want to  I want to  a little bit.  go on a walk.  and the portfolio  the resume, the cover letter,  I'll count that as a win today.  and voice transcribed.  I need it to be more  documentation that I have on LinkedIn.  it to be accurate to  the goals and accomplishments that I've had.  And  project management experience, but I need  I need to work on  expressive of my technical  truthful and more clear. I need it to be  to be expressive of my technical project management experience, but I need it to be accurate to  the goals and accomplishments that I've had. And I have a long jump such list of, and not  the weird ones that I have yet to seem to show any benefit to me. I'm going to make a  one page resume instead of a two page resume, and I'm going to focus on the program the last  five years. I'm from Airbnb till now, and I'm going to try and reframe the experiences I've  had into those jobs. One page is easier to write than the others, I'll just try to take the best  accomplishments of my other resumes and put them on the same page and filter them down into working  for Oregon, working for Outform, working for Apple, working for Nike, working for Airbnb.  Working for 15.5 I guess, fill the employment gaps, so Airbnb 15.5. No, maybe I should switch it around,  you know. Airbnb, Nike 15.5, Outform, the state of Oregon, Airbnb, Nike, Apple,  15.5, Outform, the state of Oregon. A lot of jobs in just a couple years, I'll try and be  true about it, but I want to get Nike, Apple, and Airbnb on my resume. 15.5 Health and Human Services  should go on there too. I'm certainly cutting all the local Okie-Doke businesses, and all of  their project management stuff are going to be filtered into goals at Outform, probably.  If it's some marketing task from 10 years ago, I guarantee it's something I did at Outform now,  along with like AI or 360 image editing stuff way back. I'm doing that at Outform as a tactical  project manager. And yeah, I think that kind of mixed creative resume will be beneficial to me.  Then once I get the resume, I get cover letter to match that. And once I do that, I need a quick  update to a portfolio reel that I can show people. I'd like it to focus on some work aspects. I have  some pictures of my time at some of those companies.  I can also take some of their media and match it together. And I can  build a specific W-photo photograph portfolio like I worked on. 
+
+
+I should also have a work-specific  portfolio of tech projects, screenshots, video clips of campaigns that I've worked on. And that's what  should build my primary resume portfolio. I'd like to have this be a 30-second video, which makes it  very easy and short to make. I'd like this to be on my website. On my website, I want there to be a  page with my resume, a cover letter, my work portfolio, and the link to my LinkedIn page.  I'll try to rebuild the Billy Newman photo CV page or perhaps a new wmp.app CV page. I'd like to use  wmp.app as William Newman's portfolio for William Newman's resume. I have this auto-applier working,  so I'd like to set it up where the auto-applier is using a couple different LinkedIn account setups  where the resume is changed out to a different one and the cover letter documentation is changed out  with different answers. I think that this might be a good way to A/B test whether one resume is better  than another after sending it to a thousand people. Generally, I can conclude that there is very little  interest in the vague resume that I have currently. I have much more interview response from my  previous resume that was much easier to read. I will take the advice of adding more specific  technical information and adding a larger word count and understanding that a lot of resumes  are machine-read where certain text keywords are algorithmically identified. But all of that being  said, my previous resume seems to provide me better outcomes than the current one. I am going to work  on this and I want to try and get a more functional resume to get better interviews with better  companies. I remember this from previously that if I just have a better written resume that I sent out,  that is a ticket to at least the interview with a good job. So that's interesting.  I'll try and continue.  My work search efforts there, I'm looking at other people that spend a lot of very structured  time applying and studying for work that they were applying to. That's an interesting approach  that I should consider more thoughtfully of applying to very specifically set some jobs  that I am most career-oriented toward and then trying to work offers from those things. Maybe  it's not a good idea to just get random assignments to web jobs. I know that my contract is ending on  Wednesday. I just got one of my last paychecks while I'm working there. I'll get one more paycheck in  February that will help me get through and maybe I'll get done employment in February. Oh, that's  a little unnerving to me. But I feel also pretty steady. I'm happy that I have a little bit of  savings, a couple months worth of rent. But I need to pay a lot of it just to cover my utilities and  my rent.  I'll look at what I'm able to make with unemployment, but I feel it is a good year to be working and  involved and engaged. I want to be involved and engaged no matter what. I know I have a hard time  with the unemployment process, but I'm hopeful that I can be in a productive swing and do a creative  sprint during that time where I can treat it like a job for wphoto.co and I can build up a business  account, try and work on practicing sales leads for that as opposed to just sales leads to try and get  my resume in front of people to interview. I should try and get a sales lead engine working for my  photography business. I need to get some portfolio photos ready for my photography business and I need  to get a landing page of information ready so that it is clear to me what it is I am putting forward.  I need to have a one page wedding portfolio website very soon. This can be wphoto.co. This is also going to be a  one page set of photos and links on billinginphoto.com that is then deep linked and masked to wphoto.co.  If you are not invested in trying to build an entire new website, you need to spend time learning about  masked forward domains. You've tried to create a masked and forwarded domain with billy.photo, but the forward  works but it shows up without a security certificate so I need to do more work to complete that connection  between Bluehost and Maincheap and I need to get the billy.photo domain managed and up and running.  I also need to manage the w and b.app domain so that it is managed and up and running. I also need to prune others  that have Christians and scholarships while working on GoDaddy. I need that to shift to Maincheap or be  discontinued altogether so that it is w and b.app for such Christians and scholarship or some other  short domain or short subdomain for the future.  Like billy.photo.com/kcms.  wmp.app/christians.  Which of these domain names I should be working on the hardest? I know that I should be working on Billy.photo  so that I have that content ready and I should be working on the editing of content so I have the option to make  any of the others that don't have the portfolio content to make billy.photo.com or wmp.app.  Interesting. I need to rebuild my business categories. What does that mean?  I need w.photo to be my professional photo business. I need w.mp to be my work portfolio. I need billy.photo to be my  personal brand. I need billy.photo.com to be my continuing personal brand. That is the root website to most of the  other websites. I've done a website rollover before from billynewman.net to billynewmanphoto.com. I think overall  that was a good choice so I don't really want to reorder billynewman.net. So I think I should keep billynewmanphoto.com  and I should keep that as a root of the domain work that I have.  Trying to get a little deal going here.  [Music]  To use this feature, please make sure your app is running and can access the internet.  That's all of the questions here. Seems like it should be. I'm trying to pull out my iPhone to get it to connect to  some little speaker. There you go. Now I'm trying to get a crack on the fireplace.  The warm comforts of having a white noise machine just kind of like crackling sounds. I'm trying to think of setting up a  home pod or setting up a home kit device to control my lights and maybe some other smart feature that I can get to work here.  Probably would be anything other than just lights and device charging or something like that. I don't know what else I could automate here.  Maybe I could get a camera or a temperature sensor.  I'm trying to get one from the basement. But I don't care how hot it is. It's also productive. It's not receiving data that I don't even want to see.  I'm trying to be a little more conscious about that and looking at the types of data that ends up helping me or not helping me.  The word on the computer is good, but it's also clarifying working it out on paper. And I need to work on paper and working in this text editor.  I need to make so much text that it's just absurd for me to process. 30 minutes of talking on my phone is definitely enough words. I talked for an hour and a half and made like 10,000 words yesterday.  It's going to be a lot for me to read and it's going to be difficult for me to summarize and paragraph and edit through. So I know that there's things that Chuck EPD could do a bit of work for me, but also as it is, it's not easy to have the time to build out a journal like this.  
+
+I want to start adding in photos too. I want to add in my daily photographs into my notes app.  And my journal entry for some of the things I do. So I want to try and photograph for journal.  That's when I think I've done like some of my best photo journal artwork. So I'm trying to take photos of personal stuff that I wouldn't post because it'll be for my journal, and then I can still post things that I take through the day for that purpose.  But it'll I think refocus on what I'm doing to be for the journal, instead of.  I want to try and get a wide angle lens. I think today's Friday would be fun to put in a rental for a wide angle at Profoto Supply and ride over and pick it up and go to a coffee shop.  Kind of immediate project.  Then I can shoot around with a wide angle around the neighborhood this weekend.  I'm having a D4S back, and I want to have the full feature camera.  I can tell that this body's been used pretty hard.  And there's a couple things locked around on it but as it is for as much as I'm using the camera.  The photos that it has presented aren't steep enough for me to not want to use it. So I think I should be focused on trying to use the camera more, and actually focus on trying to get myself in the flow of taking and editing some pictures on the computer more.  And then as the writing goes with the writing I should try and capture the thoughts and the text through this voice app and then through voice transcription and then I need to bring it into a text editor, and I need to spend some equal time going through and parsing  those pictures along with the use of clever couple chat GPT journal prompts that can help me clean up and paragraph and synthesize the important ideas and sentences.  I can save time and a lot to what I'm doing but I'd like to edit some of those notes and build out like a second draft with some daily pictures and some edited text.  I think what I can do with this text overall too it's a good body of text.  I'm interested in this from my past experience I'm interested in that too, how to have Obama query your obsidian notes as a database. I think that's a very interesting idea if you have your knowledge base and your notes and then you can query it like a search and receive  information back with an LLM I think that's very interesting and I'd like to try that out.  I'm interested in trying to build a computer to run large language models, I think that is something I would like.  I understand they need a lot of RAM, and also a lot of processor power.  I'm not sure how well they'll run on older machines but I'm interested in trying to set up a computer, probably Mac Pro or another significant gaming computer from 2013 2014 where I can fill it up with rain.  I'd like to try and get like 64 gigs of RAM, maybe more, and I'd like to see how a an LLM works as a process area with 64 gigs of RAM.  I'd like to have a local LLM running with Obama on Linux, and have that be a computer that I can access on the network.  I'd like to send my own LLM chats to this is all like a fun interest and it can really get like a lot of that work all accomplished without any expense to myself just by going to chat GBT or co pilot, or  one of the other  tools that are going to be in the operating system now.  I'm also thinking like a lot of the talking stuff that I'm doing is good, but it's also either  not focused enough work like I should spend this time rereading my resume, so that I get written resume content of my time, or I should spend my time focused on talking to an outline of a topic, so that I can get text information about a book that I'd like to put together,  and then I can write out text for a few hours of speech to text notes on a certain topic I want a book to be built from and then I can take those notes and distill that down into the first draft of a book document that I build and put together and put up on Amazon.  And I think it's like a great way to do some publishing stuff in a pretty fast way that has an easy structure.  I'm not talking about how easy it is, but I'm also not yet good at getting the productivity to deliver itself.  Yes there's chat GPT. Yes, I have several laptops and several hard drives and several home networking options.  Other than that I don't have a clear network backup solution function, I don't have a clean laptop.  I don't have chat GPT prompts functioning effectively for me.  I don't have enough automation use in place.  I don't have a clean apartment, I don't have pictures on the wall.  I don't have a clean car.  I'd like to continue the working on myself system, and I think that these elements are part of it, for sure.  I think that working on myself is going to include having a job having a haircut, having a clean apartment, having a clean car,  having clean data, having a clean organization of my calendar to time and my tasks through the day and the way that I make notes.  And I think making notes is important and making like a good journal is definitely important for me right now.  I think I should get better and find prompts or find instructions on how to journal and what to be journaling about.  I should be journaling about gratitude, you know gratitude journaling in the morning.  I'm grateful for my apartment. I'm grateful for my Christmas lights. I'm grateful that the ice has melted.  I'm grateful that I have these cool Mac computers to be working with anyway.  I'm grateful that I've had this great job. I'm grateful that it's been work from home.  I'm grateful that I've worked with Melissa. I'm grateful that I had my job last year in California at Alform.  I'm grateful that I got a lot of technology exposure there. I'm grateful that I got to try out in California.  I'm grateful. I'm trying to find the right place to say it. I'm grateful that I'm building myself, that I am looking at myself,  and that I'm the person that's making choices about where I'll go. I'm grateful for that.  I'm grateful that it's been a year. I'm grateful that I've finished the hard year.  I hope, you know, it seems like it always gets harder and people sort of take it with a stiff lip and lightly.  I'm grateful that I'm through 2023 and that I am out of the relationship with Marina and that I had time to try and reassemble and heal.  And I'm grateful that I'll have opportunity in the future. That it's going to be good for me.  I'm grateful that I still have my hair. But I'm not going bald. I'm grateful that I'm getting myself in shape.  I'm grateful that I'm eating well. I'm grateful that I haven't had to worry about money directly.  It's just like, is there enough dollars today? I haven't had that worry in a while.  And I'm really appreciative of that type of stress relief that it is.  I really need to have a good career level job. I'm a smart guy. I'm a good guy. I've got things well figured out for myself.  I should have good documentation of this and a good portfolio. And if I'm working well and cleverly.
+
+
+
+——-

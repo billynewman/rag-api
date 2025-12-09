@@ -1,0 +1,5 @@
+Title: Explore Nix development environmentsCreated: 2024-12-12 9:23:09 PMModified: 2024-12-13 6:17:05 PM--------------------------------------------------Explore Nix development environments
+￼
+
+
+https://davi.sh/til/nix/nix-macos-setup/ 

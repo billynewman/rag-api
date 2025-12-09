@@ -1,0 +1,257 @@
+Title: 1/27/2024Created: 2024-01-27 8:55:50 AMModified: 2025-01-05 3:41:47 PM--------------------------------------------------1/27/2024
+
+Today is Sat, Jan 27
+
+🏖 The Weather Will Be
+🌤The weather is currently: 52.304°F
+🔥High: 59.612°F
+❄️Low:  44.222°F
+
+📅 Today's Calendar
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+walk 
+New test event with Billy Newman Photo 
+Coffee House Office Hours
+Journal Write
+lunch break
+Errands / ToDo / Tasks
+Outside Time
+Get whipping cream
+Ribeye Dinner 
+Night Out
+Bed Time @ 6:45 AM
+7:00 AM
+7:30 AM
+7:50 AM
+8:00 AM
+8:20 
+
+
+Today's Tasks
+📈Due Today:
+Rebuild umbrel @ 12:00 AM
+TP-Link Tapo Matter Supported Smart Plug Mini, Compact Design, 15A/1800W Max, Super Easy Setup, Works with Apple Home, Alexa & G @ 9:00 AM
+Edit video from iPhone in final cut process  4 k workflow @ 10:35 AM
+Open a New Private Browser Tab @ 11:00 AM
+Go on walk to Japanese garden @ 11:30 AM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Order sweat block
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Buy supplements
+HHS build homepage
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+Download a shell app for Shortcuts
+Tissue recovery - trigger point massage
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Read the war of art
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+1 Image
+Whisper waas
+Get steak
+Pi hole configure
+Buy NDR7506 headphone muff
+Morning page Jan 2 2024
+Auto Pay Verizon ~ $136.00
+Snap raid hdd
+Don’t get distracted
+CITI COSTCO CARD Payment Due Date
+Eat dinner
+Check relax with rain
+Edit voice notes
+Clear Mac book air files
+——
+
+
+
+Structured and Clear Outline
+
+1. Early Morning Setup and Context
+a. Time and date: January 27th, 9:00 AM.
+b. Mentions possible mental fatigue or confusion due to long working hours.
+c. Has been working for 12 hours straight on computers.
+2. Computer Configuration Attempts
+a. Installed multiple computer programs.
+b. Feels unsatisfied with progress despite effort.
+c. Focuses on configuring systems, troubleshooting issues.
+3. Operating System Challenges
+a. Struggled with installing new operating systems.
+b. Attempted to configure "on-roll" and "Start 9."
+c. Observes poor performance using Linux distributions on low-powered computers.
+4. Plans for Nix OS Installation
+a. Exploring Nix OS for installation on a mini PC.
+b. Interested in setting up a home lab for productivity.
+c. Focuses on optimizing performance despite hardware limitations.
+5. Home Automation Ideas
+a. Plans to create a home lab with MATTER for smart home automation.
+b. Interested in using smart switches for lights in various rooms.
+c. Wants to set up shortcuts and automations to streamline routines.
+6. Hardware Upgrade Considerations
+a. Sent an inquiry for a 24-inch Dell UltraSharp monitor under $100.
+b. Envisions adding it to the setup for improved multitasking.
+c. Focuses on window management and multitasking enhancements.
+7. Testing and Experimentation Goals
+a. Aims to test Nix OS on the mini PC.
+b. Hopes to scale the setup if initial testing is successful.
+c. Prefers Debian for stability over Arch Linux.
+8. Broader Reflections on Technology and Productivity
+a. Recognizes limitations of low-powered devices but remains hopeful.
+b. Seeks efficient ways to maximize hardware use for continuous productivity.
+c. Enjoys experimenting with systems but feels time pressure.
+9. Shift in Focus and Upcoming Plans
+a. Mentions looming job layoff, contributing to stress and urgency.
+b. Plans to transition focus from computers to outdoor activities.
+c. Balances tech projects with personal well-being and future adjustments.
+10. Closing Thoughts and Immediate Actions
+a. Acknowledges tiredness but continues working.
+b. Plans to revisit and document progress later.
+c. Leaves tasks open-ended, maintaining focus on exploration and problem-solving.
+
+
+
+
+Summary: 📝 I started my day early at 9 AM, feeling tired after working for 12 hours straight on computer configurations. 💡 I installed several programs but struggled to make progress, leaving me unsatisfied with the results. 🌟 My main focus has been troubleshooting operating system installations like "on-roll" and "Start 9." 🔧 I'm currently testing Nix OS on a mini PC, aiming to optimize performance for my home lab setup. 🏠 I plan to set up home automation using MATTER for smart switches and automated controls around the house. 🖥️ I reached out about purchasing a 24-inch Dell UltraSharp monitor to improve multitasking and efficiency. ⚙️ My goal is to stabilize Nix OS and evaluate Debian for long-term use, as it's more reliable than Arch Linux. 🛠️ I’m experimenting with ways to make underpowered devices productive despite their limitations. 🌿 With a possible job layoff ahead, I’m considering shifting focus to outdoor activities and future planning. 🕰️ Despite being exhausted, I’m motivated to continue learning, experimenting, and documenting my progress.
+Action Items: 1 📅 Confirm date and time for project deadlines. 2 🔍 Review progress on software installations and recheck configurations. 3 🛠️ Troubleshoot "on-roll" and "Start 9" issues further. 4 💻 Test Nix OS installation on the mini PC. 5 🌟 Develop a strategy to optimize performance in the home lab. 6 🔌 Research and purchase smart switches compatible with MATTER. 7 🏡 Set up automations for lights in the bedroom, living room, and other areas. 8 ⚡ Create shortcuts for home automation routines. 9 💬 Follow up with the seller about the 24-inch Dell UltraSharp monitor. 10 📦 Finalize monitor purchase and integrate it into the setup. 11 🖥️ Test window management features for improved productivity. 12 ⚙️ Evaluate Debian as a stable OS alternative to Arch Linux. 13 🔗 Compare Linux distributions for performance and compatibility. 14 🔍 Research solutions for improving performance on underpowered computers. 15 🛡️ Back up data before further OS testing. 16 🔧 Create a checklist for home lab configurations. 17 🗃️ Organize files and folders for easier access during testing. 18 🛠️ Test system stability after changes to configurations. 19 🌐 Optimize network settings for smoother operation. 20 🏗️ Build a scalable plan for expanding the home lab setup. 21 🔍 Research MATTER integration tutorials for seamless automation. 22 📚 Study documentation on Nix OS features and best practices. 23 💡 Brainstorm automations to simplify daily tasks. 24 🔎 Identify potential hardware upgrades for better performance. 25 ⚙️ Document all test results for future reference. 26 🔌 Configure smart switches for trial use. 27 🖥️ Explore additional monitor setup options if current plan falls through. 28 📋 Create a task log to track daily progress. 29 🛠️ Test automation routines for reliability. 30 📊 Analyze system performance after OS installations. 31 🔗 Connect and sync home devices for MATTER integration. 32 🛡️ Set security protocols for smart home networks. 33 🌟 Test multiple OS configurations to compare outcomes. 34 💾 Save OS images for easy restoration. 35 📞 Contact tech support or forums for troubleshooting help. 36 🛠️ Fine-tune configurations to reduce errors. 37 🔄 Restart systems regularly during tests to verify stability. 38 🏗️ Plan incremental upgrades to avoid compatibility issues. 39 🔧 Adjust BIOS settings if needed for better hardware compatibility. 40 📚 Learn command-line tools to streamline installations. 41 🖥️ Optimize monitor settings for multitasking. 42 🔍 Research additional automation tools for expanded features. 43 🌐 Test network speed and resolve connectivity issues. 44 🔧 Create automated backups for critical data. 45 🔌 Evaluate power usage and efficiency of devices. 46 🏠 Expand home automation tests to other rooms. 47 🔗 Connect Nix OS with existing systems to test compatibility. 48 🗃️ Organize cables and workspaces for a clean setup. 49 🛠️ Test different Linux distros to identify the best fit. 50 📝 Write and review progress updates regularly to stay on track.
+
+
+
+
+
+
+
+Revised and Structured Outline
+🌅 Early Start and Context
+Began work early at 9 AM after a long 12-hour stretch focused on computer configurations.
+Acknowledges fatigue but remains driven to make progress on technical setups.
+Reflects on mental exhaustion and staying motivated despite challenges.
+💻 Computer Setup and Software Issues
+Installed several programs but faced setbacks and incomplete tasks.
+Focused on configuring "on-roll" and "Start 9" without full success.
+Struggled with low-powered devices and performance issues.
+🖥️ Nix OS Exploration and Goals
+Focused on installing Nix OS on a mini PC to test its potential.
+Aims to optimize underpowered hardware for home lab productivity.
+Plans to use Nix OS as an experimental setup to evaluate its efficiency.
+🏠 Smart Home Automation Plans
+Envisions building a home automation system using MATTER.
+Plans to integrate smart switches for lights and create automation routines.
+Explores ideas for enhancing convenience through shortcuts and automations.
+🛒 Hardware Upgrade Considerations
+Inquired about a 24-inch Dell UltraSharp monitor under $100 to improve workspace.
+Plans to add a second monitor for multitasking and better productivity.
+Focuses on enhancing usability with window management tools.
+🔧 Testing, Experimentation, and OS Evaluation
+Testing Nix OS setup and exploring Debian for better long-term stability.
+Prefers Debian for reliability over Arch Linux but keeps options open.
+Evaluates multiple configurations to find the best OS fit.
+⚙️ Improving Device Productivity
+Seeks to maximize the usefulness of low-powered devices.
+Focuses on continuous productivity by optimizing performance.
+Embraces experimentation while managing time constraints.
+🌿 Shifting Focus and Future Adjustments
+Reflects on a potential job layoff and its impact on priorities.
+Plans to transition to outdoor activities and broader planning.
+Balances technical projects with personal well-being.
+📝 Progress Tracking and Documentation
+Continues documenting progress and refining plans for improvements.
+Leaves tasks open-ended, maintaining flexibility in exploration.
+Stays committed to testing and learning despite exhaustion.
+🚀 Action-Oriented Goals
+Creates clear steps to troubleshoot issues, test configurations, and optimize setups.
+Focuses on expanding home automation, improving multitasking, and enhancing usability.
+Develops long-term strategies for productivity and system efficiency.
+
+
+
+
+
+
+Morning Reflections and Tech Troubleshooting
+Hey, what's going on? It's January 27th at 8:36 in the morning—or at least I think that's the right date. I might be losing it a little bit. My computer says it's the 27th, and it's Saturday, so we'll roll with that. It's early, just after 9 a.m., and I haven't been standing here for the past 12 hours working on computer stuff. Or maybe I have?
+I've installed a couple of things on my computer, but honestly, I don't feel like I've made enough progress. Right now, I'm at my desk surrounded by a couple of computers, just poking away at them. The lack of sleep is catching up to me. I really should have turned in earlier, but I wanted to make some progress and see if I could get this computer to accept a new operating system.
+Troubles with Nix OS and On-Roll
+So far, I haven't had much luck. I couldn’t get On-Roll to work, and Start 9 didn’t cooperate either. I might revisit the older On-Roll setup since it seems a little easier to manage. Running On-Roll from a Linux distribution on such an underpowered computer isn’t ideal, but I’m still experimenting. That’s pretty much what’s been on my mind for the past couple of days—just trying to figure this stuff out.
+Right now, I’m exploring Nix OS. It’s intriguing, and I’d like to install it on this mini PC I have. The goal is to create a productive home lab setup. I want to organize these computers so they’re doing something useful all the time instead of just sitting there underpowered and underutilized.
+Building a Smart Home Setup
+One of my plans is to integrate MATTER into my home network. I’d like everything to be local—no cloud dependencies. I’m thinking about getting smart switches to control my Christmas lights and lamps in the bedroom, living room, and other areas. Automations and shortcuts could make life a little easier, especially with different modes for different needs.
+Hardware Upgrades and Multitasking
+This morning, I sent an email about a 24-inch Dell UltraSharp monitor someone was selling for less than $100. If I can get my hands on it, it’ll go right next to my current monitor. It’s funny how much of this process revolves around figuring out the right window tabbing setup. It seems simple, but it’s actually pretty interesting.
+I’ve been testing Nix OS, and if I can get the image working, I might try it out on some other machines. That said, I’m wary of getting too deep into Arch Linux. I’d rather stick with Debian since it’s more stable, which feels like a safer choice given my goals.
+Switching Gears and Looking Ahead
+Despite all the fun I’ve had tinkering, I know I need to step away from the computer soon and focus on outdoor activities. With a potential layoff looming this week, my mind has been spinning a bit, but it’s been good to keep busy.
+I’ll check back later with updates, but for now, I’m still poking around with a few screens open, trying to get things to work. I’m exhausted, but it’s been fun figuring this stuff out. Time to take a break and recharge before diving back in.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-
+
+Hey there, January 27th, 8:36 AM. 📅 Got a bit lost in time, but it's Saturday morning, 9 AM. Been at my desk, multitasking on a few computers. 😴 Installed some software, feeling tired. Should've slept more. Trying to get a new OS on this computer, but On-Roll and Start 9 aren't cooperating. Old On-Roll might work better. Gotta figure it out in the next few days. Currently exploring Nix OS. 🤔
+
+Planning a productive home lab setup, but these PCs are underpowered. Hoping for a MATTER-based home kit. Smart switches for Christmas lights and lamps, shortcuts, and automations on my mind. 🏡💻 Sent an email about a Dell UltraSharp monitor. Interesting window tabbing feature. Testing Nix on another PC. Debian seems more stable than Arch. Gotta shift focus to outdoor activities soon. Knowing I'll be laid off this week, spinning my head into a new mode. 🔄 Time to switch gears, maybe record my thoughts later. Super tired but still poking around on a couple of screens. 💤🖥️
+
+———
+
+**Summary:** 📅 It's January 27th, 9 AM, but time feels elusive. Working on computer installations, aiming for a stable operating system. Exploring Nix OS and planning a home lab setup with MATTER for smart switches and automations.
+
+**Action Items:**
+1. 🖥️ Explore Nix OS for mini PC.
+2. 📧 Email about a Dell UltraSharp monitor.
+3. 🏡 Set up smart switches for Christmas lights.
+4. 🧑‍💻 Test Nix on another PC, prefer Debian over Arch.
+5. 🌳 Shift focus to outdoor activities, knowing layoffs are imminent.
+
+——
+
+
+Hey, what's going on? It is January 27th at 836 in the morning. I think that's the right date.  I might be going crazy. Well, this says it's the 27th, see it says it's Saturday. It's early in the morning. It's 9 a.m.  I haven't been standing here for the last 12 hours working on computer stuff. Is that what I say? I've installed a couple of computer things.  I haven't been able to get enough done. I'm standing at my desk of a couple of different computers here and I'm just kind of poking away.  And I've been getting myself tired too. I really should have slept more. I was thinking about turning it in soon, but I was also trying to make some progress.  See if I could get this computer to accept a new operating system. I wasn't able to get the on-roll working and I wasn't really able to get the Start 9 to work with it either.  So I might be able to do that old on-roll. It seems like that's easier. Running on-roll from a Linux distribution on just some underpowered computer just doesn't work very good.  So anyway, that's kind of what I think about that. But that's what I'm trying to figure out for the next couple of days. Right now I'm trying to figure out this Nix OS operating system.  It's interesting. I would install it on this little mini PC if I could.  I'm going to try to figure out a good home lab plan like I'm talking about. How to get these PCs laid out so that they're doing something productive all the time that they're plugged in.  They're just so underpowered it's hard to get them to work well. But I'm hopeful that I can have a home kit set up with MATTER so that it's all local on the network.  I'm going to get some smart switches to turn on and off my Christmas lights around the house, in the bedroom, living room, and others I'll put up with lamps.  And I want a couple shortcuts and automations.  That benefit me in different modes.  Trying to figure out what I'm doing this morning. Working right now on Nix.  I put out a call, an email to a guy with a 24 inch monitor.  A Dell UltraSharp.  Less than 100 bucks.  Throw it in here next to mine.  Interesting, you know.  It's like, what is it that's putting that thing?  It's all about like this window tabbing sort of thing. That's interesting. Okay.  I appreciate it.  This is the easy one to use.  Seems nice.  Yeah, I like it. It's been cool working with this one.  I'm hoping that I can get Nix running up on this one just as a test.  And if I get the image working, then maybe I can try it out on some other things. But I don't want to get stuck in an arch. I'd rather be in Debian.  I think it'd be way more stable for me to do that.  I'm concerned about that.  I'm not concerned.  I need to drop most of this computer stuff. I need to switch over to outdoor stuff. I know I'm getting laid off this week.  I think it's like my head's kind of spinning and going into this kind of mode.  Think about.  It's kind of fun. It's fun working on some stuff.  I'm going to go for now and then I'll try and record some of this stuff later. But yeah, I'm super tired.  So now I'm still just trying to work. Also, trying to poke around. I got a couple of screens open right now.

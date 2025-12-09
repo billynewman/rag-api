@@ -1,0 +1,2 @@
+Title: USB 3 Speed Limitations with HDDsCreated: 2025-04-24 1:11:34 PMModified: 2025-04-24 1:11:34 PM--------------------------------------------------USB 3 Speed Limitations with HDDs  
+Despite USB 3’s theoretical 5Gbps bandwidth, mechanical hard drives (7200 RPM) bottleneck write speeds at ~100MB/s. The speaker contrasts this with SSDs and future Thunderbolt 3/USB-C interfaces, noting current setups fail to leverage full interface potential. #Date: 2025-04-25 #Priority: Medium #hardware #tech #performance 

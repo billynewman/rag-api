@@ -1,0 +1,21 @@
+Title: Blog add onCreated: 2021-08-31 10:45:57 AMModified: 2021-08-31 11:00:47 AM--------------------------------------------------Blog add on 
+
+Mac utilities
+
+Gemini II is a duplicate removal app that I used on my MacBook. The app Gemini will scan through your local hard drive, or an external drive. The app will find duplicate name files, and duplicate files with different file names. It will also find images that are reduced files. Consider a raw file and a low resolution JPEG file. The Gemini Scan will detect the two files and show them to you with the option to categorize them. This utility has been useful for me to find and remove duplicate photo files that I do not intend to archive. I have been able to save hours cleaning up my photo library by using this tool.
+
+
+Black magic raw speed test
+The black magic rock speed test app on my Mac is a good hard to drive speed test. Are use this at times to test the upload and download speed or read and write time on an external disk Drive. This app is built by black magic. The app shows the video format standards that will work functionally with the current read right test time. 
+
+Daisy desk is a hard drive visualization tool. 
+This Mac utility allows a user to see what is taking up space on a disk Drive. The app uses colorful circular pie chart graphs with layers to represent the files and their sizes on the disk Drive. The app can scan your local disk, or scan a external drive. Are use this utility often. It is very useful to find temporary files or cash files that I want to delete after a large video project.
+
+The paste app is a utility than I use daily. With a command VI am able to pull up a history of items that have been copied to my clipboard. Instead of just the last item copied to the clipboard or cut to the clipboard, I can now see a history or a specific file of common standard texts that I would like to paste regularly. I use this utility while I am working on my website. I have standard texts available for common Lee written links to other sites.
+
+Sublime text is a text editing program that is similar to the built-in Mac app text added. Sublime text is a very functional text editing program, I like other programs and applications for writing and creative writing. There are other utilities that I think I better for organizing paragraphs and drafts of text. However for editing code or editing through chunks of text and I am able to work very quickly with the free text editing application sublime text. 
+
+Another application is BB edit. BB add it is a text editing and code editing application similar to sublime text. BB adit has been around for many years several decades now. The software is a premium software and therefore you have to pay a fee to buy the application. There is a free version that allows most users the common functionality at no cost. 
+
+
+

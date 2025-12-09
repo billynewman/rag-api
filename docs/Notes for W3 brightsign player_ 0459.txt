@@ -1,0 +1,11 @@
+Title: Notes for W3 brightsign player, 0459Created: 2023-02-10 4:25:29 PMModified: 2023-02-10 4:27:45 PM--------------------------------------------------Notes for W3 brightsign player, 0459
+
+LS 424 bright side media player 
+
+W3 and sensor control distance detector unit 
+
+I have plugged in the W3 brightsign player and have tested it on the in-house Bose system. The W3 player shows no LiDAR present when we do know the cable and distance detector box are working correctly. 
+
+The tech also returned the Outform distance detector from the Best Buy location. While testing that on the functioning W3 brightsign player in the wearables display, I see that the new returned distance detector does work and does show up correctly on our in-house W3 brightsign player, 0026. 
+
+. This leads me to conclude that there is an issue with the W3 brightsign player 0459 and it’s USB-C connection to the light our distance detector unit. All LiDAR distance detector units plugged into 0459W3 do not work correctly.

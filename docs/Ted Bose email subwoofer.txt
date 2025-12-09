@@ -1,0 +1,13 @@
+Title: Ted Bose email subwooferCreated: 2023-02-08 10:23:32 AMModified: 2023-02-08 10:34:40 AM--------------------------------------------------Ted Bose email subwoofer 
+
+Hello Ted, thank you for your help and writing up the instructions for me to follow for the pose display system 
+
+I have been working with the Bose display and I was trying to test the subwoofer system. I see that the subwoofer system is on for both the SB 900 and SB 600. However, the output for the subwoofer unit is low. Only some bass sound seems to come out. The on Touch Bar switch to turn off the subwoofer does work. When I click the button, the subwoofer stops, and when I click it back on the subwoofer turns on. However, the sound output of bass from the subwoofer is hardly noticeable during playback.
+
+
+To confirm yes I do see that the SB 900 typically plays if the SB 600 is not directly selected. 
+
+
+The pause, audio button, and the Bose true space demo does not function correctly. The audio continues playback after pressing the button.
+￼
+

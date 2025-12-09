@@ -1,0 +1,624 @@
+Title: 1-16-25Created: 2025-01-16 8:12:35 AMModified: 2025-01-17 11:54:43 AM--------------------------------------------------1-16-25
+
+
+
+Today is Thu, Jan 16
+
+🏖 The Weather Will Be
+🌤The weather is currently: 39.38°F
+🔥High: 42.476°F
+❄️Low:  33.422°F
+
+📅 Today's Calendar
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Read a photo book and transcribe notes
+Bills Rent electric gas parking
+complete showcase page min viable product.
+6. ✍️ Write 12 travel blogs #bnp
+2025 pass set up
+read last year morning pages. reflect. 
+
+
+
+Experience managing and leading partnerships with external companies
+
+
+Hardware
+Long-term Storage and File Conversion
+Todo Tracking and Reporting
+Autotext and Time Keeping
+Remote Workers, VPN and Home Office
+
+
+Cosmolex  
+In touch
+
+
+**Summary:**
+
+🖥️ The law firm uses a network of four Windows computers, two of which are eight years old, creating performance bottlenecks with the LEAP CRM system.  
+
+💾 LEAP, an all-in-one case management CRM with AI draft templates, operates slowly due to outdated hardware.  
+
+📂 Legacy data stored in OneDrive needs cleaning and organizing for seamless integration with Microsoft Word.  
+
+🎥 The office relies on an outdated Logitech webcam system for video conferencing, which may need replacement or reconfiguration for Zoom compatibility.  
+
+✍️ The firm continues to use WordPerfect with pre-designed templates and text expander shortcuts for legal document creation.  
+
+🔒 Cybersecurity improvements are necessary, including encryption for document scanning and evaluating the firm's SMTP server setup.  
+
+🌐 A paralegal moving to Mexico City raises questions about secure access to company data via DNS or VPN configurations.  
+
+🛠️ Recommendations are sought for replacing outdated computers while ensuring compatibility with legacy software like WordPerfect.  
+
+🖱️ IT vendors manage antivirus and Microsoft 365 integrations but must address LEAP’s performance and stability issues.  
+
+🔄 Matthew seeks advice on implementing new technology, optimizing current systems, and ensuring secure, efficient workflows.
+
+---
+
+**Action Items:**
+
+1. 🖥️ Assess the performance of the four computers and identify which need replacement.  
+2. 📊 Analyze hardware compatibility with LEAP software and other firm-specific tools.  
+3. 📁 Clean and organize OneDrive data for easier access and syncing.  
+4. 🔧 Troubleshoot LEAP’s performance issues, focusing on AI template usage.  
+5. 🖋️ Review the continued use of WordPerfect and evaluate alternatives.  
+6. 💡 Determine optimal settings for the Logitech webcam to support HD Zoom calls.  
+7. 🎥 Assess if the Logitech system should be replaced with newer video conferencing tools.  
+8. 🌐 Evaluate DNS or VPN setup for the paralegal relocating to Mexico City.  
+9. 🔒 Assess current encryption protocols for document scanning and the SMTP server.  
+10. 🔍 Research best practices for integrating text expander tools with LEAP and Microsoft 365.  
+11. 🖱️ Confirm compatibility of any new hardware purchases with legacy software like WordPerfect.  
+12. 💾 Investigate options for modernizing the firm’s CRM platform without compromising functionality.  
+13. 🖥️ Create a phased plan for replacing outdated computers.  
+14. 📊 Document specifications for recommended hardware replacements.  
+15. 🛡️ Conduct a cybersecurity audit to identify vulnerabilities.  
+16. 🔑 Evaluate the firm’s antivirus solution and ensure it covers all devices.  
+17. 🌟 Review LEAP’s AI template functionality and its impact on efficiency.  
+18. 🖥️ Confirm hardware specs for devices that will run AI-powered LEAP templates.  
+19. 📹 Test Zoom performance with the Logitech webcam in various lighting conditions.  
+20. 🌐 Configure remote access protocols for the paralegal to securely access OneDrive.  
+21. 🔍 Test LEAP’s syncing issues and collaborate with the IT vendor for solutions.  
+22. 🛠️ Plan for system upgrades to improve overall stability and performance.  
+23. 🔒 Assess encryption needs for end-to-end document scanning workflows.  
+24. 📂 Reorganize OneDrive folders to improve navigation and efficiency.  
+25. 🎥 Research cost-effective webcam upgrades if Logitech fails compatibility tests.  
+26. 🌟 Evaluate alternatives to LEAP CRM that might better fit the firm’s needs.  
+27. 🛠️ Review the firm’s reliance on pre-designed templates and improve where possible.  
+28. 📑 Analyze workflow bottlenecks caused by legacy systems.  
+29. 💡 Recommend short-term fixes for LEAP performance issues.  
+30. 🔧 Plan long-term solutions for CRM system stability.  
+31. 🖥️ Test compatibility of modern software with older hardware setups.  
+32. 📂 Review the firm's text expansion tools and ensure full functionality.  
+33. 🔒 Explore secure remote document access options for offsite employees.  
+34. 🌐 Research VPN providers that offer robust security for legal firms.  
+35. 🎥 Optimize video conferencing setup for client meetings.  
+36. 💻 Upgrade cybersecurity protocols to address evolving threats.  
+37. 🛡️ Implement multi-factor authentication across all systems.  
+38. 🔧 Ensure all software is updated to the latest secure versions.  
+39. 📑 Train staff on using modernized systems and protocols.  
+40. 📊 Monitor system performance after implementing upgrades.  
+41. 🔄 Conduct regular backups of all critical data.  
+42. 📹 Evaluate room setup for better video conferencing lighting and sound.  
+43. 💡 Create a user guide for LEAP and Microsoft 365 shortcuts.  
+44. 🔍 Regularly audit document storage and organization.  
+45. 🛠️ Ensure compliance with industry standards for data security.  
+46. 💾 Consolidate redundant data on OneDrive to free up space.  
+47. 🖥️ Set up a testing environment for future system upgrades.  
+48. 🔧 Optimize workstation layouts to improve productivity.  
+49. 🌐 Monitor remote employee access logs for security.  
+50. 📑 Plan for periodic hardware evaluations to prevent future performance issues.  
+
+
+
+
+
+
+
+
+
+
+
+I am recording number 26 right now at 7.04 p.m. on January 16 to do a slight bit of work on behalf of Matthews lawyer firm. I am recording to transcribe some of the notes and get some contacts so I can get that into text. According to the notes that I have there are a network of Windows Computers, it looks like four computers in total.
+They have a log on to a hosted platform and all in one CRM system that does case management. I believe this is called LEAP. This is a software customer relationship management system called LEAP for lawyers. It has a new set of AI draft templates that are causing it to be slow. Part of the effort is to understand that's incorrect.
+The reason that it seems to operate so is that some of the computers are around 8 years old.
+Two of the computers are around four years old. Another two are around eight, four years old. And they are using a specific type of software called Word Perfect that has some.
+Pre-designed templates and layouts for their legal documents. That is why they are using this document creation program still.
+There is a set of legacy data in OneDrive.
+In a format to be read in Microsoft Word.
+This is a catch-all CRM that is buggy. Data does not always seem to sink.
+This data needs to be cleaned and organized.
+More broadly, video conferencing is another concern at the company. There is an older Logitech webcam system for video conferencing in the conference room. This is older by about a decade, but it's probably still functional. An idea is to...
+Observe this and see what its functioning state is and if it needs to be replaced with state of the art material or if it will be functional for the time being.
+System new, like setup stable system. One of the ideas is to set up a stable system with Zoom Video as the video conferencing platform and to see if the Vodje Tech webcam system is well configured for HD, Zoom, video conferencing, and well-lit area.
+The law firm uses a set of shortcuts and proprietary text expander options to fill in certain forms and documents.
+Auto text data can move back and forth. This is used within LEAP, Microsoft 365.
+And an antivirus program are all provided by a technology vendor that works with the law firm on contract.
+Another topic that was discussed was cyber security and the upcoming idea of cyber security consideration of hardening into the future.
+Including consideration about scanning paper documents and working with an SMTP server. Is this appropriately encrypted or is there a way to get documents scanning in an end-to-end encrypted kind of environment?
+Another consideration for IT was that a LA-based paralegal wants to move further out of the country to Mexico City. The question at hand is, should there be a DNS or VPN configuration for access for this person to get a hold of internal company documents? My consideration is that if they were accessed on one drive...
+And there is no access to a local storage device. This is generally not necessary. And it can probably be done off site. This is a conclusion of all the written notes that were from the phone call that I had with Matthew a few days ago, broadly. The context of this is that Matthew called me and has an interest and having me work on behalf of his law firm on either a $1,99.
+That is part of the LEAP lawyer software program.
+The other is to make recommendations on and functional purchases of new technology devices to replace the 8 year old computer and the 4 year old computer.
+A consideration is that these still might have to run Word Perfect. And a consideration is that they don't all have to work with the AI platform. As part of LEAP, however, LEAP, if it is on the computer, is forced to upgrade to stay current and secure.
+Interesting.
+That is the information on her from Matthew at this time.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Daily Journal Analysis: Key Activities and Reflections
+Morning Routine and Early Work (4:15 AM - 8:30 AM)
+Initial wake-up at 4:15 AM a. Brief LinkedIn work session b. Sent journal-style email to self c. Returned to sleep
+Second wake-up at 5:37 AM a. Laptop writing in bed b. Heating pad use c. Final wake-up at 8:30 AM
+Job Search Activities
+Primary Focus Areas: a. Web content specialist positions b. Media specialist roles c. IT/Technology project management d. Technical project manager roles with cardboard industry focus
+Actions Taken: a. LinkedIn application submissions b. Recruiter email correspondence c. Interview with City College of Chicago d. RTR recruiter call
+Daily Outings and Productivity
+Morning Coffee Shop Session: a. Breakfast at Stepping Stone (eggs, bacon, hash browns, toast) b. Work session at Prince Coffee c. Laptop-based job applications
+Evening Activities: a. Walk at 4:48 PM b. Observed Venus and Jupiter c. Food procurement and preparation
+Technical Exploration
+Z App Investigation: a. GitHub connection established b. AI credits utilization c. Claude AI model integration analysis d. Code editor functionality exploration
+Development Tools Interest: a. Debugging tools examination b. Copilot functionality research c. Interest in Halco integration
+Business Development Considerations
+Photography Business Planning: a. Domain considerations: W photo, Fisherbilly.photo b. Business card domain evaluation c. Marketing strategy development d. Clean redirect possibilities
+Website Management Tasks
+Bio Page Updates Needed: a. Text reduction b. Dead link removal c. Wedding photography content revision d. Landing page creation requirements
+Social Evening Activities
+Grandma's Bar Visit (9:00 PM - 12:30 AM): a. Social interactions with friends b. Conversations with Sarah c. Drinks consumed: Mariahchi, Boulevard Yang d. Walk home with partial company
+Financial Planning
+Immediate Financial Priorities: a. Oregon One status check for food/medical b. Rent options evaluation ($1400/month current) c. Bill payment organization d. Money management efficiency
+Project Management Systems
+Task Organization Methods: a. Reminders app utilization b. Seven-priority system implementation c. Integration with various tools (Notion, Free Note) d. Sprint and epic planning consideration
+Future Planning and Personal Reflection
+Personal Development Areas: a. Drinking habit moderation b. Community engagement balance c. Financial responsibility d. Home organization and cleaning tasks
+*Key Themes Throughout:
+Job search intensity
+Business development aspirations
+Technical skill advancement
+Social connection maintenance
+Personal wellness considerations*
+
+
+
+
+
+
+
+
+Yes, I understand. You want me to create:
+1. A 10-sentence first-person summary using quotes and emojis to represent key themes
+2. A comprehensive list of at least 50 specific action items extracted directly from the text, categorized with emojis
+I'll proceed with creating this now.
+
+Summary:
+🌅 "I woke up at 4:15 AM, did some LinkedIn work, then went back to sleep until 5:37 AM, working on my laptop with a heating pad."
+
+💼 "I applied to jobs on LinkedIn, searching for web content specialists, media specialists, and technology project managers, especially those dealing with cardboard parts."
+
+☕ "I went to Stepping Stone for breakfast, then worked at Prince Coffee, had calls with recruiters including City College of Chicago."
+
+💻 "I explored the Z app, connected it to GitHub, and experimented with its Claude AI integration for code editing."
+
+📸 "I'm considering business names like W photo and Fisherbilly.photo for my photography business."
+
+🌟 "Matthew's trying to help me out with some IT project management contractor work at their law firm."
+
+💰 "I need to check my Oregon One status for food and medical, understand rent options, and efficiently handle bills."
+
+📱 "I'm working on reorganizing my reminders app to focus on seven priority items and daily routines."
+
+🍺 "I spent time at Grandma's bar from 9:00 PM to 12:30 AM with friends, including Sarah and Matthew."
+
+🤔 "I need to spread out my social activities through the week and be mindful of spending while managing my job transition."
+
+Action Items (from direct quotes):
+1. 🔍 "Check Oregon One status for food and medical"
+2. 💰 "Move money around efficiently to handle bills"
+3. 🏠 "Understand rent options"
+4. 📝 "Remove text from bio page"
+5. 🔗 "Remove dead links from website"
+6. 📸 "Create landing page for weddings"
+7. 📄 "Put proper material on wedding offer prices"
+8. 📱 "Create 12 blog posts using Z"
+9. 📊 "Grab notes from Asana spreadsheet"
+10. 📋 "Organize project management items spreadsheet"
+11. ⚡ "Clear/reorganize generation of daily reminders"
+12. 📅 "Create list of seven priority to-dos for the day"
+13. 🖥️ "Clean up the 27-inch computer monitor"
+14. 🔄 "Move monitor to 4K desk"
+15. 🧹 "Clean up the TV from dust"
+16. 📧 "Reply to recruiter email"
+17. 💼 "Apply for web content specialist positions"
+18. 💻 "Apply for media specialist positions"
+19. 📊 "Apply for IT technology project manager positions"
+20. 📦 "Search for technical project manager roles in cardboard industry"
+21. 🌐 "Check Instagram account for web addresses"
+22. 🎯 "Set up Billy.photos redirect"
+23. 📱 "Configure WMP.app for technology consulting business"
+24. 💼 "Develop agenda for technology consulting services"
+25. 🔍 "Edit bio page text"
+26. 🎥 "Fix wedding photography gallery issues"
+27. 💰 "Review $1400 monthly rent options"
+28. 📊 "Capitalize on gigs for additional income"
+29. 🏢 "Develop W Photo.co business strategy"
+30. 📸 "Update outdoor portfolio experiences"
+31. 🔄 "Fix typo in Building Moment Podcast link"
+32. 📧 "Update email contact to Billy@BillyNewmanPhoto"
+33. 🌐 "Review X social media presence"
+34. 📱 "Update Instagram profile"
+35. 🔍 "Verify founder title for W Photo.co"
+36. 💼 "Define W photo.co business scope"
+37. 📊 "Organize multimedia management strategy"
+38. 💾 "Develop digital asset production plan"
+39. 📱 "Connect Z app to GitHub"
+40. 🔍 "Explore Z AI credits usage"
+41. 💻 "Learn about debugging tools"
+42. 🤖 "Research Copilot functionality"
+43. 📊 "Investigate Halco integration"
+44. 📝 "Create daily routine checklist"
+45. 🗑️ "Set Tuesday night trash reminder"
+46. 📅 "Organize podcast release schedule"
+47. 🎙️ "Plan 'Relax with Rain' podcast content"
+48. 🏠 "Complete house cleanup tasks"
+49. 💰 "Review spending habits"
+50. 📊 "Organize sprints and epics for future planning"
+
+
+
+
+
+
+
+# Daily Journal: Reflections and Planning
+
+🌅 Early morning productivity sets the tone for a day of focused job searching and personal development. Rising at 4:15 AM for an initial LinkedIn session, followed by a brief rest and second wake-up at 5:37 AM with my heating pad and MacBook Pro. This early start pattern allows for concentrated work periods before the day fully begins, though managing sleep patterns remains a work in progress.
+
+💼 Professional development demands a multi-faceted approach to job searching and skill enhancement. Currently focusing on web content specialist positions, media specialist roles, and technology project management opportunities, particularly those involving cardboard industry expertise. The day included productive calls with recruiters, including positions at City College of Chicago, while exploring contract work through Matthew's law firm offering potential interim income of $1400 monthly.
+
+💻 Technical exploration and tool evaluation form a crucial part of professional growth. Investigating the Z app's capabilities, connecting it to GitHub, and exploring its AI integration presents new opportunities for workflow enhancement. The platform's code editing functionality and debugging tools, while different from traditional Claude AI interactions, offer promising development potential, particularly for programming tasks.
+
+📸 Business development requires careful consideration of branding and online presence. Evaluating domain options including W photo, Fisherbilly.photo, and Billy.photos for a photography business venture, while contemplating clean redirect strategies. The current website needs significant updates, including removing dead links, revising wedding photography content, and creating dedicated landing pages with clear service offerings.
+
+📊 Project management systems need streamlining for better efficiency. Implementing a seven-priority task system through the reminders app, while integrating various tools like Notion and Free Note. The focus is on creating manageable daily routines, tracking sprints and epics for long-term planning, and maintaining organized project documentation through spreadsheets.
+
+💰 Financial planning takes center stage during this transition period. Immediate priorities include checking Oregon One status for food and medical assistance, evaluating rent options, and organizing bill payments efficiently. The goal is to maintain stability while developing multiple income streams through photography, technical consulting, and contract work.
+
+☕ Daily routines and productivity patterns emerge through careful scheduling. The day included productive work sessions at Stepping Stone cafe over breakfast and Prince Coffee, demonstrating the value of changing environments for maintaining focus and energy. Walking breaks provide necessary physical activity and mental refreshment, with evening observations of Venus and Jupiter adding contemplative moments.
+
+🍺 Social connections require careful balance during transitional periods. Evening gatherings at Grandma's bar from 9:00 PM to 12:30 AM provide community engagement, though awareness of spending habits and social patterns needs attention. The goal is to spread social activities throughout the week while maintaining focus on professional development.
+
+🏠 Home organization and personal maintenance deserve consistent attention. Regular tasks include cleaning the TV from dust, organizing the 27-inch monitor setup, and maintaining living spaces. These activities contribute to a productive work environment and general well-being during the job search period.
+
+🎯 Future planning encompasses both immediate tasks and long-term vision. Developing a clear business strategy for W Photo.co, establishing multimedia management systems, and creating consistent content through blog posts and podcasts will build a sustainable foundation for future success. The focus remains on balancing immediate needs with long-term growth opportunities.
+
+
+
+
+
+
+# Early Morning Reflections: A Day in Transition
+
+Dawn breaks at 5:39 AM as I sit up in bed, heating pad providing comfort while I work on my MacBook Pro. Running Pop-OS, I'm navigating through Firefox, reviewing my website and planning the day ahead. This early morning routine has become familiar - yesterday I was up at 4:15 AM doing similar LinkedIn work before eventually drifting back to sleep.
+
+The job search consumes much of my focus these days. I'm targeting positions as a web content specialist, media specialist, and technology project manager. The cardboard industry particularly interests me for technical project management roles. After applying to several positions on LinkedIn and responding to a recruiter's email, I had promising calls with City College of Chicago and RTR.
+
+Midday found me battling the cold weather, laptop in hand, seeking refuge in local coffee shops. At Stepping Stone, I fueled up with two eggs, bacon, hash browns, and toast, soaking in sunshine through the windows. Prince Coffee provided the next workspace, where I continued applications between sips of coffee.
+
+The afternoon brought practical concerns to the forefront. I need to verify my Oregon One status for food and medical assistance, evaluate rent options, and strategically handle upcoming bills. Matthew's offer of IT project management contract work at their law firm could help - potentially covering the $1400 monthly rent while I build more stable income streams.
+
+Technical exploration occupied my evening. I delved into the Z app, connecting it to GitHub and experimenting with its AI credits. The platform seems to use a modified version of Claude AI, optimized for code editing rather than conversational interaction. While different from standard AI interfaces, it offers intriguing possibilities for development work.
+
+My business identity needs refinement. I'm considering domain options: W Photo, Fisherbilly.photo, or simply Billy.photos for a clean redirect. The current website requires updating - removing dead links, revising wedding photography content that doesn't reflect actual services, and creating proper landing pages with clear pricing.
+
+The reminders app needs streamlining - too many lists have made it unwieldy. I'm implementing a seven-priority system for daily tasks, while maintaining separate lists for long-term planning and routine activities. Sprints and epics help structure future goals, while daily reminders cover basics like Tuesday trash removal and morning routines.
+
+Social connections provide welcome relief from job hunting. Around 8:40 PM, a text drew me to Grandma's, where I joined Bianca, Sarah, and others until nearly 12:30 AM. While the community aspect is valuable, I'm conscious of needing to spread social activities throughout the week and monitor spending during this transition period.
+
+Walking home under the night sky, Venus and Jupiter caught my attention - bright points of light offering momentary perspective. After saying goodnight to Sarah at 25th Street, I returned home to leftover steak and the comforting glow of the fire TV before bed.
+
+This period of transition brings both challenges and opportunities. While managing immediate needs - job applications, website updates, financial planning - I'm also laying groundwork for future stability through business development and technical skill enhancement. Each early morning brings fresh perspective and renewed focus for navigating this journey.
+
+
+
+
+
+
+
+
+
+
+
+
+🎯 PRIMARY GOAL:
+💼 Secure Technical Project Manager Position
+
+⭐ SUPPORTING GOALS:
+💰 Pay $1400 Monthly Rent
+🏢 Launch Photography Business Website
+📊 Organize Seven Priority System
+🔄 Streamline Daily Routines
+💻 Develop Technical Consulting Services
+📱 Create Landing Page Content
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+
+Coordinates
+	Altitude: 22.97 ft
+	Latitude: 37.5625°
+	Longitude: -122.0004°
+
+Downloads
+	Weather data:
+	Last:	2025-01-16 21:25:58
+	Next:	2025-01-16 22:25:58
+	Current failed attempts: 0
+
+	Astronomical data:
+	Last:	2025-01-16 09:01:47
+	Next:	2025-01-17 09:01:47
+	Current failed attempts: 0
+
+Times Used for Calculations
+	Temperatures, wind, atmosphere and cloud data calculated
+	for:		2025-01-16 21:45:00
+
+	Precipitation and the weather symbol have been calculated
+	using the following time interval:
+	Start:	2025-01-16 21:00:00
+	End:	2025-01-16 22:00:00
+
+Astronomical Data
+	Sunrise:		2025-01-16 07:21:00
+	Sunset:		2025-01-16 17:15:00
+
+	Moon phase:	Waning gibbous
+	Moonrise:	2025-01-16 20:20:00
+	Moonset:	2025-01-16 09:17:00
+
+Temperatures
+	Temperature: 48.2 °F
+	Dew point: 36.8 °F
+	Apparent temperature: 48.2 °F
+
+Wind
+	Speed: 1.6 mph (1 on the Beaufort scale)
+	Direction: NE (23.7°)
+
+Precipitation
+	Precipitation amount: 0.00 in
+
+Atmosphere
+	Barometric pressure: 14.8 psi
+	Relative humidity: 64.4 %
+
+Clouds
+	Fog: 0.0 %
+	Low clouds: 0.0 %
+	Middle clouds: 0.0 %
+	High clouds: 0.0 %
+	Cloudiness: 0.0 %
+
+Credits
+	Encyclopedic information partly taken from
+		Wikipedia
+
+	Elevation and timezone data provided by
+		GeoNames
+
+	Weather and astronomical data from
+		The Norwegian Meteorological Institute
+
+
+
+￼
+
+Hello, Kana. I am currently awake. It is 539 a.m. I'm sitting up in bed. I have my heating pad on. I have my Macbook pro in front of me. I have Pop-O-S loaded. I have Fire Fox Open with my website on it and I'm going to do a couple of things for LinkedIn and for job search and then...
+I'm going to look at my calendar and.
+Consider some of the things that I'd want to talk about for the day in relation to what I did yesterday. As I pulled it up yesterday, I see that I.
+I woke up early at 4.15 and I think I similarly I was awake up here and like a cewter doing some work on LinkedIn stuff. Then I sent I think like one email to myself with some notes. There wasn't really notes it was just kind of writing journal kind of thing and then I was falling asleep while I was sending it and so I went to bed and then woke up again later.
+So that was okay. But then.
+This is if I was 537 and I sat in bed doing like laptop writing with I was sleeping and then I woke up at 830 in the morning.
+And then I set up and I applied to some stuff on LinkedIn. I replied to an email for recruiter, probably. And at home on the MacBook Pro and the Mac Pro. And I applied the jobs on LinkedIn. And I searched for web content specialists and media specialists and IT.
+And technology project managers.
+I'm trying to find something that's also dealing with the cardboard parts too as a technical project manager. And if I can even better, they can find a...
+I know a better fit type of business.
+Then I was trying to get ready in the late 11 o'clock hour and noon hour and then get out fast, I got dressed, I got out in the cold weather to walk around after getting ready for the day. And I brought my laptop with me to do some work in a coffee shop.
+Two eggs, bacon, and hash brown some toast. And I ate, enjoy the sunshine from inside stepping stone. And then I continued with my laptop and walked up, and then over to Prince Coffee.
+And I enjoyed a coffee and I sat on my laptop and I worked and I applied for a while.
+I'm.
+I had a call with a recruiter position at City College of Chicago, and called with an RTR.
+Today I still need to consider checking my organ one status for food and medical and I need to understand.
+Rent options.
+And I need to move money around efficiently to handle some.
+Perhaps bills directly. I need to pay a series of bills in an important way.
+Then said.
+By 4 PM I was back at home I rented my voice transcript copy to notes and then I went on a walk and around 448 and then I was walking back home I looked at Venus and Jupiter.
+Because they're very bright in the sky of the evening. And I walked over to new seasons and I put a steak in the oven.
+And then yeah I walk back I put the steak in the oven and.
+Then I got a pizza pizza and a beer I sat at pizza for a while paying now. And then I walked back over and got my steak out and then I ate a steak at home.
+And then.
+I walked over with the six o'clock since when he was ever getting the pizza staff.
+Then.
+I went over to, but then I was working on my computer for a little bit. I was working in the Z app, the writing app, Z, and I connected it to GitHub and it comes with some credits to use the Z AI to render some things which seems to be using something similar to the.
+Claude AI model but it seems like it's more trim or like it's built more for.
+Use with code as it's working in like this editor and so it's a little more difficult to I guess like draft a couple different versions and then have it output the version that I want you know if I can do that in the other way or from.
+Bringing a document.
+Like the CSV file.
+And then say, hey, like, put this out as marked down, and then say something like, hey, like, read this. Analyme it?
+You guys the kind of tools that don't really have a lot of access to yet. But some of the debugging stuff is very interesting. I was seeing like that, a cursor or...
+Some other types of copilot stuff I think I really need to be like learning about.
+Halco, but it can work for me.
+I think I'd be really interesting.
+She should also try and be in business today, you know, like, hey, I'm William from W photo and I'm here to some pictures, I guess, so something like that would be interesting.
+I should check if there's an Instagram account for someone's like off web addresses and see if that's like a business card kind of domain that I could use. And Fisherbilly. Photo is and so I don't know why I'm avoiding it so much.
+Definitely be like Billy dot photos like just a very clean redirect but so it's like with WMP you know all these are like clean enough and no one was trying to find me given my marketing you know I was like hey like you should buy this and then products also just kind of bad.
+Interesting.
+Thank you.
+Well, almost no space available on this drive. Very interesting. I wonder what's doing that.
+A couple of flap blacks on here. This should be gone.
+Yeah, so I was working with Z and the Claude AI piece in there, and then I ended up getting a text message that people were hanging at Grandma, I was about 840, so I got my things together and I walked over and arrived about 9 o'clock, sat in the back by table for a while. Bianca was there, Sarah was there, friend of first function, and another friend from function were there, and Matthew was there.
+Then we ended up sitting over at the bar for a while. I talked to Sarah for a while and.
+That was nice. She like nice. G used having a nice time. I hope she's doing well. I don't really.
+A lot of deep feeling so I'm interested in trying to talk to some different people or move in a different direction But it's also Interesting that we have many mutual friends. So it's cute but it's also something that'll probably make them bummed out after.
+A while.
+So I don't know how long I go.
+But yeah, then I had a Mariahchi at first and then I had a Boulevard Yang and.
+I wanted to leave by 10, I was talking for a while, I ended up staying until after Matthew left, Matthew left pretty late after midnight, or I'm sorry maybe just like after 1130 or something. And then I left.
+Close to 1230 and then walked home.
+I walked home with Sarah and then I said good night at 25th and then I walked home and she walked back to her house and then I sat next to the here for a little while and I ate the leftover steak that I had from earlier in the day and then I went to bed and then I went to bed and I sat next to the chair.
+I had the fire TV place going that shut it off before bed. But I didn't wreck the teeth. I was able to get into bed and.
+Turn the heater on correctly and I feel pretty good about the day I feel good about not going over to Sarah so I feel good about not pulling around see my shift failure should have probably gone the bed earlier I feel like some of the friendship stuff is good but it's just a little awkward.
+Matthew's trying to help me out and pay me a little bit as a contractor to do some IT project management board there.
+Law firm. I really appreciate this.
+Might help me get through for a couple weeks or months.
+I don't know if it's appropriate for me to make a living offer, but at least I could try and make the 1400 bucks a month for the rent that this place is here. And I need to really capitalize on some gigs to make some more money as a businessman. This is kind of a business purpose, that's kind of a bad business plan, but like we've known so far as it's something like,
+I guess to chase the work that I'd have to do is you hire.
+Billy Newman from WMP. app and that would be my technology consulting business where.
+You need to know.
+Work with me and pay me to develop an agenda for your technology needs within your company. So that I would consults and then pay be paid to provide.
+Listed like information about technology that I can start. So, you know, it's fine.
+Oh, um.
+You know.
+You.
+So well that's a lot of the information from yesterday and some of the stuff they'll do in the time.
+Now that I'm looking at this computer, I am looking at the monitor for the bio page and I'm trying to think of some edits that can happen to this page, I need it remove some text. And I usually remove some links so that it's perfected. Right now there's like dead links, and I think it'd just be better to have less linkage if they're just going to be broken.
+Or if the offers aren't really going to be there, like this one promotes that there's wedding photography somewhere. But there really is no gallery of wedding photography or no offer of sale.
+To do something for a wedding. So that part is kind of interesting.
+So yeah, I can try and do some more for that, but I really need to make like a landing page for weddings And then I need to put some proper material on that page To communicate the wedding offer prices and then I can have that available in addition to that I guess it's just like working W.
+Newman Photo or WMP.at, W&P.MY or Billy. photo.
+I need to make those 12 blog posts perhaps I can use the Z for this I need to grab some of my notes from perhaps the Asana spreadsheet perhaps the spreadsheet is the to-do list perhaps the spreadsheet of project management items is the project management tools is the project management tool.
+Okay.
+These pens of lists and sheets seem to have worked well in the past. Also, in addition, I'm going to try and figure out.
+That's important things that don't exceed the number seven sort into the reminders app. And on top of this I'm thinking about trying to clear or reorganize the generation of daily reminders, either through the creation of the list of to-do's or the list of the seven priority to-do's for the day. I'll have a day list, and then I'll have a day list and then I'll have a...
+Sometimes it should be money related, like how much money was saved at week. Sometimes it should be something else probably. I figure there's a programmatic opportunities, things like within notion or within any type, or within free note now, or within.
+Some of these other kind of data management tools that just seem really very complex and big in some ways where you're supposed to kind of interlink these note pieces together so that they can kind of bridge together and then it's supposed to kind of lay out stuff for you in an AI system. So some is this been pretty cool but also I think it's been not super useful in always.
+But I want to use the reminders. It's been too clumsy right now with too many lists, too many categories of lists. So the sprints and epics for the future are important or seem like useful enough to me. A long-term planning lists are different.
+An everyday list of mundane routine elements that are to happen every day. This is where like my state story strategy pieces that I have to do every day. This is where we would be like exercise or do morning routine, brush teeth the morning, take out trash on Tuesday night. Something kind of like that would be the structure of the everyday, end of routines list.
+From there we're going to get into like smaller pieces like should I have like a reminder set for.
+Type of thing or type of material.
+I kind of think I should not, you know, like in my podcast and say I have a bunch of podcasts will come out. They should have a reminder that like relax with rain is coming up today. I'm like, that's kind of a more fun way of proving that the work occurred beyond project managing a to do list of it. So I need to consider that complete enough.
+I need to be able to move over to software ideas and yeah I think I need to try and shift out of drinking a lot at that spot. It's fun to go because I was called sort of the thing. But it's also a place that I'm around too often, as much as I like getting to hang out with people there and have like some community. I need to...
+Spread it around through the week and.
+It'll be something sad. I don't know. I think I'm like kind of sad. I don't know if I'm sad like I'm kind of a little bit. I'm in pretty good streets right now. I've had some sort of up and down to the end of all my spirits. I've sort of with like the job loss stuff.
+I have just enough time to try and be effective here. But I'm sure I'm trying to spend too much money and I'm sure I'm trying to like treat myself to things that I'm...
+Not really hurting. It's interesting. But I need to try to take care of myself here and you try and move through the house clean up. You try and go through and clean up the TV. I wiped down from dust yesterday at least like a first pass. I need to try and clean up the.
+27 is computer monitor. I might try and put that over on the 4K desk to see if it finds up at all. I guess that be able to pull up more windows and use the 10A if you monitor more, was the open there. But there was also talk like Dutch.
+Or using them as a negotiating option.
+So it was like pretty interesting. There's stuff to kind of like to see the understanding of the kind of game.
+That's up pretty out of it. I'm not really sure what it is. I think we're getting a little CP again. It's now 6.08 a.m.
+I'm going to read the bio page and then I'm probably going to start falling asleep. I'll do it but I'm going to read it and I'm going to try to annotate some changes. Just about the notes that are there. To start if it says, hi. And Billy Newman, photographer, technical project leader, owner Billy Newman Photo.
+I am a photographer with a portfolio at Billy Newman Photo.com slash photographs. This is correct and true.
+Continuing. I write regularly on Billy Newman Photo.com, forward slash posts. There's a correct link and speak on the sub.
+Building Moment Podcast, this link should be typo edited slightly.
+I welcome emails to Billy at Billy in Photo. You can also find me on X.
+On Instagram.
+Creator of Billy Newman's photo.com.
+A digital portfolio showcasing special ads.
+This is wedding photography. There's no wedding photography showcased on my sign that should be direct to my outdoor portfolio experiences.
+And it also says stock imagery. Those are the two links that it talks about for Building Image Photo.com. I do not have wedding photography on my site and I only have a link out to someone else's site that's never sold a thing. But these two things should not be featured for Building Human Photo.
+This is a to do item.
+Founder of W Photo.co.
+Is found you the correct word here?
+And W photo.co.co what does it mean and do if you go there it's just a link tree got the same as this so what's that mean and then this is like too big a language of pioneering.
+Innovative. Yeah, innovative photography, education, and digital storytelling through W Photo.0. blending creative vision with advanced technical strategies in multimedia production and digital asset management. So this is if I was using the W Photo.co brand name for me to call someone to say I'm doing media management.
+Yeah, multimedia management digital asset production.
+Thank you.
+Thank you.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+I am recording number 26 right now at 7.04 p.m. on January 16 to do a slight bit of work on behalf of Matthews lawyer firm. I am recording to transcribe some of the notes and get some contacts so I can get that into text. According to the notes that I have there are a network of Windows Computers, it looks like four computers in total.
+They have a log on to a hosted platform and all in one CRM system that does case management. I believe this is called LEAP. This is a software customer relationship management system called LEAP for lawyers. It has a new set of AI draft templates that are causing it to be slow. Part of the effort is to understand that's incorrect.
+The reason that it seems to operate so is that some of the computers are around 8 years old.
+Two of the computers are around four years old. Another two are around eight, four years old. And they are using a specific type of software called Word Perfect that has some.
+Pre-designed templates and layouts for their legal documents. That is why they are using this document creation program still.
+There is a set of legacy data in OneDrive.
+In a format to be read in Microsoft Word.
+This is a catch-all CRM that is buggy. Data does not always seem to sink.
+This data needs to be cleaned and organized.
+More broadly, video conferencing is another concern at the company. There is an older Logitech webcam system for video conferencing in the conference room. This is older by about a decade, but it's probably still functional. An idea is to...
+Observe this and see what its functioning state is and if it needs to be replaced with state of the art material or if it will be functional for the time being.
+System new, like setup stable system. One of the ideas is to set up a stable system with Zoom Video as the video conferencing platform and to see if the Vodje Tech webcam system is well configured for HD, Zoom, video conferencing, and well-lit area.
+The law firm uses a set of shortcuts and proprietary text expander options to fill in certain forms and documents.
+Auto text data can move back and forth. This is used within LEAP, Microsoft 365.
+And an antivirus program are all provided by a technology vendor that works with the law firm on contract.
+Another topic that was discussed was cyber security and the upcoming idea of cyber security consideration of hardening into the future.
+Including consideration about scanning paper documents and working with an SMTP server. Is this appropriately encrypted or is there a way to get documents scanning in an end-to-end encrypted kind of environment?
+Another consideration for IT was that a LA-based paralegal wants to move further out of the country to Mexico City. The question at hand is, should there be a DNS or VPN configuration for access for this person to get a hold of internal company documents? My consideration is that if they were accessed on one drive...
+And there is no access to a local storage device. This is generally not necessary. And it can probably be done off site. This is a conclusion of all the written notes that were from the phone call that I had with Matthew a few days ago, broadly. The context of this is that Matthew called me and has an interest and having me work on behalf of his law firm on either a $1,99.
+That is part of the LEAP lawyer software program.
+The other is to make recommendations on and functional purchases of new technology devices to replace the 8 year old computer and the 4 year old computer.
+A consideration is that these still might have to run Word Perfect. And a consideration is that they don't all have to work with the AI platform. As part of LEAP, however, LEAP, if it is on the computer, is forced to upgrade to stay current and secure.
+Interesting.
+That is the information on her from Matthew at this time.
+
+
+￼
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼

@@ -1,0 +1,79 @@
+Title: WILLIAM (BILLY) NEWMANCreated: 2025-04-29 1:03:37 PMModified: 2025-04-29 1:03:39 PM--------------------------------------------------WILLIAM (BILLY) NEWMAN
+Portland, OR 97210 | (541) 441-4272 | billy@billynewmanphoto.com linkedin.com/in/billynewmanphoto | billynewmanphoto.com
+
+PROFESSIONAL SUMMARY
+Versatile Digital Project Manager with 10+ years of experience leading technical initiatives across content management, digital asset production, and web development. Proven success optimizing workflows, implementing enterprise CMS solutions, and directing cross-functional teams to deliver high-impact digital projects. Expertise spans technical project management, multimedia production, and digital strategy with demonstrated ability to reduce production time while maintaining quality standards.
+
+CORE COMPETENCIES
+Technical Project Management | Content Management Systems | Agile Methodology | Digital Asset Management Web Development | UI/UX Design | Cross-Functional Leadership | SEO Strategy Multimedia Production | 3D Asset Visualization | Photography | WordPress Development
+
+PROFESSIONAL EXPERIENCE
+CONTENT PROJECT MANAGER
+Williams Sonoma International (Contract via KFORCE) | Sep 2024 - Nov 2024
+Directed 3D asset creation workflows across three brands (West Elm, Pottery Barn, Williams Sonoma Home), delivering seasonal holiday assets 20% faster than previous campaigns
+Implemented hybrid Agile-Waterfall methodology, enhancing visibility of 3D asset production by 60% through improved Jira tracking systems
+Resolved critical rendering issues for West Elm, collaborating with modeling team to implement script-based corrections for bed rotation errors, ensuring quality and timely delivery of 130 assets
+Enhanced Jira architecture for granular task tracking, creating optimized issues, timelines, epics, and sprints that were adopted as company standards
+WEB CONTENT DESIGNER
+Health & Human Services, Oregon (Contract via ProKatchers) | Jul 2023 - Feb 2024
+Led 2024 SharePoint site rebuild, incorporating modern UI elements while maintaining 100% content integrity under strict government compliance
+Developed ADA-compliant content standards, achieving 100% accessibility verification before site launch
+Built stakeholder communication frameworks, cutting decision delays by 40% and streamlining approval processes
+Implemented digital management system in SharePoint, safeguarding multimedia assets with robust backup processes
+Streamlined project workflows using Asana to manage tasks, prioritize Agile sprints, and ensure milestone adherence
+TECHNICAL PROJECT MANAGER
+Outform (Contract via LHH) | Nov 2022 - Jun 2023
+Directed nationwide retail display rollouts (ASUS ROG Ally at Best Buy), achieving a 98% first-time success rate across 800+ locations
+Led technical hardware direction for product display development with Bose, Samsung, Intel, Google, and Rare Beauty
+Engineered BrightSign scripting and program automation for media playback and channel scheduling
+Facilitated agile stand-up meetings, reporting program outcomes and sprint initiatives to key stakeholders
+Championed deployment of H&M's digital mannequin AR display, administering Linux-server-based custom software
+3D IMAGE ANALYST
+Apple (Contract via Apex) | Sep 2022 - Dec 2022
+Developed LIDAR data processing improvements for Apple Maps, increasing spatial validation accuracy by 30%
+Optimized 3D annotation processes for improved Apple Maps CarPlay product integration
+Utilized SketchUp and ArcGIS software to query and QA internal, municipal, and national datasets
+Conducted comprehensive analysis and remediation of deficiencies in 3D-generated data
+DIGITAL CREATION LEAD
+Nike (Contract via Mindlance) | Mar 2022 - Aug 2022
+Led Nike's Kids apparel digital creation team (12 specialists) to deliver an expanded digital library despite a 15% mid-project scope increase
+Integrated Wrike project management workflows, reducing approval cycles by 45%
+Negotiated digital asset workflow standards across design, marketing, and IT teams, achieving 90% adoption of new integration protocols
+Directed database visibility project management tasks using Smartsheets workflows
+WORDPRESS DEVELOPMENT TEAM MANAGER
+15Five (Contract via Planet Technology) | Oct 2021 – Apr 2022
+Implemented WordPress multi-site architecture, reducing content publishing time by 45%
+Configured secure server environments, surpassing organizational security benchmarks
+Supervised web content projects team and maintained 15five.com site and subdomains
+Built master data record management to ensure accuracy in endpoint WordPress workflow integration
+MARKETING CONTENT PRODUCER
+Guaranty | Sep 2013 - Mar 2020
+Developed responsive design and compression standards for RV marketing assets, reducing mobile load times by 40%
+Implemented 360 VR and AR product walkthroughs with Theta 360 technology
+Created and managed WordPress sites with HTML, CSS, and Amazon AWS Alexa Skill Development
+Boosted integration of multimedia content into web projects by optimizing mobile viewing experiences through advanced compression techniques
+PHOTOGRAPHER
+Airbnb | Oct 2018 - Apr 2020
+Produced over 200+ Airbnb Plus property shoots with an 85% first-pass approval rate
+Supervised media teams, coordinated video and photo sessions, and maintained visual consistency for high-quality photography
+
+KEY ACHIEVEMENTS
+Technical Implementation: Successfully synchronized 24-display media environments at Samsung retail locations, later scaled for Intel and Bose
+Technical Troubleshooting: Identified and mitigated migration risks for HHS's SharePoint transition, preventing major data loss
+Project Leadership: Presented technical frameworks to C-Suite executives at Williams Sonoma International, securing project approvals and resource allocations
+Visual Asset Development: Supervised photorealistic 3D catalog creation for West Elm, achieving a 95% creative approval rate
+Cross-Functional Coordination: Managed seasonal resource reallocation at Williams Sonoma, reducing 3D rendering bottlenecks by 25%
+Digital Strategy: Conducted SEO optimization projects for Outform, Nike, HHS, and 15Five, boosting organic traffic and ranking for key assets
+
+EDUCATION & CERTIFICATION
+Bachelor of Arts, New Media and Digital Communication — Oregon State University, Corvallis, OR
+Certified Adobe Creative Cloud Professional
+Advanced Project Management Certification
+WordPress Development and CMS Specialist
+
+TECHNICAL SKILLS
+Web Development: WordPress, AEM, SharePoint, HTML, CSS, GitHub, Visual Studio Code, cPanel
+Project Management: Jira, Asana, Workfront, Wrike, Excel, Smartsheets, Confluence, Trello
+Design & Multimedia: Adobe Creative Cloud (Photoshop, Illustrator, Lightroom, InDesign, Premiere), Figma, Final Cut Pro, CapCut, Logic, Audition
+3D & Technical: Blender, AutoCAD, SolidWorks, ArcGIS, BrightSign
+Additional Tools: HubSpot, Salesforce, Microsoft Office, PimCore, Linux Server Administration

@@ -1,0 +1,37 @@
+Title: 9-14-2024Created: 2024-09-14 8:29:04 AMModified: 2024-09-15 10:34:26 AM--------------------------------------------------9-14-2024
+
+
+Today is Sat, Sep 14
+
+🏖 The Weather Will Be
+🌤The weather is currently: 59.702°F
+🔥High: 72.122°F
+❄️Low:  56.372°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+￼
+￼
+
+￼
+￼
+Best option (and the one recommended by Michael Bazzell in his seminal book on privacy) is to get a Pixel phone (stay with me) and replace the stock Google OS with the recommended Android OS on PrivacyGuides.org (you can't say the name of the OS in this sub because the mods don't want drama because of inter-Android OS rivalries and posts with the name are removed, which is just unfortunate). This will significantly cut down on the amount of data being sent to Google (none at all really, unless you choose to activate Play services) and the data that apps will be able to access in general, thanks to highly granular permission settings. Use a pre-paid mobile SIM like Mint Mobile or TracPhone, and use a burner Google account if you want to use Play services.
+
+Couple that with a VPN and a private DNS with tracker blocking lists (I use ProtonVPN and NextDNS), and you've got pretty robust app tracking prevention.
+
+Location tracking is a tricky one, because for whatever reason, you have to enable it to connect via Bluetooth. You can always try a GPS spoofing app. However, being on the cell network will effectively give your location away because of how cell networks work, but that's really only a concern when it comes to government and law enforcement, since cell tower data isn't something anybody can get without a warrant. If that's not part of your threat model, I wouldn't worry about it. If it is, then you have to go WiFi-only + VoIP numbers for calling.
+
+Bazzell goes into intricate detail on securing mobile devices, so I suggest reading his book:
+
+https://inteltechniques.com/book7.html
+
+He has a "supplement" to his book specifically for mobile devices that goes into even more detail apparently, but I haven't read it. Nice thing is that because it's digital, they keep it updated and you get the updates for free.
+
+https://inteltechniques.com/book7a.html
+￼
+￼

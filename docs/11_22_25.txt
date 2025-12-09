@@ -1,0 +1,65 @@
+Title: 11.22.25Created: 2025-11-22 3:58:40 PMModified: 2025-11-22 11:56:05 PM--------------------------------------------------11.22.25
+
+
+
+
+
+
+
+
+
+3:58 in the afternoon, and I am at home. I am working away on a few things. I am working with antigravity. I am trying to figure out how to use these tools and how to make great software. I am trying to solve some problems. They are too advanced, and it is too much for me. It’s a test should have been much smaller in scope to make a good software. I am making a document parser for HotDocs. It seems to do some work OK. But project drift is a problem. I don’t know what the problem is so much of the project has been built and built and built, but it sounds problems, but it doesn’t seem to be the user story of the thing that needs to happen. Lots of dashboards. Looks like a nice offer though.
+
+
+
+
+
+
+Tetst 
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+
+
+///////// 
+
+
+
+:::::::::::
+
+
+
+I need a complex software project run down that expresses multi step with evidence and citation. That is also simple and clear sentences that are short and direct. I want to build a better custom CRM experience for my business or ERP? I want to use suit CRM, that is open source and off of SugarCRM. I have use this before to set up things in my business. I have some simple routine structures. I want to build a version that is configured to my business. I want very clear plans and steps and phases and sprints that would implement this. This would be for a photo business W photo. It would be a CRM to store 20,000 contacts and email addresses. It would store and manage interactions with sending template emails out to clients and managing their invoice and their work with our company. And other things this CRM would do.   
+
+
+Dollibar ? 
+
+Is this a worth while software dev project.   Time vs value.  Plug-in or config file to set up CRM. 
+
+//. Then also write up the same 
+
+
+For this idea. I want to create a software tool that will allow me to have a very small local AI model that can work with images, and on my 8 GB graphics card to slowly and with no rush look at a large library of photos in different folders
+
+
+
+
+And create a excess or IPTC file that is custom structured with AI tags of the photo elements the best practice for a professional photographer, W, Photo, William Newmann   . That workflow would be a desktop app that would open up and have a user select a folder directories for drag and drop a folder to deliver a directories to the software. Then the software will call to a local AI model running in old llama? Or LM studio? And then here a special instructions sat, will narrow down the work to just tacking a photo file by visually interpreting what is in the photograph, and then identify what it is providing a description, a title meta-information. The goal is for a local AI to do this on a computer. How feasible is that? What system resources are required for this? Can the software to have an option to add another AIAPI source to pick up from open AIAPI’s? So that in the future a person could put in the token and key and have the same tools that go to another LLM, that would get the photo poster photo tag the photo, write a great description for the photo following photographer best practices fill out great information for an IPTC file and write it and deliver it back right this out. Look at these notes and develop it into a great a plus multi step software project comparison of what is more doable in time, and then a very detailed description of the sprints and affects and phases to make and deliver this

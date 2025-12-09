@@ -1,0 +1,75 @@
+Title: Here are clear project notes and specifics for developing a local…Created: 2025-11-23 12:41:20 AMModified: 2025-11-23 12:41:24 AM--------------------------------------------------Here are clear project notes and specifics for developing a local AI photo tagging tool tailored for your photo business:
+
+***
+
+## Project Notes: Local AI Photo Tagging Software for W Photo
+
+### Objective
+Develop a desktop application that uses a local AI model to analyze and tag photos with IPTC metadata automatically, optimized for an 8GB GPU system. It will assist photographers by generating professional photo descriptions, titles, and tags.
+
+### Key Features
+
+- **Folder/Directory Input**
+  - User interface for selecting or drag-and-dropping folders containing photo files.
+  - Support common image formats (JPEG, PNG, RAW).
+
+- **Local AI Model Integration**
+  - Use a lightweight local AI model capable of image content recognition (candidates: optimized LLaMA derivative, LM Studio, or similar).
+  - Process photos sequentially or in batches with manageable resource use on 8GB GPU.
+
+- **Photo Content Analysis**
+  - AI visually interprets main elements in each photo: subject, setting, objects.
+  - Generates descriptive titles and metadata following professional photography best practices.
+
+- **IPTC Metadata Generation and Writing**
+  - Create or update IPTC metadata sidecar files or embed directly in photos.
+  - Metadata includes description, title, keywords/tags relevant to photo content.
+  - Support custom fields fitting your W Photo branding and workflow.
+
+- **Optional Cloud AI API Integration**
+  - Allow users to input API tokens for external AI (e.g., OpenAI) to supplement local tagging capabilities.
+  - Provide fallback or enhancement for higher accuracy or specific stylistic requirements.
+
+### System Requirements
+
+- GPU: Minimum 8GB dedicated VRAM (NVIDIA preferred).
+- CPU: Quad-core or better for smooth app operation.
+- RAM: At least 16GB to allow simultaneous processing and UI use.
+- Disk: Fast SSD recommended.
+- OS: Cross-platform support preferred (Windows, macOS, Linux).
+
+### Development Phases
+
+1. **Feasibility & Research**
+   - Evaluate existing lightweight local AI models for image tagging.
+   - Define metadata structure based on IPTC standards and photographer needs.
+   - Prototype basic AI image analysis integration.
+
+2. **Core Development**
+   - Develop desktop UI for folder input and drag-drop.
+   - Integrate local AI model for photo analysis and tagging.
+   - IPTC metadata creation and writing functionality.
+   - Add configuration options for external AI API keys.
+
+3. **Optimization & Testing**
+   - Optimize for resource use on 8GB GPU.
+   - Test on real-world photo libraries.
+   - Refine AI prompt instructions for accuracy and metadata quality.
+
+4. **User Experience & Polishing**
+   - Add progress indicators and batch processing controls.
+   - Implement error handling and logging.
+   - Provide help documentation and photography best practice guides.
+
+5. **Deployment**
+   - Package app for cross-platform installation.
+   - Plan for updating AI models and external API integration.
+
+***
+
+This project plan targets a practical, efficient AI tool designed to assist with high-quality photo metadata tagging while respecting hardware constraints and user needs. It balances AI innovation with usability and customization for professional photographers.[1][2][3]
+
+Sources
+[1] jabberjabberjabber/ImageIndexer: Creates an index of ... - GitHub https://github.com/jabberjabberjabber/ImageIndexer
+[2] IPTC Photo Metadata User Guide https://www.iptc.org/std/photometadata/documentation/userguide/
+[3] STAG – an open source tool for automatic image tagging - Software https://discuss.pixls.us/t/stag-an-open-source-tool-for-automatic-image-tagging/48369

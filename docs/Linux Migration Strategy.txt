@@ -1,0 +1,2 @@
+Title: Linux Migration StrategyCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------Linux Migration Strategy
+Planning hot OS cosmic Linux install on 2015 MacBook Pro for fast, minimal workstation with specific toolset. **Date:** 2025-02-09 **Priority:** Medium #linux #migration #setup 

@@ -1,0 +1,326 @@
+Title: 12-25-24Created: 2024-12-25 6:01:11 AMModified: 2024-12-26 4:39:55 PM--------------------------------------------------12-25-24
+
+Today is Wed, Dec 25
+
+🏖 The Weather Will Be
+🌤The weather is currently: 39.182°F
+🔥High: 49.766°F
+❄️Low:  39.722°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+ram?
+christmas lights set up inside
+Clear out alby wallet today
+Make tea and set up lights.
+Investigate duplicate photos in Lightroom.
+Test Gemini for finding duplicates.
+Export 150-photo catalog to SSD.
+Explore XMP files for syncing edits.
+Troubleshoot Behringer control board.
+Update portfolio website for jobs.
+Apply for jobs and boost skills.
+Plan dishes for Christmas potluck.
+Call parents to check in.
+
+
+
+
+
+# Christmas Morning Journal Outline (6 AM)
+
+## 1. Morning Setup & Initial Activities
+- Current situation:
+   a. Time: 6 AM Christmas morning
+   b. Activities: Setting up lights
+   c. Plans: Making tea, starting computer work
+
+## 2. Photo Library Management Issues
+- Current state:
+   a. Library size: 160,000 images
+   b. Primary problems:
+      - Duplicate files
+      - Unclear file locations
+      - Metadata inconsistencies
+   c. Specific concern: Identifying versions with edits/corrections
+
+## 3. Lightroom Technical Challenges
+- Performance issues:
+   a. Slow catalog response (~20 seconds per action)
+   b. Metadata writing delays
+   c. D&G files working adequately
+
+## 4. Proposed Solutions for Photo Management
+- Strategic approaches:
+   a. Create smaller catalog (150 photos)
+   b. Use SSD with smart previews
+   c. Implement one-to-one previews
+   d. Consider portable workflow options
+
+## 5. Hardware Considerations
+- Upgrade possibilities:
+   a. New laptop (~$300)
+   b. 2TB internal storage
+   c. Additional RAM
+   d. Sidecar drive setup
+
+## 6. Technical Workflow Solutions
+- XMP implementation:
+   a. Create backup of edits
+   b. Sync across multiple catalogs
+   c. Plan for 2025 master catalog
+   d. Develop high-efficiency catalog system
+
+## 7. Equipment Setup Challenges
+- Current issues:
+   a. USB device complications
+   b. Behringer board setup
+   c. Control function configuration
+   d. Initialization problems
+
+## 8. Personal Health & Wellness
+- Health considerations:
+   a. Need for serious health focus
+   b. Identifying negative reactions
+   c. Understanding what to avoid
+
+## 9. Career Development Focus
+- Professional goals:
+   a. Job search priorities
+   b. Portfolio development needs
+   c. Target companies: Nike, etc.
+   d. Skills to develop:
+      - Air Table
+      - Miro
+      - Smart Sheets
+      - Excel
+
+## 10. Christmas Day Planning
+- Immediate concerns:
+   a. Family coordination
+   b. Potluck preparation:
+      - Vegan options needed
+      - Meat dish considerations
+   c. Time constraints: Stores close 4 PM
+   d. Weather: Rainy conditions
+
+
+
+
+
+
+### Summary:
+📝 It's Christmas morning, and I am setting up lights, making tea, and preparing for a productive day.
+💡 My photo library has 160,000 images, many of which appear to be duplicates, raising concerns about metadata and edits.
+🌟 I plan to investigate duplicates using Gemini and assess Lightroom catalogs to identify original, edited files.
+📷 Lightroom's slow performance requires me to create a smaller, high-efficiency catalog with smart previews for faster editing.
+💾 I consider upgrading storage to a larger internal hard drive or adding external SSDs for better performance and portability.
+⚙️ Exploring XMP sidecar files may help sync edits across multiple Lightroom catalogs for streamlined workflows.
+🚀 I aim to consolidate edits into a 2025 master catalog for efficient organization and retrieval.
+🖥️ I need to improve my technical skills in Airtable, Miro, Smartsheets, and Excel to boost job prospects at companies like Nike.
+🎯 Applying for jobs directly through employer sites and refining my portfolio page are priorities for securing employment.
+🍲 Planning meals for Christmas dinner includes finding vegan and meat-friendly dishes, possibly from local stores open today.
+
+### Action Items:
+1 📅 Set up lights in the house to create a bright and fresh atmosphere.
+2 ☕ Make herbal tea and coffee to energize for the morning.
+3 📸 Review the photo library to identify duplicates and determine their metadata status.
+4 🔍 Use Gemini software to detect duplicates in a single folder for initial cleanup.
+5 📂 Analyze Lightroom catalogs to pinpoint edited files and originals.
+6 🛠️ Optimize Lightroom settings to improve performance and reduce lag time.
+7 🗂️ Create a smaller Lightroom catalog of 150 photos with smart previews for fast editing.
+8 💾 Export the smaller catalog to an external SSD for portability and efficiency.
+9 💻 Research and price storage upgrades, including a 2TB internal hard drive.
+10 📁 Evaluate external storage options for additional capacity.
+11 ⚙️ Learn how to create and sync XMP sidecar files for Lightroom edits.
+12 🔄 Test XMP sidecar files to sync data between multiple Lightroom catalogs.
+13 📊 Develop a strategy to create a 2025 master Lightroom catalog.
+14 🚀 Implement steps for batch importing photos into the master catalog.
+15 📥 Assess plugin compatibility to improve Lightroom functionality.
+16 📝 Draft a plan for creating backup copies of Lightroom metadata and catalogs.
+17 🔧 Troubleshoot USB device connectivity issues for editing hardware.
+18 🖥️ Test Mackie control functions for Lightroom edits.
+19 🔌 Reinitialize and set up Behringer board for editing controls.
+20 🛠️ Investigate driver or firmware updates for external editing hardware.
+21 📦 Organize existing digital files and folders to reduce clutter.
+22 🗑️ Delete unnecessary duplicates to save storage space.
+23 📈 Track file deletions to ensure important data isn't lost.
+24 📚 Learn advanced features in Airtable, Miro, Smartsheets, and Excel for job qualifications.
+25 🎓 Enroll in online courses or tutorials for software skill development.
+26 📑 Update resume and highlight relevant technical skills.
+27 🌐 Build or improve a portfolio website showcasing work experience.
+28 📤 Apply to jobs at Nike and other target employers via direct applications.
+29 🔍 Research specific job roles and requirements in the Portland area.
+30 🖥️ Prepare customized cover letters for job applications.
+31 🏢 Network with industry professionals to seek job referrals.
+32 📬 Set daily goals for submitting applications through job platforms.
+33 📅 Plan weekly check-ins to track application progress and follow-ups.
+34 📦 Purchase ingredients for Christmas dinner at local stores open today.
+35 🍲 Prepare dishes suitable for vegans and meat-eaters.
+36 🛒 Shop early to ensure ingredient availability before store closures.
+37 📞 Coordinate with family about Christmas dinner plans and schedules.
+38 🎶 Create a playlist or select music for the gathering.
+39 📋 Organize travel plans to visit family in the coming days.
+40 🌧️ Check weather forecasts to plan for rainy conditions.
+41 🚗 Prepare the truck for travel, ensuring it is clean and fueled.
+42 🧹 Clean and organize the workspace to improve focus.
+43 🗓️ Plan daily work tasks to maximize productivity during the week.
+44 🖼️ Prioritize editing high-quality photographs for the next project.
+45 🔗 Explore tools for batch editing and faster rendering workflows.
+46 📥 Import updated files from the laptop to the primary catalog.
+47 🔄 Sync edits and backups to avoid losing metadata.
+48 🛠️ Test Lightroom plugins to enhance efficiency and automation.
+49 📊 Track project progress and milestones for catalog organization.
+50 🌿 Incorporate breaks for tea and relaxation to maintain focus and well-being.
+
+
+
+
+🌅 **A Fresh Start for Christmas Morning**  
+Christmas morning begins early, filled with aspirations for a productive and bright day. 🌞 The plan includes setting up lights to create a warm ambiance, making tea to start the morning, and preparing for focused work on the computer. With many photographs waiting to be edited, the day promises creativity and organization.  
+
+📸 **Confronting Photo Library Challenges**  
+The photo library poses a significant challenge—housing 160,000 images, many appearing as duplicates. 🔄 The uncertainty about whether these duplicates exist physically or are software-related sparks curiosity. Tools like Gemini are considered to help detect and remove duplicates, allowing for a cleaner workflow.  
+
+💾 **Optimizing Lightroom Performance**  
+Lightroom’s sluggish performance becomes a bottleneck, taking up to 20 seconds per action. 🐢 Plans emerge to create a smaller, high-efficiency catalog of 150 photos stored on an SSD with smart previews for faster operation. This approach prioritizes efficiency while maintaining access to edited versions.  
+
+📂 **Exploring Metadata and Backup Strategies**  
+Concerns arise about preserving edits and metadata across files. 🔐 The use of XMP sidecar files surfaces as a viable solution to sync edits and maintain consistency across multiple catalogs. A 2025 master catalog is envisioned, incorporating small batches of photos for seamless integration and edits.  
+
+💻 **Hardware and Storage Upgrades**  
+The need for upgraded hardware is clear—more internal storage and RAM would simplify file management. 💽 Investing in a laptop with a larger SSD could eliminate the reliance on external drives, enhancing mobility and workflow efficiency.  
+
+🛠️ **Troubleshooting Control Hardware**  
+Efforts to set up hardware for Lightroom controls encounter issues, prompting troubleshooting attempts. 🔧 Problems with USB connections and initialization delays highlight the need for refining the setup process to enable smooth editing workflows.  
+
+🌧️ **Balancing Work and Family Plans**  
+While focusing on tasks, thoughts shift to connecting with family for the holidays. 🎄 Plans to visit family after Christmas offer flexibility, while rainy weather inspires ideas for cozy indoor activities and productivity.  
+
+🍽️ **Preparing for Holiday Gatherings**  
+Preparing food for gatherings becomes a priority. 🍲 Options for vegan and meat dishes are considered, with last-minute shopping planned at stores like Safeway or Fred Meyer. Accommodating different dietary needs ensures everyone enjoys the celebration.  
+
+🎯 **Career Development Goals**  
+Reflection on professional growth sparks a renewed focus on career advancement. 📈 Goals include updating a portfolio website, improving technical skills in tools like Airtable and Smartsheets, and applying directly to well-suited jobs at companies such as Nike.  
+
+🌿 **Health and Lifestyle Awareness**  
+Health concerns and maintaining well-being also surface as priorities. 🧘 Strategies for managing congestion and improving overall health are considered alongside work and family plans, aiming for a balanced and fulfilling routine.
+
+
+
+
+Christmas Morning Reflections: Photos, Projects, and Plans
+It’s Christmas morning. The clock reads 6 AM, and I’ve just woken up. The house is quiet as I begin setting up lights to brighten the space. I’m hoping for a fresh, productive start to the day. First, I’ll make some tea and spend a little time working on my computer—maybe even tackle some photo editing.
+Organizing a Massive Photo Library
+I have a large photo library, totaling around 160,000 images. Many of them appear to be duplicates, though I’m unsure if they truly exist that way on disk or if it’s a software quirk. It’s something I need to investigate. I’m considering using Gemini to identify duplicate files within specific folders. That might be more effective than relying on Lightroom alone.
+My main concern is identifying which versions of the files have edits or metadata adjustments. Lightroom can be slow, taking up to 20 seconds to process even basic actions. This sluggishness makes it difficult to work efficiently. I’m thinking about exporting a smaller catalog—maybe 150 photos—to a portable SSD with smart previews and one-to-one previews. This approach could make my workflow faster and more mobile.
+Data Management Challenges
+While managing this archive, I realize that upgrading my internal storage could also solve many of these bottlenecks. A new laptop with a 2-terabyte drive might eliminate the need for external drives entirely. That kind of freedom would simplify data management, allowing me to focus more on editing and less on troubleshooting.
+I’m also exploring XMP sidecar files as a solution for syncing edits across Lightroom catalogs. Using XMP files could allow me to manage edits seamlessly across multiple computers without worrying about merging catalogs. My plan is to create a 2025 master catalog and then organize smaller, high-efficiency catalogs for specific projects.
+Technology Frustrations and Solutions
+I recently bought a Behringer control board to assist with Lightroom edits, but setting it up has been challenging. It’s plugged in, but initializing it and integrating it with Lightroom has turned into its own project. Despite these frustrations, I’m determined to make it work since it has the potential to streamline my editing process.
+Career Goals and Professional Focus
+On a broader level, I know I need to get serious about finding stable employment. My website needs an overhaul to better showcase my portfolio—something like a William Newman or Billy Newman portfolio page. I should also dedicate time to applying for jobs directly with employers and exploring tools like Airtable, Smartsheets, and Miro to strengthen my skill set. Focusing on software used by companies like Nike could make me a more competitive candidate.
+Christmas Day Plans and Reflections
+Today, I’m also planning a potluck dinner with friends. I need to figure out what dishes to bring that will suit both vegans and meat-eaters. A trip to Safeway or Fred Meyer might be necessary, provided they’re open before 4 PM.
+I’ve also been thinking about my health lately—noticing congestion issues that seem persistent. Maybe it’s time to look into medications or remedies to clear that up. It’s one of those things I need to stop ignoring.
+Later, I might watch a movie or spend some time outdoors despite the rain. I want to enjoy the day while still making room for productivity. I’ll also call my parents to check in since I won’t be visiting them until a few days after Christmas.
+Moving Forward
+In between all this, I want to get back to Lightroom and continue refining my workflow. It’s a process, but each step brings me closer to clarity—both in my photo library and in my broader goals for the new year.
+For now, I’ll sip my tea, let the day unfold, and keep working toward balance—between creativity and practicality, progress and reflection. Merry Christmas.
+
+
+
+
+
+
+
+￼
+
+I am at home. It is Christmas day. It is 6 AM. I have just woken up. I am setting up lights in the house. I would like to get ready and have a bright fresh morning. I’d like to make some tea. Then I would like to work on my computer for a short time, and perhaps work on some photographs , there are many photographs to edit in my library. I notice in many ways that there are too many errors to go through and correct in my old photo library. I see 160,000 images however I see that many of the photograph files are duplicates in someway. I’m not sure if they exist that way in reality on the disk itself or if it is doing something else. This is interesting to me. I will try and look at the Photos folder to see if this is the case. Perhaps I can use Gemini to find duplicates within a specific single folder as I think it might do better to find similarities in this way also, I am in a thick spot to try and find out which version of it in Lightroom has the edits or the corrections made to it. this is a concern. That there are duplicates of files however, only some of them have the meta-data or any adjustments or selections made to it. This is where I should go in and try and make some selections in Lightroom to find the original best.
+
+New recording number nine created on Christmas Day 746 in the morning I've been working on my Light Room catalog I'm looking at a thing now Light Room's not finished writing metadata I think it's just too slow of a catalog to work on it or be functional you know?
+It seems like it takes 20 seconds for any action to take place. But it does seem like the D&G files are working okay, so maybe I can sort of start on scrap with something like that. And it also seems like a lot of files and photos are duplicated. So I need to go through and try and figure out what's going on with that. Maybe I can go through and delete some copies. It's from the library, you know. .
+Trying to render it out to a new location, like a new like render out from the archive, a new catalog of 150 photos I'm trying to work on. And then just throw that very small catalog onto an SSD that has smart previews and one-to-one previews that can operate fast and that I can take with me anywhere to be working on something out of photos.
+So maybe that's like the possibilities I could open up.
+And import the updated copy over to it from my laptop.
+It seems like something that's possible, but we'll see, you know, I'm also I'm also starting to think, maybe it would be really nice just to get three hundred bucks in and have a laptop that has a terrible internal hard drive in it, so I don't have to worry about these kind of small data management negotiations, you know? I could get it too terabyte in there.
+You never attach a drive again.
+Work on photos all day.
+Maybe do the same for some other stuff too. It seems like storage, you know, internal storage is where I need to upgrade If I can't be working with like a perabyte and a lot of RAM, then you need to invest in it, you know?
+It would kind of check that out, but I for sure need like a side-car drive and some real storage connected to it. It's okay, see what I can do with it.
+Try to pull up a couple things, see if there's some ideas here.
+I guess figuring out how to set up some.
+X&P sidecar files. I'm looking at how to create a backup of edits, how X&P can be used.
+As an industry standard, how to sync edits with multiple light room catalogs, that might be the trick for me is to do an X&P. Files enable you to use Lightroom Classic on multiple computers without having to go through the hassle of merging catalogs. All you have to do is import those photos with their X&P, I think is what was trying to say there.
+Into your master light room catalog. That would be like small batches and then a master light room catalog. So that's probably what I'll try to do is a.
+2025.
+Master catalog.
+And then maybe like a high efficiency catalog or something.
+Try to see this light room. plugin will work for me.
+Trying to at least see if any part of it's responsive, you know? Looks like I have some parts in here.
+Thank you.
+Yeah. It's always one of those things with the damn thing where it's like this control bar, it's like difficult to figure out.
+That's another thing.
+So here again, I'll plug in extras.
+Feedback channels got like nothing in it even.
+It might not even be plugged in actually. That's also true list.
+Well, it's one of the big complications of USB devices. Oh, man. All right, so, can I take my health more seriously? Seems like it happened for a while.
+That even as it is, you know, it's like.
+I don't know, there's certain things that I'm just not reacting well to, I think it's like a good sign, a good way to like understand what to stay away from.
+Thank you.
+What am I doing right now? What am I doing right now? Yeah, I'm still recording. I'm under the table now. There you go under the table with me.
+Surround over here. Indeed does plug in. So.
+Well, it is currently plugged in. I guess that's something. Yeah, so now I gotta figure out to get the damn thing to start. I don't really understand that to initialize it. That's probably like a whole other like a separate consideration of a project. But maybe I should do it. No, I'll try and figure it out a little bit. Anyway, the whole reason I have this like a Beringjure board was to do Mackey control stuff, or you know, do like a light room control function to do edits and that kind of that kind of thing. But that kind of thing. But, and that kind of thing. But, and that kind of thing. But, and that kind of thing. But, and that kind of thing. But, and that kind of thing. But, and that kind of thing.
+I think. Maybe that's what's up. Anyway.
+It is Christmas Day.
+That's a good thing. I need to get all of my parents here in the next couple minutes and say hi to them.
+It's a strange not going on down home at all for Christmas or a little before Christmas. And I guess I'm going to go down a couple days after, you know, say hi and stuff, which is fine and reasonable. Works for me and them. You know, it's like we don't have a lot to do and we're not going to really... I guess, anyway, so... as that goes, maybe it's a good thing, it's.
+So we'll see how it comes together. But it's looking like a rainy day. It looks like a rainy couple days. I'm going to try and get out in my truck and be in it, experience it, move around through parts of it, and then I'm also going to try and dip out and hide out knuckle down and do some work and really get some things done. But I think I need to really expose myself, kind of like,
+God, I really have to stop all this nonsense.
+And just cut down to get a job.
+You know, what I need is to get a job. I need a page that helps me get a job. The W&P. app page should go to a page that expresses or is like specifically a William Newman portfolio kind of thing, or it needs to be Billy Newman, you know, I just like whatever the nonsense is just needs to stop. I need to go to like specific company sites.
+And apply to.
+Very specific well-qualified jobs.
+I need to do this on the work day jobs, on the I-match skills, on a few other services for Portland area work employment. I need to do this by going to the sites and applying direct with employers I'm trying to get. I'm not hyper-skilled in some classifications of software. However, I should spend time getting training in.
+A specific technology software stack that is beneficial to the employers in this area specifically, like Air Table or Miro or Smart Sheets or Excel or Reich or whatever it is, whatever it is, whatever it gets me a good job at Nike, is what I should learn to use.
+Something like that is what I should do.
+I didn't get.
+Thank you.
+Thank you.
+You're here.
+So now I'm trying to set up some tea for the water. I'm trying to set up some tea for the morning. I think it might be herbal tea. That's silly, sleepy time tea, but this morning, and it's just for a second time to wake up. And I've had a good coffee right now.
+So is a really spot.
+Okay.
+I'm also trying to do some problem solving here. I need to figure out some reasonably good ideas for food to find and make and bring to a potluck and dinner for Christmas for Matthew Alex, myself.
+Rin, Piski, and Devon.
+Interesting.
+Man, I don't know what it is, but my nose is no good.
+Just never really. Sorry, there's always some amount of congestion, you know? And some amount of...
+Block it or whatever, so strange. I wish that my congestion would clear, maybe have medication that can help me do that. I...
+Trying to think I need to help out some vegans.
+And some meat eaters.
+Trying to think if there is a safe meat dish.
+Or a safe.
+Thank you.
+Vegetable dish or a safe bakery confectionery that can still be purchased today, perhaps Safeway or Fred Meyer is open for some amount of time before 4 p.m. So I will try to consider that.
+You know.
+I don't seem to have a lot of clear thinking plans at the moment though. I'll just try to get some songs on and try to communicate with my family for Christmas morning. Try and move some things around here for myself that are useful and processing things, you know? Try and maybe move away from this kind of weird stuck photo thing that I've been working on for a while. I need to, I need to kind of light in kind of lighten to light room control stuff so that start to work.
+You're here.
+I'll try and coordinate a little bit in between there, but I don't really want to make everybody do a team project on Christmas day, you know, so maybe I can just get a pizza.
+You're.
+Is there a good movie to see? I don't know.
+If it's rainy out day, that might be a tough one to convince people to want to go out and hang out outside or something. Oh, you know, I don't want to drive or whatever. It's... What is in the morning?
+Thank you.
+
+
+￼
+￼
+￼
+￼
+￼

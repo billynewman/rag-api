@@ -1,0 +1,82 @@
+Title: 10-28-15Created: 2025-10-28 7:42:33 PMModified: 2025-10-28 7:42:53 PM--------------------------------------------------10-28-15
+
+
+
+
+William C. Newman 
+￼
+  Portland OR    
+￼
+  william@wphoto.co  
+￼
+  (541) 441-4272     
+￼
+ linkedin.com/in/billynewmanphoto                wphoto.co
+Technology Project Manager I've managed digital content systems and web infrastructure for 10+ years. My clients range from small law firms to county governments to Fortune 500 retail technology companies.
+I specialize in WordPress and SharePoint, accessibility compliance, and coordinating technical teams. My background spans IT infrastructure for small legal practices, public sector web development for county health departments, and technical project coordination for national retail deployments. Recent work includes document automation for estate planning, government website redesigns serving diverse populations, and hardware integration for 800+ retail locations.
+Professional Experience
+Information Systems Specialist, Carolyn W. Miller, P.C. |	January 2025 - Present
+Modernized IT for a six-person estate planning law firm. Deployed Windows 11 workstations with Microsoft 365, Adobe Creative Cloud, and LEAP case management. Added SentinelOne and WatchGuard security to meet client data protection requirements for sensitive estate and trust information.
+Fixed recurring LEAP database sync issues disrupting attorney workflows. The problem was local workstations falling out of sync with the AWS-hosted database. Cleared corrupted temp files and rebuilt local configs, which reduced help desk tickets and kept the team working.
+Edited about 100 document templates in LEAP for estate planning work. Wills, trusts, powers of attorney, HIPAA forms. Built mail-merge workflows that pull client data from the CRM to auto-populate drafts. Cut down manual data entry and reduced errors in engagement letters.
+Set up Tailscale VPN so remote staff could access the office network and print locally from home. Wrote step-by-step documentation on creating matters, generating engagement letters, and using the templates—mainly for training future staff.
+
+WEB Developer, Marion County Health & Human Services, Contract via ProKatchers |	June 2023 - May 2024
+Redesigned 15+ county department websites that hadn't been updated since 2012. Plain text. Outdated phone numbers. Broken links everywhere. Rebuilt them in SharePoint with HTML and CSS. Made them mobile-responsive and screen reader accessible.
+Worked with department directors across public health, water quality, and community services to gather current program info. Translated it into clean web layouts. Built a navigation system so users could find related programs instead of dead-ending on isolated pages.
+Moved the sites to WCAG 2.1 AA compliance. Added metadata to images, structured content with proper heading hierarchy, fixed color contrast. Set up Asana workflows so the county could keep pages updated regularly instead of letting them sit for years.
+Created training materials showing county staff how to make basic updates themselves. Phone numbers, staff names, program descriptions. No IT support needed for every small change.
+ 
+TECHNICAL PROJECT MANAGER, Outform Contract via LHH |	October 2022 - June 2023
+Managed technical deployment for retail display projects at Bose, Intel, Samsung, and ASUS. Coordinated with hardware engineers, developers, and field techs to build in-store displays combining custom cabinetry, touchscreens, media players, and LED panels.
+Ran daily check-ins with Bose on their 200-location Best Buy rollout. Troubleshot displays when they went down, coordinated hardware shipments, wrote BrightSign scripts for multi-screen video sync. Kept operational availability above 95% by staying on top of device failures and getting replacement parts shipped fast.
+Built the tech infrastructure for Rare Beauty's Times Square pop-up. Specified all hardware: three BrightSign players, commercial displays, power systems. Debugged corrupted video files from the Miami media team. Got a 24/7 digital signage system running for their multi-month retail activation.
+Coordinated the ASUS ROG Ally launch for 800 Best Buy stores. Provisioned Windows 11 and installed Forza 4 on every gaming unit. Tracked which device went to which store in a database. Managed a three-week sprint to get everything shipped on time.
+Supported Samsung's R&D prototype for seamless LED displays. Did QA on SolidWorks mechanical designs. Recovered about half the LED panels that seemed dead by heating and reshaping the connectors until they lit up. Joined twice-weekly calls with the Asia-Pacific engineering team to refine the hardware.
+Provided technical support for Intel Gaming Cube installs across 150 U.S. and European locations. Built SOPs, debugged Python/FFmpeg visualization code, handled overnight support for European sites when hardware failed.
+Ran remote troubleshooting for 400+ devices across multiple clients. When something broke—memory card, cable, display—I'd diagnose the problem remotely, order replacement parts, coordinate with field techs in different states to get displays back online.
+ 
+DIGITAL CREATION LEAD, Nike Contract via Mindlance |	March 2022 - August 2022
+Led digital workflow for 200+ Nike Kids seasonal SKUs spanning spring, summer, fall, and holiday 2023-2024. Set up file naming standards and templates in Adobe Illustrator for apparel reference materials. Managed change requests between design teams and image production artists using Wrike and Smartsheets.
+Created Illustrator family files showing color variations, stitching details, and fabric specs for each product. Wrote automation scripts that populated files with product metadata from spreadsheets. Sped up handoffs to the image team.
+Ran weekly stand-ups with color designers, line designers, and graphic artists. Turned their design decisions into task tickets. Prioritized work across product lines, kept everyone informed on capacity and deadlines. Delivered progress updates to stakeholders throughout the 90-day seasonal cycles.
+Helped implement automation tools that contributed to reducing production delays by about 40% post-COVID. Built milestone dashboards in Smartsheets so product managers could track where projects were getting stuck.
+Did QA on all digital assets before they moved to manufacturing. Made sure colors were right, files were complete, nothing was missing before the final handoff.
+ 
+
+Website Manager, 15Five Contract via Planet Technology | 	October 2020 - March 2022
+Managed 15five.com and 12 subdomains. 40,000+ monthly visitors. Directed a team of three: two front-end developers overseas and one project coordinator. Worked with graphic designers and marketing on web projects from wireframes through launch.
+Handled 24/7 on-call for site uptime. Weekly backups, PHP updates, plugin maintenance, emergency fixes when things broke. Merged staging changes to production overnight via GitHub, usually around 2am to avoid user traffic.
+Designed and built the Thrive conference microsite for their Austin event. Created wireframes, worked iteratively with the design team on Figma specs, directed developer implementation. Got it done in about half the usual timeline by reusing existing components instead of building everything custom.
+Led a site performance project to fix slow load times. Reformatted oversized images and poorly compressed videos across the blog and marketing pages. Reduced file sizes by about 60% on average. Made a noticeable difference on mobile.
+Maintained WCAG 2.1 AA accessibility across the site. Trained developers on proper markup, added metadata to images, fixed heading hierarchy. Worked with marketing on compliance audits. Fixed issues in blog posts, navigation, downloadable resources.
+Redesigned the blog from an outdated center-column layout to a modern full-width responsive design. Managed vendor relationships, troubleshot server config issues, ran design reviews with stakeholders.
+
+CONTENT SPECIALIST, Guaranty |	September 2013 - March 2020
+Produced photo and video content for an RV dealership. 600+ active inventory listings. Shot about 15-17 units daily—up from 10 when I started. Exterior angles, interiors, feature highlights. Edited in Lightroom and uploaded to the sales CMS. Produced over 100,000 images annually through optimized batch processing and by training marketing staff to handle uploads.
+Moved into a creative director role my last two years. Managed four people: two contract photographers, one video editor, and marketing support. Led lifestyle photo shoots in the Cascades. Coordinated moving expensive motorhomes to remote locations, hired talent, managed scheduling. Created billboard-quality marketing assets for luxury vehicles over $200K.
+Built a 360° VR walkthrough program for high-end inventory. Several hundred tours total. Partnered with Meta Real to host and present the tours interactively. The VR program was part of a successful push to sell more luxury diesel motorhomes and fifth wheels during a peak sales period.
+Created the RV Handbook WordPress site as a customer resource. Owner guides, maintenance info, lifestyle content. Designed the site, wrote educational material, maintained the tech side to support post-purchase experience.
+Managed the full digital asset workflow from shoot to publication. Organized and tagged media in the CMS, worked with marketing on campaign assets, kept a systematic file archive across five dealership locations. Trained marketing associates on upload procedures and data entry.
+
+
+Other Professional Experience
+Customer Support Program Manager, Jawbone | November 2011 - June 2012   Managed a 45-person technical support team during the UP Band product recall. Handled hiring, firing, performance reviews, shift scheduling, seven-day operations. Improved average resolution times about 20% through CRM automation and training. Reported to the site manager with daily calls to Jawbone execs on team metrics.
+IT Support Specialist, Oregon State University Athletics | August 2008 - Fall 2010   Ran the Windows 7 migration for 500+ faculty and staff workstations from April through September 2009. Did hands-on laptop upgrades, domain transfers, one-on-one training tailored to individual workflows. Got 95% user satisfaction based on post-ticket surveys and feedback to IT management.
+WordPress Developer, Presentation Design Group | 2012 - 2013   Rebuilt their 2002-era static HTML site as a modern WordPress platform with responsive design. The site I built is still in use over a decade later. Ran a social media campaign targeting hospital foundation contacts. Improved site performance and brought in 30% more qualified leads.
+ADDITIONAL CONTRACT PROJECTS
+3D Rendering Project Coordinator, Williams-Sonoma Digital Production | 2024 (3 weeks)   Set up Jira project management for their 3D rendering team producing 2025 website imagery. Built sprint hierarchy and workflow templates so project managers could coordinate work across the animation team.
+Airbnb Plus Photographer, Airbnb | Contract (Multiple months)   Shot seven luxury vacation homes in Maui for Airbnb Plus. Managed FTP uploads, coordinated with property owners, delivered professional packages meeting Airbnb Plus standards.
+Freelance Wedding & Event Photographer | 2013 - Present   Run a photography business doing wedding and event coverage. Handle everything from shoot planning through post-processing, gallery delivery, and print fulfillment under William Newman Photography.
+Education & Professional Development
+Bachelor of Arts in New Media & Digital Communications Oregon State University, College of Liberal Arts, Corvallis, OR | 2011
+
+Technical Skills
+Project Management: Asana (expert), Wrike, Jira, Microsoft Project, Smartsheet, Miro, Slack, Microsoft Teams
+Web & CMS: WordPress (theme customization, content management), SharePoint, HTML5/CSS3, JavaScript (basic), GitHub, Visual Studio Code, cPanel
+AI Tools: Daily user of GPT-4, Claude, Copilot, and Midjourney. Expert at prompt engineering. I've trained colleagues on effective AI use.
+Creative Suite: Photoshop (expert), InDesign (JSX automation), Illustrator, Figma (wireframes), Lightroom, Final Cut Pro
+IT & Systems: Windows 10/11 deployment, Linux/Ubuntu, PowerShell (basic with reference), SentinelOne, WatchGuard, Tailscale, LEAP, Microsoft 365 admin
+Specialized: BrightSign scripting, FFmpeg, media server setup, hardware troubleshooting, WCAG 2.1 AA compliance, screen reader testing
+Analytics: Google Analytics, Power BI, SEMrush
+

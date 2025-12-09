@@ -1,0 +1,270 @@
+Title: 2/5/2024Created: 2024-02-05 9:19:24 AMModified: 2025-01-05 3:46:11 PM--------------------------------------------------2/5/2024
+
+
+Today is Mon, Feb 05
+
+🏖 The Weather Will Be
+🌤The weather is currently: 41.774°F
+🔥High: 47.696°F
+❄️Low:  43.016°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+cold exposure
+make coffee
+Dress
+[ Ai LLM ] study prompt scripting 
+Get outside
+Focus Work
+Photo Edit Home
+walk 
+Coffee House Office Hours
+Journal Write
+lunch break
+Outside Time
+END DAY Work report
+Ribeye Dinner 
+Relax
+Bed Time @ 6:30 AM
+6:45 AM
+
+☑️ Today's Tasks
+📈Due Today:
+1 Image @ 2:00 PM
+
+📉Overdue:
+Make a list of things to sell
+Make a list of home making problems
+Send payment for a gas bill
+Deal with Bluehost
+Build cover letter
+Write resume
+Fix website portfolio
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review content for 24’
+Podcasts for ‘a bit too fr 24’
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Complete grandmas secret photos
+Spend 1 hour on LinkedIn writing and resume session
+New Reminder
+Buy health products on Amazon
+Move B clothing to storage.
+Reset 2024
+Pass reset time
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Pay blue host web bill
+Pay car insurance
+Pay gas electric bill
+Back up Wordpress site 1 of 3
+New Reminder
+Unpack and organize desk
+Produce social media content spreadsheet
+Review social media post style tips
+Buy NDR7506 headphone muff
+Snap raid hdd
+Don’t get distracted
+Check relax with rain
+Edit voice notes
+Clear Mac book air files
+Rebuild umbrel
+TP-Link Tapo Matter Supported Smart Plug Mini, Compact Design, 15A/1800W Max, Super Easy Setup, Works with Apple Home, Alexa & G
+Edit video from iPhone in final cut process  4 k workflow
+Go on walk to Japanese garden
+Review William or billy name
+Next dns
+Photo essay format
+Writing session readout loud resume and cover letter
+Set up home pod
+Get kasa smart switch
+Clean house
+Sort bedroom
+Do new laundry
+Iron clothes
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+New reminder with link
+[orbit1.org] Client configuration settings for “billy@orbit1.org”.
+We changed your Progressive rate
+
+
+
+
+
+—
+
+Outline for Monday, February 5th, 2023-24 Morning Notes
+
+1. Morning Reflections
+Recognize February's fast pace and the start of a new week.
+Checked in with Liz about her ski trip and return home.
+
+2. Resume Writing Progress
+Reviewed resume edits and improvements during a coffee shop session.
+Focused on the STAR model (Situation, Task, Action, Result) to highlight accomplishments.
+Plan to draft multiple cover letter versions for refinement.
+
+3. Portfolio Development
+Organize work samples into folders for still and video portfolios.
+Create 30-second highlight videos focusing on recent technical projects.
+Update the wmp.app site and CV page with relevant content.
+
+4. Website and Email Setup
+Assess domain and email configurations for Bluehouse and Billy.photo.
+Adjust email forwarding for wmp.app addresses.
+Write biographies for both Billy and William Newman.
+
+5. Networking and Applications
+Set goal to complete resume by Wednesday and send to Melissa for review.
+Prioritize high-level applications over quick submissions.
+Evaluate tools like LinkedIn Premium and GPT-4 for optimization.
+
+6. Productivity and Time Management
+Allocate time for resume writing, media editing, and homemaking tasks.
+Brainstorm resume content focusing on achievements and contracts.
+Update references list in markdown format with relevant contacts.
+
+7. Technical Setup and Experiments
+Test GNOME 45 and MX Linux with XFCE on LIVA mini PC.
+Explore home media playback options via Linux desktop or TV set-top box.
+
+8. Equipment and Editing Workflow
+Evaluate 1080p vertical UltraSharp display for editing tasks.
+Shoot and edit 4K videos to refine workflow in Final Cut Pro.
+
+9. Health, Appearance, and Self-Care
+Plan haircut with a shorter, layered style.
+Maintain skincare routine and focus on protein-rich meals.
+Continue weightlifting and carnivore diet.
+
+10. Reset and Future Planning
+Consider a coastal or wilderness trip for mental clarity.
+Adopt an executive mindset and dress professionally to boost confidence.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+——
+
+
+
+Summary:
+The individual reflects on their morning pages writing, noting the date and engaging in a conversation with Liz about her ski trip. They recollect activities from the previous day, emphasizing work on their resume and a writing session. The focus shifts to planning for the day, outlining tasks such as writing new points for the resume, drafting a cover letter, and creating a portfolio with specific media elements.
+Action Items / Tasks:
+		Reorder and rewrite sentences in the resume following a STAR writing model.
+		Draft a cover letter concurrently with the resume, aiming for two or three drafts.
+		Outline a portfolio, listing work-related media moments.
+		Determine the structure for Bluehouse and Billy dot photo websites.
+		Configure the correct email address for wmp dot app, directing to the CV address.
+		Write bios for both Billy Newman and William Newman.
+		Gather specific media elements for the portfolio, downloading or clipping from the web.
+		Create a folder for portfolio media elements and develop both still and video portfolios.
+		Ensure all documents (resume, cover letter, portfolio) are viewable on wmp dot app, especially on the slash CV page.
+		Work on improving the slash CV page for Billy Newman, addressing design and functionality aspects.
+
+
+The individual reflects on various aspects of their life, including work on their resume, considerations for personal appearance and grooming, and plans for video content creation. They discuss experimenting with Ubuntu and GNOME 45 on a mini PC, evaluating media player options, and contemplating a drive to a wilderness area. The individual aims for a reset in their life, transitioning to an executive structure, while managing daily routines, health practices, and home lab activities.
+Action Items / Tasks:
+		Finalize and polish rough drafts of resume and cover letter by Wednesday.
+		Reach out to Melissa for feedback on the resume draft.
+		Restructure daily schedule to dedicate hands-on time for applying to higher-level jobs.
+		Consider purchasing LinkedIn premium and GPT-4 premium accounts for generative writing assistance.
+		Improve cooking skills for ribeye preparation.
+		Experiment with Ubuntu and GNOME 45 on the LIVA mini PC.
+		Explore the efficiency of MX Linux with XFCE on the mini PC for potential use as a media player.
+		Work on optimizing the 4K video shooting and editing process for a personal blog.
+		Plan and execute a drive to a wilderness area or the coast for a reset.
+		Prioritize personal care, including updating hairstyle, continuing teeth whitening, and following a dedicated weightlifting program while maintaining a carnivore diet.
+
+
+
+————
+
+This is a quick rundown of my morning pages writing for Monday, February 5th, 2023-24. Wow. Already the fifth of the month, moving quickly into February. I guess it's Monday. I woke up just a little bit ago. I was texting Liz on WhatsApp, and she mentioned finishing her ski trip and driving back home. What? Things that I did yesterday. It was sunny out yesterday, a nice weekend day. I spent a long time inside at home. I worked for a long time and did a session of writing on my resume that went well. I went out and stopped at a coffee shop, sat, and made edits. I wrote down the resume and the sentences so that I can rewrite new sentence pieces where those old sentences were. Now I need to reorder them.
+I need to go through and generally do a writing session for new points and see which ones compete. I need to follow a STAR writing model when writing my resume, where it's a situation, task, and response, or something like that. Why is the sentence not fluff? What's a real accomplishment behind the point mentioned in the resume? Does it just seem like a platitude? It needs to read as straightforward, confident writing. I also need to begin drafting the cover letter. I won't finish one and then begin the other. I'll start working on both in sessions simultaneously. Today, I'll focus on a writing session for the resume. Then I'll focus on a writing session for the cover letter. I think both of them will take two or three drafts to get to a point where they are better work documents. I need to outline a portfolio today. In the outline, I need to list specific media moments that I can include that are for work and not for past photo jobs. I need to work on the website locations and the addresses that will be used in the resume. WMP dot app. I need to have the right forwarding put together.
+
+
+
+I need to figure out my websites for Bluehouse and Billy dot photo. Do these things need to have their own WordPress install or should they be part of a page on a site I've already created? I'm not sure yet. Definitely need to work on the Bluehouse stuff and figure that out.
+For wmp dot app, I need the right email address configured. Currently, it forwards to the dot link address, but I think it should go to the CV address. I need to write out bios for both Billy Newman and William Newman.
+In terms of the portfolio, I need specific media elements to add to it. I will gather these either from clippings on the web or by downloading them using some kind of software. I need to create a folder with all those portfolio media elements. I will create both a still portfolio and a video portfolio. The video portfolio should be around 30 seconds, quickly flipping through different technical projects and work I've completed in the last couple of years to showcase my efforts.
+So, the plan is to have a resume, a cover letter, a portfolio document, and a video portfolio. All of these need to be viewable on wmp dot app, specifically on the slash CV page. I can make the forwarding address quickly, and I could also work on other pages. I can focus on building the slash CV page for Billy Newman, making it work better.
+These are the things I worked on in the writing session yesterday. I took a walk up the street, going all the way up near the top of Burnside. I walked down and got coffee at Barista, but it was too busy there, so I stayed only for a short time. Then, I walked further down and sat at Dragonfly Coffee, editing on my MacBook Air. It was a nice morning, though I think it was actually afternoon. I spent a lot of the day there, even though it was sunny, and I should have been outside
+
+
+
+"If there's one or two errors, I should still use them, period. I don't have a doctor or a governor as a personal character reference, so it's not that important to me. Perhaps networking should be a goal for me. I will continue working on my resume documents today, aiming to have a good amount sorted out by Wednesday. My goal is to have rough drafts of those documents ready by the end of today.
+I plan to contact Melissa today and send her a draft of my resume to get her thoughts or any writing revisions she might suggest. I need to restructure some time in my day to spend hands-on time entering applications for higher-level jobs that don't use the easy apply system.
+I also think it would be beneficial to purchase the LinkedIn premium account. Additionally, I'm considering getting the GPT-4 premium account for a month to aid in generative writing for my resume, cover letter, or any job entry materials that come up.
+[Silence] [Silence] I made a ribeye for dinner; it was good, but I don't think I cooked it right. I have another one that I'll fry up today.
+I downloaded Ubuntu because I was trying to get GNOME 45 working on a computer, specifically the LIVA mini PC. It is GNOME 45, and I was attempting to install it on the LIVA mini PC. Perhaps with Ubuntu, it can run headless. I ran Ubuntu 23 on it, which has GNOME 45 as the shell, but it's reskinned to be Ubuntu. I prefer the vanilla GNOME shell that I have with the Snowflake OS. I'm testing if it can run efficiently on that LIVA mini PC. It seems like MX Linux with XFCE is running well on that mini PC. Maybe I can use it as a stripped-down computer to be a media player, connecting it to the TV screen with a set-top box.
+I can also use a mini PC or a Linux desktop, or I can use the fireplace or a TV with Cody on it. Alternatively, I can put some media and play it through with the speaker next to it on the countertop."
+
+
+
+That's what I was thinking about—I like having the vertical monitor. It's a 1080p L UltraSharp, and I feel it's a high-quality IPS screen, which is cool for photos or video playback. It looks fine, but I noticed that the vertically oriented pixels don't show sharpness for some text aliasing. Nevertheless, the 4K screen still works great for viewing text elements. I appreciate its vertical orientation for certain app information sections. Hopefully, I can make good use of it during some editing time.
+I plan to block some time for audio, video, and photo editing, along with working on my resume draft and the media tasks for my home lab on the computer. I'm going to test shooting some video in 4K for a personal blog. I'm editing a video to show myself that I'm working on video editing today in February. It will feature me on camera saying that and include clips from my DSLR and camera brought into Final Cut, edited together for a short period.
+This exercise aims to improve my skills at moving media clips around in 4K within Final Cut on my computer and establishing an editing workflow in a library. Additionally, I need to determine if 4K or 1080p is better for future content. I'll attempt to shoot that this morning.
+I also want to go on a drive to a wilderness area or out to the coast. Although I have resume writing goals for now, maybe I shouldn't just leave and drive to the coast, but perhaps I should. I want a good reset now that I've come to this point in my life, taking it seriously as a shift in time. I aim to move to my executive structure.
+
+
+
+I need to wear a nice outfit today—suit jacket and proper shoes. If the weather permits, not too cold or wet, but just right for a nice outfit, I should dress up every time. Also, I need to get a 2024 haircut. I'm considering a bigger change than my recent haircuts. However, I want to ensure it's a good decision, avoiding a bad haircut. Initially, I might opt for a shorter and more layered version of my current haircut. Over the year, I plan to transition gradually to something closer to a Keanu Reeves-style, a bit shorter. This reset might be beneficial and strengthening for me.
+Continuing with personal care, I need to whiten my teeth regularly, moisturize, and use the skincare products I have. I've canceled the T.I.T. Fountain membership, saving me $400. I'll use the remaining products until their expiration date. Currently finishing the second bottle, with one or two more to go, which should last almost a year at my current pace.
+Moreover, I should continue using the T.I.T. products and stick to the weightlifting program to see substantial gains. Working on maintaining the carnivore diet, focusing on protein, eating carnivorous foods, fats, and keeping an eye on my weight. I'm dedicated to my work and health, balancing both aspects effectively. It's a lot to manage, but I'm staying focused on my goals.
+
+
+
+————————
+
+
+
+
+
+
+I need to work on Bluehouse to figure out my websites.  I need to work on Billy dot photo.  Do these things need to be their own WordPress install or afford to a page?  On a site that I've already created.  I don't know yet. Not sure.  Definitely need to work on the Bluehouse stuff and figure that out. But yeah, wmp dot app. I need the right email address configured.  Right now it just forwards over to the dot link address, but I think I need to have it go to the CV address.  I need to write out both photos for Billy Newman and for William Newman.  For the portfolio, I need specific media elements that will add into the portfolio that I need to go out and gather those either from clippings on the web or download them using some kind of software.  I need to get a folder of all of those portfolio real media moments together. I will create a still portfolio of work and I will create a video portfolio of work.  Both video portfolio should be somewhere around 30 seconds.  The video portfolio should quickly flip through different technical projects that have been accomplished and different work that I have completed in the last couple years showcasing my effort.  So that will be a resume, a cover letter, a portfolio document, and a video portfolio and all of these need to be viewable on wmp dot app.  Slash CV.  I guess, you know, I can make that forwarding address pretty quick and  I guess I could work on the other pages and stuff but  yeah, I can work on the building of a photo for slash CV page and make it work better.  But these are things I did in the writing session that I did yesterday, I took a walk up the street I went all the way up to near the top of Burnside I walked down and got a coffee at Barista.  It was too busy there so I was there only for a short time then I walked further down and sat at dragonfly coffee and edited on my MacBook Air.  It was a nice morning. I think that was actually afternoon, I was there for a lot of the day I stayed inside for a while trying to work on some pieces, even though it was sunny and I should have been outside.  
+
+I need to get outside early today.  I need a shower, get outside and then do some resume building stuff and I need to do a physical activity that's out. I need to focus on home making things, and I need to block my time so that only some of it is used on my home lab work stuff and some of it is used on my resume studio stuff.  And some of it is used for my home making efforts.  I finished some of the work that I was doing out of the coffee shop by five o'clock when the sun was down I came home, I continued working here at home for a while.  I ended up working in a good session working with chat GPT to make up alternate sentence versions for some of the line items that are in my resume currently.  It's helpful but I need to do a brainstorming session, similar to this where I write notes out and then transcribe them and then enter those new ideas as material into the resume.  I think right now I'm editing too many old sentences that are bad platitudes that really when read don't reflect any actual thing that has been done as a piece of effort in my work.  This I will go through my writing session this morning and I will identify a job, and I will identify by narrative story, the most important things about that job while I was there, in reference to the elements on my resume.  This writing session, I endeavored to produce  new sentences with new situations and responses  that were work goals that I was successful in.  My goal is 700 words on this resume, it will be a one page resume covering a very short period of the last several contracts at  Nike, 15-5, Apple, Outform, and Marion County. I'm trying to figure out how to write down Marion County as an employer.  Maybe just that, maybe Health and Human Services.  I'm trying to figure if I should write down the contractor that I'm hired through.  Oh, also I need to draft a references page.  I can go into markdown and create this page like I am doing currently in Obsidian.  I'll create a new markdown document with  the list of references and their contacts, including Melissa from Health and Human Services, Osama from Outform, Maria from Outform.  Anyone from Apple?  Noreen from Nike.  Jessica from Nike.  Jacob or Darren or whoever from 15-5.  [silence]  If I have other good references for character, I should include them in my references list also.  I haven't checked up with other people to see if there's still good references to me, but a lot of it's been a long time.  And I think I should clip many of them away since it's been 10 years since we worked together.  We don't have really a lot of relevant work experience. I should have it be directed to the things that are on my resume.  
+
+But if there's one or two off, then I should use them. Period.  I don't have a doctor or a governor as a personal character reference, so it's not that important to me.  Perhaps that is a networking item I should have as my goal.  I will continue to work on my resume documents today.  I hope to have a good amount of that sorted out by Wednesday this week.  I hope to have rough drafts of those documents ready today.  I'd like to contact Melissa today and send her a draft of my resume to see what she thinks, or if she should give me some writing revisions.  I need to restructure some time in my day to spend physical hands on time.  Entering applications for higher level jobs that are not the easy apply job system.  I think I would also do well to make purchase of the LinkedIn premium account, and I think I would also do well to purchase the GPT4 premium account for a period of the month to do generative writing for my resume or cover letter or job entry materials that come up.  [silence]  [silence]  I made a ribeye for dinner.  It was good, but I don't think I tucked it right.  I have another one that I'll fry up today.  I downloaded Ubuntu because I was trying to get GNOME 45 working on a computer.  It is GNOME 45, and I was trying to install it on that LIVA mini PC.  Maybe with Ubuntu it can run headless.  I ran Ubuntu 23 on it, which has GNOME 45 as the shell, but it's reskinned to be Ubuntu.  I like the vanilla GNOME shell that I have with the Snowflake OS.  I'm trying to see if that can run efficiently on that LIVA mini PC.  It seems like the MX Linux with XFC is running well on that mini PC.  Maybe I can use that as a stripped-down computer to be a media player.  I can use the set-top box connected to the TV screen.  Then I can use a mini PC or a Linux desktop.  Or I can use the fireplace, or a TV with Cody on it.  Or I can put some media and play through it with the speaker next to it on the countertop.  
+
+That's what I was thinking about.  I like having the vertical monitor. It's 1080p, but it's an L UltraSharp.  I feel like it's a high-quality IPS screen, so it's been cool as that goes for photos or for video playback.  It looks like it's fine.  I noticed that the way that the pixels are oriented vertically doesn't show as sharp for some of the aliasing that would be on text.  It's okay. 4K screen still works great for those elements of text that need to be viewed.  But this is nice that it's vertical.  It looks good as a way to view certain sections of apps' information.  Hopefully I can make use of it and make use of some editing time.  Hopefully I can block some time to do some audio, or block some time to do some video, or block some time to do some photo editing,  along with the resume, writing, draft work that I need to do, and the home lab media work that I need to do on my computer.  I'm going to test out trying to shoot some video in 4K for a personal blog.  I'm editing a video for myself to show myself that I'm editing video today in February.  Really that's all it'll be. It's just me on camera saying that, and clips from out and about with the DSLR,  and with my camera brought into Final Cut and edited together for a short period of time.  I want to do this as an exercise to get one a little better at moving media clips around in 4K into Final Cut on my computer,  and figuring out an editing workflow in a library.  And two, I need to figure out how to make content for future stuff, and see if 4K is good or if 1080p is good.  I'll try to shoot that this morning.  I want to try and go on a drive to a wilderness area. I'd like to go out on a drive out to the coast.  I've got all these goals with my resume, writing stuff for right now, so maybe I shouldn't just leave here and drive to the coast, but also maybe I should.  I want to get a good reset now that I've come to this point in my life, and I want to take it seriously that it's a shift in time.  I want to move to my executive structure. 
+
+I need to wear a nice outfit today. I need to wear a suit jacket. I need to wear shoes.  If it's dry and it's cold, but it's warm enough to just do an outfit out that's nice, I need to be dressed up every time. I need to get a 2024 haircut.  I think this is a decision to get a bigger haircut than I've gotten the last couple times. Don't want it to be a bad haircut.  That's why I hesitate. I probably could do well by getting a shorter and more layered version of this same exact haircut, which is where I'm going to go first.  And I'm going to try and work in phases over the year to get down to something more like a Keanu haircut that's a bit shorter.  I think that resetting in that way might be good for me, and it might be strengthening.  I need to continue whitening my teeth. I need to continue doing moisturizing, and I need to continue using the T.I.T. that I have.  I've canceled the T.I.T. Fountain membership, so that'll save me $400 coming up.  And I'll use the continued products I have until their expiration date.  I've just finished the second bottle. I'm still working to finish the second bottle, so I still have like one, two more bottles.  You know, it's like almost a year's worth there if I stretch it out like I have.  But I should be using the T.I.T. that I have and continuing the weightlifting program so that I can see some legit gains.  Trying to work on the carnivore diet and trying to make sure that I'm keeping up with...  protein, eating carnivore, meats, fats, and stuff, trying to watch my weight.  Yeah, I'm definitely working enough. I'm focused enough on what I'm up to.  It's a lot of business right there.

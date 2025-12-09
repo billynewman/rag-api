@@ -1,0 +1,2 @@
+Title: Task Management SystemCreated: 2025-04-18 9:34:07 PMModified: 2025-04-18 9:34:07 PM--------------------------------------------------Task Management System
+Implementing "Rule of 7" for priority tasks in reminders app. Daily list shouldn't exceed 7 key items. **Date:** 2025-01-22 **Priority:** High #productivity #tasks #systems 

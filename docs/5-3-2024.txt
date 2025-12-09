@@ -1,0 +1,377 @@
+Title: 5-3-2024Created: 2024-05-03 11:38:57 AMModified: 2024-05-26 10:46:11 AM--------------------------------------------------5-3-2024
+
+Today is Fri, May 03
+
+🏖 The Weather Will Be
+🌤The weather is currently: 58.298°F
+🔥High: 63.14°F
+❄️Low:  43.088°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+threshold  candle repurchase
+
+Push pin wall art
+Tissue recovery - trigger point massage
+Futureme.org
+
+
+-
+
+
+￼
+
+￼
+
+
+-
+
+
+Key Idea Identification
+Reflecting on personal life at 35.
+Career challenges and resume issues.
+Job application strategies.
+Skills and specialization.
+Personal projects and hobbies.
+Social life and relationships.
+Daily routines and goals.
+Tech projects and system administration.
+Future plans and aspirations.
+Final reflections and gratitude.
+Paragraph Summaries
+Personal Reflection at 35
+Halfway through being 35.
+Life moves quickly.
+No job or girlfriend; lack of progress.
+Acceptance of past events.
+Career Challenges
+Frustration with lack of career momentum.
+Resume issues causing lack of interviews.
+Need to accurately represent experience.
+Job Application Strategy
+Plan for intensive job application period.
+Focus on top companies and specialization.
+Broad search yielding few results.
+Skills and Specialization
+Need for better familiarity with tech skills.
+Importance of specialization in job search.
+Linux system administration and scripting.
+Personal Projects
+Setting up new tech projects.
+Photography goals: touch 150 photos a day.
+Photo essays and book projects.
+Social Life and Relationships
+Importance of social interactions.
+Navigating friendships and romantic relationships.
+Optimism about making new connections.
+Daily Routines and Goals
+Organizing daily tasks and responsibilities.
+Personal care and vehicle maintenance.
+Document organization and insurance updates.
+Tech Projects and System Administration
+Setting up and testing tech systems.
+Using Raspberry Pi for projects.
+Ensuring system stability and functionality.
+Future Plans and Aspirations
+Goals for tech projects and system upgrades.
+Interest in AI and machine learning.
+Consideration of new tech purchases.
+Final Reflections and Gratitude
+Reflecting on past experiences and current state.
+Staying positive about future opportunities.
+Gratitude for supportive social interactions.
+Expanded Details
+Personal Reflection at 35
+"Recording 2/11, 9/32 in the morning, Friday morning, May 3rd, 2024. Means I'm already like halfway into being 35. I guess it kind of moves by fast, you know? It moves by faster and faster."
+"I didn't get a job. But, yeah, after 35, what would I say about it? I didn't have a girlfriend. Didn't have anything to do. Didn't have any upward progress."
+"Still kind of sad about stuff that kind of ended when I was 32. That I didn't accept until I was 34. That came around when I was 34 and 35. I don't know. That's strange."
+Career Challenges
+"I'm sick of how many decades can I have a story with no momentum?"
+"It's crazy to just apply falsely to stuff with no real effort. Like, that resume is driving me mad."
+"I think it's a primary reason that I'm not getting interviews or communication. Because it's just saying weird, false things that don't make sense."
+Job Application Strategy
+"Probably have the truth that the day of hard writing, solid, expensive haircut, and you have like 90 days of applying to top 50 companies, and I'll probably get a job."
+"I wonder if I can identify a niche for work that I can better attract."
+"I'm too broad with my searches, hoping that I just kind of get some interest in parties, but it's been like 6,000, say. I haven't really had like a serious interview from it."
+Skills and Specialization
+"I need to start specializing a little more."
+"I'm too broad with my searches, hoping that I just kind of get some interest in parties."
+"Probably should just keep going with Linux system administration stuff. I don't have those headless boxes running right now, but I'm just not involved in them enough day to day to probably keep up with them."
+Personal Projects
+"I should try and get an umbrella rolling, with that new umbrella OS on that extra Raspberry Pi 4 that I have."
+"And if it looks like a good upgrade, maybe I can try and rebuild the umbrella I have over there."
+"Touch 150 photos a day. Try to even get like two or three. Try to even get to 20 finished ones for sure. I should touch 150, work out 20 a day."
+Social Life and Relationships
+"So there's a reason that like I'm going to be in the worst career position in my life, at least for a long time. I'm in a very good spot right now."
+"I should book for like four wedding gigs this summer. I'm not going to bounce through an interim. It's competitive, but I can only get the price."
+"What crazy can it be to just apply falsely to stuff with no real effort?"
+Daily Routines and Goals
+"So, you just probably have the truth that the day of hard writing, solid, expensive haircut, and you have like 90 days of applying to top 50 companies, and I'll probably get a job."
+"I'm registered, you know, they got my like my car stuffs taken care of."
+"Where did my wallet go? Lost on his feet somewhere, I feel like I saw another jacket pocket or something."
+Tech Projects and System Administration
+"I need to do that soon to man really like us going to do a lot of hard drive backup stuff. Probably a lot of like data editing."
+"It's independent systems. I could do some of that today. I should try and get an umbrella rolling, with that new umbrella OS on that extra Raspberry Pi 4 that I have."
+"So I need to do that soon to man really like us going to do a lot of hard drive backup stuff."
+Future Plans and Aspirations
+"Seems like I need to get a hard drive. I'm always like short on hard drives. Seems like if I'm not buying hard drives, I'm behind."
+"I'm also trying to consider, you know, like what kind of external GPU can I have run off of one of these NUCs?"
+"Can that USB C connection is that fast enough bus to run an older 2018 area graphics card?"
+Final Reflections and Gratitude
+"I don't know, maybe it's a Mac Pro or maybe it's some other thing. There's some computer that was like cheap enough that sort of a good stable that I could run."
+"I'll give that guy stuff today. So, appreciate some of the time, you know. It's funny how a few people get old."
+"I care about what I want. And maybe I need to be there. I keep saying that, but it's fine."
+Logical Arrangement and Rewriting
+Personal Reflection at 35
+"Halfway through being 35, I realize how fast time moves. Despite my age, I haven't secured a job or girlfriend and have seen little progress. It's strange to reflect on events from my early thirties that I only accepted recently."
+Career Challenges
+"I'm frustrated with my lack of career momentum. My resume is a major issue, filled with inaccuracies that hinder my chances of getting interviews. I need to be more honest and specific about my experience."
+Job Application Strategy
+"I plan to focus on applying to top companies over the next 90 days, aiming for specialization in my job search. My broad search strategy hasn't yielded significant results, so it's time to narrow my focus."
+Skills and Specialization
+"Improving my tech skills, especially in Linux system administration and scripting, is crucial. I need to specialize more and stop spreading myself too thin in my job applications."
+Personal Projects
+"I'm setting up new tech projects, including testing the new Umbrel OS on a Raspberry Pi. Additionally, I aim to work on my photography, editing 150 photos a day and completing 20 finished pieces daily."
+Social Life and Relationships
+"Social interactions are important, and I need to be more optimistic about forming new connections. Booking wedding gigs this summer and improving my social life are key goals."
+Daily Routines and Goals
+"Organizing daily tasks is essential. From personal care to vehicle maintenance, I need to ensure everything is in order. This includes managing documents and updating my insurance."
+Tech Projects and System Administration
+"Tech projects are a priority. Setting up and maintaining systems, especially with Raspberry Pi and Umbrel OS, is a focus. Ensuring system stability and functionality is crucial."
+Future Plans and Aspirations
+"I need to invest in tech upgrades, like external GPUs and larger hard drives, to support my projects. Exploring AI and machine learning applications is also on my agenda."
+Final Reflections and Gratitude
+"Reflecting on past experiences, I'm determined to stay positive about future opportunities. I'm grateful for the support from friends and aim to continue improving myself and my situation."
+Optional Visual Elements
+🕒 Personal Reflection at 35
+💼 Career Challenges
+📈 Job Application Strategy
+🛠️ Skills and Specialization
+📸 Personal Projects
+👥 Social Life and Relationships
+📅 Daily Routines and Goals
+💻 Tech Projects and System Administration
+🔮 Future Plans and Aspirations
+🙏 Final Reflections and Gratitude
+
+
+
+
+
+-
+
+Summary:
+🕒 I'm halfway through being 35 and realizing how fast time moves.
+💼 I haven't secured a job or girlfriend, and I'm frustrated with my lack of progress.
+📝 My resume is a major issue, filled with inaccuracies that hinder my chances of getting interviews.
+🎯 I need to focus on applying to top companies and narrow my job search to specialized areas.
+🛠️ Improving my tech skills, especially in Linux system administration and scripting, is crucial.
+📸 I'm setting up new tech projects and working on my photography, aiming to edit 150 photos a day.
+👥 Social interactions are important, and I need to be more optimistic about forming new connections.
+📅 Organizing daily tasks, including personal care and vehicle maintenance, is essential.
+💻 Ensuring system stability and functionality in my tech projects is a priority.
+🙏 I'm determined to stay positive about future opportunities and grateful for the support from friends.
+Action Items:
+📅 Plan and implement a 90-day intensive job application period.
+📝 Update and correct inaccuracies on my resume.
+🔍 Identify and apply to top 50 companies within my field.
+🛠️ Specialize my job search to specific areas of expertise.
+📚 Improve Linux system administration skills.
+💻 Learn scripting languages relevant to my field.
+📸 Touch and edit 150 photos daily.
+📚 Work on creating photo essays for book projects.
+📅 Schedule and organize daily tasks effectively.
+🚗 Ensure my vehicle is maintained and up-to-date.
+📝 Organize important documents and update insurance.
+💻 Set up the new Umbrel OS on the Raspberry Pi 4.
+📊 Rebuild and upgrade existing Umbrel setup if necessary.
+📝 Plan and book four wedding gigs for the summer.
+📅 Manage and schedule social activities to form new connections.
+📝 Set specific goals for social interactions and networking.
+💻 Test and stabilize new tech systems.
+📦 Backup important data regularly.
+📊 Edit and finalize at least 20 photos daily.
+📚 Research and identify a niche area for specialization.
+🛠️ Develop better familiarity with different configuration languages.
+💻 Maintain and manage headless boxes for tech projects.
+📅 Plan and organize a clean-out of the house.
+📝 Print out insurance and important documents.
+📊 Get a new insurance card and update information.
+🚗 Check and fix any issues with my truck.
+💻 Set up a robust tech system with the Umbrel OS.
+📊 Evaluate mission-critical setups and redeploy if necessary.
+📅 Plan a specific search strategy for job applications.
+📚 Learn and use Python, Selenium, and Chrome extensions for job applications.
+💻 Test and use new Umbrel OS features.
+📦 Consider and plan for cloud storage solutions.
+📊 Plan to run a real wallet and cloud service.
+📅 Schedule time for photo editing and project development.
+📚 Research and integrate better AI models for media projects.
+📅 Plan and organize a daily routine for personal and professional tasks.
+📝 Focus on front-end development projects.
+📊 Improve MySQL and PHP database development skills.
+📅 Schedule regular breaks and social interactions.
+📚 Stay updated with tech podcasts and programming resources.
+💻 Plan for future tech purchases and upgrades.
+📅 Organize and attend guitar lessons.
+📊 Evaluate and upgrade storage solutions as needed.
+💻 Plan and set up a large server backup drive.
+📚 Research and test external GPUs for tech projects.
+📅 Schedule time for system administration tasks.
+📊 Consider purchasing a new Mac Mini for tech projects.
+💻 Explore machine learning models and their applications.
+📚 Stay informed on tech trends and advancements.
+📅 Reflect on progress regularly and adjust plans as needed.
+-
+
+
+
+
+
+
+New Structure:
+🌱 Reflecting on Life at 35
+Halfway through being 35, I realize how fast time moves. Despite my age, I haven't secured a job or girlfriend and have seen little progress. Reflecting on past events, I accept that things ended when I was 32, but I only came to terms with it recently. Life moves quickly, and it's strange to reflect on these changes.
+💼 Career Challenges and Resume Issues
+I'm frustrated with my lack of career momentum. My resume is a major issue, filled with inaccuracies that hinder my chances of getting interviews. It doesn't accurately represent my experience, which I believe is a primary reason I'm not getting responses. I need to be more honest and specific about my skills and achievements.
+🎯 Focused Job Application Strategy
+I plan to focus on applying to top companies over the next 90 days, aiming for specialization in my job search. My broad search strategy hasn't yielded significant results, so it's time to narrow my focus. By being more specific and targeted, I hope to attract more interest from potential employers.
+🛠️ Improving Technical Skills
+Improving my tech skills, especially in Linux system administration and scripting, is crucial. I need to specialize more and stop spreading myself too thin in my job applications. Gaining a deeper understanding of these areas will make me more competitive in the job market.
+📸 Pursuing Personal Projects
+I'm setting up new tech projects, including testing the new Umbrel OS on a Raspberry Pi. Additionally, I aim to work on my photography, editing 150 photos a day and completing 20 finished pieces daily. These personal projects keep me engaged and help build my portfolio.
+👥 Enhancing Social Life and Relationships
+Social interactions are important, and I need to be more optimistic about forming new connections. Booking wedding gigs this summer and improving my social life are key goals. I believe that being more socially active will lead to better opportunities and relationships.
+📅 Organizing Daily Tasks and Responsibilities
+Organizing daily tasks, including personal care and vehicle maintenance, is essential. Ensuring that my documents are in order and updating my insurance are immediate priorities. Managing these tasks efficiently will help me stay on top of my responsibilities.
+💻 Focusing on Tech Projects and System Administration
+Tech projects are a priority. Setting up and maintaining systems, especially with Raspberry Pi and Umbrel OS, is a focus. Ensuring system stability and functionality is crucial for the success of these projects.
+🔮 Planning for Future Tech Upgrades
+I need to invest in tech upgrades, like external GPUs and larger hard drives, to support my projects. Exploring AI and machine learning applications is also on my agenda. These upgrades will help me stay current with technological advancements.
+🙏 Staying Positive and Grateful
+Reflecting on past experiences, I'm determined to stay positive about future opportunities. I'm grateful for the support from friends and aim to continue improving myself and my situation. Maintaining an optimistic outlook is essential for personal growth and success.
+-
+
+
+
+
+Recording 2/11, 9:32 in the morning, Friday morning, May 3rd, 2024. I'm already halfway through being 35. It kind of moves by fast, you know? It moves faster and faster. I didn't get a job. But yeah, after 35, what would I say about it? I didn't have a girlfriend. Didn't have anything to do. Didn't have any upward progress. Still kind of sad about stuff that ended when I was 32, that I didn't accept until I was 34, and that came around when I was 34 and 35. I don't know. That's strange. How many decades can I have a story with no momentum?
+It's crazy to just apply falsely to stuff with no real effort. That resume is driving me mad. I have to get it over right now and just replace it with a song. If there's a few words I can pull out, I will. I'll carry over the structure ideas. But I think it's a primary reason I'm not getting interviews or communication. Because it's just saying weird, false things that don't make sense. Oh boy, I never managed employees at Applebee's, and that's just the back of the product. So, I think I'd be more specific about the director experience I'm trying to do.
+
+I probably have the truth that a day of hard writing, a solid, expensive haircut, and 90 days of applying to top 50 companies will get me a job. Now, I think it's more like it's getting better. I wonder if I can identify a niche for work that I can better attract. I need to start specializing a little more. I'm too broad with my searches, hoping that I'll get some interest. But it's been like 6,000 applications, and I haven't had a serious interview. It's cool to have it going while I have a job. Oh, I don't have a job. It might be a way to have things set up. Maybe I can do a really specific search.
+I should probably learn some scripting. I need better familiarity with different configuration languages. I should keep going with Linux system administration stuff. I don't have those headless boxes running right now, but I'm just not involved in them enough day-to-day to keep up. It's independent systems. I could do some of that today. I should try and get an Umbrel rolling with that new Umbrel OS on that extra Raspberry Pi 4 that I have. If it looks like a good upgrade, maybe I can try and rebuild the Umbrel I have over there. I was trying to look at mission-critical stuff, or if I should just totally redeploy.
+For the main one, I guess this would be a test. But I'd like to keep the name Umbrel. If it works, I'm going to try and do it on a real-size hard drive so I can do a real cloud storage connection and run a real wallet and cloud service there. I need to do that soon. Man, I really need to do a lot of hard drive backup stuff. Probably a lot of data editing. It's like touching 150 photos a day, trying to get 20 finished ones for sure. I should touch 150 and work out 20 a day. Then I should probably have a photo essay for books I'm trying to put together. I also need to get serious about photography, even if it's just a minimal hobby. I'm failing at a lot of hobbies I've had for a long time, like Christians and scholarships.
+I'd like to get to work. I'm 35. I'm smart. I'm just getting out of shops with big companies. I guess I need to be more optimistic. I'm in the worst career position in my life, but I'm in a good spot right now. I still have enough money to make a move. People will call me for a job, and I'm sure it's going to happen. I should book four wedding gigs this summer. It's competitive, but I can get the price. I need to get some front-end stuff done and get my shit together.
+
+I need to take myself seriously because how do I get more for myself today? What can I do for myself today? Going through the week here, I got a day-chained. May, the food, get my registration, you know? So, it's like I'm on my own path. I don't know. I'm registered, and my car stuff is taken care of. It wasn't taken care of last week. Where did my wallet go? Lost on his feet somewhere. I feel like I saw it in another jacket pocket or something. Got a wallet in the pocket, got a license. So, stuff took care of itself, but it wasn't that bad. I need to get a printer to print out my insurance and other stuff. I need to make sure I have it better. I need to get new insurance. I need to get my insurance cards. I need to get a trip to the van issue. It seems like my truck is running like shit. That seems like it's going to come up. If I'm living, I want to minimize down to some stuff a little more robustly.
+I've been on my truck a lot. I should have insurance to get anything out of there. One of the stuffs is blowing up, but now I'm only getting a couple hundred for that tow out. Take the bike or whatever. Batteries, huh, that's what you mean. So, what did I do yesterday? I was out. I guess this is the thing I brought. What am I going to do about that? It's not here. If I do, I think it's pretty fun to do something. I tried everything I could, outside of what was deserved and for a long time. I'm glad about that. Cruising by barista coffee right now. Something's showing you inside the street here.
+I kept up with my calories well, but yesterday I did pretty good. I got everything up until 7 p.m., which is pretty good for me. I should pre-fill that money, hanging out Wednesday and Thursday nights for the next couple weeks. Hanging out today is not hosted, but it's fun to enjoy it and just be part of my life every year. It means something to me that it's a trap to change or get motivated to shift my friendships and stuff just because that one part has changed to something else. I didn't want to stop my Tuesday through Saturday nights. Just walking by a Korean spot that Andy knows a lot about. These guys seem like smart guys going to that bar. It's way too expensive and probably too expensive for everyone else. So, I don't know what I look like. Yeah, probably seem like we're here. And that's better than I think. I'm having a good time. That's cool. I'm having a bad time, but I like going. I like visitors. I like seeing them. They're really good to take care of. They got me drinks last night. I got a sloth. I've been trying to accept it, but I also don't want to pay for it. I'm kind of bad for that. I'll try to take care of it. I got a little blow bowl and a couple of drinks. It was all good. Kind of him. I'm going to try another one out.
+
+Yeah, I don't know if I can keep up with that. Dude, there's fans. Better off, so yeah. There's one way that it's kind of frustrating. What does it mean? Like mowing rain, bickering. It's kind of fun. I felt like I was excited to hang out with you, so that's okay. It means I get to move on and make the rest of the year. It's interesting because you just got to be chosen as a friend or to be involved. I need to pick other people willing to be in relationships. It probably seems better to not hang on for a long time. Just let some stuff go for a while. I care about what I want, and maybe I need to be there. I keep saying that, but it's fine. I know what I want. So like, how much are they? Side stuff or an agent to that? Yeah, where I'm like, oh yeah, no, it's fine. They've already put on a three-day event and given us questions and avoided taking any. Just maybe a week at a time. Sometimes it's like, I don't know, nine months, and we've seen each other four times. That's my fault. It's a rant thing. We've known each other for a month and a half. It's not even, you know, like, Liz and I got together a couple of times. We were kind of in it. Oh yeah, we went on a couple of little dates. Yesterday, I was in the red line, but we made out one time in a bar, one time eating cake, and in a car after she dropped me off. That's fine. It seems like energy, but I'm like, hey, let's, oh my God. So I get it. She's not telling you everything. She's still on whatever day. So it seems like she's busy. It just doesn't seem like she's been honest. Maybe not clear about what she wants. Maybe I'm not being clear about what I want. I kind of want to do the same thing. But this is the best way to speak about being around me. So I should be more of what people want to have around, and then I'll probably have better opportunities. I think I'm holding myself back in some ways. I should try to put an order in right now. Oh, it's the money. And did some stuff for the summertime. Maybe contact some friends. It might be a way out. I'm trying to stop in the prime state right now. I've got two eggs or pancake. Pancake. This is crazy. They only have like three things to try. The first thing seems like a bad deal. The second will take five or seven bucks. It's not great meat. It's just a little sausage link. I don't know. It's got a few things. The pancakes are silly, but the pancakes are a killer side. Try and get through the mild one today. We'll see where that is. Episode 8, 30. I'm not sure if we saw the readout the other day, but it's a little funny. Try not to look at me more. Let's go to the day today.
+
+Recording 212 at 3:16 in the afternoon for May 3rd. Alright, May 3rd. McCleary Trail once again. It's been a few months now. Over here on the trail. I'm getting kind of bored of it, you know, kind of like I was when I was just doing a little drive every day. Maybe I should do that again today too, you know? But I need a couple new hobbies to jump on. This hike is cool. I appreciate doing this. Got a slice of pizza. Try to enjoy that one. That was fun. I think there's like a barbecue chicken slice maybe on the menu. I'm going to try it. Friday! I'm trying to keep up with my calendar stuff a bit. I was trying to write some notes out. As it is for who, what, where, when. It's Friday. I'm in that thicker gray t-shirt that I haven't worn too much, but I think I'm starting to like. This is probably a better way for me to write out stories and notes and stuff. Trying to go for a little shift in style for a bit. Plus, winter stuff. Some of the sport coats, you know, they're just going in the closet until October now. Maybe one or two of them for a fresh, specific event look. But otherwise, probably more modern casual. That should be like a black t-shirt or Henley or blue button-up. I got to reduce the amount of clothes that I'm wearing. Yeah, so I'd like to try and chop that down. In fact, I should probably just drop back into my house. I'll do that. I want to do a little clean-out of the house to move some stuff around. I think I'd probably be happy with myself. I got a photo print ordered. I'd be pretty happy with myself. I like to do a little pass on that photograph of that diplomat drink for Rin for social. I think some of the spot removal stuff is a little too padded for the ice blocks. So, you know, even some of the glow there. Sure, you know. Walking under the bridge. It's just started sprinkling rain. 
+
+It's OK. I'm feeling OK. I'm so out of the news. And the experience of what's happened, I don't know anything about the current events of the protest or university closures for some Gaza stuff or something like that. I don't even know about it. So what about that? I can't stay out of the news. It's kind of bumming me out too much. That's why I try to stay away from no agenda. I want to try and take it easy. I like just kind of digging in a little bit more like a tech podcast or programming podcast or some Bitcoin project podcast. I was thinking about trying to set up my Umbrel or pardon me, like a test. Umbrel OS 1.0 update. And just kind of see like what those changes look like. And if it's ready, then I'll try and see if the update system will work on that other system. Fingers crossed. Yeah, it does. I can try to do that. But I need to see what's available for me in terms of a large drive. So if the Umbrel OS is stable and it can run on the clean TailScale system, then I can probably do that and have some more flexibility in what I can install there. Different types of Docker containers. And I can probably set up a system on a larger drive and then have that interface a little bit with my other Pi, a Start9 node. It just doesn't have a Bitcoin node on it yet. It doesn't have a wallet or lightning node on it. I don't have a stable OS system. That's the part I'm nervous about. I don't want to have open channels for stuff. It's actually like money. It seems weird to me to have channels get messed up. So I guess it's more reliable. And that's to not have to do something different. So trying to figure out some other stuff and some other ways I can figure out how I should use the data. And I'm kind of being like this one seed phrase kind of thing. Trying to figure out if I can still manage some stuff. What kind of upgrades I need to do. Seems like I need to get a hard drive. I'm always short on hard drives. Seems like if I'm not buying hard drives, I'm behind. I don't know why. Oh, that's not a problem. Part of what I'm looking at is trying to get something like an 8 terabyte or maybe bigger for a large server backup drive. So I could throw a bunch of video images on it. The hope is to try and set it up. I'm also trying to consider what kind of external GPU can I run off one of these NUCs? Can that USB-C connection be a fast enough bus to run an older 2018 era graphics card? Well, I guess at least some of the image machine learning models. 
+
+Would that be enough for me to say like 200 bucks or something to run a... Well, I guess at least some of the image machine learning models. Seems like overall down the road, what I'd want to do is have like a new-ish Mac Mini, like one of those M1 Mac Minis. It's probably like 300 bucks now. Have that M1. Well, you know, right. I don't think that ASIC can be optimized. So yeah, I've probably not done that yet. But well, I don't know. Maybe it's a Mac Pro or maybe it's some other thing. There's some computer that's cheap enough, that's sort of good and stable, that I could run. How about I actually do some encoding or run a connected GPU? And if it can do it well, I think I can run a couple models off of it. I'd like to have a system that's doing that. But I also understand it's sort of just fun to look at right now. I don't really have a larger utility for it. I don't have a lot of photo utilities yet for some of these things. What does that mean? Yeah, I don't have a lot of apps that use a photo tool in a professional way to get it upscaled or fixed. Maybe they're not there. I'd like to find some better AI models for media stuff. People talk about how technology feels, but I don't understand. I should probably be on the leading edge of where that technology is going. I have a resource that I should try to figure out. I'd like to have some subject matter knowledge on that. Trying to get in the groove, trying to figure out what direction I should go. Some of these jobs I'm getting interviews for, or at least recruiter interviews for, are interesting front-end projects, but they're outside my skill set. Sort of like Asana, the ones where these are a little more specifically outside of it. They're really asking people, can I do MySQL PHP database development queries? Even amongst developers, that's a pretty specific set. I don't know anymore. But I really care about what I said I could do. I'm trying to hang in there for it. Maybe just time for a while. Seems like there's an arc of things over five years. I should be happy if I don't have anything to do. I'm trying to go on a drive. It's raining and stuff now. I just got back from that walk to the bridge and back. Feel good about it. Feel good talking. Some good technical work. Those rubians are cool. You're going in for a guitar lesson. That's fun. Got his Telecaster. Got a sweet rubian. Got a shirt. Got a suit. Round on the shoes, jeans. Round kind of pants, lab, suit jacket. I like that guy. I'll give that guy stuff today. Appreciate some of the time. It's funny how a few people get old. That's probably how I should earmark the kid. He's paying attention. Cheers, guys.
+
+
+
+
+
+
+
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+
+
+
+
+
+-
+
+
+
+
+Hey, recording 2/11, 9/32 in the morning, Friday morning, May 3rd, 2024.  Means I'm already like halfway into being 35.  I guess it kind of moves by fast, you know?  It moves by faster and faster.  You know, I didn't get a job.  But, yeah, after 35, what would I say about it?  I didn't have a girlfriend.  Didn't have anything to do.  Didn't have any upward progress.  Still kind of sad about stuff that kind of ended when I was 32.  That I didn't accept until I was 34.  That came around when I was 34 and 35.  I don't know. That's strange.  I'm sick of how many decades can I have a story with no momentum?  What crazy can it be to just apply falsely to stuff with no real effort?  Like, that resume is driving me mad.  I have to get it over right now and just replace it with a song.  If there's a few words from that I can pull out, I will.  Actually, with the structure ideas, I'll carry over.  But I think it's a primary reason that I'm not getting interviews or communication.  Because it's just saying weird, false things that don't make sense that are my story, even outcomes.  Oh, boy, yeah, I just never managed employees that at Applebee's and that's just the back of the product.  So, I think I'd be more specific about the director experience I'm trying to do.  Yeah, okay.  So, you just probably have the truth that the day of hard writing, solid, expensive haircut,  and you have like 90 days of applying to top 50 companies, and I'll probably get a job.  Now, I think it's more like it's getting better.  I wonder if I can identify a niche for work that I can better attract.  I think I need to start specializing a little more.  I'm too broad with my searches, hoping that I just kind of get some interest in parties, but it's been like 6,000, say.  I haven't really had like a serious interview from it, so it's cool to have it going while I have a job.  Oh, I don't have a job. It might be a way to have things set up.  Maybe I can do a really specific search.  Tell me to do it, or maybe there's a system I can need that can use that same Python, Selenium, Chrome extension.  Same.  I've got to be careful with that.  I should probably learn some script.  I need to have better familiarity with different configuration languages.  Probably should just keep going with Linux system administration stuff.  I don't have those headless boxes running right now, but I'm just not involved in them enough day to day to probably keep up with them.  It's independent systems.  I could do some of that today. I should try and get an umbrella rolling, with that new umbrella OS on that extra Raspberry Pi 4 that I have.  And if it looks like a good upgrade, maybe I can try and rebuild the umbrella I have over there.  I was trying to look at like mission critical stuff, or if I should just totally redeploy.  Well, for the main one, I guess it's like this would be a test.  Umbral one.  But I'd like to keep the name.  Launch. For the main one, if it works, I'm going to try and do it on like a real size hard drive.  So I can do like a real cloud storage connection.  And so I can run a real wallet and cloud service there.  So I need to do that soon to man really like us going to do a lot of hard drive backup stuff.  Probably a lot of like data editing.  You know, it's like touch 150 photos a day.  Try to even get like two or three. Try to even get to 20 finished ones for sure.  I should touch 150, work out 20 a day. And then I should probably have a photo essay for books I'm trying to put together.  And then I also really, man, I'm going to be serious about getting a photographer.  Do it at least, you know, it's like a minimal hobby, you know, it's like I'm failing out of a lot of hobbies that I've had for a long time.  Like, I guess like Christians and scholarships.  I'd like to get to work.  It's like it probably will work. I'm 35. I'm smart.  I'm just getting out of like shops with big companies.  I guess to be more optimistic.  
+
+So there's a reason that like I'm going to be in the worst career position in my life, at least for a long time.  I'm in a very good spot right now. I still have enough money to make a move.  And people will call me to get some job. And I'm sure it's just going to happen. But as you get out, I should book for like four wedding gigs this summer.  I'm not going to bounce through an interim. It's competitive, but I can only get the price.  And to.  Work there and work, live.  I know it could be something like that. Really, what it is, is the guy who did a job.  And I'm going to work there and work live cheaply.  [laughs]  I need to get some front-end stuff done.  And get my shit together.  Yeah, so freaking... can I get that rolling?  That'd be good, you know?  But yeah, I need to take myself seriously because how do I get a little more for myself today?  On my own bath.  That's kind of what it seems a little bit like.  What can I do for myself today?  Going through the week here, I got a day-chained.  May, the food, get my registration, you know?  So it's like, I guess, like, on my own bath, I don't know.  I'm registered, you know, they got my like my car stuffs taken care of. It wasn't taken care of last week. So  Where did my wallet go? Lost on his feet somewhere, I feel like I saw another jacket pocket or something.  Got a wallet in the pocket  got a license and  So, stuff took ease. But it wasn't that bad, it was taken care of the ID.  And I think I need to get  Yeah, some printer or print out of my insurance and other stuff, I need to make sure I have it better. I need to get a new insurance.  I need to get my insurance cards.  I need to get a trip to the van issue. It seems like my truck is running like shit. So it's gonna, seems like that's gonna come up.  Yeah, if I'm living, I want to kind of like minimize down to some stuff a little more robustly.  But, that means like, I've been on my truck a lot.  I should have a pedaling insurance to get anything out of there.  One of the stuffs blowing up, but now I'm only getting a couple hundred for that tow out.  [  [  gotta like just went by  take the bike or whatever  batteries huh, that's what you mean  so, what did i do yesterday? i was out at  i guess this is the thing i brought  oh  what am i gonna do about that?  it's not here  and if i do  i did think it's pretty fun to do something i tried everything i could  and outside of what was deserved and for a long time  i'm glad about that  but uh  cruising by barista coffee right now  something's showing you inside the street here  so  so  i really kept up with my calories one but yesterday i did pretty good  i got well i got everything up until 7 p.m  for that which is pretty good for me i guess i should kind of pre-fill that money  hanging out wednesday thursday nights for the next couple weeks  and hanging out but today is not hosted and it's fun that i get to be there to enjoy it and just be part of my life every year  that it can mean someone to me that it's a trap to get to change or are you motivated to get shifting  my friendships and stuff just because that one part has changed  to some other sort of thing but i didn't want to like um stop my  tuesday through saturday  nice just walking by a Korean spot that guy Andy knows a lot  even these guys seem like smart guys you know the guys going to that bar like  so it's way too expensive  and it's probably too expensive to get everybody else so like some some  i don't know what i look like yeah probably seem like we're here  and that's pretty much like a bit better than i think yeah i'm not good with myself too much  yeah i'm having a good time that's cool i'm having a bad time but i uh i like going like visitors  i like seeing them they're really good to take care of you know man you got me drinks last night  but i got me a sloth uh i've been trying to like accept it but i also  don't want to pay out for it so we're kind of bad for that  but i'll try to take care of it but i got a little blow bowl and i got a couple drinks to manphew and it was all good. kind of him. and i'm going to try another one out.  yeah  yeah i don't know if i can keep up with that  dude, there's fans. 
+
+better off so yeah. there's one way that it is that's just kind of like frustrating  or uh what does it mean like um  what uh it was just mowing rain, bickering. it's kind of fun.  yeah i got i felt like i was just sort of like excited to hang out with you so that's okay  and it means that i get to move on. i get to make the rest of the year  yeah it's interesting because you just gotta be like chosen as a friend part or chosen to be  involved part so i need to like pick other people that are like willing to  i guess  yeah i'm gonna make relationships up  yeah it probably seems like it would be even better to  but um  not really like hang on for a long time. just kind of let some stuff go for a while  i think  i care about what i want  and maybe i need to be there  I keep saying that, but it's fine. It's just like, I mean, I knew like we're a record  into what I want. That's sort of what I mean. So like, how much are they? Like, um, side  stuff or an agent to that? Yeah, where I'm like, oh yeah, no, it's fine.  They've already put on a three day they've given us questions and avoiding taking any,  just a minute maybe a week at a time. Sometimes it's like, I don't know, nine months we've  seen each other four times. That's my fault. It was a, it's a rant thing, we've known each  other for like a month and a half. Um, it's not even, you know, like, Liz and I got together  a couple of times and we were like, kind of in it. Uh, oh yeah, we were like, we've had  our cup, we've drawn a couple of little dates. Um, so yesterday I was in the red line, but  we made out one time in a bar, we made out one time eating cake. Uh, what we made out  of, um, car after she dropped me off. That's fine. You know, actually like use that. It  seems like energy, but I'm like, Hey, let's like, Oh my God. So I get it. Yeah. She's  not telling you everything makes it. She's still on whatever day. So it seems like she's  busy. So it just kind of seems like she's maybe around and that's okay. But it just doesn't  seem like she's been honest. Maybe not clear about what she wants. Maybe I'm not being clear  about what I want. I kind of want to do the same thing. Yeah. But they sounded like this  is the best way to speak about being around me. So I should kind of be more of what people  would want to have rent and then I'll probably have a better opportunity. I think I'm like  holding myself back to too many things in some ways. Trying to, I should try to put an  order in right now. Oh, it's the money. And, uh, did some stuff for the summertime. Maybe  contact some friends. Yeah. It might be a way out. I'm trying to stop in the prime state  right now. I've got two eggs or pancake. Pancake. This is crazy.  all those are a lot, they only have like three things to try  the first thing seems like a bad deal, this thing will take five or seven bucks  it's not great meat, it's just like a little sausage length  yeah, i don't know, it's got a few stuff, the side bucks is silly but the pancakes is a killer side  the pancakes is a killer side try and get through the mild one today  yeah, we'll see where that is, episode 8, 30  and yeah, i'm not sure if we saw the readout the other day but it's a little bit like, funny, try not to look at me more  let's go to the day today  thanks for watching!   
+
+recording 212 at 316 in the afternoon for May 3rd.  Alright, May 3rd.  McCleary Trail once again.  It's been a few months since now.  And, over here on the trail.  I'm getting kind of bored of it, you know, kind of like I was when I was just doing a little drive every day.  Maybe I should do that again today too, you know?  But I need like a couple new hobbies to jump on.  So, this hike is cool. I appreciate doing this.  Got a slice of pizza. Try to enjoy that one. That was fun.  I think there's like a barbecue chicken slice maybe on the menu.  I'm going to try it, you know? Friday!  And then, I'm trying to keep up with my calendar stuff a bit.  I was trying to write some notes out.  As it is for who, what, where, when.  It's Friday.  I'm in that thicker gray t-shirt that I haven't worn too much, but I think I'm starting to like.  This is probably a better way for me to write out like stories and notes and stuff.  Trying to go for a little shift in style for a bit.  Plus, winter stuff.  I think some of the sport coats, you know, they're just going in the closet until October now.  Maybe one or two of them for like a fresh, specific event look.  But otherwise, probably more modern casual.  That should be like black t-shirt or Henley or blue button up.  And I got to reduce the amount of clothes that I'm wearing.  Yeah, so I'd like to try and chop that down. In fact, I should probably just drop back into my house.  I'll do that. I want to do a little clean out of the house to move some stuff around.  I think I'd probably be happy with myself.  So I got like a photo print ordered.  I'd be pretty happy with myself. I like to do a little pass on that photograph of that diplomat drink for Rin for social.  I think some of the spot removal stuff is a little too padded for the ice blocks. So, you know, even some of the glow there.  Sure, you know. Walking under the bridge. It's just started sprinkling rain.  It's OK. I'm feeling OK. I'm so out of the news.  And the experience what's happened, I don't know anything about the current events of the protest or.  I guess there was a university closures for some Gaza stuff or something like that.  And I don't even know about it. So what about that?  I can't stay out of the news. There's kind of bumming me out too much. That's why I try to stay away from no agenda.  You know, I want to try and take it easy.  And I liked it. You know, I like just kind of digging in a little bit more like a tech podcast or programming podcast or some Bitcoin project podcast.  You know, I was thinking about trying to set up my umbral or pardon me, like a test.  Umbral OS 1.0 update. And just kind of see like what those changes look like.  And if it's ready, then I'll try and see if there if the update system will work on that other system.  Fingers crossed. Yeah, it does. I can try to do that. But I need to see like what's available for me in terms of like a large drive.  So if the umbrella OS is stable and it can run on the clean that tail scale system,  then I can probably do that and have some more kind of flexibility and like what I can install there.  Different types of dock containers. And I can probably set up a system on a larger drive and then have that kind of interface a little bit with my other Pi  fragrant cavity start nine node. It just doesn't have like a Bitcoin node on it yet.  And it doesn't have a wallet or lightning node on it. So you don't have one of those for it.  And I don't have a stable OS system. That would be, you know, that's kind of the part I'm nervous about.  I don't want to have like open channels for stuff. It's actually like money.  And it seems weird to me to just like channels get messed up. So I guess it's way more reliable.  And that's to not have to do something different.  So trying to figure out some other stuff and some other ways I can figure out how I should use the data.  And then I like I'm kind of being like this one seed phrase kind of thing.  And trying to figure out if I can still manage some stuff. What kind of upgrades I need to do.  Seems like I need to get a hard drive. I'm always like short on hard drives.  Seems like if I'm not buying hard drives, I'm behind.  I don't know why. Oh, that's not a problem.  Part of what I'm looking at is trying to get something like an 8 terabyte or maybe perhaps bigger for a large server backup drive.  So I could throw a bunch of video images on it. And the hope is to try and set it up.  I'm also trying to consider, you know, like what kind of external GPU can I have run off of one of these NUCs?  Can that USB C connection is that fast enough bus to run an older 2018 area graphics card?  Well, I guess at least some of the image machine learning models.  And would that be enough for me to say like 200 bucks or something like that to run a...  Well, I guess at least some of the image machine learning models seems like overall down the  road what I'd want to do is have like a new-ish Mac Mini, like what, like one of those M1  Mac Minis.  It's probably like 300 bucks now.  Have that M1.  Well you know, right.  I don't think that ASIC can be optimized.  So yeah, I've probably not done that yet.  But well, I don't know.  Maybe it's a Mac Pro or maybe it's some other thing.  There's some computer that was like cheap enough that sort of a good stable that I could run.  How about I actually do like some encoding or how to like run a connected GPU.  And if it can do it well, I think I can run a couple models off of it.  So I'd like to have a system that's doing that.  But I also understand it's sort of just fun to look at right now.  I don't really have like a larger utility for it.  I don't have a lot of like photo utilities yet for some of these things.  What does that mean?  Yeah, I don't have a lot of apps.  They use a photo tool.  They tell me a professional way of how to get it upscaled or fixed.  Maybe they're actually not there.  I'd like to try and find some better AI models for media stuff.  Maybe the people are talking about how does a technology feel, but I don't understand.  I should probably be on like the poster leading edge of where that technology is going.  I have a resource that I should try to figure out.  But yeah, I'd like to have some subject matter knowledge on that.  Trying to get in the groove, trying to figure out what direction I should go.  Some of these jobs that I'm getting interviews for, or at least like recruiter interviews  for.  Interesting front end projects, but they're things that are outside of my skill sets.  Sort of like Asana, the ones where these are a little bit more specifically outside of it.  They're really asking people, like, can I do MySQL PHP database development, queries?  I mean, even amongst developers, that's a pretty specific set.  I don't know anymore.  But I really care about what I said I could do.  I'm trying to hang in there for it.  Maybe just time for a while.  Seems like there's like an arc of things over five years.  It's like I should be happy if I don't have anything to do.  I'm trying to go on a drive.  It's like raining and stuff now.  I just got back from that walk to the bridging bag.  Feel good about it.  Feel good talking.  Some good technical work.  Those rubians are cool.  You're going in for a guitar lesson.  That's fun.  Got his telecaster.  Got a sweet rubian.  Got a shirt.  Got a suit.  Round on the shoes, jeans.  Round kind of pants, lab, suit jacket.  I like that guy.  I'll give that guy stuff today.  So, appreciate some of the time, you know.  It's funny how a few people get old.  That's probably how I should earmark the kid.  He's paying attention.  Cheers, guys.  [BLANK_AUDIO]
+
+
+

@@ -1,0 +1,2 @@
+Title: Lightroom Splits Into Two SystemsCreated: 2025-04-24 1:10:47 PMModified: 2025-04-24 1:10:47 PM--------------------------------------------------Lightroom Splits Into Two Systems  
+Adobe has bifurcated Lightroom into a cloud-based version geared toward lighter, mobile workflows and Lightroom Classic for professional disk-based management. This reflects a broader software trend toward subscription services and cloud integration, which some professionals resist. #Date: 2025-04-24 #Priority: High #lightroom #software #photography 

@@ -1,0 +1,64 @@
+Title: OS: [Linux Mint XFCE ](https://www.linuxmint.com/edition.php?id=294…Created: 2024-02-05 1:06:21 PMModified: 2024-02-05 1:12:10 PM--------------------------------------------------
+OS: [Linux Mint XFCE ](https://www.linuxmint.com/edition.php?id=294)
+
+GTK: [Flat remix](https://www.xfce-look.org/p/1214931/)
+
+Icons: [Tela](https://www.gnome-look.org/p/1279924/)
+
+Global menu: xfce4-appmenu-plugin
+
+Dock: [Plank](https://linuxhint.com/custom-dock-xfce/)
+
+Menu: Whisker
+
+Wallpaper: http://wallpaperswide.com/peaceful-wallpapers.html
+ 
+
+Upvote
+28
+
+Downvote
+
+Reply
+reply
+
+Share
+Share
+
+ u/Automnes avatar
+Automnes
+•
+2 yr. ago
+Hello, I really like your theme for XFCE,
+
+if you want, there is some link for improving your overall Flat-Remix experience with XFCE
+
+Flat Remix theme for Firefox
+I also made a Typora theme inspired of this, if someone is interested I can post this theme on Github
+
+￼
+ventoy
+
+￼
+Dotfiles
+
+Theme: Catppuccin Mocha
+OS: ArchLinux
+Compositor: Hyprland
+Terminal Emulator: Kitty
+Status Bar: Waybar
+App launcher: Wofi
+Notification Daemon: Dunst
+Shell: zsh
+Shell Plugin Manager: OhMyZsh
+Shell Theme: Starship
+IDE: NeoVim
+File Manager: Thunar
+Spotify theme: Spicetify
+Discord theme: BetterDiscord
+Browser: LibreWolf
+Font: JetBrains Mono
+Wallpapers folder: wallpapers
+
+Github link: dotfiles
+￼

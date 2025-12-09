@@ -1,0 +1,20 @@
+Title: Notes for meetingCreated: 2023-02-13 8:52:56 AMModified: 2023-02-13 9:30:06 AM--------------------------------------------------Notes for meeting
+
+Rare beauty meeting, notes, technical information 9:30 AM 
+
+I want to review that I will receive the three and two new Samsung 55 inch television screens today on 213. I want to confirm the correct length of the HDMI cables and power cables to be used. I want to confirm the alignment of the power wallboard so that the power strip can function with them correctly without blocking the nearby power strip sections, should we use to power strips so that we are safe? I can test the alignment while I am at work. I want to review the purchase of some elements like HDMI cables, do we have HDMI cables or routers or switches or ethernet cables in stock at Outform? And would it be best to use element
+
+
+
+Best to use stock that we have it out for
+
+Or best to order new and add to purchase order for the client
+
+How do we access panel and lower left side
+
+How do we mount the board with electronics vertically?
+
+Where do we get this board to mount the electronics?
+
+Are these electronics and media elements to be built together onto the board and then ship as a board and one unit to the engineering team? Or will a technician install the media players and the cables and organize them onto the board on site when the unit is installed?
+

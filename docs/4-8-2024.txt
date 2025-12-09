@@ -1,0 +1,715 @@
+Title: 4-8-2024Created: 2024-04-08 9:22:41 AMModified: 2024-05-27 2:34:20 PM--------------------------------------------------4-8-2024
+
+Today is Mon, Apr 08
+
+🏖 The Weather Will Be
+🌤The weather is currently: 43.808°F
+🔥High: 53.996°F
+❄️Low:  42.26°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Write resume
+Review content calendar spreadsheet. Tasks vs content bulk upload
+Review link landing pages like modern link try marketing services and designs. Re edit my link tree options
+Spend 1 hour on LinkedIn writing and resume session
+TF shirt order
+Edit md resume and update site
+Set 6 alarms
+Futureme.org
+Write a review of past year positives and negatives list
+Produce social media content spreadsheet
+Edit voice notes
+Clear Mac book air files
+Edit ned and Wendy video and message it to them
+How do I make a Podcast chapters in HyperCatcher look up on YouTube?
+CITI COSTCO CARD Payment Due Date
+Practice 8 min radio bit
+Umbrel, external hard drive space
+Configure Jellyfin library
+YouTube download ASMR audio files for project
+Build CSV files for ASMR podcast projectS
+Import iPhone, media to computer
+Tax docs check
+Buy health products on Amazon
+CITI COSTCO CARD Payment Due Date
+Day trade 800
+Time Machine set up
+Tissue recovery - trigger point massage
+pages
+
+-
+
+￼
+
+
+-
+
+
+Summary:
+📝 I woke up early and filled out info for a recruiter for a data architect job at AMD.
+💡 I'm getting callbacks for similar roles and need to prepare better for them.
+🌟 I'm looking into Azure, Microsoft Cloud, Google Cloud, and Amazon AWS, and need to learn agile and scrum methodologies.
+🔍 I realized I'm not effectively managing my projects and need to focus on execution.
+🧠 I need to complete tasks instead of just planning them and avoid unnecessary delays.
+💸 I'm figuring out my taxes, deductions, and financial planning to reduce payment obligations.
+📱 I'm exploring setting up a "spy phone" with a new Apple ID and Bitcoin card for private transactions.
+🎨 I'm thinking of restructuring my resume to highlight my skills in project management and cloud computing.
+📈 I'm considering moving my money in cryptocurrencies and learning more about trading strategies.
+🌿 I'm practicing gratitude and aiming for self-improvement through meditation and better daily habits.
+Action Items:
+📅 Complete job application for AMD data architect role.
+🔍 Research requirements and skills needed for Azure, Microsoft Cloud, Google Cloud, and AWS programs.
+📖 Study agile and scrum methodologies.
+📝 Update resume to highlight project management and cloud computing experience.
+💼 Look into project management courses or certifications.
+📧 Follow up with recruiters who have reached out recently.
+🗓️ Create a detailed daily schedule to improve time management.
+📂 Organize and format spreadsheets and data tables for current projects.
+🖥️ Set up automated backup systems for computer files.
+🔄 Finish pending projects to avoid them becoming outdated.
+🏁 Prioritize execution over multiple planning stages.
+🧘 Practice breath work and meditation to overcome resistance.
+🧾 Complete and file taxes, ensuring all documents are included.
+💡 Identify possible deductions and business expenses for tax purposes.
+📋 Create a checklist for gathering necessary tax documents.
+📞 Call and make appointments for any in-person registrations or document submissions.
+📆 Set deadlines for each step in the tax filing process.
+📱 Purchase a new phone and set up a new Apple ID for private transactions.
+💳 Set up a Bitcoin card and link it to the new phone for payments.
+📶 Research private relay systems and secure payment methods.
+🌐 Explore additional online courses or tutorials in cloud computing.
+📊 Review and improve current financial management practices.
+📈 Track and analyze cryptocurrency investments and market trends.
+💻 Set up a mining project for Monero or other cryptocurrencies.
+📦 Organize and declutter physical and digital workspaces.
+🗂️ Develop a more structured project management system.
+🛠️ Look into tools for better time tracking and productivity.
+⏲️ Implement the Pomodoro technique with effective alarms and tracking.
+🧾 Keep detailed notes on work done every 25 minutes for better billing and focus.
+🏢 Visit Best Buy to purchase necessary tech accessories, like headphones.
+🎥 Plan and execute video recording projects.
+🎙️ Develop content for a podcast, including sound effects and segments.
+🌌 Create promotional materials and integrate lightning payments for podcast support.
+📲 Set up multiple payment systems like Cash App and Strike.
+💻 Investigate additional functionalities of Bitcoin wallets like Breeze, Phoenix, and Zeus.
+🛠️ Consider setting up a personal node for Bitcoin transactions.
+📊 Review and adjust the portfolio of cryptocurrencies.
+💵 Explore stablecoins and their uses for financial stability.
+📈 Monitor market conditions to time cryptocurrency trades effectively.
+🎓 Seek education on advanced trading strategies and market analysis.
+🏠 Plan and execute a digital reset for personal projects and websites.
+🌐 Develop and launch personal websites like billy.photo with email integration.
+📅 Plan content and layout for professional portfolio site.
+📚 Research tools for importing and managing podcast content dynamically.
+💻 Experiment with different software for mining and cryptocurrency management.
+📊 Develop a system for tracking and analyzing investment performance.
+🔍 Look into legal and secure ways to reduce tax liabilities.
+📝 Write out a clear plan for achieving career goals in the next few months.
+🌿 Maintain a habit of daily gratitude and mindfulness practices.
+🧠 Continue cognitive behavioral therapy to manage stress and improve focus.
+
+
+
+-
+
+Outline
+🌞 Starting the Day I woke up early and went back to bed, then woke up again to fill out information for a recruiter for a data architect job at AMD. This is a step in getting more calls for similar roles, which means I need to prepare better for these opportunities.
+📚 Learning and Improvement I'm exploring programs in Azure, Microsoft Cloud, Google Cloud, and Amazon AWS. I need to learn more about agile and scrum methodologies to enhance my skills and be better suited for the roles I'm being considered for.
+🔧 Project Management Challenges I've noticed that I'm not effectively managing my projects. Often, I start tasks like creating spreadsheets but leave them incomplete and unorganized, making them practically useless. This realization highlights the need for a more structured approach to execution rather than multiple planning stages.
+📊 Financial Planning and Taxes Figuring out my taxes, deductions, and financial planning has been challenging. I need to gather all necessary documents, understand what I can deduct, and reduce my overall payment obligations. This includes making sure all my income forms are accounted for.
+📱 Experimenting with Technology I'm interested in setting up a "spy phone" with a new Apple ID and Bitcoin card to handle private transactions. This involves purchasing a new phone, setting it up with a new ID, and using Bitcoin for payments to see how far I can push privacy and security measures.
+💼 Resume and Career Goals I need to restructure my resume to highlight my skills in project management and cloud computing. This includes emphasizing my experience with Azure, AWS, and other relevant technologies, and making my accomplishments clear and relevant to potential employers.
+📈 Cryptocurrency Investments I'm considering moving my money in cryptocurrencies and learning more about trading strategies. This involves understanding market trends, timing trades effectively, and potentially setting up a mining project for cryptocurrencies like Monero.
+🏡 Personal Organization and Projects Organizing and decluttering both my physical and digital workspaces is crucial. I need to finish pending projects to prevent them from becoming outdated and ensure that my work is consistently executed and managed effectively.
+🌿 Gratitude and Self-Improvement Practicing gratitude and aiming for self-improvement through meditation and better daily habits is important. This includes maintaining a positive outlook, reflecting on my progress, and making incremental changes to enhance my overall well-being.
+🧠 Mental Health and Therapy Engaging in cognitive behavioral therapy to manage stress and improve focus is essential. This practice helps me stay present, appreciate low-stress moments, and develop better coping mechanisms for future challenges.
+
+Restructured Text
+🌞 Starting the Day I woke up early and went back to bed, then woke up again to fill out information for a recruiter for a data architect job at AMD. This is a step in getting more calls for similar roles, which means I need to prepare better for these opportunities.
+📚 Learning and Improvement I'm exploring programs in Azure, Microsoft Cloud, Google Cloud, and Amazon AWS. I need to learn more about agile and scrum methodologies to enhance my skills and be better suited for the roles I'm being considered for.
+🔧 Project Management Challenges I've noticed that I'm not effectively managing my projects. Often, I start tasks like creating spreadsheets but leave them incomplete and unorganized, making them practically useless. This realization highlights the need for a more structured approach to execution rather than multiple planning stages.
+📊 Financial Planning and Taxes Figuring out my taxes, deductions, and financial planning has been challenging. I need to gather all necessary documents, understand what I can deduct, and reduce my overall payment obligations. This includes making sure all my income forms are accounted for.
+📱 Experimenting with Technology I'm interested in setting up a "spy phone" with a new Apple ID and Bitcoin card to handle private transactions. This involves purchasing a new phone, setting it up with a new ID, and using Bitcoin for payments to see how far I can push privacy and security measures.
+💼 Resume and Career Goals I need to restructure my resume to highlight my skills in project management and cloud computing. This includes emphasizing my experience with Azure, AWS, and other relevant technologies, and making my accomplishments clear and relevant to potential employers.
+📈 Cryptocurrency Investments I'm considering moving my money in cryptocurrencies and learning more about trading strategies. This involves understanding market trends, timing trades effectively, and potentially setting up a mining project for cryptocurrencies like Monero.
+🏡 Personal Organization and Projects Organizing and decluttering both my physical and digital workspaces is crucial. I need to finish pending projects to prevent them from becoming outdated and ensure that my work is consistently executed and managed effectively.
+🌿 Gratitude and Self-Improvement Practicing gratitude and aiming for self-improvement through meditation and better daily habits is important. This includes maintaining a positive outlook, reflecting on my progress, and making incremental changes to enhance my overall well-being.
+🧠 Mental Health and Therapy Engaging in cognitive behavioral therapy to manage stress and improve focus is essential. This practice helps me stay present, appreciate low-stress moments, and develop better coping mechanisms for future challenges.
+
+-
+
+
+
+
+
+Starting the Day
+I woke up early, went back to bed, then woke up again to fill out information for a recruiter for a data architect job at AMD. This is a step toward getting more calls for similar roles, so I need to prepare better for these opportunities.
+Learning and Improvement
+I'm exploring Azure, Microsoft Cloud, Google Cloud, and Amazon AWS. I need to learn more about agile and scrum methodologies to enhance my skills and be better suited for these roles.
+Project Management Challenges
+I've noticed I'm not effectively managing my projects. Often, I start tasks like creating spreadsheets but leave them incomplete and unorganized, making them practically useless. I need a more structured approach to execution rather than multiple planning stages.
+Financial Planning and Taxes
+Figuring out my taxes, deductions, and financial planning has been challenging. I need to gather all necessary documents, understand what I can deduct, and reduce my overall payment obligations. Ensuring all my income forms are accounted for is crucial.
+Experimenting with Technology
+I'm interested in setting up a "spy phone" with a new Apple ID and Bitcoin card for private transactions. This involves purchasing a new phone, setting it up with a new ID, and using Bitcoin for payments to see how far I can push privacy and security measures.
+Resume and Career Goals
+I need to restructure my resume to highlight my skills in project management and cloud computing. Emphasizing my experience with Azure, AWS, and other relevant technologies will make my accomplishments clear and relevant to potential employers.
+Cryptocurrency Investments
+I'm considering moving my money in cryptocurrencies and learning more about trading strategies. This involves understanding market trends, timing trades effectively, and potentially setting up a mining project for cryptocurrencies like Monero.
+Personal Organization and Projects
+Organizing and decluttering both my physical and digital workspaces is crucial. I need to finish pending projects to prevent them from becoming outdated and ensure my work is consistently executed and managed effectively.
+Gratitude and Self-Improvement
+Practicing gratitude and aiming for self-improvement through meditation and better daily habits is important. Maintaining a positive outlook, reflecting on my progress, and making incremental changes will enhance my overall well-being.
+Mental Health and Therapy
+Engaging in cognitive behavioral therapy to manage stress and improve focus is essential. This practice helps me stay present, appreciate low-stress moments, and develop better coping mechanisms for future challenges.
+
+-
+
+
+Starting the Day
+I woke up early, went back to bed, and then woke up again to fill out information for a recruiter for a data architect job at AMD. This is a step toward getting more calls for similar roles, so I need to prepare better for these opportunities.
+Learning and Improvement
+I'm exploring Azure, Microsoft Cloud, Google Cloud, and Amazon AWS. I need to learn more about agile and scrum methodologies to enhance my skills and be better suited for these roles. It's clear that understanding these platforms and methodologies will be crucial for my career advancement.
+Project Management Challenges
+I've noticed I'm not effectively managing my projects. Often, I start tasks like creating spreadsheets but leave them incomplete and unorganized, making them practically useless. I need a more structured approach to execution rather than multiple planning stages. Execution should be prioritized to avoid delays and wasted efforts.
+Financial Planning and Taxes
+Figuring out my taxes, deductions, and financial planning has been challenging. I need to gather all necessary documents, understand what I can deduct, and reduce my overall payment obligations. Ensuring all my income forms are accounted for is crucial. The complexity of the tax system adds to the stress, but organizing and planning can mitigate this.
+Experimenting with Technology
+I'm interested in setting up a "spy phone" with a new Apple ID and Bitcoin card for private transactions. This involves purchasing a new phone, setting it up with a new ID, and using Bitcoin for payments to see how far I can push privacy and security measures. This experiment could teach me a lot about digital privacy and financial security.
+Resume and Career Goals
+I need to restructure my resume to highlight my skills in project management and cloud computing. Emphasizing my experience with Azure, AWS, and other relevant technologies will make my accomplishments clear and relevant to potential employers. This restructuring will better align my resume with the roles I am targeting.
+Cryptocurrency Investments
+I'm considering moving my money in cryptocurrencies and learning more about trading strategies. This involves understanding market trends, timing trades effectively, and potentially setting up a mining project for cryptocurrencies like Monero. The volatility of the crypto market is both an opportunity and a challenge.
+Personal Organization and Projects
+Organizing and decluttering both my physical and digital workspaces is crucial. I need to finish pending projects to prevent them from becoming outdated and ensure my work is consistently executed and managed effectively. A clean workspace can significantly improve productivity and focus.
+Gratitude and Self-Improvement
+Practicing gratitude and aiming for self-improvement through meditation and better daily habits is important. Maintaining a positive outlook, reflecting on my progress, and making incremental changes will enhance my overall well-being. These practices are essential for mental and emotional health.
+Mental Health and Therapy
+Engaging in cognitive behavioral therapy to manage stress and improve focus is essential. This practice helps me stay present, appreciate low-stress moments, and develop better coping mechanisms for future challenges. Therapy provides tools for navigating life's complexities with resilience and clarity.
+
+
+
+-
+
+
+
+
+
+
+
+
+
+
+
+Today started off a bit disjointed for me. I woke up early, went back to bed, then woke up again to fill out some information for a recruiter at AMD for a data architect position. It's interesting to see more opportunities in this field coming my way, which makes me realize I need to better understand what skills and knowledge are essential for these roles. I'm looking into cloud platforms like Microsoft Azure, Google Cloud, and Amazon AWS, and figuring out what additional project management skills I might need, such as agile or scrum methodologies.
+
+Lately, I've been doing a few things but not really finishing much. I start projects, like creating spreadsheets, but they end up being disorganized and not very useful. This has been a recurring issue—wasting time and effort because I don't execute my plans effectively. I need to break this cycle and find ways to overcome my resistance to finishing tasks.
+
+There's also the pressing matter of taxes. I have to figure out my deductions and ensure all my income documents, like 1099s, are accounted for. It's a daunting task, but necessary to reduce what I owe. I need to get this done as soon as possible.
+
+On the tech side, I'm experimenting with setting up a new phone with a Bitcoin card, trying to see how far I can get with a private relay system. It's a bit obscure, but the idea intrigues me. Additionally, I've been thinking about how to improve my digital presence. I've got domains and email addresses that need proper setup, like WPhoto and billy.photo. It's part of a broader goal to reset my digital identity and streamline my online activities.
+
+I've been walking a lot lately—13 miles yesterday and aiming for about 10 today. It's a nice way to clear my mind and think through these various projects. I'm grateful for the small things, like my rain jacket and boots, which make these walks more enjoyable. I've also made some practical purchases, like an ironing board, though I haven't used it much yet. Learning to iron properly could be another small but useful skill to pick up.
+
+I'm also working on revamping my resume and considering a shift towards more technical project management roles, especially with cloud experience. I need to highlight my accomplishments and align them with where I want to go. Reflecting on past projects and successes, like those with Nike and Apple, can help me craft a compelling narrative for future opportunities.
+
+Financially, I need to be smarter with my investments. I've seen some gains in crypto but need to manage my money more effectively to avoid past mistakes. This includes getting out of debt and staying on top of things like car registration and credit reports.
+
+Lastly, I'm focusing on gratitude and self-improvement. I pray for peace, inspiration, and boldness to overcome obstacles and move forward with confidence. I aim to integrate my subconscious desires into my conscious actions, seeking transformation and higher vision for myself.
+
+It's about being bold, stepping into opportunities, and staying true to what I want. Whether it's personal growth, professional development, or just getting through daily tasks, I need to keep pushing forward with determination and clarity.
+
+
+
+
+
+
+Today started off a bit disjointed for me. I woke up really early, then went back to bed, and woke up again to fill out some information for a recruiter at AMD for a data architect position. It seems like I'm getting calls back for several similar roles, which makes me realize I need to better understand the requirements and skills needed for these positions. I'm looking into cloud platforms like Microsoft Azure, Google Cloud, and Amazon AWS to figure out what additional knowledge or certifications I might need. Additionally, I'm considering brushing up on agile and scrum methodologies to enhance my project management skills.
+
+Over the past few days, I've been working on a few projects but haven't felt particularly satisfied with my progress. I've noticed a pattern of starting tasks but not completing them, which leaves me with disorganized and outdated spreadsheets and documents. This lack of structure and follow-through is frustrating, as it feels like wasted effort.
+
+I need to address these delays and find ways to manage my time and projects more effectively. It's clear that while I'm doing more, the work isn't managed well enough to be truly productive. For instance, I'm not getting my backups done or completing my projects. I often start something, like a spreadsheet, but it ends up being a collection of nearly useless tables because they aren't formatted or organized properly. By the time I revisit these documents, they're already out of date.
+
+Moving forward, I need to execute my plans more efficiently and break the habit of multiple planning stages without action. This will help ensure my efforts are productive and my projects reach completion.
+
+
+
+
+
+
+
+It's frustrating to realize how much time and effort I've wasted on projects that never quite get off the ground. I keep planning and planning without executing, which leaves me stuck in a cycle of unproductive activity. I need to break this pattern and start executing more efficiently, rather than getting bogged down in multiple planning stages.
+
+So, what do I need to do to overcome this resistance? Is it a matter of doing some breath work and chanting "Do it"? Is it about developing a new system? Or perhaps it's about taking small steps, like doing just a portion of a task to get the momentum going. For instance, I really need to tackle my taxes today. The thought of figuring out all the deductions is overwhelming, but it's necessary. I need to identify what I can deduct—business expenses, product losses, system payments, anything to reduce the amount owed. 
+
+I also need to ensure all my income documents, like 1099s, are in order. I might have some additional documents to add, so I need to gather everything and get this done. It's a crucial step, and once that's sorted, I can breathe a bit easier.
+
+On the tech front, I have this idea of setting up a "spy phone." The plan is to buy a phone from the gray market, register it with a new ID, and use a Bitcoin card for transactions. The concept is to use a private relay system and see how far I can take it. It sounds a bit obscure, but the challenge intrigues me.
+
+Additionally, I have other tech projects that need attention. For example, organizing my media computer and setting up the iPhone 6S for specific tasks. These small steps might help simplify my digital life and make it more manageable.
+
+Overall, the key is to start doing instead of endlessly planning. By taking actionable steps, I can break the cycle of procrastination and make tangible progress. It's about finding the right balance between planning and execution to ensure my efforts are productive and meaningful.
+
+
+
+
+
+
+But it’s always kind of obscure how to make these tech setups work seamlessly. The idea is to use a prepaid Verizon line and an iPhone with a new Apple ID and Apple Pay. The goal is to set up a system with a couple of cards, possibly even fake ones, and a cash account. It might require some KYC (Know Your Customer) steps, but maybe there are ways around it, like claiming to be underage.
+
+I should explore different fuzzing and gray data systems to see what’s possible. I feel like I’m missing out on new material and fresh information, especially since I’ve cut back on podcasts and other inputs. This break has been good, though. It’s given me a chance to change habits and focus on recording and walking more.
+
+Recording videos and measuring their usefulness has been interesting. I need to assess what content feels fresh and relevant, and what might be outdated or directionless. This reflection can help me move forward more effectively, making necessary cuts and focusing on what’s impactful.
+
+For development, I need to get WPhoto and billy.photo set up properly. Creating a flat landing page and getting the email addresses functional is a priority. This digital reset is crucial for establishing a professional online presence. The domain wmp.app1 doesn’t seem to work well, and using it for email addresses feels awkward. Maybe using William at wmp.app for a professional portfolio could be a solution, despite the issues with wphoto.
+
+There’s been some frustration with the $75 spent on the wphoto email address that isn’t even functional. It’s a reminder of the effort and resources put into projects that aren’t completed. I need to focus on finishing these setups so that my efforts aren’t wasted.
+
+
+
+
+
+
+The computer system I'm talking about is not fully set up. It feels like a demo—no dedicated node, no music library, no Bitcoin wallet, and no proper backup system. It's a bit frustrating because it doesn't have the necessary space or functionality. I keep thinking about going to Best Buy to pick up a pair of headphones or order other components, but it feels like I keep putting it off.
+
+Yesterday, I walked 13 miles, and today I might aim for 10. It's a nice day, and it's refreshing to get lost for a bit and explore. 
+
+Reflecting on gratitude, I'm thankful for my rain jacket, which cost about $40. I haven't used it much, but it's starting to come in handy. The boots I got from Goodwill are also great, valued at around $400 together. These solid items are a nice addition to my gear, and I'm grateful for them. The hike itself is something I'm thankful for, along with the simple pleasure of making coffee at home.
+
+I recently bought a Polder ironing board for about $70 online. It's a wide-body, heavy metal base ironing board, which is a significant upgrade from my previous sunbeam one. Although I haven't ironed anything on it yet, I'm looking forward to using it. Maybe I should learn some ironing tips to keep my clothes from looking messy or hanging weirdly. Ironing clothes is a bit odd, but it's satisfying to see the crisp results. I might even consider professional services for laundry and ironing.
+
+As I prepare to update my resume, I think about my attire. I'm grateful for my sharp outfits and cool clothes, which make me feel confident. Today, I'll clean up, put on a suit, and focus on revamping my resume. It's time to take these small, practical steps to improve my daily life and professional prospects.
+
+
+
+
+
+
+I guess I'm not sure, but I did submit an application to A&B. That's something, right? If I had a really solid application, they might call me back. Given that, it’s probably a good idea to start retooling my resume. The current version doesn't really describe my skills effectively for a lot of these jobs. I should focus more on database architecture, data project management, and related fields, particularly highlighting my experience with Azure Cloud and AWS.
+
+It would be beneficial to write out my accomplishments as a story, reordering them to align with where I want to go now. For instance, I can emphasize my work with AWS and Alexa developer systems, and how I used those tools in the past. I have significant experience, such as building websites for major companies like Nike, Apple, Bose, Red Beauty, and Asus, and managing databases and content for these infrastructures.
+
+Combining technical project management with my creative background could also be advantageous. One of the positions I’m interested in is a creative director role, though it may not be the perfect fit. However, it seems like that's where the money is, so perhaps focusing on making money, investing in crypto, and buying camera lenses might be a good strategy. If crypto goes up, I'll be pleased with my investments.
+
+When I bought last week, the value jumped from 65 to 72. It feels nice to see that increase, but I need to consider selling some of it soon and reinvesting. I’ve put tens of thousands of dollars into it, and it’s frustrating not having more money to show for it due to past mistakes. I need to manage my finances better, get out of debt, and stay on top of my credit report.
+
+There are other practical tasks I need to handle, like car registration, which I should get done before the end of the month. My rent for May and June is sorted, which is a relief. 
+
+Reflecting on gratitude, I'm thankful for my family's support and their resilience. I'm also grateful for the new opportunities and projects I’m working on. 
+
+Staying focused and organized, I believe I can achieve my goals.
+
+
+
+
+
+
+-
+
+
+
+
+
+I feel like I'm on the right path, moving in a direction that aligns closely with what I want. I'm grateful for the progress and the opportunities ahead. Each day, I pray for my family, my day, and myself, seeking peace of mind, inspiration, and boldness to combat negativity. I reflect on transformation, aiming to integrate my subconscious with my conscious actions and embracing my shadow self and weaker child self.
+
+I seek boldness to move forward, processing and integrating experiences into a transformational symbol—something that represents a higher vision of myself and the potential for change. This higher ideal is a future version of myself, one that's close to what I am now but elevated by boldness and clarity. It's about stepping into opportunities confidently, claiming them as mine, and allowing growth to happen naturally.
+
+When I was on the phone recently, I realized the importance of focusing on meaningful conversations. It's about embracing my gifts and speaking boldly about what I want. This applies to my interactions with others, including women—being authentic and emotionally connected rather than hiding behind superficial talk.
+
+Coming out of a breakup, I find myself slowly but surely integrating these lessons. Some changes come quickly, while others take time. As I approach the bridge along the creek, the warmth of the day mirrors the internal warmth of newfound boldness.
+
+I've been setting boundaries and focusing on self-development, growing into a more structured and capable person. This feels like the best opportunity I've had in my career. Unless something unexpected happens, like a major conflict, I should continue to rejoice and appreciate the grace that has brought me here.
+
+Now, it's time to embrace change and be bold. This mindset will help me get people who aren't beneficial out of my life and welcome new opportunities that align with my goals. I'll continue to grow, setting boundaries and focusing on self-improvement, making the most of the opportunities that come my way.
+
+
+
+
+
+
+
+I've realized that to get a good interview or opportunity, I need to put in more effort and streamline my job application process. One step is to optimize the "easy apply" system by configuring my settings better, especially for specific city names and job types. Today, I plan to use GPT to create a comprehensive list of American cities and states, which I'll integrate into my YAML file. This will help me target my job search more effectively.
+
+I'm also considering broadening my search parameters to include a variety of job options. By setting up a judicious list of easy apply remote jobs, I can identify positions that fit my skills and interests more accurately. I'll include keywords to avoid and those to target, ensuring the list is tailored to my career goals.
+
+In terms of specific job types, I want to focus on roles in SEO, paid media, and travel for remote contracts. These areas seem to be in demand, and my skills align well with them. Additionally, I'm looking at mid-level recruiter positions to see if there are opportunities I'm missing out on by not applying more broadly.
+
+To make my job search more effective, I need to restructure my resume. My history in new media communications, telecommunications, technology, project management, and media content management needs to be highlighted. I have experience in 3D, AI, VR, and 360 projects from early in my career, as well as IT and web development roles. Managing teams of up to 45 people and technical program management are key points I need to emphasize.
+
+By presenting my experience from the past 15 years cohesively, I can demonstrate my extensive background in WordPress, IT, content management, and other relevant skills. This restructuring will make my resume more appealing to potential employers.
+
+With these changes, I believe I can secure an 80K job within the next four months. It's all about identifying the right options and presenting my skills and experience in the best possible light. Now, it's time to implement these strategies and see where they take me.
+
+
+
+
+
+
+
+I've been thinking a lot about how to land a good interview or opportunity, and I realize I need to put in more effort. One thing I need to improve is my system for easy apply applications. It's almost there, but it could be better, especially when it comes to specific cities. Today, I'm going to use GPT to generate a list of American city names and states, and I'll update my YAML file accordingly. This will help me target job searches more precisely.
+
+I also plan to broaden my search criteria to include a wider range of job options. Creating a well-organized list of easy apply remote jobs will be crucial. I'll include specific keywords to target and avoid, making the list tailored to my career goals.
+
+I'm particularly interested in roles related to SEO, paid media, and travel for remote contracts. These areas seem promising and align well with my skills. Additionally, exploring mid-level recruiter positions might open up new opportunities I haven't considered yet.
+
+Restructuring my resume is another critical task. I need to highlight my extensive experience in new media communications, telecommunications, technology, project management, and media content management. I have a solid background in 3D, AI, VR, and 360 projects from early in my career, along with IT and web development roles. Managing teams of up to 45 people and technical program management are also key points I should emphasize.
+
+By presenting my experience from the past 15 years cohesively, I can demonstrate a strong background in WordPress, IT, content management, and other relevant skills. This restructuring will make my resume more appealing to potential employers.
+
+With these changes, I believe I can secure an 80K job within the next four months. It's about identifying the right options and presenting my skills and experience effectively. Now, it's time to implement these strategies and see where they take me.
+
+
+
+
+
+Right now, I'm in a fortunate position where I can potentially pay out my lease early. With Bitcoin currently at a high, it might be a good idea to sell a portion of it, send the funds to Venmo, and pay off a chunk of my lease. This would make budgeting a lot easier. If Bitcoin goes up by $1,000 and I sell at $1,200, I can take out $200 for expenses, like buying a gift card or drinks, and still have a substantial amount left. It’s all about managing these fluctuations wisely.
+
+I find comfort in small things, like seeing a cool dog or a special bowl. I miss my own dogs and am grateful they’re happy and well at home. Reflecting on this, I feel free, making my own choices, becoming a better man, and maintaining a steady path. Gratitude is a significant part of my journey, appreciating where I am and what I’ve accomplished.
+
+Patience is another key strategy. I need to practice more cognitive behavioral therapy to handle any stressors. It's a very low-stress time for me, which I should appreciate and enjoy. Walking, eating fun meals, meeting new friends, and talking to new women are small joys that enhance my life. Springtime is approaching, and I feel healthy and confident, which adds to my gratitude.
+
+Even though I have a small financial runway, it allows me to experience patience and enjoy these moments of low stress. Life's challenges will eventually return, but there are always good reasons to tackle them. This period of tranquility is rare, and I aim to make the most of it, using it as a transformational symbol to guide me forward.
+
+
+
+
+
+It's interesting to think about what I can write and put out there. What do I have the experience to do, and how much work would it take to gain the experience I need? Does it even matter? Acceptance and transformation are key. Yes, there's a good reason to move forward, but patience is essential. It’s going to take time.
+
+I need to sit and observe my feelings in a meditative state. Using cognitive behavioral therapy, I can move past repetitive expressions and ruminations. I should shift to an organized outline, planning my calendar to tackle tasks chapter by chapter, like following a syllabus. This approach can help me stay focused and productive, avoiding distractions and practicing gratitude.
+
+I’m going to bless my family and friends, pray for protection for myself and my day, and be patient with the problems that seem overwhelming. I need to be bold and recognize this powerful moment of transformation in my life. I’m in my prime, changing habits that used to consume hours of my day. I’m gaining clarity on how to handle myself better, and this is a good thing.
+
+Walking 10 miles and writing during these walks has been productive. I've cut back on listening to podcasts and focused more on home processing tasks. However, I need to improve the structure and completion of these tasks. I need to move to an executive system where I focus on "doing the thing." If I start doing the thing, it will get done quickly. This means triaging tasks immediately, deciding if they are unimportant or very important, and blocking serious time to address them.
+
+Considering the Pomodoro technique, I need to use it more effectively. Perhaps I need specific alarm attachments, like a long ring at the end and a distinct sound at the beginning, to help queue my focus. Accurate time tracking is crucial. Matthew mentioned tracking time every 0.6 of an hour, which is every six minutes, to bill clients accurately. This method allows me to note exactly what I was doing—researching, responding to emails, or filling out documents.
+
+By implementing these strategies, I can better manage my time and tasks, ensuring that I’m productive and moving forward in a structured and meaningful way.’
+
+
+
+
+It's interesting to hear about different time management techniques. I've been trying to work in 25-minute intervals, taking notes at the top and bottom of the hour. While a lot can happen in an hour, I've found that focusing for 25 minutes can sometimes feel too restrictive. It doesn't always match the speed or flexibility I need during my focus times.
+
+I prefer to have a clear record of what I've done versus what I plan to do on my calendar. This helps shift my focus and keeps me organized. However, much of what's currently on my calendar isn't effective or relevant. For example, I might schedule workouts or showers, but I don't always stick to those times. There's no accountability since no one else is relying on me to complete these tasks at specific times.
+
+I'd like to have more exciting and engaging items on my calendar, particularly activities with other people. These interactions are motivating and make my schedule feel more dynamic. People are generally supportive and understanding, which is encouraging.
+
+Regarding day trading, it seems like a good time to get more involved. Some assets are up, some are down, and Bitcoin has seen significant gains. I plan to diversify a bit by moving some funds to Solana and other potential movers. I need to educate myself more on trading strategies, such as using LN markets for lightning shorting. This concept is intriguing, but I need to understand it better.
+
+Here's a basic strategy I’m considering: sell off $1,000 worth of Bitcoin when it's high, wait for the price to dip, and then buy back in, aiming to gain more sats in the process. Timing is crucial, especially with events like the halving, which can significantly impact prices. If executed well, this shorting strategy could be profitable.
+
+In summary:
+
+### Action Plan
+
+1. **Optimize Time Management:**
+   - Balance flexibility and focus by using more adaptive time intervals.
+   - Keep detailed records of completed tasks versus planned tasks.
+
+2. **Enhance Calendar Engagement:**
+   - Add more dynamic and social activities to the calendar.
+   - Ensure calendar items are meaningful and have a degree of accountability.
+
+3. **Improve Day Trading Knowledge and Strategy:**
+   - Educate myself on LN markets and lightning shorting.
+   - Diversify investments (e.g., Solana and other cryptocurrencies).
+   - Implement a strategy to sell high and buy low, especially around significant market events like Bitcoin halving.
+
+By following this plan, I can better manage my time, stay engaged with meaningful activities, and potentially increase my financial gains through informed trading decisions.
+
+
+
+
+
+
+I'm planning to hold onto my Bitcoin for now, aiming to use the gains to pay my rent and bills. If the value goes up, I can sell some to cover expenses, and then wait for the next dip to reinvest. During these dips, it might be a good idea to convert some funds into a stablecoin to minimize risk. If Bitcoin drops below $60,000, I'll consider pulling out at a base price and setting up some automation to manage these transactions efficiently.
+
+I'm also exploring different exchanges to find one with better KYC (Know Your Customer) processes for swapping tokens. My goal is to move Bitcoin from my wallet to an exchange wallet and then use RoboSats for trading. This approach seems promising since the current high value of Bitcoin offers a good opportunity to make some money.
+
+One idea I have is to buy a $100 gift card with the gains and use it to fund Apple Cash on my phone. This would help manage my finances by dividing funds into separate accounts for rent, bills, and discretionary spending. I'm also considering setting up a "ghost phone"—a secondary phone with a fresh Apple ID and no card attached, using Apple Cash for transactions. This system would help keep transactions isolated and secure, using a different ID for each device.
+
+I'm particularly interested in how to set up an encrypted, no-cloud-backup "spy phone" for small payments. The process would involve transferring Bitcoin to an Apple Cash card without KYC, ideal for small transactions like bar tabs. An iPhone 10 might be a good choice for this setup, as they're relatively affordable at around $100.
+
+### Action Plan
+
+1. **Hold and Manage Bitcoin:**
+   - Hold Bitcoin to pay rent and bills.
+   - Sell a portion when the value is high.
+   - Reinvest during market dips, considering stablecoins for stability.
+
+2. **Optimize Exchange Processes:**
+   - Find a better KYC exchange for token swaps.
+   - Use RoboSats for trading Bitcoin.
+
+3. **Set Up Financial Management System:**
+   - Buy a $100 gift card and fund Apple Cash.
+   - Allocate funds into separate accounts for rent, bills, and discretionary spending.
+
+4. **Establish a Ghost Phone System:**
+   - Purchase an affordable iPhone 10.
+   - Set up a new Apple ID without a card.
+   - Use Apple Cash for transactions, keeping them isolated from other accounts.
+   - Explore the possibility of a no-cloud-backup, encrypted phone for secure transactions.
+
+By following this plan, I can better manage my finances, make the most of Bitcoin's current value, and explore innovative ways to handle transactions securely and efficiently.
+
+
+
+
+
+
+
+Considering the idea of setting up a "spy phone," it's worth exploring both Android and iPhone options. An Android phone with a custom ROM like LineageOS might be interesting for experimentation, though it may not support certain payment functionalities as seamlessly as an iPhone. Since there aren't many lightning service providers in my area, I need to explore options like Cash App and Strike, which seem reliable for Bitcoin transactions.
+
+I'm also curious about the Liquid Network and its potential uses. Although it seems complicated, it might offer unique benefits worth exploring. Similarly, I need to understand the systems provided by Breeze, Phoenix, and Zeus, especially how Breeze's SDK allows it to run in full mode.
+
+Setting up my own node or system that works long-term is a goal. While the Blue Wallet system doesn't require managing a node, it might be more effective overall. Managing nodes, especially with significant funds, can be complex. Perhaps setting up a Monero mining operation with a Raspberry Pi is a practical step. Pool mining Monero in my basement could be a good system, providing liquidity for swapping to Bitcoin or other cryptocurrencies.
+
+Additionally, exploring Diskcoin mining with aftermarket drives could be an interesting computer science project. The Monero setup seems most feasible, likely achievable through a tutorial or system installer.
+
+### Action Plan
+
+1. **Explore Phone Options:**
+   - Consider both iPhone and Android for the "spy phone."
+   - Evaluate custom ROMs like LineageOS for Android.
+   - Ensure compatibility with Bitcoin and other payment systems.
+
+2. **Investigate Payment Systems:**
+   - Use Cash App and Strike for Bitcoin transactions.
+   - Research the Liquid Network and its benefits.
+   - Understand the systems of Breeze, Phoenix, and Zeus, especially Breeze's SDK.
+
+3. **Set Up Long-Term Node/System:**
+   - Decide on managing a node or using a system like Blue Wallet.
+   - Assess the feasibility and security of managing a node with significant funds.
+
+4. **Monero Mining Setup:**
+   - Set up Monero mining with Raspberry Pi.
+   - Join a Monero mining pool to enhance liquidity.
+   - Explore tutorials or system installers for ease of setup.
+
+5. **Explore Diskcoin Mining:**
+   - Research the feasibility of mining Diskcoin with aftermarket drives.
+   - Consider this as a computer science project to expand technical skills.
+
+By following this plan, I can experiment with various technologies, enhance my financial management systems, and explore innovative cryptocurrency projects.
+
+
+
+
+
+
+
+I'm keen on starting a mining project, but it's been taking longer than expected. Even today, I tried to get it going but didn't complete it. I aim to set up a pool mining project, possibly using Monero or Dogecoin, and see if I can make a few dollars a day to cover my power bill. It would be great to get one system running, and if successful, replicate it with a few old units I have lying around. I'm also looking into setting up proper cooling systems for these mining rigs.
+
+In addition to mining, I'm thinking about selling some Bitcoin when it's at a high to pay for my rent and bills. I could then reinvest during market dips, potentially converting some funds into stablecoins for stability. Automating some of these processes would be helpful, so I'll look into setting up such systems.
+
+I’m also interested in setting up a "ghost phone" for managing small payments securely. This would involve using a fresh Apple ID, possibly without a linked card, and utilizing Apple Cash for transactions. This setup should help isolate transactions and maintain privacy.
+
+To manage my investments, I need to explore different exchanges and understand their features. Cash App and Strike seem reliable for Bitcoin transactions, but I should also learn more about the Liquid Network and the systems provided by Breeze, Phoenix, and Zeus. Understanding the nuances of these platforms will help me decide on the best approach for managing my funds and potentially running my own node.
+
+### Action Plan
+
+1. **Start Mining Project:**
+   - Set up Monero or Dogecoin mining on existing hardware.
+   - Ensure proper cooling systems are in place.
+   - Join a mining pool for better returns.
+
+2. **Manage Bitcoin Transactions:**
+   - Hold Bitcoin until a high point to pay rent and bills.
+   - Reinvest during market dips, considering stablecoins for stability.
+   - Automate transactions where possible.
+
+3. **Set Up Ghost Phone System:**
+   - Purchase an affordable iPhone 10.
+   - Create a new Apple ID and set up Apple Cash for secure transactions.
+   - Ensure the phone setup isolates transactions from other accounts.
+
+4. **Explore Payment and Investment Platforms:**
+   - Use Cash App and Strike for Bitcoin transactions.
+   - Research the Liquid Network and its potential benefits.
+   - Understand Breeze, Phoenix, and Zeus systems for managing nodes and transactions.
+
+5. **Optimize Financial Management:**
+   - Sell Bitcoin at strategic points to maximize returns.
+   - Allocate funds to cover expenses and reinvest wisely.
+   - Use a detailed, structured approach to manage investments and expenses.
+
+6. **Enhance Productivity and Well-being:**
+   - Continue with meditation and gratitude practices.
+   - Focus on boldness and patience to achieve goals.
+   - Tackle small tasks daily to maintain progress and responsibility.
+
+By following this plan, I can effectively manage my finances, explore innovative tech setups, and maintain a balanced and productive lifestyle.
+
+
+
+
+
+
+
+---
+
+### Action Plan
+
+1. **Optimize Job Application System:**
+   - Use GPT to generate a list of American city names and states.
+   - Update the YAML file to better target specific cities and job types.
+
+2. **Broaden Job Search Criteria:**
+   - Create a comprehensive list of easy apply remote jobs.
+   - Include targeted keywords and those to avoid.
+
+3. **Focus on Specific Job Roles:**
+   - Target roles in SEO, paid media, and travel for remote contracts.
+   - Explore mid-level recruiter positions.
+
+4. **Restructure Resume:**
+   - Highlight experience in new media communications, telecommunications, technology, project management, and media content management.
+   - Emphasize background in 3D, AI, VR, and 360 projects, IT and web development roles.
+   - Showcase management experience and technical program management.
+
+5. **Set Career Goals:**
+   - Aim to secure an 80K job within the next four months.
+   - Implement strategies to make skills and experience stand out.
+
+By following this plan, I can position myself better in the job market and increase my chances of landing a suitable role.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+
+Revise the provided 10 sections of the transcript adhering to the following criteria:
+		Context Preservation: Ensure each section retains the core message and context of the original, capturing the essential information without altering the intended meaning.
+		Brevity: Strive for conciseness in your edits, eliminating superfluous details to streamline the content, while preserving the critical essence of each section.
+		First-Person Narrative: Where applicable, shift the narrative perspective to the first person to foster a more personal and engaging connection with the reader.
+		Clarity and Conciseness: Improve clarity by breaking down complex sentences and removing redundant wording, aiming for simplicity and directness in expression.
+		Original Voice: Keep the unique tone and style of the original writer, ensuring that the edits reflect their distinctive voice and manner of expression.
+		Structured Writing: Reorganize the content into well-defined paragraphs, grouping related ideas for improved coherence and reader comprehension.
+		Influenced Style: Weave in stylistic elements that echo Jordan Peterson's analytical depth, Ernest Hemingway's stark, straightforward simplicity, and Hunter S. Thompson's vivid, energetic prose. Aim to blend these influences while keeping the original voice prominent.
+Your objective is to refine the transcript into content that is both compelling and succinct, resonating with the nuanced styles of the cited authors yet maintaining the original voice and integrity.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+-
+
+
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+————
+
+
+
+
+
+
+
+I'm getting things going today and I was looking at it's like I'm kind of getting into a little  bit.  I woke up really early, then went back to bed, then woke up again and filled out some  info for a recruiter for a job at AMD to do some like data architect thing.  Seems like I'm getting calls back for a few things that are like that and I should look  at what that means and what maybe I should do to better be suited for that.  Just looking at a thing for the Azure, Microsoft cloud, Google cloud and the Amazon AWS cloud  program.  And I wanted to try and figure out like what I need to learn for that or what I need to  a little more for like agile or scrum stuff.  ago.  was like supposed to do between now like a couple weeks ago you know now a couple months  So that'd be good.  It's been a few days done a couple of things but I haven't really liked anything that I  learn for like project management for those systems and then try and like dig into that  So I'm wondering like what that hold up is with that like delays.  It doesn't seem like you know I'm doing less stuff.  I'm doing a few things with more stuff which is good.  Noticing that.  And I see yeah maybe it's like what's what I'm looking at the computer stuff you know  I'm using it more but not really like enough and not enough in a way that's managed.  So I'm not getting my backups done.  Not getting projects done.  Not completing you know like I'll start a spreadsheet or something but I won't do.  It just has like almost useless tables of data in it.  Since it's not really like formatted or restructured in a way that's organized enough to output  to anything that was its purpose to be functional for.  And then by the time I come to it it's out of date.
+
+  So it's sort of wasted hours and effort from the beginning because of that anyway.  So I need to execute instead of make like five different planning stages before I execute.  ( relaxing sound )  ( sighing )  ( grunting )  Yeah, so... ( grunting )  All right, um...  ( inhales )  It's kind of holding me there.  What do I have to do to break that resistance, you know?  Um, is it just like...  like, breath work and chant "Do it"?  uh...  uh...  Is it like a system thing?  Or is it like a...  You know, like, I wake up and just do, like, a .5 of it?  You know, it's gonna be the eighth.  You gotta do that with your taxes absolutely today,  It's, like, too hard to finish.  You have to figure out-- you have to figure out--  Oh, my God, you have to figure out all your deductions.  You're not gonna do it, man.  How are you gonna figure out enough deductions  to get something? What can you even deduct?  or you're not gonna finish it.  Is there any business expense?  ( exhales )  Product, system, payments?  Uh...  loss?  Do you got anything?  Uh, the divorce thing?  Can you, like, say, like, "Oh, yeah, I got, like, common law"?  I can't pay taxes?  I got common law divorced, and so now I'm--  I don't know. ( chuckles )  Uh...  Yeah, I-- I have to get--  It's at five grand.  I paid so much.  juke those taxes around just a little bit,  even if it ends up being, like, weird or something.  Um, but I need to get some deductions laid out there  but I have to get that payment down.  so that it's balancing out.  It's, like, yes, I know I'm gonna have to pay something,  So I have to figure out how I can...  So... what's supposed to be there?  I need to make sure that all my income is in.  1099 Gs and Cs and whatever are set.  ( exhales )  I think I still have some more documents to add that I have.  Or, like, you know, whatever my, like, income and, um...  Um...  And I think there's still a little need to find documents  that it will request from me.  So...  those are two big steps,  and they should be figured out.  Um, so some of that stuff's good.  Uh, other things that are weird for me  that I should make more simple.  Um...  Oh, like, the "I'm rolling the start nine" stuff.  And the other little media computer.  And the iPhone 6S.  Uh...  I want to try a plan.  Uh, I want to try and do, like, a spy phone.  I don't know what that means,  but I want to register, like, a new phone.  I want to buy a phone.  Gray Market.  I want to try and, like, tune those up a little bit.  Um...  And...  Get a number.  And register the number with a new ID.  And...  And do it with, like, a Bitcoin card.  Hmm.  I think I could do that, you know?  Whew.  The idea was to see, like, how far I could get.  Using some kind of, like, private relay system.  
+
+Um...  But...  So it's always kind of, like, a little bit obscure.  Oh, yeah, like, the payment would be from a prepaid...  Verizon line.  an iPhone...  Um, that I can set up with a new Apple ID  and set up with, like, an Apple Pay,  And the goal of it is to get a...  or a fake card or something like that.  a thing with, like, a couple cards,  of some okay price.  A fake Pay card.  And a fake, like, cash account.  Maybe it needs more KYC, but maybe they can say, like,  I'm a kid or something like that.  Um...  And, um...  Do something like that, perhaps?  I should look at, like, you know, whatever, like, kind of...  fuzzing and, like, gray...  data systems I can get into there.  I think I am starting to miss out a little bit on, um...  or not having new material.  You know, I've definitely done that, like,  not having, like, podcast information coming in,  full sprint break,  which has been cool to have, like, that habit change.  and, like, doing this recording stuff is great.  Um, having this habit of, you know, like, walking  Doing some more video recording stuff is great.  I want to try and, like, measure a little bit,  you know, like, how much...  Um...  How much gets put together,  how much if it's useful.  what would I want to hear?  If I'm going back into something, you know, like,  a jump in the shark?  What seems, like, fresh?  Uh, what seems, like, kind of over the hill,  or a direction I want to go?  And then maybe kind of, like, friends,  And sort of, like, moving forward,  like, sort of just make those cuts in the, uh...  like, what's a little bit too lightweight  to keep it going around here?  Um...  So...  I may need to do some development, you know?  I need to do WPhoto.  I need to make a flat landing page piece there,  um, which is really what I'd like to throw together.  I think I'm, uh...  And I'd like to do the billy.photo.  And I'd like to have both of those  email addresses rolling.  interested...  For sure...  in trying to do a little bit of a digital reset there.  wmp.app1...  The name doesn't quite make sense.  The, uh...  The domain doesn't really respond...  great.  It doesn't seem like a...  good or normal...  [water running]  Uh...  [blowing]  might work, but it's a little bit of a...  little bit of a thing, you know?  Um...  [water running]  Um...  I guess?  But, you know, if I keep doing, like, you know,  the William, whatever...  The dot app thing, you know, is like a little tough for an email address.  [water running]  Maybe I can keep trying it?  do a William at wmp.app?  And then it'll just be, like, your professional portfolio?  [water running]  I should do it.  Boy, howdy.  You know?  I should do something.  There's some error on the wphoto one.  So it's like, that doesn't even work.  Um...  So, you know, it's like all that effort.  $75 or whatever.  You had the email address for a long time.  But you don't have the site, you don't have the photos on it.  You can really complete it.  
+
+The computer system you're talking about, like, uh...  It, uh...  Yeah, you don't have, like, your own node.  [water running]  Uh...  Music library there.  You don't have, like, Bitcoin, whatever.  You don't have, like, a backup system there.  Um...  You don't have your...  So it seems all kind of, like, demo-y.  You don't really have any space.  Uh...  So, yeah, if it's, like, if it means, uh...  And you need to go to, uh...  You need to go to Best Buy and pick up a pair of headphones.  Wherever and...  [water running]  Order that piece? You don't need to do it.  Um...  [water running]  - What was I doing? - I don't know.  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  (wind blowing)  Okay, I'm back over here.  I see a couple of pictures.  (wind blowing)  They're nice.  So I walked 13 miles yesterday.  I might get in and up to 10 today,  but I'm not really counting on it to be crazy.  It's a nice day.  That's a lot.  Anything like that, I don't know how much  I can really do out here.  But I can get lost for a little bit.  Let's see some stuff.  Gratitude.  I am grateful for my rain jacket  For about, say 40 bucks.  So that's cool.  I haven't used them in a long time.  That guy, I have no reason to use them for a while,  but they're starting to come into the flow better.  The solid ones that I got at Goodwill.  and for my boots.  They're probably like 400 bucks altogether.  Two pretty nice things.  And it's the size that it was nice to save.  So it was fun.  I'm grateful for this hike.  I'm grateful for making coffee at home.  I'm grateful for getting that Polder ironing board.  I think it's like 70 bucks online.  Kind of a wide body ironing board, heavy metal base.  You know, it's like when you start looking  And yeah, I scored that ironing board.  I walked home and set it up.  I haven't ironed anything on it.  But seeing if I should do that.  But yeah, I got that unit.  It's got the toppers on it.  that I sent just like a week ago.  I had like a cheaper sort of sunbeam one  for ironing boards, they're laying all over the town.  Which is great.  I'll try and do a iron.  I should learn how to iron.  I should learn if there's like some tips on like,  hey, like to make it like not come undone  or look like shit or hang correctly.  The problem is like they're on hangers.  But still comes out weird.  I'm a little surprised.  And maybe there's just too much on it, I guess.  But as I was looking at it, I was like, oh yeah.  Or it's not really like,  you know what I mean?  Like the sleeves should hang and crumple.  I should kind of check this out.  Yeah, I was thinking about that.  I was like, oh, I should put some stuff down.  Have the ironing boards cool.  The ironing is all right.  But, you know.  It's weird ironing clothes and stuff, yeah?  You know, you can see like what the iron is.  It's like, oh, I'm gonna go get some iron.  Ironing clothes and stuff, yeah?  does to clean some stuff.  Do some button repair or something.  Maybe see if they'll like do a little laundry and iron it.  Trying to figure.  You know, maybe I can see like what that professional service  Yeah, gratitude.  Grateful for kind of the sharp outfits.  I'm gonna go home, clean up,  Grateful for my cool clothes.  put on a little silly suit  and try and do my resume. 
+
+ I guess, I don't know.  Cool, I got like an application into A&B.  That's something, yeah?  If I had a good application to send,  they might even call me back, all right?  for a lot of these jobs that you're being looked at for.  So, I think it probably is a good idea to start retooling  But pass over 'cause it's not really describing  So I should probably go into like a better  kind of database architect data project management thing  that sort of stuff.  with some Azure Cloud and AWS experience.  which I think would be interesting.  Probably by year and then probably by like  And you should write these out as a story to yourself,  trying to reorder the accomplishments  and lining up with most beneficial  to where you're going now.  that were most successful  with the AWS, like Alexa developer system  how can I meld the work tools that I had in 2013  So like, you know, like where,  that I participated in back in the day, pardon me.  he was like a, he was an iOS developer program back there.  You have like an AWS, Amazon Alexa or Amazon developer thing  So then it'll say like, oh yeah,  at a time back in the day.  And he built these websites for these companies  and he did database project and content management  for these bigger infrastructures,  including Nike and Apple  and things for Bose, Red Beauty, Asus.  (breathing heavily)  State of Oregon now for database management  or content management, computer front end stuff.  And,  (breathing heavily)  Data management.  Yeah, doing like kind of technical project marketing stuff  what was it?  or, you know, developments in house and for studios.  And then kind of like blending that into a creative background.  So one of the positions listed  probably should be like creative director.  I don't know, maybe it wasn't like tight enough fit,  Seems like that's where all the money is.  So I should just like make money, put in crypto  you know, she could just kind of only be web creation stuff.  and buy camera lenses, right?  You know, it goes up later.  I'm like, hell yeah.  (breathing heavily)  Yeah, right.  it goes up like 10% or I don't know, it's like 65.  Yeah, when I bought last week,  it's jumped from like 65 to like 72.  When I bought last week, right?  Whew, nice, I guess.  So yeah, I should sell, you know,  And I'll try to go up more.  Fuck.  Man, you know, I put in like tens of thousands of dollars  and sucks I didn't write it out till I,  and it's just sucks I don't have enough money.  Yeah, and it's also like, ah, it's right at the psycho high.  So I should put it in.  And that's where I fucked up last time.  So I do need to like work harder to get like a,  a regulated management of my money  and probably like just barely even out of debt.  And you do credit report stuff.  That's if I make that plan.  I need to do some car stuff.  I need that registration stuff set up.  Before the end of the month, maybe in person.  So yeah, that's probably gonna be really,  to do that soon.  Then May, June, I rent for.  So, that'd be cool.  (breathing heavily)  That'd be cool.  Well, I'll try and figure stuff out.  But yeah.  Gratitude.  Try to hang in there.  Grateful for my family hanging in there, not being troubled.  I'm grateful for new stuff with a string  that I'm gonna be able to do.  and building and stuff.  
+
+Like the type of way of doing things is,  I think it's like a good type of good direction.  very close to what I'd like, you know.  It's the type of thing I'm looking to do.  But, and then,  Grateful for the man that I had coming  I pray for my family,  pray for my day, for myself, for my trespasses.  Pray for safe passage, goodwill, what would be.  Yeah, I just pray for peace of mind.  Inspiration.  (water rushing)  And then, for boldness.  To combat the spirit of evil.  I will be bold  and reflect on a symbol of transformation  and reflect on the integration of my subconscious  into my conscious day.  And integration of my shadow.  (water rushing)  (water rushing)  Integration of the weaker child self.  Let's see this side I'm looking for.  I want the boldness, really, to move forward  Integration of, what would it be?  to integrate, to process,  to have a transformational signal, a symbol,  something above and beyond me.  So as not to just kind of look at where I'm stuck now.  Like a higher vision of self,  or of what this is for,  or of what is available in transformation.  - There's been a lot of things.  (water rushing)  (breathing heavily)  (water rushing)  Huh.  (breathing heavily)  (water rushing)  (breathing heavily)  (breathing heavily)  (water rushing)  (breathing heavily)  A higher ideal for me, huh?  What is it that I'd be aiming at?  Superordinately.  A future kind of self.  It's quite close to what I am.  I've aimed quite well.  It's the boldness, you know?  Instead I step into it and say, "No, this is mine.  Goodbye."  I'll have opportunity for myself as it comes along.  Yeah.  I was on the phone and I was like,  "Ah, you know, I was talking about silly stuff,  this and that.  It's the boldness.  I'm talking about the best things."  So.  These are my gifts.  I'm talking about what I want.  It's the boldness.  For the women too, it's like, hey.  Yo, baby.  I should have some boldness.  I should look like, yeah, you know, what I am.  I'm not talking about Billian's words  It's like, yeah, I'm here.  or the silliness of talking too much.  I should be a real lover, a real person,  a real emotional, connected individual.  Is that like, scared of it?  It's still soon after my breakup stuff.  So they've come together.  Some of it has, some of it's slow.  Some of it's old, you know?  I don't really ever sort out.  But close.  It'll be close.  I, uh...  (water rushing)  I'm almost up to the bridge here.  A long creek.  It's warming up a little bit.  More than I thought it was earlier.  So, yes, the boldness.  I'll reflect, I'll be bold.  getting people out of my life.  I've been growing, setting boundaries, self-development,  That's good.  I'm at a point where I'll come into something with my age  and my ability and my focus and structuring.  It's probably some of the best opportunity I've had  in my career.  that starts or something.  Boom.  You know, unless there's like a weird war  Uh...  Hmm.  Yeah, it's probably close to the end of time,  so I should just kind of rejoice.  (laughs)  And appreciate that I was, who showed up here  And I'll be kinda...  Helped, well, seems like it's been graceful.  at this point.  Let's change. 
+
+ But it kinda leading me into spots and stuff, so.  It'd be great to get a good interview or a good opportunity.  I need to like work into it harder.  I need to get that system for the easy apply thing  It's close, but I'm noticing like the specific city thing  Guy being an accomplishment for me today.  Use GPT to make a list of American city names and states.  set up better.  and I'll reset.  would be great for me to have.  So I'm gonna get out into my YAML file  I'll reset that.  To be the way it's configured  in that city area.  so that it'll look up specific names and types of jobs  And I'll try and do something maybe even more broad too.  So I can look at specific broad options.  And then I wanna have a very judicious list  to show me their easy apply remote jobs.  If there's like a...  But definitely I wanna try and get every American city  of words to avoid  or maybe just like words to find.  content management system would be great.  But definitely like things that like the  So I wanna try and like shift out of that to the other part  material management stuff would be strange.  But things in like SEO, paid media or travel,  for remote contracts.  like maybe they've been getting into a lot of it,  for the types of positions I'm looking for,  So if I am looking like very specifically for that,  of like probably like mid-level recruiters  where I'm getting like a little closer to the right jobs  but I should also kind of see if by going online,  there's like a category or type of job  that it seems like I should be applying to more  that I haven't really done.  But given this thing of like,  I should restructure my resume,  restore my history,  new media communications was telecommunication,  technology, project management, media content management,  doing 3D or AI or VR or 360.  Or whatever stuff kind of from early times,  IT stuff early on, web stuff early on,  management of 45 people,  job known technical program management.  And kind of restructure a lot of the current job focus work  into your experiences from nearly 15 years ago.  So that everything's restructured to have 15 years experience  of WordPress, IT, content, whatever,  all the skill sets or something.  But I should, or however it's split up,  but I really need to do that.  And then I bet I could get into something closer to  a 80K job in the next four months,  And trying to figure out what options I got.  
+
+
+
+I can probably like pay out my lease now,  which is a fantastic, rare opportunity.  So now the Bitcoin's like a little tip top,  I should dump a little bit,  somewhere in the US.  see if I can do the experience, sending it to Venmo,  paying out a sum,  and then seeing if that makes some budgeting sense.  If it's up, you know, like take like the trade value of it  and buy, yeah, so it goes up,  what, you know, by a thousand,  and it goes up to 1200 to take 200 bucks out.  So you still have a thousand, send it to a gift card.  And then use that to buy drinks.  And then, you know, the market's up.  Sure.  I guess that's the way to account it.  And then it was down, puts 200 in to up again.  (people speaking)  - A cool doggy.  Special doggy.  Ooh, there's a special bowl.  Yeah.  Little doggies.  I miss my doggies.  I'm glad they're doing okay.  I like the puppies.  I have gratitude.  That they're happy and okay and at home.  And that nothing ever changed for them.  That I'm free.  That my choices are my own.  That I'm the man that I'm becoming.  That I'm steady.  I have gratitude that I'm away.  That I'm a good man who's done work.  Trying to look at patience.  Cared for things, created things.  My strategy, patience.  (breathing heavily)  I need to do more cognitive behavioral therapy  of whatever kind of things seem too stressful.  It's a very unstressful time.  So I should continue kind of appreciating  and enjoying the moment of low stress.  Let's get to a walk.  to move out some of the ruminations  whatever kind of thing seemed too stressful.  It's a very un-stressful time.  So I should continue kind of appreciating and enjoying  the moment of low stress.  I just get to walk.  I get to eat fun meals.  I get to see some friends sort of here and there  that are kind of new to me.  I get to meet new people.  I get to talk to new women.  It's gonna be springtime again.  I'm thin, I'm healthy.  I have my hair.  I look good.  It's all gratitude, you know?  But I have a runway of a small amount of money  to experience patience, even just in the moment  that there's no thing  that troubling, which is a rare thing in life,  it's all stuck together.  That'll change soon.  And even if there are harder problems,  harder problems,  even if they're harder problems,  there's good reasons to do something about them.  And that's the transformational symbol.  (breathing heavily)  (breathing heavily)  (laughing)  (breathing heavily)  
+
+Interesting, you know?  Wonder what I can write, put out.  What do I have experience to do?  How much work would it take to get the experience I need?  What does it matter?  Yes, acceptance.  Yes, transformation.  Yes, there's good reason to move forward.  So all those things are kind of in there.  But patience says it's gonna come slowly, I think, right?  Patience says it's gonna be slow.  Yeah, it's probably gonna take some time.  And...  I need to sit and observe my feelings  in the meditative state.  I need to use a cognitive behavioral therapy  to move past expressions.  Much of this now is rumination,  repetition of the same constructions.  And I need to shift to an outline,  probably plan in my calendar to do chapter one,  then chapter two, following like a syllabus output  as an assignment to myself,  so as to avoid these considerations  outside of a practice of gratitude,  of doing something to say like,  I'm gonna be grateful.  I'm gonna bless my family and my friends  and pray for protection of myself and my day  and of my will to look at my day unto itself.  I'm gonna be patient that the problems  that seem to surround me in my reality are not as absolute.  I'm gonna be bold that I'm transforming  and that it is a powerful moment for me,  that I am in a prime in my life  and I'm transfiguring before my eyes,  20% of my body to be a different type of man.  And that I'm changing my habits  in ways that took up seemingly hours of my day,  that I don't do anymore,  that I'm having considerations of clarity  on steps to handle myself in ways I hadn't understood.  And this I think is all good.  - All good? - Yeah.  Yeah, I've been walking like 10 miles.  I've been riding a lot on these walks, which is cool.  I haven't been listening to podcasts.  I've been doing a lot of home processing stuff,  but I haven't been able to really complete structure  or process with it.  I need to move to a more executive system,  which is do the thing.  Most of the work is doing the thing.  If you start doing the thing,  you would have minutes of the thing done in minutes.  So yeah, some kind of executive action.  It's not like this should go under the calendar to be planned.  It's like this should be triaged immediately  of this was never gonna be thought of again,  or this is very important.  And I need to plan like a serious block of time  to recover it.  I need to consider these Pomodoro's a little more effectively.  Some of them should have maybe a specific alarm attachment.  That's what I was wondering.  Like maybe like the end of it is like a long line  in the beginning of it.  It's like a bonk bonk or something.  I need to have like a better queuing for those.  And then I need to have the best tabulation  of that time tracking.  So like Matthew was talking to me about  time tracking every 0.6 of an hour,  or like, so I think it's like every six minutes.  You track every 10th of an hour, right?  And that's every six minutes so that you know  how to bill them, your clients, your synthesis.  So you can say like, "Hey, I'm gonna check this out."  So you can say like, "Oh yeah, I was doing this thing,  "I was researching, I was just finding an email,  "I was filling out like this document kind of thing."  
+
+
+And yeah, interesting to hear about that.  So I'm trying to do just like every 25 minutes.  So like bottom of the hour, top of the hour notes.  Obviously like a lot can happen in an hour.  But I think I'm kind of like eliminating my focus down  like a little bit too much with these Pomodoro systems.  So it doesn't seem to really be like as branched  to the speed or the flexibility I need  during those focus times.  So I need something maybe even though it just says like speed.  No, my cue is speed.  I like having like the tabulation of like what I have done  versus like what I'm going to do on the calendar.  So I like that it's kind of like a shift in what it is.  I'd like to have more planned out on the calendar  that would be effective.  It seems like a lot of what's on the calendar  is just not that effective or it's not like something  I'm functionally trying to do.  You know, like I'll put on like workout or shower  or something like that, but it's like, well, that's, you know,  that ends up not really being the time that I do that.  No one's considering it.  Oh, you know, no one has me dependent to do that.  So that was, that sounded it.  Where it's like really, like only like once a week  or a couple of times a week, I have something where  I'm going to do something with someone else  that I want on the calendar.  But I'd love to have something to put on a calendar.  That sounds exciting.  All right.  Yeah, people are all right.  People kind of make sense.  People got an accolades.  So this sounds good.  I need to do my day trading thing.  It seems like some stuff is up, some stuff is down.  Bitcoin went up the most, that's probably good.  That was there.  Pop up six.  I'm going to drop some over to Solana and maybe,  yeah, I keep swimming there for a while.  Stay gate or something.  Split up some over some other movers.  And,  see if there's some money to be made doing that.  I should probably get some education on like how to do  some of those trades.  I should try and look at like the LN markets thing  and see what's going on there.  If they're doing like lightning shorting, which is cool,  but I don't totally understand it.  So I'd like to do that.  Yeah, something.  Move, move some money around in lightning.  Short it.  Try to make, get more stats that way.  Sell off a thousand.  Wait for it to dip.  Say a hundred, buy again a thousand.  Get 0.2 more stats.  That kind of shorting would be cool.  If I can time it right.  Seems like it's at a maximum.  It seems like you're going to hit a max.  At the halvening.  It's probably a hundred for a period. 
+
+
+ So I'm going to try and like hold it until then pay my rent.  See if I can put in a little bit of stuff if I sell it.  If it goes up as an asset, be able to pay my bills.  And then yeah, I can also kind of time for like the next dip  and try and throw in money to the exchange.  Maybe it's a good time to just put into like a stable coin.  Probably like when it actually starts dipping, you know.  Oh yeah, if it goes under 60, I'll try and pull out of a base price.  Maybe there's some automations I can get set up like over on whatever.  And yeah, see if it can pull from there.  See if it can pull from an amount or if I have enough information over there.  So we'll try and see if they have the right info or if some other unit does.  I'm not sure.  Maybe see if there's another better KYC exchange to swap tokens.  And then I want to do a bitcoin to a wallet to an exchange wallet and then do a robo-sats exchange.  It's something I'd like to do.  So that'd be great, yeah.  Yeah, that it's up right now is kind of fun because I bought it when it was down.  So if I sell a little bit of that, it's like money that made money.  If I throw that over to like a, what I'm trying to do is get a $100 gift card and then throw that onto my phone and use it, I hope, to buy Apple Cash.  Cash card works for it, which is a cool system.  Maybe I'll just do that if it's a little faster, you know.  Have like everything but 200 bucks or whatever.  I need more money, right?  But have it so that like all the accounting spreads so that like rent is in this account, bills are in this account, bill spending at the bar is in this account.  Type of thing.  So that was the kind of idea for that.  That was the idea of getting like a ghost phone, right? Is get a ghost phone, get it set up with like a fresh Apple ID, and get it set up on a...  Something without a card or something under an age or something like that.  And then set up a Apple Cash piece in it so that I can drop money over and then pay for that from that device, I guess.  Let's see.  Or it'd be maybe have that Bitcoin card there.  I think that my prepaid thing attracts more transactions than I'm understanding.  So I think it's probably better to just like get it and then transfer it out so that the isolation is with an Apple and that ID.  Because now it's like a different ID than mine. So the purchases aren't even on mine, they're on that one.  So I'm interested in that system.  I'd like to try and figure that out of how to get like a no cloud backup, encrypted spy phone.  Probably do just crypto to exchange to Apple Cash card or something.  Let's see if I can get like a payment system established for a new financial method.  Bitcoin to a phone, no KYC for like small payments of bar stuff.  And.  Hmm.  Interesting.  Try to think of the right unit to get, you know, maybe there's like a 10, I got iPhone 10 out there, that's like 100 bucks or something.  Pat me.  So that's kind of what I was thinking about. I was like, I'm going to pick up an iPhone 10, kind of like mix match with everything and be different Apple ID there so it won't match. 
+
+ It'll be spy phones, won't match.  Maybe.  Maybe it should have to be a Android phone to experiment.  Get like the right Google phone and reset it with lineage.  Or maybe not. I think it doesn't do the payment stuff. Maybe just do Bitcoin, but you know, whatever.  There's not a lot of lightning service providers around here. Maybe I should look around and see what's happening.  And if I can use some system for it, or if there's like some submarine swap unit I can do, I think Cash App is the best.  Cash App, Strike.  And then it'll be some third one.  It seems like it's something.  I should look at like why the liquid is interesting, or what that's used for.  I should look at why that should exist. That one seems a little complicated. And so I don't totally like that one.  But I'll look at the wallet ID and see.  And then same for Breeze and Phoenix and Zeus.  I'm trying to understand that system also.  I understand what's going on if it's the Breeze SDK that's allowing it to run the full mode.  And so if it's just the same as Breeze, I'll keep it there.  If I should wait till Blitz, then I guess we could do that.  But most of it was like.  If I should try and wait and figure that out.  There you go.  But yeah, probably was like I wanted to get like my own node or my own system in place.  In a way that was like going to work long term.  So I like the Blue Wallet system where it's not really a node I have to manage.  And I think broadly that's more effective.  Yeah, nodes I have to manage.  Do I want more than a thousand bucks on a node?  That's not really like a system. Think about it, maybe we should get a system.  I got one of those minor software's on my unit, but you should pull up and see if there's like a better one for Monero for Raspberry Pi.  I think there is. I think like a pool of all those in the basement mining Monero is in a pool.  It's probably the best system for me. I think I could I could probably do that and route and swap to stats with enough liquidity that I could get somewhere with it.  Also interested in that disk coin and how to mine that.  Like if there's some aftermarket drives that would be worth trying to put together a system to do that.  It is the kind of computer science project that I should complete. The Monero one seems most possible maybe through a type of tutorial or system installer or something. 
+
+
+
+
+ Don't know why it's taking me a long time, but yeah, I should try and do a mining project.  Even today I was trying to do it, but I didn't complete it. So I can try and do like a pool mining project for something with that system that I got.  Or what I'd like to do is get a mining AI system of software installed so I can boot over to that and have that run.  And try and effectively process like Monero or Doge or some some system, some mining system.  And I think if I'm doing that, I can make a couple dollars a day. And I'd also see that in my power. So maybe I can just like pay my power bill.  That's what I'm going to try and do. If I can make an account, they can make enough to pay a power bill. Then I'll win.  So interesting, you know. Okay, I'll see if it goes right. But I have a few of those old units and maybe that'd be cool to kind of mess with.  If I can get one running, I think I can probably get like a few of them running and have that board just do that one single mining task.  I think that'd be great.  Trying to figure out how to set my own cooling systems too for that stuff. And I'll try and look at some other things that might be like near a low or going out like ripples down or something.  So it's like maybe if like ripple goes down, then I'll buy over into ripple. See if something like goes up.  But I want like a couple of those things to spread around a little bit. So if I can mine some stuff and then like swap it over.  That's awesome. But most of it is like I should sell and stack sets and work and invest into Bitcoin so that I can triple my money.  So, yeah, that'd be great. Sell it off at $60.  Make 3x on it. Try to avoid taxes. Pay a little bit now, you know, like get some pizzas. Bitcoin's up.  So, yeah, you know, hey, you made 300% man. Most investments to $10,000. Don't do that.  You have enough to live for months because it's the thing you did to help you during your break up.  And then you don't have to work. That's about as cool as it gets.  So it's pretty cool you guys got this thing going.  He's mining something. You know, you should do your thing. You need to get your stats thing rolling for like the podcasting 2.0 thing. What's a way you can really do a podcast for a year in a spreadsheet?  Once you think about this, it's a it's a real tool. You have to have a couple of sheets. One's like a project management sheet. One's like a data table. One's like.  I know it's like the import to the site.  Table that we need. Oh, one's like the socks table. Maybe there's a way to like you have that CSU just pull out like the lines like a like route, like column to a line.  There's a way to do that.  But yeah, that would be the idea, right? It's like you have a table. It's like, here's here's the project management. We have a podcast called Billy Talks About the Night Sky. And then in that we have.  I think eight sections.  So file one is sound effect sound like intro sound.  Dun dun dun. And then it's this is Billy with the Night Sky podcast. Thanks for listening.  And then it's cut to transition to.  Clip three, right? Yeah. And then that's like a sound.  Then clip four is, hey, this is the first part one of the podcast where I'm talking about the topics in part one, including A and B.  And then it goes smash cut to part five, which I guess we'll just kind of cut to like being like a promo.  Like, hey, check it out. You know, this is a Billy's ebook. You know, lightning or Apple Pay or whatever.  If you go here, it's a way to support the show. Support us, support the show. Check this out.  Sorry, here is where we get to do this. Bring us info. The pitch then smash to part two. Different clip, different time. Different topic.  Perhaps maybe same topic, perhaps.  And that is like another main section and then smash to promotion section for the podcasting 2.0 stuff.  Overall value.  Pitch posts, reads.  Donations, clips.  Whatever it is, but yeah, that's probably the most dynamic and hard part, but that would have to just be sort of either sort of fake or just sort of delivered over as emails with pitches to messages to send in as boosts.  Hey, boost this messages. Here's a message. But I don't even describe the separation.  Yeah, you should boost us. And here's a message.  The language is separated into two ideas. But yeah, like that kind of thing. And the message is probably just you want to make myself, you know, questions and stuff.  And if I had that kind of thing in the show, I know it would be pretty effective as like a way of producing or starting sort of a thing.  But really, I also like to have just promotional material in there and saying like, hey, here's lightning products you can get.  They're linked here in the show notes. There's three pages and then I can go to Billy.photo or the other one to like a landing page for that podcast and have the lightning products sort of dynamically there or whatever ones in the shut nuts and decide like I click here and you can pay my strike account.  Or click in the 2.0 app and boost me.  Or pay two dollars for a photo book of the high desert or a photo book of the night sky.  And we're talking about constellations.  And that's the way of like supporting me, spread the show sort of a thing.  That type of thing.  Some paywall system. I don't know what it would be. Or Apple Pay thing or whatever. Like WooCommerce, Zaphbright payment thing.  It's going to be cool to experiment with.  I like the Albi system. I like the strike system.  I like the Cash App system.  Moon's fees are too high. Probably dump that wallet.  Overall.  Phoenix looks nice.  Breeze is pretty good.  Kind of complicated.  Fees seem a little high.  Or, well, I don't know, unclear or something. Channel stuff.  Phoenix also seems pretty complicated. Channel management stuff.  Zeus is also there where you're doing like full note stuff that I don't understand how it's doing just on a single device.  Maybe there's ways to do that.  I'm trying to figure out what is actually working out. Like, should I?  Is it like a full note? What's like the limits on that? How self custodial should that be?  How should I do routing and management of that channel with some Bitcoin that I have?  And what do I get out of having my own node?  What might I still not get? Like, do I not get an address?  Or is it hard to get a key send URL?  So, you know, a couple things like that. So I'm trying to kind of figure that out still.  It seems like Alby's the service provider.  It's kind of limited to, you know, a smaller amount really.  But a lot.  Probably like a thousand dollars or something.  Strike has some broader uses.  And it's great. Really. It's like, oh yeah, you can just send, do whatever. That's great.  Cash app seems pretty flexible to get it like into cash or from other accounts in Bitcoin at a low cost.  And it's purchase at a low cost. So strike, get it in at low cost.  And still trying to figure out like what it is to try to convert to cash and send to the account or to hold a stablecoin.  Sure. Yeah.  Yeah. Patience.  You work on. So if I worked on my resume to get $100,000 your job, I'd be able to put $10,000 into Bitcoin. Sooner than if I'm walking in the park talking on my phone about it.  So that's part of it.  I'm doing meditation for a few as I walked out of the park.  And fleet Mike this morning was gratitude.  Boldness.  Patience.  Structure for my day.  Accomplishments I want.  Mourners the height.  Feel OK. Take care of a minimalist problem or a minimal issue.  Move something to the basement that you don't need.  Pay a bill. It's do take care of responsibility.  That's all.  [BLANK_AUDIO]
+

@@ -1,0 +1,21 @@
+Title: Bose devices offline to checkCreated: 2023-02-28 8:43:25 AMModified: 2023-02-28 9:35:42 AM--------------------------------------------------Bose devices offline to check
+
+
+329 w3 offline 2/1
+0533 w3 offline 2/1
+0521 w3 2/10 
+1502 w2
+1502 w3 offline 2/12 cradle point 
+I887 w3 2/21 new is /online/  but no sensor
+1425 w2 new ready to ship /both new old offline 
+0496 s3 new shipped. 
+0015
+0945 3 soundbar players offline 2/27 ? 
+
+
+329
+533
+521
+1502
+1425
+

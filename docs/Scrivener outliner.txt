@@ -1,0 +1,10 @@
+Title: Scrivener outlinerCreated: 2022-10-23 6:04:18 PMModified: 2022-10-24 4:40:38 AM--------------------------------------------------Scrivener outliner 
+
+You can choose if you want to display synopses, icons, and numbers (to outline with numerical prefixes), and you can choose Fixed Row Height if you want all outline items to be the same height, regardless of how long they are. You can also display all kinds of metadata, such as labels, status, keywords, word count, and more. It can be useful to display your word counts in your outline as you progress, to give you an idea of how much you have written, and displaying labels and statuses can also give you an overview of where you are in your project.
+Displaying the outline without synopses is also an excellent way to re-organize your project because you'll see more lines in the Scrivener window.
+
+Reorganizing a project in Outline mode
+While you can easily reorganize your project in the Binder, using Outline mode gives you much more information about your documents, especially if you choose to display metadata, as explained above. For example, if you want all the chapters of your novel to be around 2,000 words, and you display word counts in the outline, you'll see any scenes or chapters that may be too short or too long. This can help you find scenes that you might want to expand, join with others, or split into multiple scenes if you want to maintain that similar word count.
+And if you apply statuses to your documents, such as First Draft, Revised, or Done, you'll see, at a glance, where you need to focus on completing your project. Your outline will show you what's left to write, revise, or polish.
+There are more options in Outline mode worth exploring; if you're a planner, see chapter 8.3 of the Scrivener manual to learn about these.
+Kirk McElhearn is a writer, podcaster, and photographer. He is the author of taking Control of Scrivener and host of the podcast Write Now with Scrivener.

@@ -1,0 +1,417 @@
+Title: 5-21-2024Created: 2024-05-21 8:48:17 AMModified: 2024-05-24 4:34:03 PM--------------------------------------------------5-21-2024
+
+Capgemini Interview AEM Roles Starbucks - Billy Newman
+
+
+RE: Interview Tomorrow (5/22) at 12PM EST with Commonwealth- Please confirm receipt!!
+
+Capgemini Interview AEM Roles Starbucks - Billy Newman
+
+PGE - Bill Notification
+Google and Glass Door Review Link
+
+
+
+Today is Tue, May 21
+🏖 The Weather Will Be
+🌤The weather is currently: 49.838°F
+🔥High: 57.758°F
+❄️Low:  44.798°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Resume and apply to 100 real jobs this week.
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+focus work
+organize and reduce
+Leave the house
+
+
+
+
+￼
+
+This is my editor . Can I work in in this program to write and work. I could write here. And make something.  
+
+Maybe good. 
+Now I am writing in focus mode. I think that this is interesting. I think that if I had a computer just for notes and my work. I could write and add docs to things in my work. 
+
+I like collecting notes in the notes app. 
+
+It seems that I can work on the text as an editor in scrivener pages or vs code and maybe obsidian. But the vault needs to be pruned. To many empty un useful docs held. 
+
+I can go in and copy out other pubic info sites made in markdown. I want to do work in HuGO.
+But I don’t know how to use that cms 
+
+I need to understand AEM today. 
+
+I am working to understand content management for AEM
+
+This is not that bad. It is all front end and adding content. Localization may be hard. And specific. ‘
+
+I was a pm for the work that I did. 
+This I think is a better writing system then I have so far. If I am to really sit and write. But is that how I collect? It seems to be voice notes the transcript then edit. 
+
+Should I outline and edit here? Seems like perhaps. 
+
+This then gpt to write paragraphs. 
+I think that cursor might be good at this. 
+
+I could use it as a writing system. Like 
+
+
+Outline these ideas. 
+
+Then write them out. 
+
+Just s #K or chat away. Interesting system of production. 
+
+I should not be that worried about my interviews. I almost don’t want the work at this time. 
+
+ok. 
+Wow
+
+
+
+
+
+
+
+
+Outline of the Provided Text
+
+Introduction to the Recording
+Date and time: May 21st, 5:07 AM.
+Context: Personal journal entry (Recording 2.28).
+Woke up a few minutes ago and reflecting on the previous night.
+Reflecting on the Previous Day
+Slept early around 8 PM.
+Felt unusually tired despite not doing anything strenuous.
+Tasks for the day: Clean the truck, get new cards, file unemployment.
+Sub-points:
+a. Cleaning the truck.
+b. Getting new cards.
+c. Filing for unemployment.
+Feelings of Responsibility and Irresponsibility
+Reflects on procrastination and feelings of irresponsibility.
+Internal dialogue criticizing own actions.
+Plans for Skill Development
+Feels the need to accomplish something.
+Considering training on AEM and learning Drupal for better job opportunities.
+Sub-points:
+a. Importance of AEM and Drupal skills.
+b. Job prospects and potential pay.
+Desire for Adventure and Learning
+Aspiration to be more adventurous.
+Mention of training with a code editor (VS Code).
+Sub-points:
+a. Benefits and drawbacks of using VS Code.
+b. Alternative ways to achieve goals without over-configuring tools.
+Rethinking Priorities and Tool Usage
+Reflects on wasted time due to over-configuration.
+Realizes simpler solutions might be more effective.
+Recent changes: Stopped using MailMate and Thunderbird.
+Sub-points:
+a. Reasons for discontinuing use.
+b. Thoughts on email management.
+Observations on Computer Activity
+Describes computer's activity overnight.
+Mentions ongoing build process and its impact on the processor.
+Sub-points:
+a. Details of the build process.
+b. Effects on the computer's performance.
+Technical Details of the Build Process
+Discusses the specifics of what the computer is building.
+Mentions tools like Seamake Ninja.
+Sub-points:
+a. Description of Seamake Ninja.
+b. Insights into the build process.
+Attempting to Solve Technical Issues
+Describes efforts to resolve technical problems.
+Mentions using an auto-apply bot.
+Sub-points:
+a. Steps taken to troubleshoot.
+b. Observations and outcomes.
+Daily Routine and Reflections
+Reflects on the previous day's activities.
+Attempts to start the day productively.
+Sub-points:
+a. Making the bed.
+b. General thoughts and feelings about the day ahead.
+
+Enhanced Details and Narrative
+
+Introduction to the Recording
+Key Idea: The recording begins early in the morning with a timestamp and context.
+Details: "It's 5.07 in the morning. Today is May 21st. This is recording 2.28. I just woke up a couple minutes ago. I was sitting in bed for a few."
+Engagement: Setting the scene for a personal reflection.
+Reflecting on the Previous Day
+Key Idea: Reflects on the early bedtime and feeling unusually tired.
+Details: "Same kind of thing if I was asleep pretty early yesterday, sometime around 8. I didn't do anything difficult so I don't know why I was so tired."
+Engagement: Introduces a sense of puzzlement over unusual tiredness.
+Tasks for the Day
+Key Idea: Lists tasks for the day and feelings of responsibility.
+Details: "I have to make sure my truck's cleaned out. I have to get new cards. I have to file my unemployment. It's been two days."
+Sub-points:
+a. Clean the truck.
+b. Get new cards.
+c. File unemployment.
+Engagement: Emphasizes the pressure of responsibilities.
+Feelings of Responsibility and Irresponsibility
+Key Idea: Internal conflict over procrastination and responsibility.
+Details: "It's like, 'Dude, what are you doing? You're so irresponsible.' You almost get it by now, but not even long, you know? It's weird choices."
+Engagement: Highlights self-criticism and inner dialogue.
+Plans for Skill Development
+Key Idea: Expresses a desire to accomplish something and learn new skills.
+Details: "I feel like I gotta get something done. I feel like I gotta train on AEM. I feel like I've gotta learn Drupal. Both of those jobs pay pretty well."
+Sub-points:
+a. Importance of AEM and Drupal.
+b. Job prospects and potential pay.
+Engagement: Shows motivation and planning for the future.
+Desire for Adventure and Learning
+Key Idea: Aspiration for adventure and learning new tools.
+Details: "I wanna be a little more adventurous. I was training my strength with that code editor, which is cool. VS Code or something."
+Sub-points:
+a. Benefits and drawbacks of using VS Code.
+b. Alternative ways to achieve goals.
+Engagement: Expresses enthusiasm for new experiences.
+Rethinking Priorities and Tool Usage
+Key Idea: Reconsiders the effectiveness of current tools and priorities.
+Details: "I think it's a lot of wasted time, a lot of over-configuration. It's not like you would've... You know, I'd be better off if I were just trying to correct the broken links on my front page on my website and not try and learn VS Code."
+Sub-points:
+a. Simpler solutions vs. over-configuration.
+b. Recent changes in tool usage.
+Engagement: Highlights practical reflections on productivity.
+Observations on Computer Activity
+Key Idea: Describes overnight computer activity and its effects.
+Details: "Looking at my computer... and what it's been doing overnight. It's been building hard for hours, though. 4.32 AM. Just wanna start kicking up hard."
+Sub-points:
+a. Details of the build process.
+b. Effects on performance.
+Engagement: Provides technical insights and observations.
+Technical Details of the Build Process
+Key Idea: Discusses the specifics of the ongoing build process.
+Details: "It says it's upgrading... what, Seamake Ninja right now? So it's building... Ninja? Interesting."
+Sub-points:
+a. Description of Seamake Ninja.
+b. Insights into the build process.
+Engagement: Adds technical depth and curiosity.
+Attempting to Solve Technical Issues
+Key Idea: Efforts to resolve technical issues with an auto-apply bot.
+Details: "The auto-apply bot. Try this one again. See if I can just run it over. Interesting. Kick out of this one again, then go back to E. Now we'll try to start it up again."
+Sub-points:
+a. Troubleshooting steps.
+b. Observations and outcomes.
+Engagement: Demonstrates persistence in problem-solving.
+
+
+
+
+
+
+
+
+Summary:
+📝 I woke up at 5:07 AM and started recording my thoughts. 😴 I went to bed early last night around 8 PM but still felt tired. 🧹 Today, I need to clean out my truck and get new cards. 📝 I must file my unemployment; it's been two days overdue. 🤔 I feel irresponsible for procrastinating on these tasks. 📚 I need to train on AEM and learn Drupal for better job opportunities. 🚀 I want to be more adventurous and efficient in my learning. 💻 I spent time configuring VS Code but realized it might not be worth the effort. 🖥️ My computer has been working on a build process overnight. 🔧 I'm troubleshooting technical issues and trying to be more productive.
+Action Items:
+📅 Clean out the truck today.
+📅 Get new cards today.
+📅 File unemployment; it's two days overdue.
+🧹 Ensure the truck is thoroughly cleaned inside and out.
+📝 Gather all necessary documents for new cards.
+🖋️ Complete and submit the unemployment filing process.
+🔍 Review why you felt unusually tired despite going to bed early.
+🤔 Reflect on why you procrastinate and feel irresponsible.
+📚 Research training options for AEM.
+📚 Research training options for Drupal.
+💼 Assess job opportunities that require AEM skills.
+💼 Assess job opportunities that require Drupal skills.
+🚀 Plan how to be more adventurous in your learning approach.
+💻 Evaluate the effectiveness of using VS Code for your tasks.
+🖥️ Monitor your computer's build process regularly.
+🛠️ Identify the cause of over-configuration issues with VS Code.
+🌐 Fix the broken links on your website’s front page.
+🚀 Explore simpler tools that might be more effective than VS Code.
+💡 Reassess the need for tools like MailMate and Thunderbird.
+📧 Simplify your email management process.
+🛠️ Consider the impact of upgrades and resetting on your configurations.
+🔍 Investigate what Seamake Ninja is and its role in your build process.
+💻 Analyze the overnight computer activity and its effects.
+🔧 Troubleshoot the auto-apply bot and attempt to run it again.
+🔍 Look into alternative solutions for the issues you're facing with the build.
+🧠 Reflect on the technical steps taken and their outcomes.
+📅 Make a plan for the day to be more productive.
+🛏️ Make your bed to start the day with a small accomplishment.
+🚶‍♂️ Plan to get out of the house more frequently.
+🛠️ Regularly update and maintain your computer systems.
+🔍 Observe your computer’s performance during intensive tasks.
+📅 Establish a consistent daily routine.
+💡 Reflect on the effectiveness of your current tools and methods.
+🚀 Consider learning new tools that could improve productivity.
+🔧 Test the auto-apply bot on different scenarios.
+📊 Track the progress of your technical projects.
+🛠️ Implement feedback from your reflections into actionable changes.
+📚 Allocate specific times for learning new skills.
+💡 Evaluate the benefits of your current software setup.
+📝 Document your technical issues and troubleshooting steps.
+🔍 Seek advice or resources for learning AEM and Drupal.
+💡 Brainstorm ways to simplify your workflow.
+🛠️ Perform regular maintenance on your technical setup.
+📅 Schedule regular check-ins on your progress with tasks.
+🚀 Identify and prioritize high-impact activities.
+💻 Optimize your computer’s performance for essential tasks.
+🔧 Explore the community or forums for help with Seamake Ninja.
+💡 Stay updated on the latest best practices for your tools.
+📊 Review and adjust your productivity strategies regularly.
+📝 Keep a log of your daily activities and reflections.
+
+
+
+
+🌞 Early Morning Reflection
+It's 5:07 AM on May 21st, and I just woke up.
+Reflecting on my early bedtime last night around 8 PM and feeling unusually tired despite the rest.
+📋 Tasks for the Day
+I need to clean out my truck, get new cards, and file for unemployment, which is two days overdue.
+These tasks are weighing on my mind, making me feel irresponsible for delaying them.
+🤔 Self-Reflection on Responsibility
+I often criticize myself for procrastination and making poor choices.
+This internal dialogue reflects my struggle with responsibility and self-discipline.
+💼 Career Development Plans
+I feel the need to accomplish something and consider training on AEM and learning Drupal.
+These skills are valuable for better job opportunities and financial stability.
+🌍 Desire for Adventure and Efficiency
+I aspire to be more adventurous and efficient in my learning and work habits.
+Recently, I was training with VS Code but realized it might not be the best use of my time.
+💻 Reevaluating Tool Usage
+Reflecting on wasted time due to over-configuration and realizing simpler solutions might be more effective.
+Recently stopped using MailMate and Thunderbird to simplify my email management.
+⚙️ Overnight Computer Activity
+Observing my computer's activity overnight, which has been building a process since 4:32 AM.
+It's intriguing to see the processor working hard on Seamake Ninja.
+🛠️ Technical Troubleshooting
+I'm troubleshooting technical issues and trying to resolve problems with an auto-apply bot.
+This involves restarting processes and figuring out what's causing the issues.
+🌐 Daily Routine and Reflections
+Reflecting on the previous day's activities and my attempts to start the day productively.
+Tasks include making my bed and planning to get out of the house more.
+📊 Looking Ahead
+Planning to be more productive and make the most of my time.
+This involves assessing my tools, learning new skills, and maintaining a consistent daily routine.
+
+-
+
+
+It’s 5:07 in the morning on May 21st. This is recording 2.28. I just woke up a couple of minutes ago. I was sitting in bed for a few minutes. I went to bed pretty early yesterday, sometime around 8 PM. I didn’t do anything difficult, so I don’t know why I was so tired.
+
+Today, I have to make sure my truck is cleaned out, get new cards, and file my unemployment, which has been overdue for two days. It feels like, “Dude, what are you doing? You’re so irresponsible.” You’d think I’d have it together by now, but I still make weird choices.
+
+How do I feel? I feel like I need to get something done. I feel like I need to train on AEM and learn Drupal. Both of those jobs pay well, and it’s probably worth it for me to try. I want to be a little more adventurous. I was training with that code editor, VS Code, which is cool, but I think it’s a lot of wasted time and over-configuration. I’d be better off correcting the broken links on my website’s front page instead of trying to learn VS Code.
+
+It seems like it would be fine to do it another way. I don’t need to have a bunch of different things going on at the same time. I just got rid of MailMate and Thunderbird because I didn’t want to use them anymore. I didn’t want an over-configured email system since I don’t send that many emails. I’m not really achieving a solution with those.
+
+Looking at my computer, it’s been building hard for hours since 4:32 AM. It was up and down for a few hours, starting and stopping. Now, in this last hour, it’s been running continuously. The processor is grinding away. It’s interesting to see what it’s been doing. It says it’s upgrading Seamake Ninja right now. That’s what it’s building. It definitely picked up my processor’s workload just doing this build. So, I don’t know what else it has going on.
+
+Let’s see what the other one is doing. The auto-apply bot. I’ll try running it again. Let’s see if I can just run it over. Interesting. I’ll kick out of this one and go back to E. Now I’ll try to start it up again.
+Do I have anything else to say? I did some software stuff yesterday. I was trying to figure out some things but didn’t figure out enough. I didn’t go on a drive or get out of the house. Right now, I’m trying to make my bed and get my day started.
+
+
+
+
+
+
+
+
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+It's 5.07 in the morning.  Today is May 21st. This is recording 2.28.  I just woke up a couple minutes ago. I was sitting in bed for a few.  Same kind of thing if I was asleep pretty early yesterday, sometime around 8.  I didn't do anything difficult so I don't know why I was so tired.  I have to make sure my truck's cleaned out.  I have to get new cards.  [Sighs]  I have to file my unemployment. It's been two days.  It's like, "Dude, what are you doing? You're so irresponsible."  You almost get it by now, but not even long, you know?  It's weird choices.  [Sighs]  So how do I feel? I feel like I gotta...  I gotta get something done. I feel like I gotta train on AEM.  I feel like I've gotta...  Learn Drupal.  Both of those jobs pay pretty well.  It's probably worth it for me to try and do it.  It's probably worth it for me to try and do it.  I wanna be a little more adventurous.  [Sighs]  I was training my strength with that code editor, which is cool.  VS Code or something, but...  I don't know.  I think it's a lot of wasted time, a lot of over-configuration.  It's not like you would've...  You know, I'd be better off if I were just trying to...  Correct the broken links on my front page on my website  and not try and learn VS Code.  You know what I mean?  [Silence]  Seems like it'll be fine to just do it...  Another way.  I don't think I need to have...  [Sighs]  I don't know, yeah.  A bunch of different things going on all at the same time.  I just got rid of that, like, MailMate, that other mail, and Thunderbird.  I just, like, tanked them both 'cause I didn't wanna use them anymore.  But, uh, I didn't wanna...  [Sighs]  I didn't wanna have some, uh...  over-configured thing.  I don't send that many emails.  I'm not, uh...  really achieving a solution.  And especially with, like, upgrades and, you know, like, resetting and stuff,  there's always, like, those pieces of...  with some, like, over-configuration.  [Sighs]  [Silence]  Looking at my computer...  and what it's been doing overnight.  It's been building hard for hours, though.  4.32 AM.  Just wanna start kicking up hard.  It's been building...  hard since... 4.50 yesterday. Wow.  And yeah, it was pretty, pretty going all night.  It was kinda up and down for a few hours, though,  where it's, like, make, stop, make, stop.  And then, yeah, now...  this last hour it's been kicking, it sounds like.  Seems like that processor's just, like, grinding.  Hm. Interesting, you know?  Um...  It says it's upgrading...  what, Seamake Ninja right now?  So it's building...  Ninja?  Interesting.  Um, but yeah, definitely picked up my...  processor there just doing this build.  Um...  So I don't know what it's got going on.  Let's see here what we got on the other one.  The auto-apply bot.  Try this one again.  See if I can just run it over.  Interesting.  Kick out of this one again, then go back to E.  Now we'll try to start it up again.  Now we'll try to start it up again.  [breathing]  Oh, boy.  Do I have anything else to say?  I did some software stuff...  yesterday. I was trying to figure out some things.  I didn't figure out enough. I didn't go on a drive.  I didn't really get out of the house.  Right now.  Trying to make my bed.  [footsteps]  Trying to...  get my day started, I guess.  [mumbling]  [wind blowing]  [wind blowing]  [BLANK_AUDIO]

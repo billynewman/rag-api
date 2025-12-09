@@ -1,0 +1,28 @@
+Title: Email rule note sCreated: 2022-10-07 11:48:20 PMModified: 2022-10-08 2:53:00 PM--------------------------------------------------Email rule note s
+
+
+Follow up 
+Waiting 
+Read through
+
+Keyboard shortcuts 
+
+
+Labels
+follow up
+Waiting
+Read through
+Calendar 
+
+Inbox
+multi inbox
+L:follow up - action item
+L:waiting - Awaiting reply
+L:Read through 
+
+
+
+
+
+
+

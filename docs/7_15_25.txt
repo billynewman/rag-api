@@ -1,0 +1,164 @@
+Title: 7/15/25Created: 2025-07-15 10:51:37 AMModified: 2025-07-16 1:50:42 PM--------------------------------------------------7/15/25
+
+
+Today is Tue, Jul 15
+
+🏖 The Weather Will Be
+🌤The weather is currently: 91.508°F
+🔥High: 89.456°F
+❄️Low:  56.066°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Start tax documents today.
+. 🧹 "Sweep the floor"
+
+
+
+
+
+
+
+3d image analyst at apple and content producer/photographer for Airbnb Plus Maui properties 
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos
+
+
+
+
+
+
+
+
+
+-
+
+
+
+
+-
+
+
+
+-
+
+
+-
+
+Back up of old v1.0_billybio_htmlcss
+-
+{ <div class="page" title="Page 3">
+<div class="section">
+<div class="layoutArea">
+<div class="column">
+<div class="page" title="Page 3">
+<div class="section">
+<div class="layoutArea">
+<div class="column">
+<div class="page" title="Page 3">
+<div class="section">
+<div class="column">
+<h3 style="text-align: center;"><strong><span style="color: #f5f5f7;">Billy Newman</span></strong></h3>
+<p><strong><span style="color: #ffffff;">I am <a href="#billy" target="_self">Billy Newman</a></span></strong>—<a href="#photographer" target="_self">photographer</a>, <a href="#technical" target="_self">technical project leader</a>, owner of <a href="#billynewmanphoto">billynewmanphoto.com</a>, <a href="#wphoto">wphoto.co</a>, <a href="#podcast" target="_self">podcast host</a>, <a href="#author" target="_self">author</a>, <a href="#scholarship" target="_self">scholarship organizer</a>, <a href="#sky" target="_self">sky-watching enthusiast</a>, and <a href="#sky" target="_self">outdoor camping aficionado</a>.</p>
+<p><strong id="billy"><span style="color: #ffffff;">I am a photographer</span></strong> with a portfolio at <a href="http://billynewmanphoto.com/photographs">billynewmanphoto.com/photographs. </a>I write regularly on <a href="https://billynewmanphoto.com/posts/" target="_blank" rel="noopener">billynewmanphoto.com/posts</a> and speak on <a href="https://billynewmanphoto.com/series/billynewmanphotopodcast/">Billy Newman Photo Podcast</a>. I welcome emails to <a href="mailto:billy@billynewmanphoto.com">billy@billynewmanphoto.com.</a> You can also find me <a href="https://x.com/billynewman" target="_blank" rel="noopener">on X.com</a>, <a href="https://www.linkedin.com/in/williamnewmanphoto/" target="_blank" rel="noopener">on LinkedIn</a>, and <a href="https://www.instagram.com/billynewman/" target="_blank" rel="noopener">on Instagram</a>.</p>
+<p><strong id="creator"><span style="color: #ffffff;"><b>Creator of </b><a style="color: #ffffff;" href="http://billynewmanphoto.com">billynewmanphoto.com</a></span></strong><br />
+A digital portfolio showcasing specialized <a href="http://billynewmanphoto.com">wedding photography</a>, outdoor landscapes, and <a href="https://www.eyeem.com/u/billynewmanphoto" target="_blank" rel="noopener">stock imagery</a>. The platform integrates multimedia content to connect with a global creative audience.</p>
+<p><strong id="wphoto"><span style="color: #ffffff;"><b>Founder of </b><a style="color: #ffffff;" href="http://wphoto.co">wphoto.co</a></span></strong><br />
+Pioneering innovative photography education and digital storytelling through <a href="http://wphoto.co">wphoto.co</a>, blending creative vision with advanced technological strategies in multimedia production and digital asset management.</p>
+<p><strong id="photographer"><span style="color: #ffffff;"><b>Commercial Photographer and Storyteller</b></span></strong><br />
+Over a decade of experience creating visual narratives for global brands like Travel Oregon, Airbnb, and Chevrolet. Specializing in dramatic landscape photography that captures the essence of natural environments.</p>
+<p><strong id="technical"><span style="color: #ffffff;"><b>Technical Project Leader and Innovator</b></span></strong><br />
+Led multimedia projects for <a href="https://billynewmanphoto.com/">Bose</a>, <a href="https://billynewmanphoto.com/">Samsung</a>, <a href="https://billynewmanphoto.com/">Asus</a>, <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener">Rare Beauty</a>, and <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener">Nike</a>, implementing advanced solutions like <a href="https://www.youtube.com/playlist?list=PLCpPrRvwp7kQ9-1FAZ0-8aN3f9yDfZWlm" target="_blank" rel="noopener">360-degree media</a> and AR technologies. Previously optimized 3D rendering workflows at Williams Sonoma and map data analysis at <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener">Apple</a>.</p>
+<p><strong id="web-design"><span style="color: #ffffff;"><b>Web Designer and Content Manager</b></span></strong><br />
+Expertise in creating ADA-compliant, user-centric digital experiences, including web content for <a href="https://mchealthy.net/" target="_blank" rel="noopener">Health &amp; Human Services</a> and managing projects at <a href="https://15five.com/" target="_blank" rel="noopener">15Five</a>. Proficient in Figma, AEM, and SharePoint.</p>
+
+</div>
+<p><strong id="podcast"><span style="color: #ffffff;"><b>Podcast Host</b></span></strong></p>
+
+<div class="column">I host several podcasts, including:</div>
+<div class="column"><a style="font-family: inherit; font-size: 1em; letter-spacing: 0em;" href="https://billynewmanphoto.com/series/billynewmanphotopodcast/" target="_blank" rel="noopener"><b>Billy Newman Photo Podcast</b></a><b style="font-family: inherit; font-size: 1em; letter-spacing: 0em;">: </b><span style="font-family: inherit; font-size: 1em; letter-spacing: 0em;">A deep dive into the art and science of photography, from techniques to creative workflows.</span></div>
+<div class="column"><a style="font-family: inherit; font-size: 1em; letter-spacing: 0em;" href="https://billynewmanphoto.com/series/relaxwithrain/" target="_blank" rel="noopener"><b>Relax with Rain</b></a>: T<span style="font-family: inherit; font-size: 1em; letter-spacing: 0em;">he sounds of rain for meditation and relaxation. </span></div>
+<div class="column"><a href="https://billynewmanphoto.com/series/thenightskypodcast/" target="_blank" rel="noopener"><b>Night Sky Podcast</b></a>: Exploring astronomy, sky-watching, outdoor adventures, and storytelling.</div>
+<div class="column">These podcasts reflect my interest in connecting with the natural world and sharing insights into photography and creative projects.</div>
+<div></div>
+<p class="layoutArea"><span style="color: var(--c-base);">Here are some of my favorite episodes: </span><a href="https://billynewmanphoto.com/podcast/360-video-billy-newman-photo-podcast/">360 VIDEO</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-log-cabin-in-the-wallowa-mountains/">LOG CABIN IN THE WALLOWA MOUNTAINS</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-152-sandhill-cranes-in-a-high-desert-meadow/">SANDHILL CRANES IN A HIGH DESERT MEADOW</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-171-photo-gear-packing-list/">PHOTO GEAR PACKING LIST</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-170-winter-camping-in-the-high-desert/">WINTER CAMPING IN THE HIGH DESERT</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-147-logic-pro-10-5/">LOGIC PRO,</a> <a href="https://billynewmanphoto.com/podcast/billy-newman-photo-podcast-168-photography-and-wilderness-risk/">PHOTOGRAPHY AND WILDERNESS RISK</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/get-out-there-03-black-bears-in-southern-oregon-2/">BLACK BEARS IN SOUTHERN OREGON</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/getoutthere6/">FISHING THE ALSEA RIVER</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/get-out-there-09-overland-truck-travel/">OVERLAND TRUCK TRAVEL</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/the-night-sky-podcast-observing-the-galactic-center/">OBSERVING THE GALACTIC CENTER</a><span style="color: var(--c-base);">, </span><a href="https://billynewmanphoto.com/podcast/the-night-sky-podcast-mars-in-retrograde/">MARS IN RETROGRADE</a><span style="color: var(--c-base);">.</span></p>
+
+<div class="section">
+<div class="layoutArea">
+<div class="column">
+<div class="page" title="Page 3">
+<div class="section">
+<div class="layoutArea">
+<div class="column"></div>
+<div class="column"><strong id="author"><span style="color: #ffffff;"><b>Book Author </b></span></strong></div>
+<div class="column"><span style="color: var(--c-base);">I’ve authored books that blend my love of photography, storytelling, and digital creativity, including:</span></div>
+<div>
+<div class="column"><a href="https://billynewmanphoto.com/wp-content/uploads/2021/07/2021_portfolio-EBOOK-DRAFT-better-2.pdf" target="_blank" rel="noopener"><b>Landscape Portfolio</b></a>: A curated collection combining film and digital techniques into a cohesive artistic narrative.</div>
+<div class="column"><a href="https://billynewmanphoto.com/wp-content/uploads/2021/07/2021_Black-and-White-EBOOK-DRAFT-better.pdf" target="_blank" rel="noopener"><b>Black And White</b></a>: A study of monochromatic photography, focusing on tonal balance and composition through both analog and digital workflows.</div>
+</div>
+<div class="column"><a href="http://billynewmanphoto.com/wp-content/uploads/2017/08/Western-Overland-Excursion-E-book-0812.pdf" target="_blank" rel="noopener"><b>Working With Film: A Place for Analog in the Digital Age</b></a>: A guide to integrating film photography into modern workflows.</div>
+<div class="column"><a href="http://billynewmanphoto.com/wp-content/uploads/2016/09/Working_With_Film.pdf" target="_blank" rel="noopener"><b>Western Overland Excursion</b></a>: A photographic journey across public lands in the Western U.S., featuring landscapes, wildlife, and personal stories.</div>
+<div class="column">You can find <a href="https://www.amazon.com/author/billynewman" target="_blank" rel="noopener"><b>my latest photo books all on Amazon here.</b></a></div>
+<div class="column"></div>
+</div>
+</div>
+<div class="column"></div>
+<div class="section">
+<div class="layoutArea">
+<p><strong id="scholarship"><span style="color: #ffffff;"><b>Scholarship Organizer</b></span></strong></p>
+
+<div>
+<div class="layoutArea">
+<p>I’m proud to have founded the <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener"><b>Kelly Christensen Memorial Scholarship</b>,</a> which supports high school graduates pursuing higher education. My involvement includes serving on selection committees, speaking with donors, and working with the <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener">Redwood Education board</a> to <a href="https://billynewmanphoto.com/showcase/" target="_blank" rel="noopener">honor outstanding students.</a></p>
+
+<div class="column"></div>
+<div class="column"></div>
+</div>
+</div>
+<div class="section">
+<div class="layoutArea">
+<div class="column"><strong id="sky"><span style="color: #ffffff;"><b>Wilderness Outdoor Camping and Sky-Watching Enthusiast</b></span></strong></div>
+<div class="column">
+<p>With extensive experience traversing Western landscapes, I bring practical expertise in outdoor adventure—from rafting and backpacking to technical navigation and equipment management. My background encompasses comprehensive wilderness skills, including advanced map reading, GPS navigation, and astronomical observation. Through years of field experience, I've developed a strategic approach to exploration and problem-solving in remote environments. My outdoor resources and adventure documentation offer insights into professional-grade wilderness strategies and equipment recommendations.</p>
+<p>Explore my <a href="https://billynewmanphoto.com/host/" target="_blank" rel="noopener">outdoor gear blog</a>, adventure photos, and navigation resources.</p>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+}
+
+\\

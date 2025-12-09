@@ -1,0 +1,127 @@
+Title: 8-6-25Created: 2025-08-06 1:57:36 AMModified: 2025-08-07 4:21:44 AM--------------------------------------------------8-6-25
+
+Today is Wed, Aug 06
+
+🏖 The Weather Will Be
+🌤The weather is currently: 61°F
+🔥High: 71°F
+❄️Low:  61°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+
+
+
+
+
+
+9:28 at home. At computers/. Fcpxml ideas/ slideshow of photos. And still not really working or applying to jobs. Bad effort. Going to law office an P Morehouse hours today. Good to work this month. Good for now. Should do more for august wedding portrait clients. More photo editing. 
+
+
+12:23 I am working at home in my suit I need to leave and do drive and errands and work. I am editing a better mail merge right now. I hope it helps me. 2
+
+4:59 leaving law office after ok day. Some success.  No movement on dew . House closed. Nice day. Need to go early tomorrow. Easy coordination is needed.
+
+
+
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+📝 Todo
+📅 Calendar
+💡State Story Strategy
+☀️Weather
+🌱 Today
+
+
+
+
+
+FCPX Automation with FCPXML Templates
+Overview
+FCPXML allows you to programmatically create Final Cut Pro projects by generating XML files that FCPX can import. This enables automated slideshow creation from photo folders.
+System Architecture
+Workflow Process
+
+
+￼
+
+-
+
+
+
+Possible Causes
+1. You're sending in "reply" mode (rather than a new message)
+Effect: The recipient sees your message as part of an earlier email chain (which may contain older formatting or styles).
+Clue: If your Apple Shortcut or AppleScript is creating a message using reply to or inserting text into an existing thread, the formatting and metadata from that thread can carry over.
+2. Your Shortcut or script is inserting Rich Text (RTF/HTML) into a plain text or threaded reply
+Effect: Some text might appear with unexpected styling (e.g., purple, which often means quoted text or a reply).
+Clue: You’re pasting styled text (from Pages, Word, Notes, etc.), and Mail interprets it as part of a previous reply thread or quoted message.
+3. Cached conversation view in the recipient's mail client
+Effect: Your email appears merged with a prior thread that shares a subject line or message ID.
+Clue: Happens when you use the same subject line without clearing thread identifiers.
+
+
+
+
+-
+
+
+9. 🎯 Create a Simple Marketing Funnel
+[1] Awareness: social media posts or SEO gallery pages [2] Interest: inquiry form (from template) [3] Decision: email + quote + intro call [4] Action: invoice + booking [5] Follow-up: delivery + testimonial request
+/
+10. 📧 Send Timesheet to Tonya with Updates
+[1] Update timesheet with hours/tasks [2] Include brief status message [3] Email or Slack to Tonya with any questions/flags
+/
+11. 💻 Fix HTML on Resume Page
+[1] Open current resume HTML in code editor [2] Improve layout, fix spacing or mobile issues [3] Optimize heading structure and load speed [4] Upload new version and test live
+/
+12. ✍️ Write Better Cover Letter
+[1] Choose one specific job you’d actually want [2] Write a story-driven, 3-paragraph letter [3] Emphasize tech+creative blend, recent work, and enthusiasm [4] Save version for future tailoring
+/
+13. 🖼️ Build Tech/Web-Focused Portfolio
+[1] Collect work that blends visuals with systems: scripting, site builds, asset libraries [2] Create a clean single-page or Notion-based portfolio [3] Write clear captions for each piece [4] Link on your resume
+/
+14. 💼 Apply to Jobs Daily on Craigslist / LinkedIn / Indeed
+[1] Block 30 mins/day for job searching [2] Keep a spreadsheet or doc of where you applied [3] Tailor message or resume to each opportunity [4] Revisit and follow up every 5–7 days
+/
+15. 💰 Set Up Real Billing System for Business
+[1] Choose tool (PayPal, QuickBooks, Wave, etc.) [2] Create invoice template with your name, address, license [3] Send test invoice to yourself [4] Use for all future paid shoots and retainers
+
+
+
+
+-
+
+
+
+
+
+
+
+
+-
+
+
+
+
+
+
+//////////
+
+
+
+
+￼
+￼
+
+￼

@@ -1,0 +1,2 @@
+Title: Email Client StrategyCreated: 2025-04-18 9:34:00 PMModified: 2025-04-18 9:34:00 PM--------------------------------------------------Email Client Strategy
+Evaluating Thunderbird (open source) vs Outlook Professional (ad-free) as full-service email solutions, focusing on spam handling and interface usability. **Date:** 2025-02-04 **Priority:** Medium #email #software #comparison 

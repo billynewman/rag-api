@@ -1,0 +1,30 @@
+Title: iOS shortcut notesCreated: 2024-01-03 7:34:13 PMModified: 2024-01-03 7:34:30 PM--------------------------------------------------iOS shortcut notes 
+
+
+For learning iOS shortcuts and productivity automations, consider these top online resources:
+
+1. **Apple's Official Shortcuts User Guide:**
+   - Apple provides a comprehensive guide to iOS Shortcuts, covering basics to advanced features. Access it on the Apple Support website or in the Shortcuts app.
+
+2. **MacStories:**
+   - MacStories regularly publishes in-depth articles and guides on iOS shortcuts, offering insights into advanced automation techniques. Visit their website for detailed tutorials.
+
+3. **Reddit - r/shortcuts:**
+   - The Shortcuts subreddit is a community-driven platform where users share, discuss, and seek advice on iOS shortcuts. It's an excellent place to discover new ideas and troubleshoot issues.
+
+4. **Matthew Cassinelli's Blog and YouTube Channel:**
+   - Matthew Cassinelli is a former member of the Shortcuts team at Apple. His blog and YouTube channel provide valuable insights, tutorials, and updates on iOS shortcuts.
+
+5. **Federico Viticci's Club MacStories:**
+   - Federico Viticci, the founder of MacStories, offers advanced workflows and shortcuts as part of Club MacStories membership. This includes detailed guides and examples of automation.
+
+6. **YouTube Tutorials:**
+   - Search for YouTube channels dedicated to iOS shortcuts and automation. Channels like "The Scriptable Advent Calendar" or "MacSparky" often feature tutorials and demonstrations.
+
+7. **Automation Orchard:**
+   - Automation Orchard is a website curated by Rosemary Orchard, offering a collection of automation resources, including iOS shortcuts. It's a great starting point for discovering new tools and techniques.
+
+8. **David Sparks' "MacSparky" Blog and Field Guides:**
+   - David Sparks, also known as MacSparky, covers iOS automation extensively. His blog and Field Guides provide detailed information and practical tips on using shortcuts.
+
+Remember to explore the Shortcuts Gallery within the Shortcuts app for pre-made shortcuts, and don't hesitate to experiment and modify existing ones to suit your needs.

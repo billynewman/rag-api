@@ -1,0 +1,28 @@
+Title: Terminal Tips for BeginnersCreated: 2025-01-30 1:48:13 AMModified: 2025-01-30 1:54:18 AM--------------------------------------------------Terminal Tips for Beginners
+I recently talked about terminal stuff and SSH in another podcast, and I thought I’d share a couple of basic terminal commands for those of you who are curious. If you’re on a Mac or a Unix-based system, you can open up a terminal and try these out. Most systems run bash (Bourne Again Shell), which is a modern, default shell. If you’re on Linux, you probably already know more about this than I do!
+For Mac users, here are two commands to get you started:
+ls: This stands for "list." When you type ls and hit return, it lists the contents of the directory you’re currently in. It’s simple but exciting the first time you see it in action! 
+cd: This stands for "change directory." If you want to move from your current directory to another—say, your "Pictures" folder—you’d type cd Pictures and hit return. Then, typing ls again will show you the contents of the "Pictures" directory. 
+It’s pretty amazing how these basic commands let you navigate your system. If you’re on Windows, though, this won’t work since it’s not Unix-based. But for Mac and Linux users, give it a try!
+
+Outdoor Gear for October
+Now, let’s shift gears and talk about outdoor gear, especially as we head into October. This is the time of year when layering becomes essential. I’ve been experimenting with different clothing and shelter setups for outdoor travel, and I’ve learned a lot—especially since I’m on a budget and don’t have access to all the high-end gear.
+For Oregon’s mild climate, my go-to setup includes:
+A Vortex range outlay: This waterproof shell with a good hood has been a lifesaver during rainy days. 
+A puffy jacket: I use a lightweight one, like the North Face ThermoBall, which is polyester-based rather than down-filled. It’s perfect for three-season use and works well in mild weather. 
+For colder conditions, I switch to a heavier down-filled jacket, like my Patagonia one. However, I’ve noticed that it’s often too warm for above-freezing temperatures, especially if you’re physically active. It’s all about finding the right balance for your environment.
+Last year, I added a wool base layer to my kit, and it’s been a game-changer. Wool is far superior to cotton for outdoor activities because it stays warm even when wet and dries faster. Cotton, on the other hand, can be risky—it stays wet and cold, which can lead to hypothermia in survival situations. I’ve heard stories of hunters getting into trouble because their cotton layers got soaked, and they had to cut trips short. So, wool or synthetic materials are the way to go.
+
+Fire Starters and Boots
+Speaking of survival, let’s talk fire starters. One of the best I’ve used is Vaseline-dipped cotton swabs. They’re lightweight, don’t smell like kerosene, and can ignite even in wet conditions. Just keep them in a plastic bag to stay dry. And no, cotton underwear is not a good fire starter—stick to the swabs!
+For footwear, I’ve been experimenting with different boots. I have a pair of heavy leather boots for deep hikes, but for lighter trips, I use Nike SFB boots or Under Armour’s version. They’re lightweight, dry quickly, and provide decent ankle support. Breaking in boots is crucial—I recommend wearing them for at least three weeks before a big trip to avoid blisters.
+
+Reflections on Photography
+As we approach the holidays, I’ve been reflecting on the purpose of photography. In today’s Instagram-driven culture, there’s pressure to produce perfect, dramatic images. But as I’ve reviewed my older photos, I’ve realized that the ones I’m most drawn to are the ones that capture reality—grit, imperfections, and all. There’s something magical about preserving a moment as it truly was.
+Over time, the value of a photograph grows. Looking back at images from 15 years ago, I see how much has changed—people, places, and even my own perspective. It’s made me think about how I want to approach photography moving forward. I want to focus more on capturing the humanity and essence of a moment, rather than just creating something polished and perfect.
+I’ve also been organizing my Lightroom catalog, which has over 120,000 images. It’s been a journey to pare down the collection to the most meaningful shots. I’m aiming to keep only the best photos from each year, especially for older images. It’s fascinating to see how my editing style and aesthetic have evolved over the years, partly due to better tools and monitors. Back in 2006, my laptop screen had a terrible color gamut, and my edits reflected that. Now, with modern displays, I can create more accurate and nuanced images.
+
+Final Thoughts
+Thanks for joining me on this episode! If you’re interested in checking out my work, head over to BillyNewmanPhoto.com. You’ll find links to my photo books on Amazon, covering topics like film photography, the desert, surrealism, and camping. I’ve also got some new blog posts and podcast links up on the site.
+If you’ve found value in this episode, consider supporting the podcast through the value-for-value model at BillyNewmanPhoto.com/support. You can also find me on Patreon at patreon.com/BillyNewmanPhoto.
+Until next time, keep exploring, keep creating, and don’t forget to layer up for October!

@@ -1,0 +1,2 @@
+Title: Using Consumer Tech for Media BootstrappingCreated: 2025-04-19 3:57:08 PMModified: 2025-04-19 3:57:08 PM--------------------------------------------------Using Consumer Tech for Media Bootstrapping  
+With iPhones, iPads, and iCloud, a rudimentary but effective content production loop becomes accessible. Smart configuration of existing tools allows for rapid prototyping and publishing without needing expensive equipment. #Date: 2025-04-19 #Priority: Medium #DIYmedia #mobiletools #contentcreation 

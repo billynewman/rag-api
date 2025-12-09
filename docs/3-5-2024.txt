@@ -1,0 +1,492 @@
+Title: 3-5-2024Created: 2024-03-05 10:06:33 AMModified: 2024-03-05 12:01:58 PM--------------------------------------------------3-5-2024
+
+Today is Tue, Mar 05
+
+🏖 The Weather Will Be
+🌤The weather is currently: 39.308°F
+🔥High: 47.192°F
+❄️Low:  34.754°F
+
+📅 Today's Calendar
+Wake up
+Morning Writing
+Weight lift / stretch
+shower / shave / 
+make coffee
+Dress
+
+
+——
+
+
+
+
+**Summary:**
+📆 On March 4th, 2024, I found myself in a financial juggle, making a $500 withdrawal and heading to US Bank to deposit $300, aiming for immediate availability to cover an emergency rent payment through Venmo. 🔄 My transition to this new transaction routine was rocky, especially with Cash App complications due to card mismanagement, yet my US Bank account remained a reliable fallback. 🤔 This ordeal made me consider diversifying my banking, pondering over traditional and digital avenues like Bitcoin to streamline earnings. 💼 My financial setup now includes Strike, Cash App, and a Bitcoin wallet, balancing immediate needs with savings. 🎙️ Exploring voice models and recording techniques, I considered using Descript for personalized content and pondered over the technical setup for improved audio quality in recordings. 🚶‍♂️ Reflecting on personal and financial challenges during a walk, I contemplated the consumption habits and the desire for a hiatus from Portland's gloom. 🏠 Despite fears of losing everything, the aim is to live unburdened by fear, enjoying simple pleasures like a meal without self-reproach. 🎨 Considering a shift from podcasting to using GarageBand for content creation, I'm reevaluating my creative direction. 🤖 Integrating GPT for managing CSV files and automating data table creation is on my agenda, aiming for efficiency in content management. 💡 At 35, facing rent payment issues prompted a financial strategy reevaluation, aiming to simplify my financial landscape and adopt a more austere lifestyle to boost savings.
+
+**Action Items:**
+1. 💳 Deposit an additional $300 into my US Bank account and ensure the funds are available for emergency rent payment.
+2. 🔄 Activate the correct card for my Cash App account to smooth future transactions.
+3. 🏦 Consider diversifying banking options to include both traditional and digital platforms for more efficient financial management.
+4. 💡 Explore the potential of Bitcoin and other digital payment technologies for both savings and transactions.
+5. 🎤 Investigate Descript and other audio recording techniques to create a personalized voice model for unique content production.
+6. 📹 Check for the right cables to connect an XLR microphone to a Nikon D4S camera, enhancing audio quality for recordings.
+7. 🚶 Reflect on personal and financial decisions during leisurely walks, considering changes in consumption habits and lifestyle.
+8. 📊 Integrate advanced models like GPT for managing CSV files, aiming to automate the creation of data tables for efficient content management.
+9. 🔄 Reevaluate the financial strategy, especially in light of rent payment issues, to ensure a more streamlined and effective approach.
+10. 📝 Complete necessary paperwork for unemployment, food stamps, and possibly rent and utility assistance applications.
+11. 💡 Plan a morning walk with a potential stop at a coffee shop to get some work done and enjoy the day.
+12. 🏠 Tackle household chores like sweeping floors and dusting to maintain a clean and organized living space.
+13. 🛒 Purchase essentials like whipping cream for tomorrow's mocha, highlighting life's simple continuities.
+14. 🎙️ Reconsider the appeal of podcasting, potentially shifting towards using GarageBand for a new creative direction.
+15. 💬 Experiment with text-to-speech tools to find the ideal solution for content creation needs.
+16. 💻 Produce a series of test videos for platforms like YouTube or Spotify, considering the establishment of a dedicated studio space.
+17. 🛍️ Use a cash card for most transactions, dedicating specific cards for specific types of expenses to simplify financial management.
+18. 📈 Monitor the value of Bitcoin and consider its impact on financial standing, especially while receiving unemployment benefits.
+19. 📝 Work on transcripts and maintain a tight schedule to ensure productivity and progress on projects.
+20. 🚿 Take a quick shower before starting the day, keeping up with personal hygiene and readiness for the day's tasks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+——-
+
+Use related Emoji symbols as bullet points. create a 3 sentence summary of this text with emojis and a list of things like action items, tasks, todos, 'I need to's' and 'consider" with emoji points.  do this for the next set of text sections I upload. ]
+Please process the upcoming sections of text with the following objectives:
+		Summarization: Condense the content into a 3-sentence summary. Capture the essence of the text, highlighting key points and themes. Use relevant emojis to represent each main idea within the summary, enhancing visual appeal and immediate understanding.
+		Action Items Identification: Extract actionable tasks, to-dos, and considerations from the text. List these items clearly, using appropriate emoji symbols as bullet points to categorize and emphasize each action.
+Ensure that the summary and action items reflect the core information and necessary steps derived from the text. Your output should be formatted as shown in the example below:
+Example Format:
+Write the output in the format of the following example of text - 
+
+“
+**Summary:**[Insights or reflections drawn from the text, with future considerations.][Brief description of the date and time, with relevant details.]
+ [Key activities and preparations needed, using concise language.]
+🕢📅 Morning of January 19, 2024, 7:35 AM. Plumber scheduled 9-11 AM to fix kitchen sink. 🚿 Need to prepare, shower, take out trash, and clean apartment. ❄️ Cold, snowy, icy; expecting warmer weather but still dealing with slush and refreezing. 📋 Reflecting on unsuccessful interviews, considering refining resume for high-level positions, and exploring higher-paying job opportunities.
+
+**Action Items:**
+1. 🛠️ [Specific task related to the plumber's visit, with time frame.]Await plumber between 9-11 AM.
+2. 🚿  [Personal preparation activities, detailed in a clear, actionable manner.]Shower and get ready for the day.”
+
+Do you understand these instructions?
+——
+
+
+————
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors and context errors in the sentences and break  the text into paragraphs. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read and is well organized paragraphs of ideas in a conversational tone and is good writing but is in the same voice used by the writer . Use emojis at the start a paragraph that represents the theme or topic.
+ reorganize the provided text section into a coherent outline, ensuring each new paragraph centers around a distinct thesis and supporting idea. Follow these instructions:
+		Identify Core Ideas: Extract the main ideas from the text to serve as the foundation for each new paragraph.
+		Formulate Theses: For every paragraph, craft a clear thesis statement that encapsulates the central idea.
+		Supporting Details: Develop each paragraph with supporting details that reinforce the thesis, ensuring logical progression and coherence.
+		New Structure: Reassemble the text so that it flows logically from one idea to the next, with seamless transitions between paragraphs.
+		Clarity and Engagement: Ensure each paragraph is written clearly and engagingly, making the text accessible and interesting to the reader.
+		Preserve Original Voice: While restructuring, retain the unique voice and style of the original writer to maintain the authenticity of the text.
+The objective is to transform the existing text into a well-organized document, where each paragraph is built around a strong, central thesis, supported by relevant details and examples. This new structure should enhance the readability and coherence of the text, making it more impactful and engaging for the reader.
+Include emojis at the head of the paragraph. 
+
+Write the output in the format of the following example of text - 
+“
+🌅 It's 7:35 in the morning on this chilly Friday, January 19th. I'm attempting to jot down some notes before hopping into the shower. Between 9 and 11 today, a plumber is scheduled to arrive to help me with my kitchen sink. First things first, I need to pull myself together, take a shower, and tackle a few chores, including taking out the trash and tidying up the apartment.
+
+❄️ The weather outside remains cold, with lingering snow and icy streets. Despite expectations of a warmer day, there was still some sleet yesterday. The temperature has hovered just above freezing, resulting in slushy conditions during the day and icy patches at night.”
+
+Do you understand these instructions?
+———
+
+——-
+rewrite the next 10 sections of  transcript next. provide output that addresses each contextual point made in the original text but is the same shorter word count as the input text. write as in first person while reducing confusion and verbose writing.  with the following guidelines:
+		Context Preservation: Ensure the revised text retains the original context and message.
+		Brevity: Aim for conciseness in your revisions, removing unnecessary details without losing the essence.
+		First-Person Narrative: Convert the narrative to the first person, where applicable, to create a more intimate and direct connection with the reader.
+		Clarity and Conciseness: Enhance clarity by simplifying complex sentences and eliminating verbose expressions.
+		Original Voice: Maintain the unique voice of the original writer, ensuring the revisions reflect their style and tone.
+		Structured Writing: Organize the content into clear, concise paragraphs, grouping related ideas together for better flow and readability.
+		Influenced Style: Infuse the writing with elements reminiscent of Jordan Peterson's analytical depth, Ernest Hemingway's straightforward simplicity, and Hunter S. Thompson's vivid, punchy prose.
+Your goal is to transform the transcript into engaging, clear, and succinct content that resonates with the styles of the mentioned authors while keeping the original voice intact.Keep the voice of the original writer of this text but create clear sentences formatted in organized in new clear paragraphs  that reflect the same intent. Merge it with a style of Jordan Peterson, Hemingway and hunter s Thompson. 
+
+Do you understand these instructions?
+———
+
+
+
+
+
+——
+rewrite the next ten sections of text I upload following this prompt. Keep the writing word count length but correct all spelling errors, grammar and context errors in the sentences and break  the text into new paragraphs where the ideas are ordered and clear. Try to adjust sentences for clarity and format and readability . this is a transcript of someone talking, the goal is to create a text document that is easily read like a book and is well organized in a conversational tone and is good writing but is in the same voice used by the writer . edit and restructure the following text, adhering to these guidelines:
+		Preserve Word Count: Maintain the original length of the text as closely as possible.
+		Correct Errors: Fix any paragraph, spelling, grammatical, and contextual errors.
+		Reorganize Content: Rearrange the sentences and ideas for better flow and coherence. Introduce new paragraphs to separate distinct ideas or topics.
+		Enhance Clarity: Improve sentence structure to enhance clarity, ensuring the text is easily understandable.
+		Format for Readability: Adapt the formatting suitable for a book or blog, focusing on readability.
+		Conversational Tone: Retain a conversational tone, making the text engaging and relatable.
+		Preserve Voice and Vocabulary: Keep the original voice and vocabulary of the writer, ensuring the revised text reflects the same style and language nuances.
+The text is a transcript of spoken words. Your task is to transform it into a well-organized, conversational, and reader-friendly draft, suitable for publication as a book chapter or a blog post. 
+
+Do you understand these instructions?
+——-
+
+
+
+——
+
+
+
+
+——
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Summary:**
+🚶‍♂️ Afternoon of March 4th, 2024, involves a walk and managing financial transactions, including withdrawing and depositing money to make an emergency rent payment via Venmo. 💳 Faced issues with card activations and bank account integrations, affecting the transfer between Cash App and Venmo. 💡 Considering diversifying banking options and incorporating technology in finance management, including Bitcoin and high-tech payment services for better savings and transaction efficiency.
+
+**Action Items:**
+1. 💵 Withdraw $500 from an ATM and $300 from US Bank to deposit for immediate availability on the debit card.
+2. 🏦 Resolve issues related to card activation and Venmo transactions, possibly waiting six months to re-add the card.
+3. 📊 Consider opening a savings account and a tech-forward payment account to facilitate better financial management and savings, exploring options like Bitcoin and other digital currencies.
+4. 🔄 Evaluate and possibly reorganize financial accounts to optimize for both high-dollar savings and efficient, technology-enabled transactions.
+
+**Summary:**
+💼 Exploring unemployment benefits and strategies to manage expenses, including the challenging aspect of paying rent. 📈 Investing in Bitcoin with the aim of capitalizing on market movements to generate a profit, while also considering the use of financial hardship programs to reduce utility and rent expenses. 🔄 Seeking practical financial solutions and assistance programs to navigate through financial challenges, aiming for greater independence and financial security.
+
+**Action Items:**
+1. 🔄 Evaluate unemployment benefits and potential savings on bills to manage financial obligations more effectively.
+2. 💱 Deposit cash into Bitcoin, monitoring the market to sell at a profit and reinvest during dips, aiming for long-term financial gains.
+3. 🛠️ Investigate financial hardship programs for possible reductions in utility and rent payments, enhancing financial flexibility.
+4. 📊 Continue research on financial assistance options and effective management strategies to ensure stability and growth amidst financial challenges.
+
+**Summary:**
+🚶‍♂️ Walking through rainy Portland to a weed store, reflecting on life's changes and personal growth. 🌧️ Appreciates the solitude and progress in Portland, contrasting with past experiences in California. 💼 Desires to secure a remote contract or part-time work in media content projects, emphasizing the need for constructive work and self-care, including insurance.
+
+**Action Items:**
+1. 🌐 Explore opportunities for remote contracts or part-time work, particularly in website development or media content projects.
+2. 🛡️ Investigate options for acquiring health insurance and other essentials for self-care and stability.
+3. 🔄 Regularly assess personal growth and professional opportunities, making adjustments to align with goals and well-being.
+
+**Summary:**
+🌅 Morning of March 5th, 2014, begins with journaling and tackling to-dos, reflecting on a productive previous day spent indoors due to cold, rainy weather. 📈 Exploring new tools like Gemini and D4S for video recording and research, aiming to enhance show notes and media content. 🏦 Financial management includes successfully paying rent, dealing with banking issues, and strategizing around bill payments and savings, amidst considerations for unemployment benefits and Bitcoin investments.
+
+**Action Items:**
+1. 🚿 Take a quick shower to start the day fresh.
+2. 💼 Explore and test new tools like Gemini for research and D4S for video recording, to improve content creation.
+3. 📝 Work on transcripts and use GPT for processing CSV files and organizing data.
+4. 🎙️ Consider building a model of your voice for unique content creation using tools like Descript.
+5. 🔍 Check the basement for the right cables for XLR microphone to Nikon D4S connection; purchase if necessary.
+6. 💳 Reorganize finances, including bill payments and bank account allocations, for better financial management.
+7. 🚶‍♂️ Plan a walk and possibly work at a coffee shop for a change of environment and productivity.
+8. 📊 Utilize unemployment benefits and Bitcoin investments strategically for potential savings and capital gains.
+
+
+
+
+
+
+
+🚶‍♂️ It's the afternoon of March 4th, 2024, and I find myself in the midst of another audio transcription session. As I take a walk to clear my head, I've just withdrawn $500 from an ATM. Now, I'm heading south up the hill towards the US Bank to withdraw an additional $300. My plan is to deposit this amount into my account, hoping it will be immediately available on my debit card. This maneuver is crucial for making an emergency rent payment through Venmo, a strategy I might have to adopt from now on.
+
+💳 A recent mishap with my Cash App and Venmo accounts has put me in a bit of a bind. After ordering a new card, which didn't arrive, and then activating a second one that did, I seem to have mixed up the activation sequence. This small error has led to a significant frustration, as it appears I've disrupted the seamless integration between my accounts. Now, I'm faced with a six-month wait to re-add my card to Venmo, a setback that's both inconvenient and baffling. 
+
+🏦 Despite these challenges, I see a silver lining in the opportunity to diversify my banking strategies. I'm contemplating the advantages of having different types of accounts, not just for everyday transactions but also for savings and investments. Specifically, I'm drawn to the idea of a high-tech payment account that offers Bitcoin and other cryptocurrency services. This could complement my traditional savings, giving me a blend of stability and cutting-edge financial tools. Between my existing accounts with Strike, Cash App, and my Bitcoin wallet, I'm beginning to see a path forward that aligns with my financial goals and preferences.
+
+🤔 Navigating financial waters has always been a complex affair for me, especially with the added pressure of unemployment and the relentless need to pay rent and bills. I'm constantly looking for ways to stretch every dollar, contemplating if there are any assistance programs that could ease this burden even slightly. Amidst this financial juggling, I've turned to Bitcoin, hoping to make my deposits work for me over time. The idea is to hold onto these investments, watching the market closely, ready to sell off a portion when it peaks, and then buy back in when it dips, optimizing my returns.
+
+💡 Recently, I've seen some success with this strategy, which has been a silver lining. It's exhilarating to see an investment turn a profit, to the tune of $3,000 in just a few days. This win has me thinking about the long-term potential of holding onto Bitcoin, not just for quick gains but as a cornerstone of my financial security. However, the immediate need for liquidity to cover living expenses means I'm always walking a tightrope, balancing between cashing out for now and holding out for later.
+
+💼 Handling finances as a one-person operation brings its own set of challenges, from the mundane tasks of managing accounts to the more complex issues of tax preparation and podcast production. Venmo has become my go-to for transactions, offering convenience but also highlighting the disarray in my financial management. Amidst this chaos, I'm hopeful that leveraging financial hardship programs could offer some relief, particularly in reducing my utility and rent payments. I'm dedicating time today, tomorrow, and the coming week to explore these options, searching for a semblance of financial stability in the turbulence.
+
+🌧️ Stepping out into the quintessential rainy day in Portland, I find myself on Vaughn Street, making my way to the local weed store. There's a certain charm to these drizzly February days, a stark contrast to the dryness I felt back in California. Despite the solitude, there's a growing sense of belonging here, a slow but steady adaptation to this new chapter of my life.
+
+💼 Reflecting on my past in California, work was a cycle of earning and spending, a straightforward exchange that now feels somewhat unfulfilling. Currently, I yearn for more than just financial gain; I'm seeking fulfillment and self-sufficiency. The aspiration to secure a remote contract or a part-time role, preferably something that allows me to dabble in website development or media content, is strong. Such opportunities not only promise financial stability but also align with my personal interests, offering a sense of purpose and direction.
+
+🛡️ Looking ahead, there's a clear recognition of the need for a more structured life, one that includes not just professional growth but personal well-being. Health insurance and other essentials are not just practical necessities but symbols of taking responsibility for oneself. As I navigate through these thoughts and possibilities, the journey ahead seems both daunting and exciting. I'm committed to finding my footing, ensuring that each step forward is a step towards a more balanced and fulfilling life.
+
+
+
+🚶‍♂️ Now, walking back from the weed store through the persistent Portland rain, I ponder the value of such consumptive habits. It's a temporary respite, sure, especially during these dreary March days. Yet, there's an undercurrent of questioning—what's the real cost of this momentary escape?
+
+🌧️ The thought of taking a hiatus from Portland's gloom is increasingly appealing. I'm yearning for a shift, a kind of life where transitions are smooth and the future brings a flow of positive changes rather than the constant bracing for storms. It's this balance I'm seeking, between navigating life's challenges and finding moments of peace.
+
+🤔 In quieter moments, I find myself wrestling with the nature of my problems. Are they as immediate and substantial as they feel, or is this just another layer of life's complexity? It's a delicate dance between acknowledging genuine issues and not letting my feelings cloud my judgment. Finding that equilibrium where emotions don't dictate my perception of every challenge is a skill I'm still learning.
+
+🏠 Returning home, to this small sanctuary I've carved out for myself, brings a mix of comfort and fear. It's more than just an apartment; it's a testament to self-reliance, a fragile yet cherished achievement. The fear of losing it all looms large, not just the physical space but the sense of security it represents.
+
+🍽️ Amid these reflections, there's a deeper desire to live without fear, to enjoy the simple pleasures of a meal without self-judgment. I'm chasing a stability that feels elusive, where good things, once gained, don't just slip away. As I navigate these personal revelations, I'm reminded of the mundane yet essential tasks awaiting me, like replenishing my supply of whipping cream for tomorrow's mocha. It's in these small routines that life's larger questions simmer.
+
+🌄 It's early morning on March 5th, 2014, and I've already embarked on my daily ritual of journaling and ticking off tasks from my to-do list. Despite my efforts to efficiently manage household chores, they tend to consume more time than anticipated. A quick shower is next on my agenda, offering a brief respite before diving into the day's work.
+
+📅 Reflecting on yesterday, Monday sped by with its chilly embrace, confining me indoors. The rain and cold didn't dampen my productivity, though; I delved into work with Chat GPT4 and experimented with Gemini, Google's versatile tool for crafting search queries and show notes. Its capability to integrate current events and future contexts into my projects is proving invaluable, especially for the astronomical research that enriches my show notes.
+
+🎥 Venturing into video content, I'm testing the waters with D4S for recording. It's a new frontier for me, one that requires a bit of adjustment to perfect the focus and framing. The goal is simple yet daunting: to create engaging content that might grace platforms like YouTube or Spotify. Today's ambition includes a test video, a small step towards a broader vision of producing quality content from a single, well-equipped studio space.
+
+💰 Amid these creative endeavors, the mundane yet crucial task of managing finances looms. Successfully paying rent is a relief, with my checks clearing at US Bank, ensuring my financial stability for the moment. It's a delicate balance, juggling the creative with the practical, each demanding its due attention as the day unfolds.
+
+
+💳 Financial glitches can be quite unsettling, especially when services like Cash App and Venmo don't sync up due to technicalities like a deleted card. This hiccup has put a six-month freeze on linking my accounts, a situation that's more than just a minor inconvenience. Thankfully, my US Bank account remains operational, offering a glimmer of hope in this maze of financial management. It's clear I need a more streamlined approach to handling my finances to avoid such disruptions in the future.
+
+📝 Amid these challenges, I've been proactive with my financial responsibilities, completing forms for unemployment and food stamps, and planning to apply for rent and utility assistance. These tasks are crucial for maintaining stability, alongside managing regular bills like my Costco credit card and utilities for gas and electric. It's a juggling act, balancing immediate needs with long-term financial health.
+
+🌧️ On a personal note, the weather's been typical of late—rainy and dreary, limiting my outdoor activities. Yet, I ventured out for a walk to the dispensary, a small outing that didn't quite hit my daily step goal. Today, I'm considering a change of scenery, perhaps a walk to a local coffee shop to work and recharge. It's these small moments of normalcy that add a touch of lightness to my routine.
+
+🧹 Finding joy in the mundane, I've taken to sprucing up my living space, tidying up both the living room and bedroom. This physical act of cleaning not only clears my surroundings but also my mind, inspiring a sense of clarity and purpose. I'm keen on making this a regular habit, a small yet significant step towards a more organized life.
+
+🔊 Lastly, I'm exploring new tools to enhance my productivity, particularly in the realm of text-to-speech technology. While Google Cloud offers some solutions, I'm on the lookout for the ideal tool that fits my needs. It's a search for efficiency, aiming to streamline my workflow and make the most of the technology at my disposal.
+
+
+🖥️ Venturing into the realm of voice modeling, I'm considering the development of an app or tool, possibly akin to Descript, that could harness my studio recordings to create a personalized voice model. This intriguing project could significantly enhance the quality and uniqueness of my content, making it a worthwhile endeavor to explore.
+
+🔌 Today's agenda includes a rummage through the basement for specific cables needed to connect an XLR microphone to my Nikon D4S camera. Should I come up empty-handed, my plan B involves searching online for a suitable XLR to mini-jack cable. This setup, though potentially less ideal than a dedicated preamp, promises a cost-effective solution for high-quality audio recording, which is essential for my evolving media projects.
+
+🎙️ As my interests shift, I find myself moving away from podcasting towards more varied creative outlets, like utilizing the GarageBand toolkit. This transition calls for a cautious approach to ensure that my efforts align with my long-term creative goals.
+
+💻 On the technical front, I aim to leverage GPT for managing and organizing CSV files, automating the process of building out data tables for my projects. This approach could streamline the creation of structured data, such as titles and key information across numerous entries, enhancing efficiency and productivity in my work. The prospect of automating the compilation of data for the coming years is particularly appealing, offering both time savings and precision in my content planning.
+
+📊 The integration of GPT to streamline my workflow into a well-structured CSV format stands as a significant objective within my organizational strategy. By harnessing this capability, I aim to enhance the content scheduling and development on my site, targeting completion by the end of March. Admittedly, the path to consolidating my efforts is marred by the occasional disarray, reflective of broader challenges in my personal and financial life at 35, particularly highlighted by recent hurdles with rent payment.
+
+💳 Addressing my financial management, the necessity to streamline and clarify where and how my bills are paid is evident. The goal is to simplify the process, ideally centralizing bill payments to a single card to avoid confusion and scattered transactions. A strategic reorganization of my financial tools — categorizing expenses across a trio of cards designated for specific purposes like gas, food, and rent — seems to be a prudent approach moving forward.
+
+💡 Amidst these organizational endeavors, I harbor hope for financial growth through strategic austerity and potential unemployment benefits, especially with the prospect of Bitcoin's value rising. This dual approach could bolster my capital gains, aligning with my broader financial aspirations.
+
+🚿 With a day packed with tasks, starting with a swift shower to refresh and invigorate, followed by a focused session on transcript work, the journey towards personal and professional betterment continues. Gratitude for the ability to pursue these plans accompanies me as I navigate the day's responsibilities.
+———
+
+
+Today's been a whirlwind, honestly. Picture this: I'm out here, marching up a hill after hitting an ATM for $500, aiming to secure another $300 from US Bank. My plan? To inject this cash directly into my debit card, hoping it clears swiftly, all to cover emergency rent via Venom. It's a makeshift solution, but it's come to this.
+
+Complications arose with my Cash App due to a sequence of missteps with my cards. Ordered one, it went AWOL, got a second, and somehow botched the activation order. Now, with the correct card in play, I'm slightly eased, expecting some level of automated harmony across my accounts, despite the initial frustration.
+
+Yet, Venmo's thrown me a curveball - a six-month wait to re-add my card. It's a hiccup, but not a dead end, thanks to my US Bank fallback. This ordeal's nudged me towards diversifying my banking - a blend of traditional and digital, from savings to Bitcoin. The aim? To streamline my financial landscape, ensuring flexibility and security across various platforms. It's a balance I'm striving for, blending high-tech with traditional savings, all while navigating the chaotic symphony of modern banking.
+
+I've been grappling with the financial side of things lately, trying to ensure I cover my rent and bills. It's a tough spot to be in, but I'm exploring ways to stretch my dollars further, including tapping into unemployment benefits and looking into financial assistance programs. My strategy involves moving some of my cash into Bitcoin, aiming to capitalize on its investment potential. I managed to net a decent return recently, which feels like a win amidst the struggle.
+
+Navigating the banking and payment systems has been a bit of a saga. I've had issues with card activations and transferring funds between accounts, adding layers of frustration to an already complex situation. Despite these hurdles, I'm trying to set up a more efficient system for managing my finances, leveraging technology to streamline processes.
+
+It's been a challenging journey, balancing financial pressures with the goal of achieving some level of financial security. I'm pushing through, exploring every avenue to ease the burden, including potential rent and utility reductions through hardship programs. It's a day-to-day battle, but I'm determined to find a way through this financial maze.
+
+
+I've just left home, making my way to the local weed store along Vaughn Street, engulfed by the typical rainy Portland vibe of February. There's something about this place, a certain solitude that's gradually becoming more comfortable.
+
+Reflecting on my time in California, life was a cycle of work, spending, and earning. Despite its predictability, it lacked fulfillment. I yearn for that again, but with a twist. I'm on the lookout for something that aligns with my independence, like a remote contract or a part-time gig focused on website development or content creation—something that not only pays the bills but also fuels my passion.
+
+These experiences have been enriching, providing both financial stability and personal growth. Yet, I'm seeking more than just a paycheck; I need something that contributes to my overall well-being, including health insurance and the essentials for a self-sufficient life.
+
+As the journey unfolds, I remain optimistic about the future, ready to embrace whatever comes my way. Let's see what the next chapter holds. I'll keep you posted.
+
+Trudging back from the weed store through the relentless Portland rain, I ponder the essence of this habit. It's a brief solace, especially through the dreary days of March, but the benefits seem fleeting.
+
+Lately, I've been contemplating a temporary departure from Portland, yearning for a respite until things look brighter. I'm eager for a life rhythm where progress and time intertwine gracefully, rather than constantly bracing for life's harsher realities.
+
+I'm wrestling with the legitimacy of my concerns. Are they as pressing as they seem, or am I managing better than I give myself credit for? It's a delicate balance, discerning between genuine problems and the weight of my own judgments.
+
+There's a profound lesson I'm grappling with: not every situation demands my emotional verdict. I wonder how one masters such detachment, to observe life's unfoldings without the compulsion to label or react.
+
+Back in my sanctuary, my modest abode, there's a sense of accomplishment in the independence I've carved out for myself. Yet, beneath the surface, there's an omnipresent fear of losing it all. It's not just about the apartment; it's the fear of life's unpredictability.
+
+I aspire to live unburdened by fear, to enjoy the simple pleasures without self-reproach, to savor a meal as a reward for my toils, not as a survivor of hardship. I hold onto a sliver of hope that not everything good is fleeting, that some achievements are enduring.
+
+Acknowledging the need to move beyond past traumas is a bitter pill, yet there's solace in this acceptance. Tomorrow, I'll need to step out again, this time for whipping cream, perhaps indulging in a comforting mocha. It's these small rituals that keep me grounded, amidst the vast uncertainties of life.
+
+It's early morning, 7:41 AM, March 5th, 2014. I'm starting my day with some focused morning pages. I've outlined my tasks and dabbled in journaling. Though household chores are on my list, they tend to consume more time than anticipated. I'll soon freshen up with a shower.
+
+Reflecting on yesterday, a typical cold and rainy Monday, I remained indoors, which proved productive. I explored chat GPT4 and tested Google's Gemini for its advanced search capabilities, which could enrich my show notes with current and futuristic insights. I'm considering incorporating these tools for star and night sky research, adding a visual dimension to my work.
+
+I also experimented with D4S video recording, aiming to perfect the focus for potential podcast content. The idea of a casual, sit-down video podcast is appealing, easing me into self-recording. My plan extends to creating a series of videos for platforms like YouTube or Spotify, offering varied content from a single studio space, avoiding the need for remote production.
+
+Today's agenda is packed, including a trial video session. I envision a studio-based production setup, simplifying the creative process. My financial tasks are in order too; my rent payment went through smoothly after my checks cleared at US Bank, covering the $1450 due with some to spare.
+
+Facing issues with financial services is always unsettling. Currently, my Cash App won't sync with Venmo for six months due to a card re-addition problem, which is quite frustrating. Thankfully, my US Bank account is still operational, and I'm considering exploring other banking options.
+
+Gratefully, I managed to complete my unemployment and food stamp applications yesterday. Today's plan includes applying for rent and possibly utility assistance. I also need to tackle payments for my Costco credit card and other utilities.
+
+Yesterday was low-key; I indulged in a ribeye but felt lethargic afterwards, the rain didn't help. Despite a brief walk to the dispensary, I fell short of my daily step goal. Today, I'm aiming for a change of scenery, perhaps a morning walk and some work at a coffee shop.
+
+On a positive note, meeting Liz on Sunday has left me with a lingering sense of joy and motivation. Cleaning and organizing my living space has also sparked a newfound clarity and inspiration.
+
+As part of my routine, I've already done some cleaning today and plan to continue. I'm documenting these thoughts to process with GPT later at the coffee house, exploring Google Cloud's Text-to-Speech for reviewing notes. Finding an optimal text-to-speech tool is still a work in progress, and I might consider a paid Google Cloud service for better options.
+
+Dealing with financial service glitches is always a hassle, especially now with my Cash App and Venmo accounts not syncing due to a card issue. Thankfully, my US Bank account is stable, and I'm considering exploring other banking options. It's crucial for me to organize my financial services to maintain my income flow. I've diligently completed my unemployment and food stamp forms, with plans to apply for rent and utility assistance.
+
+My day was pretty laid-back yesterday; I enjoyed a ribeye but didn't accomplish much due to the rain, which also cut my walk short. Today, I'm aiming for a more productive outing, possibly working from a coffee shop after a morning walk.
+
+On a personal note, seeing Liz on Sunday brought a lot of joy, boosting my mood and outlook for the week. I've been tidying up my living space, finding clarity and inspiration in the organization.
+
+I'm experimenting with turning these reflections into a GPT-friendly format for analysis and exploration at the coffee house later. I'm also looking into Google Cloud's Text-to-Speech service for a more efficient review process, though I'm still searching for the ideal text-to-speech tool.
+
+On the technical front, I need to check for the right cables to connect an XLR mic to my Nikon D4S. If unavailable, I'll search online for a suitable XLR to mini-jack cable, which could be a cost-effective solution for better audio without investing in expensive preamps.
+
+My focus is shifting away from podcasting towards more direct music and audio work with GarageBand, avoiding unnecessary complications. Additionally, I'm planning to leverage GPT for managing CSV files, hoping it can automate data organization for my projects, including scheduling tasks for the coming years. This approach could significantly streamline my workflow.
+
+
+Navigating financial hurdles feels like walking a tightrope. My Cash App and Venmo aren't syncing due to a card issue, which is frustrating. Thankfully, my US Bank account remains a reliable fallback. Amidst these challenges, I'm pushing to keep my finances afloat, having sorted my unemployment and food stamp paperwork. Today, I aim to tackle forms for rent and possibly utility assistance, along with handling other looming bills.
+
+My day yesterday was low-key; the rain kept me indoors, and I indulged in a ribeye, which led to an early night. Despite the weather, I'm hoping to venture out today, maybe find a coffee shop to work from, and enjoy a change of scenery.
+
+Liz's company over the weekend left me in good spirits, infusing a bit of brightness into my week. I've been channeling this energy into tidying my living space, finding clarity and inspiration in the order.
+
+Technologically, I'm exploring text-to-speech options, considering even a custom voice model with Descript. I need to check for the right cables to connect an XLR mic to my Nikon D4S; if unavailable, I'll shop online for a suitable adapter.
+
+I'm contemplating a shift away from podcasting towards more music-focused projects with GarageBand. Moreover, I'm experimenting with GPT for managing CSV files, aiming to streamline data for my site and media scheduling. If successful, this could significantly enhance my content planning.
+
+Financially, I'm at a crossroads. At 35, juggling rent payments and navigating my fiscal landscape feels daunting. I'm strategizing to streamline my finances, considering a reorganization of my expenses across different cards for better management.
+
+Today is packed with tasks, from showers to transcripts. Despite the hurdles, I'm committed to forging ahead, hopeful for some financial reprieve, possibly through unemployment benefits and Bitcoin's upward trend. Here's to a productive day ahead.
+——
+
+
+
+
+
+
+
+
+
+I'm currently navigating a bit of a financial puzzle, trying to ensure everything falls into place for an emergency rent payment. As I recount the events of March 4th, 2024, I find myself reflecting on the day's journey while on a leisurely afternoon walk. Earlier, I had withdrawn $500 in cash from an ATM and was now heading up the hill to a US Bank. My plan was to deposit an additional $300 into my account, hoping the funds would be immediately available on my debit card. By the end of the day, or upon request, I anticipated having both the check and cash ready, enabling me to make the payment through Venmo. It seems this will become my new routine for handling such transactions.
+
+The transition hasn't been smooth, especially with my Cash App account. Due to a mix-up involving the addition and deletion of cards, and the mishap of activating a replacement card in the wrong sequence, I've found myself in a bit of a bind. Fortunately, I've now activated the correct card, which should streamline subsequent account updates, a convenience amidst the frustration.
+
+However, this hiccup has led to a temporary setback with Venmo, where I might have to wait up to six months to reintegrate my card. Despite this, I'm not overly concerned, thanks to my US Bank account, which serves as a reliable fallback for today's financial maneuvering.
+
+This situation has prompted me to consider the broader picture of my financial management strategies. The idea of diversifying my banking options appeals to me, offering a potential pathway to savings. Whether it's through a traditional bank account or more modern avenues like a Bitcoin account, the goal is to establish a seamless direct deposit system for my earnings. Ideally, I'd like to maintain a blend of accounts: one for savings and another leveraging cutting-edge payment technologies, such as Bitcoin and Lightning services, to facilitate transactions.
+
+Currently, my financial ecosystem comprises Strike, Cash App, and my Bitcoin wallet, a setup that seems to align well with my preferences. It's a balancing act between maintaining sufficient funds for immediate needs and investing in high-dollar savings. This ongoing financial journey is not just about navigating the complexities of digital banking but also about adapting to unexpected challenges and exploring new opportunities for financial growth and security.
+
+Exploring the potential of voice models and audio recording techniques seems to be a fascinating direction for your projects. Using a service like Descript to create a personalized voice model from studio recordings is an intriguing idea, offering a unique blend of personalization and technology. It would not only enhance your content but also give it a distinctive touch that reflects your individuality.
+
+In terms of technical setup, your plan to check for the right cables in the basement is a practical first step. Linking an XLR microphone to a Nikon D4S could significantly improve audio quality for your recordings. Should you not find the appropriate cables, researching online for a reliable XLR to mini jack adapter is a sensible next move. While it's true that dedicated preamps offer superior sound quality, a direct connection from the XLR microphone to the camera could be a cost-effective compromise for now.
+
+
+
+Today, on March 4th, 2024, amidst an afternoon stroll, I found myself engaged in a bit of a financial shuffle. After withdrawing $500 from an ATM, I'm now ascending a hill towards US Bank to deposit an additional $300. My hope is that these funds will promptly appear on my debit card, ensuring I have the necessary cash and checks to cover an urgent rent payment via Venmo. It seems this method will become my new norm for handling such transactions.
+
+The shift wasn't without its hiccups, particularly with my Cash App account. A mishap occurred when I added and removed cards due to a delay in receiving a replacement card, leading to an activation error. Thankfully, the correct card is now activated, albeit the ordeal brought its share of frustration. This should, in theory, smooth out future account transitions, which is a silver lining in the situation.
+
+However, this snafu has temporarily barred me from linking my card to Venmo, possibly setting me back six months. Despite this, I'm not overly concerned thanks to my US Bank account, which offers a reliable alternative for today's financial tasks.
+
+This experience has led me to contemplate diversifying my banking strategies. The appeal of having multiple banking avenues, potentially enhancing my savings, is growing on me. Whether it's through traditional banking, a Bitcoin account, or another digital platform, the goal is to establish a reliable direct deposit routine for my earnings. I'm considering a dual-account approach: one for savings and another that leverages cutting-edge payment technologies like Bitcoin and Lightning services for everyday transactions.
+
+Currently, my financial toolkit includes Strike, Cash App, and a Bitcoin wallet, aligning well with my preferences. This blend allows me to navigate between immediate financial needs and long-term savings, reflecting an ongoing journey through the intricacies of digital banking and the adaptive strategies it requires.
+
+
+Now, as I tread back through the rain from the cannabis shop, thoughts meander through my mind. The purchase should tide me over for a couple of days, but at what cost? It's a habit of consumption, yet in these dreary March days, it somehow feels justifiable, a means to ease through the damp gloom.
+
+There's a part of me that yearns for a hiatus from Portland, to momentarily step away and return when the vibes are more uplifting. I'm yearning for a rhythm in life where time's passage feels beneficial, moving me closer to future prospects and away from the looming shadows of overwhelming concerns. It's a complex tapestry to navigate, filled with questions about the legitimacy of my problems and the immediacy of the issues at hand.
+
+Am I really okay? Or am I merely skirting around the edges of deeper issues? It's a reflective journey, trying to discern the real from the perceived. There's this fleeting sense, rarely caught, that not all is bleak, that sometimes my perspective might be too clouded by emotion rather than the acknowledgment that things might just be okay, irrespective of my feelings.
+
+How does one truly detach feelings from judgment? That's a puzzle I'm yet to solve. But here I am, back at my sanctuary, the little haven I've carved out for myself. It brings me a semblance of pride, a recognition of my efforts to self-sustain. Yet, beneath it all, there's an undercurrent of fear, a dread of losing everything I've built. It's just an apartment, yes, but it symbolizes so much more—it's the fear of losing ground, of facing the world anew.
+
+Despite this, I yearn to live unencumbered by fear, to savor a meal without self-reproach, to relish a well-deserved dinner without the shadow of past struggles looming over me. I hold onto the hope that good things, once attained, won't simply vanish into thin air, that they're not as fleeting as they seem.
+
+As I reconcile with moving forward from what has been a taxing journey, I acknowledge the need for essentials like whipping cream for tomorrow's mocha—a mundane reminder of life's simple continuities amidst the existential musing. It's a peculiar blend of acceptance and anticipation, of learning to navigate life's ebb and flow with a semblance of grace and resilience.
+
+
+
+Morning Pages, Entry 1.04 - March 5th, 2014, 7:41 AM
+
+This morning, I'm striving for directness in my morning pages. I've already tackled a to-do list and delved into some journaling. Despite my efforts to swiftly handle a few household chores, they seem to stretch out, consuming more time than anticipated. I'm about to take a quick shower before fully starting my day.
+
+Reflecting on yesterday, Monday whisked by in a blur. The cold, rainy weather, with temperatures lingering around 40 degrees, kept me indoors, allowing me to accomplish a significant amount of work. My focus shifted towards exploring GPT-4 and experimenting with Gemini, a tool from Google. Gemini's ability to craft searches with contemporary and future contexts is impressive, especially for compiling show notes. This tool seems promising for conducting research on astronomy, offering visual aids that will enrich the content of my show notes.
+
+I'm also dabbling in D4S video recording, attempting to capture footage while seated. The key challenge lies in perfecting the focus; if successful, this could simplify my video production process, potentially leading to a relaxed, sit-down podcast format. This venture into video might evolve into a journal-style podcast, offering a new medium for expression.
+
+Additionally, I'm planning to produce a series of videos for online platforms like YouTube or Spotify. Today's goal includes shooting a test video amidst a lengthy list of tasks. The idea of establishing a dedicated studio space for video production is appealing, offering consistency and convenience over the logistical challenges of filming on location elsewhere.
+
+On a positive note, my rent situation is resolved. Thanks to the cleared checks at US Bank, I was able to cover my rent of $1450 with the $1700 I had, ensuring peace of mind on that front. As the day unfolds, I'll continue to explore these creative and logistical endeavors, hoping to make meaningful progress.
+
+
+
+Dealing with financial service hiccups is always a bit unsettling. Currently, I'm facing a predicament where my Cash App refuses to link with my Venmo account, a situation that might persist for six months due to issues re-adding a deleted card. It's quite the frustration. Thankfully, my US Bank account is still operational, and I'm considering exploring other banking options, grateful to have alternatives at my disposal.
+
+In an effort to keep my finances in check, I've been diligently completing necessary paperwork. Just yesterday, I submitted my unemployment and food stamp applications and am planning to apply for rent and possibly utility assistance today. On top of that, there are bills looming on the horizon, including my Costco credit card and utilities, that need my attention.
+
+Yesterday was a quiet day for me. The highlight was enjoying a ribeye steak, but the heavy rainfall discouraged me from being more active. I managed a brief outing to the dispensary, but it was hardly enough to meet my daily step goal. Today, I'm eager to change that. I'm contemplating a morning walk with a potential stop at a coffee shop to get some work done, which seems like a pleasant way to spend the day.
+
+On a brighter note, my recent interaction with Liz this Sunday has left me in high spirits, infusing my week with positivity and a sense of well-being. This uplifting mood has spurred me into action around the house. I've tackled the living room and bedroom, organizing and cleaning, which has surprisingly boosted my clarity and inspiration.
+
+As part of my routine, I've swept the floors and dusted, planning to maintain this level of cleanliness. Currently, I'm working on this writing piece, which I'll transcribe and analyze with GPT later at the coffee shop. I'm also experimenting with text-to-speech tools, particularly Google Cloud's Text-to-Speech console, though I'm still on the lookout for the ideal tool. The search continues, and I might even consider investing in a paid option if necessary to find a solution that suits my needs.
+
+
+Exploring the integration of advanced models into my workflow, I've been contemplating the development of an application, perhaps something akin to Descript. This tool, known for its prowess in video and transcript editing, intrigues me with the possibility of creating a personalized voice model from my studio recordings. It's an exciting prospect that could add a unique dimension to my productions.
+
+In pursuit of this, I plan to rummage through the basement later today in search of the right cables. My goal is to connect an XLR microphone to my Nikon D4S camera. Should my search come up empty, I'll take to the internet to find a suitable XLR to mini-jack cable. This could be a cost-effective solution for enhancing my audio recordings without the hefty investment in superior preamps, though I admit, part of me is still inclined to make that purchase eventually.
+
+Lately, I've been reevaluating my content creation approach. The idea of podcasting no longer appeals to me as it once did. I'm leaning more towards utilizing the GarageBand toolkit, seeking simplicity and perhaps a new creative direction. This shift requires careful consideration to ensure it aligns with my long-term goals and interests.
+
+Moreover, I'm looking to harness the capabilities of GPT for managing CSV files. The aim is to automate the creation of data tables, populating columns and making small, necessary adjustments to the data. I envision a system where titles and corresponding data are generated seamlessly, potentially covering every Thursday and Saturday for the next couple of years. This automation could significantly streamline my processes, allowing me to focus more on creative endeavors. The journey ahead seems filled with potential, and I'm eager to see where these technological explorations will lead.
+
+Embarking on a project to organize my thoughts and workflows into a CSV format is one of my key objectives. Achieving this could significantly streamline my content management process, from updating my website to scheduling media publications. I'm optimistic about wrapping this up by the end of March, though the efficiency of my output remains a question given the occasional disarray in my organization efforts.
+
+At 35, I encountered some hiccups with my rent payment through Venmo, prompting a reevaluation of my financial management. It's moments like these that make me question the effectiveness of my financial strategies. The confusion surrounding my financial services, job, and money management necessitates a thorough review of my expenses and payment methods.
+
+To simplify my financial landscape, I aim to consolidate my bill payments onto a single card. The current setup, with various expenses scattered across multiple cards, is far from ideal. A more structured approach would involve using a cash card for most transactions, reserving the Costco card exclusively for Costco purchases and gas, and dedicating my US bank account to cover rent payments through Venmo. This three-card system, segregating gas and food, rent, and discretionary spending, seems like a prudent strategy for the coming months.
+
+In addition to reorganizing my accounts, I'm hopeful about adopting a more austere lifestyle to bolster my savings, especially while receiving unemployment benefits. Should the value of Bitcoin rise during this period, there's potential to enhance my overall financial standing.
+
+With a busy day ahead, including working on transcripts, I must keep my schedule tight, starting with a quick shower. Appreciate the support. Catch you later.
+
+
+——
+
+I'm fine but I've been going through it recording another audio transcription writing session for  March 4th 2024. It's the afternoon now I'm on a walk I just made a withdrawal of $500 cash from  one ATM and I'm walking south up the hill to the US Bank where I can pull out another 300 bucks and  deposit it and hopefully have it be available on my debit card right away and I think that will mean  that by tonight or the end of the day or by request I'll have the check and that cash available so that  I can make a emergency rent payment with that system through Venmo and I guess that's how I have to save  it out and do it from now on. Apparently the money coming into my cash app account won't go to Venmo  anymore because of some mistake I made with adding and deleting the cards based on ordering a new  card having that one not arrive then having the second card arrive apparently I activated the cards  in the wrong order or something and so now I have the correctly activated card and I'm sure that's  like a frustration a little bit but it's like changing things around and but I think that card  is active in the right way and I think it will automate some of the other changes for different  accounts the way that it's supposed to which is great and convenient for me that those things do  happen but it's also trouble too or it's just like oh what's happened so I am still trying to figure  it out today but it looks like I'm gonna have to wait six months on Venmo to figure out how how to  add my card back in so we'll see if that works it should be fine for me given that I have that US  bank account and I can try and drop some money over there today I do like the opportunity of having  some diversified bank account and so I'm noticing that might be a good method for me to actually save  some money certainly if I have like a job with a little bit of cash could be a bank account could  also be like a Bitcoin account or something like that that I have some some way of buying into  direct deposit through the week which I'd like to be doing through cash app or through strike or  through some other system and try and have a couple accounts working for me I'd like to have I'm  considering now a savings account and a more frictionless high technology payment account  where I get Bitcoin services lightning services and exchange services while holding a large or  some payable amount of money in Bitcoin or lightning and then having another account where the high  dollar savings is I guess that's pretty near what I have right now between strike and cash  app and my Bitcoin wallet which is probably what I want to continue
+
+
+
+ I wish I had gotten further  ah man you know what a cast so trying to make unemployment pay me trying to see if I could  squeeze a little bit here and I know I got to pay my rent which is the son of a bitch but I gotta you  know pay bills but I'm gonna see if I can try and save some bucks on that and see if I use some of  the programs to benefit me while depositing some of these cash deposits into mostly Bitcoin than  trying to hold it for a while a couple months has some stuff kind of moves around or at least  like wilds in the 60s if if I can keep something then sell off a chunk there then I will  to just get the payout and then if it drops down low again I'll try and just add more back in but  I think I'm really good at the point where I probably made money on it as an investment  which is great already like I'm just like you're cashing out of it like the liquid asset out it's  probably more I mean a lot of money on the investment of what's in there right now I give  me like $3,000 just last a couple days that's cool Wow I really need to sit on it and have it for years  I really need like some bit of a coin to be yeah what I'm holding on to and hopefully they can give  me some financial security but very happy right now that I have some latitude to last a few months  I just need the financial services to make the payments to the people in here I know I'm just  gonna work on with like a one-person operation so then mo is certainly the easiest option still  easier than checks I'd have to go through the same rigmarole of setting up a new checking account the  bank do the same thing there so it's it's just what it's always been but I'm not sure what my  financial services are always in this kind of programmatic disarray what do you know seems like  a lot of components of my my administration and up like that a little bit difficult to get taxes  done difficult to get podcasts done difficult to save Bitcoin difficult to save cash tough to  save it when I'm making a lot or one a little so it's cool but it's it's happening like a far out  the hole and so it is quite dependent I guess for a long time and always so it's cool kind of a little  bit more independent but it's also just been like tough being like financial hardship for  all my time so I'm hoping I can use a financial hardship note and get a reduction on what I need  to pay to my bills overall for utilities or for rents several that there's like some some financial  assistance for that given the pay out and stuff I'm gonna try and look into those programs I'm  trying to continue looking at those today and tomorrow and through this week that's awesome  - Yeah, thanks.
+
+
+I just stepped out of my house. I'm on Vaughn Street.  I'm walking up to the weed store now. What a story.  Rainy day, it's rainy Portland. February, wintertime.  You know.  Some of it's okay. Being here in Portland, being alone.  Some of that's getting better. It's okay, you know, like when it was, uh,  when it was just me in California, working, going to the places, it felt dry, you know.  It felt like it just, it wasn't really squeezing anything out of that.  Work, for sure. And a job.  Um, so those things are good.  Made money. Spent money. Then made money. Which was cool.  Wish I was doing that.  In some ways now, I'd like to be in a spot where I'm doing well for myself, taking care of myself.  I'd like to get another contract or part time thing that's remote that pays me to work on a website or work on some kind of passive project like that.  I like those kind of media content projects like that. It's been a good experience.  Interesting kind of things. Pays well enough that I can sort of focus on my own life for a little while.  But I need something that's constructive. I need insurance.  I need, uh, you know, I need stuff that actually is a guy taking care of himself.  So we'll see how it goes over the years. Things are happening.  I'll check in later.
+
+
+Now I'm on the walk back in the rain from the weed store.  I made my stop in.  Should last me another two days.  But at what cost?  What good is it, you know?  Consumptive habit.  I guess it's alright.  Kinda get through a couple of these rainy days here in March, you know?  I'm through most of it.  I think I'd definitely like to take a leave at absence here from Portland and sort of  skip back into it when stuff's going a little better here.  I'm really hoping that that's a dynamic that my life gets to take on is some kind of flow  where it's good that time is passing and that I'm moving toward approaching things that are  occurring in the future.  Now it's really just like as much as I can.  Just trying to hold off inevitable cascades of large painful concerns.  It's a lot to sort out.  It's a lot.  So hopefully I can figure it out a little bit.  Trying to understand if I have problems.  Are my problems real?  Seems to have some immediate problems with us.  Maybe I'm okay.  Maybe I'm doing well enough.  I'll discover a little bit out there.  But it's just like, I guess it's what people have seen for a long time.  They're very rare that there's a glimmer or something that's good.  So I think probably the two is like, sometimes I'm operating a little bit too much.  Like how I feel about it and not understanding well enough that it just is okay.  And that it doesn't require my feelings, judgment.  I wonder how you really get better at that.  My feelings don't really have the need to judge this problem.  I wonder if I can get to that spot.  Well, I'm back home.  But like my little spot that I made for myself.  Not counting something.  Makes me feel really good that I made things for myself.  That I try and take care of myself.  I'm really scared.  I'm really scared of losing it all.  It's just an apartment so I can lose it and I can get it back and I'll be scared of the  world.  But I want to live without fear.  Eat.  Eat a lunch out with that judgment of myself.  Go to a nice dinner after I work hard for the day and not feel like I'm some depression survivor.  I also like to feel like truthfully, really, if there was something good it wouldn't all just go away.  That something was owned.  Doesn't ever really seem to be.  All I can say is I'm glad I get to move on from someone who would be training.  Which is hard to accept but good.  Good to know.  I'm out of whipping cream now.  I have to get some tomorrow.  I have to go out for a mocha tomorrow.  Oh no.  (sighs)  (kisses)  [BLANK_AUDIO]
+
+
+
+Morning pages, recording 1.04. It's 7.41 in the morning on March 5th, 2014. Trying to do a quick morning pages to be a little more direct. I have finished completing a list of to-dos, and I have started journaling in my book.  I have started trying to take care of a few things, like some house errands in short ways, but still they drag on and take a lot of time. I'm going to jump in the shower here in a minute.  My day yesterday, I am trying to remember. It was Monday, it moved by quickly, it rained, and it was cold and around 40 degrees for a lot of the day, so I didn't go outside a lot. I was inside and I got a good bit of work done.  I shifted to some chat GPT4 work. I also tried out Gemini, the Google product. I'll try a few other options out today if possible.  Gemini has good options for building current searches and show notes with modern context and future date context, which is great.  I can do some star research or space and night sky research with these tools, and it provides visual feedback that I can use in my show notes. I think that this will be a great way to build out those elements.  I'm also trying to test out some D4S video recording. I've been trying to shoot a little bit in the chair, and if I can get the focus dialed in correctly, I might have an easy way to do some video recording for some media.  I still don't have a piece for it yet. If I can, it might just be an easy go and sit and talk kind of podcast like these have been.  It might just be me getting used to recording myself and getting myself on video, so I might try and do that as a journal podcast.  Outside of that, I'm going to try and shoot a set of videos that I can put up as a piece online, like maybe on YouTube or Spotify or some other location like that.  I had a long list of some stuff to do today, so I'll try and get a little test video of that in today.  But it might be nice to have a couple types of video production that just occurs in a studio spot, so it's like a fixed location that it's produced at instead of having to pay to drive to another state to produce material and then bring it back.  However, that's a component of some things that I'd like to do. So we'll try and build out those ideas as we go through the day.  I was able to pay my rent. My checks cleared at US Bank and the deposit cleared, and so I had the $1700 to drop over the $1450 to my rent check.  
+
+
+Unnerving when my finances and financial services don't work.  It looks like it might actually be the case that my cash app will not connect to my Venmo account for the next six months because it won't let me re-add a card that I deleted.  It's a frustration. The US Bank account is still working and I might try and look at another bank account that is a possibility to use.  I'm so thankful that I still have that as an option available to me. I need to have these financial services better arranged for myself.  I'm hoping that I can keep my money and income up.  I had completed my unemployment forms yesterday.  I have completed my food stamp forms. I have a few other financial services forms like rent assistance or perhaps utility bill assistance that I would like to file for today.  And very soon I need to file for my other bills like my Costco credit card bill and my utility bills for gas and electric.  And I need to do a few more things like that.  Yesterday I ate a ribeye. I got sleepy in the evening. I didn't do much. It rained a lot. I went out and took a walk to the dispensary to pick up a cartridge but that's really it.  I didn't get my steps in for the day. I tried to walk a little bit but again it was wet and rainier and I didn't travel around too much.  I'd like to get out today to try out a couple different things. I'd like to go on a walk this morning and stop at a spot and do some work at a coffee shop or something like that.  Perhaps that's an option for me today.  My feeling state has been good. I saw Liz on Sunday and that was fun. That's carried through for the day.  I have some value and positivity and lightness for my health and my year and my thoughts from some of that.  I also have cleaned up my living room space and the organization has given me some inspiration to be more clear.  I've cleaned up my bedroom space also and that has given me some inspiration. I'm trying to continue this. I've swept today.  I've wiped down some dust. I will continue this as some part of a routine. I am doing this writing section.  I'm going to send this to transcript and then to GPT. I'll try and GPT through it at the coffee house.  I'm going to try and read through some notes using the Google Cloud Text-to-Speech console.  I'm still trying to find another good tool to do this text-to-speech option.  I don't have any great models out there, but some of them do not seem available to me at this time.  That's where I'm trying to find out some options for that. Maybe there's a way to pay for Google Cloud to do this.  
+
+
+However, I think that is a console service where I have to build an app that allows these models to work.  This might be a program like Descript that is a video editing transcript editing tool that may allow me to build a model of my own voice based on studio recordings, which might be interesting to do and produce.  Looking around at some options for that, I'm also going to check the basement today for some cables to see if I have the correct cables to link an XLR microphone to a Nikon D4S.  If not, I will look up online to see if there's a good or direct XLR microphone to mini jack cable out there and try and pick one up since that's probably what I'll be trying to do and use with this camera.  It might be a good way to do some audio recording.  If I can just that simply XLR into the camera, it might be worth it to save a couple hundred bucks even though the preamps on the other unit are way better.  Ultimately, I'm sure I'd like to spend a couple hundred bucks to get that.  I also don't want to podcast anymore and I want to just do the GarageBand toolkit and I don't even want to do this.  That's where I need to be cautious with that.  I'm going to try and work on GPT to work on CSV files.  I want to try and have GPT build out the columns and the small data changes that need to occur in the GPT data tables that I'm working with.  It can be like Title 1, Title 2, Title 3, complete this through Title 400 and then just have it build out the in-between elements there.  I'm hopeful that that can be a fast way to produce some of those things. Give me every Thursday and Saturday for the next two years and it will be able to give that data to me. 
+
+ I think it's something I can do and then put that into a CSV.  That's some of the goals that I have for some of the thinking organization.  If I can do that, if I can update my site, and if I can get those pieces of media scheduled and built, then I'll have a lot of what I'm looking for.  I could get it done by the end of March, depending on if my produce is effective enough.  It likely isn't given how clumsy a lot of the things of getting my shit together are.  I'm 35 and I had trouble paying my rent through Venmo this month.  It's like, where are my financial services? Where's my job? How do I move my money around? What's my plan here? I don't know. I don't get it.  So I need to look at where my bills are, what's getting paid, and where.  I need to consolidate that location so that the bill pay is coming off of one card.  I think currently there are too many strange things being paid out.  If I can organize this all around the cash card and then shift the Costco card to only Costco and gas, that would be probably wise.  Then I will shift the US bank account to hold rent for Venmo.  That will be a three card separation of gas and food, rent, and going out in utilities.  I think that's probably the way I'll have to try and do some account organization for the next couple of months.  I'm very hopeful that I can try and do some austerity and provide myself some savings out of unemployment.  If I'm able to capture unemployment while Bitcoin is going up, perhaps I can increase my total capital gain.  That's a hope.  So I have a lot of plans for the day. I've got to jump in the shower. This will be a quick one.  Then I will be working on some transcripts. Thanks a lot. Bye.
+
+
+

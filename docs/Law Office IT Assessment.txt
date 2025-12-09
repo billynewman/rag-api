@@ -1,0 +1,2 @@
+Title: Law Office IT AssessmentCreated: 2025-04-18 9:34:07 PMModified: 2025-04-18 9:34:07 PM--------------------------------------------------Law Office IT Assessment
+Documenting network of four Windows computers using LEAP CRM with new AI templates. Performance issues due to older hardware. **Date:** 2025-01-22 **Priority:** High #IT #assessment #CRM 

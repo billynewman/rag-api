@@ -1,0 +1,2 @@
+Title: MacBook Software MigrationCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------MacBook Software Migration
+Planning software installs for 2019 MacBook Pro 32GB: Logic, Final Cut, Lightroom. Evaluating compatibility with current versions. **Date:** 2025-02-09 **Priority:** Medium #software #mac #migration #tools 

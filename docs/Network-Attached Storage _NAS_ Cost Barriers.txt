@@ -1,0 +1,2 @@
+Title: Network-Attached Storage (NAS) Cost BarriersCreated: 2025-04-24 1:11:37 PMModified: 2025-04-24 1:11:37 PM--------------------------------------------------Network-Attached Storage (NAS) Cost Barriers  
+While NAS systems offer scalable storage, the speaker hesitates due to high initial costs (comparable to desktop PCs) and complexity of enclosures + drives. They opt for interim 8TB HDDs until SSD prices drop. #Date: 2025-04-25 #Priority: Medium #NAS #tech #budgeting 

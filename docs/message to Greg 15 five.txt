@@ -1,0 +1,20 @@
+Title: message to Greg 15 fiveCreated: 2022-10-19 12:37:20 PMModified: 2022-10-19 1:46:43 PM--------------------------------------------------message to Greg 15 five
+
+Hi Greg, 
+I hope you are doing well this week. 
+Thank you for being patient with me while I have been on boarding to this new position. I am enjoying it, and I am enjoying working with the team of people that I have met so far. 
+
+I met with Adam earlier today to review designs for the Thrive site in Figma. I have reviewed older notes and tasks performed by Julie and I am trying to follow the same format for tasks that link to a Figma project. 
+
+I am creating tasks in Asana that outlined the information. Adam and I talked about in a meeting today. I will hold the tasks so that they can be reviewed before they are assigned to the website development team. 
+
+Thank you for all of your help
+
+ 
+￼
+ I wanted to get a hold of you and ask a couple of clarifying questions. 
+
+Can you tell me what the standard operating procedure is to move documents from figma to the staging site? 
+
+I want to make the projects in the same manner that Julie had done before. I have searched through the Asana board for other figment-relatedfigma related development tasks, and I am trying to copy the outline for that. I see that they were broken up and had the Big Moe link listed and then assigned to Khabib or Marcelo. I am going to try and follow that outline and make sigma-based task in Asana to update the thrive site to the new documents that are now there.
+

@@ -1,0 +1,2 @@
+Title: LLM Implementation ResearchCreated: 2025-04-18 9:33:53 PMModified: 2025-04-18 9:33:53 PM--------------------------------------------------LLM Implementation Research
+Testing Llama model, interested in DeepSeek and Claude alternatives for custom RAG setup against personal notes. **Date:** 2025-02-13 **Priority:** Medium #AI #tools #research 

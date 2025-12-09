@@ -1,0 +1,2 @@
+Title: Mac Pro Upgrade AssessmentCreated: 2025-04-18 9:33:48 PMModified: 2025-04-18 9:33:48 PM--------------------------------------------------Mac Pro Upgrade Assessment
+Current Mac Pro stable but could benefit from RAM or SSD upgrade. Hesitant to modify working professional system. **Date:** 2025-02-20 **Priority:** Low #hardware #upgrade #assessment 

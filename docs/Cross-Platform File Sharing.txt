@@ -1,0 +1,2 @@
+Title: Cross-Platform File SharingCreated: 2025-04-18 9:33:56 PMModified: 2025-04-18 9:33:56 PM--------------------------------------------------Cross-Platform File Sharing
+Researching Tailscale alternative to AirDrop for Linux-based file sharing between systems. **Date:** 2025-02-09 **Priority:** Low #linux #filesharing #tools 

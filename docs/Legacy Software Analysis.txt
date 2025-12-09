@@ -1,0 +1,2 @@
+Title: Legacy Software AnalysisCreated: 2025-04-18 9:34:08 PMModified: 2025-04-18 9:34:08 PM--------------------------------------------------Legacy Software Analysis
+Office relies on WordPerfect for legal document templates. Evaluating compatibility needs for future hardware upgrades. **Date:** 2025-01-22 **Priority:** Medium #software #legacy #compatibility 

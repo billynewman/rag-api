@@ -1,0 +1,344 @@
+Title: 4-11-25Created: 2025-04-11 7:48:41 AMModified: 2025-04-13 7:20:32 AM--------------------------------------------------4-11-25
+
+
+
+
+
+
+
+Today is Fri, Apr 11
+
+🏖 The Weather Will Be
+🌤The weather is currently: 44.186°F
+🔥High: 57.83°F
+❄️Low:  44.492°F
+
+📅 Today's Calendar
+
+
+
+
+
+
+
+
+
+11:51 at prince coffee/ working on laptop. Setting up schedule for day. Sending email to ln recruiters. Clearing email inbox setup. 
+Day is ok and noice and a nice day. But I need to move forward and I need to find a way to contact some new people or groups for work or training. How much more can I do . I should end up somewhere. But not yet.  
+
+
+
+
+
+2:43 PM in an elevator at the Loftis working on a computer
+
+
+
+
+
+🌱 Today
+💡State Story Strategy
+📅 Calendar
+☀️Weather
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+
+
+
+
+
+
+
+
+-
+
+
+Structured Outline: Personal Reflections and Planning
+1. Current State & Personal Details
+Summary: Recording personal status and current activities
+Details: a. Date: April 11th, 2025, 5:02 PM b. Attire: Blue suit jacket, sweater with collar, blue jeans, tan leather shoes c. Activity: Driving home, listening to No Agenda podcast about economic changes d. Topics in mind: Recent computer work, email to Matthew
+2. Professional Communication
+Summary: Planning email to Matthew regarding monitor recommendations
+Details: a. Purpose: Follow-up on collaborative work and provide equipment recommendations b. Product specifics: IPS screens with UHD resolution, HDR10 capability c. Recommendation: One 27-inch monitor per workstation with option to utilize existing monitors
+3. Computer Repurposing Project
+Summary: Evaluating options for repurposing a 2015 desktop tower
+Details: a. Hardware specs: 16GB RAM desktop from 2015 b. Primary option: Install Linux (specifically Cosmic Desktop) c. Alternative options: Spoof registry for Windows 11 or create lean Windows 10 Pro system d. Purpose: Testing Cosmic Desktop Alpha 6 features and settings
+4. Ecosystem Considerations
+Summary: Balancing new Linux system with existing Apple ecosystem benefits
+Details: a. Value of iCloud: Trustworthy for rich text notes and email sharing b. Integration question: How to maintain access to preferred services c. Potential solutions: iMap and CalDav protocols, NextCloud server options d. Goal: Access optimal web services while leveraging Linux capabilities
+5. Development Focus & Priorities
+Summary: Refocusing on productivity and higher-value activities
+Details: a. Primary goal: Development, design, and "money production" work b. System requirements: Operational system for agentic tasks c. Automation interest: Using Raspberry Pi for persistent automated processes d. Photo management: Evaluating options for automated photo backup solutions
+6. Server & Infrastructure Planning
+Summary: Considering file server and infrastructure options
+Details: a. Software option: Umbral server version 1.4 for file serving b. Strategic question: Whether to simplify or expand technical infrastructure c. Alternative: Focus on maximizing productivity with current Apple devices d. Setup idea: Dedicated audio workstation configuration
+7. Home Studio Setup
+Summary: Planning dedicated spaces for creative work
+Details: a. Audio studio: MacBook Pro setup for Logic Pro with audio interface b. Guitar station: Dedicated area with pedal board and effects c. Workshop: Building tool shop in basement d. Purpose: Using living space to inspire business building
+8. Personal Development Routine
+Summary: Comprehensive self-improvement activities requiring attention
+Details: a. Physical health: Weight lifting, yoga, stretching, cold plunge, hot therapy b. Creative practice: Guitar practice, writing, editing c. Content creation: Publishing written content, video, and audio d. Time management: Balancing all activities effectively
+9. Knowledge Management System
+Summary: Creating improved note-taking and knowledge management approach
+Details: a. Zettlekasten system: Implementing small batch collection of notes b. AI assistance: Using AI to create and organize note batches c. Organization: New folder system with tagged, categorized notes d. Goal: Building searchable personal information database
+10. Career & Publishing Goals
+Summary: Concrete actions needed for professional advancement
+Details: a. Book project: Draft book multiple times for improvement b. Networking: Leverage LinkedIn connections c. Publishing: Create searchable content that can become a book d. Professional development: Focus on producing tangible results
+
+
+
+
+
+
+
+
+
+I understand your request. You want me to provide:
+1. A 10-sentence first-person summary of the text with emojis
+2. A numbered list of at least 50 specific action items extracted directly from the text, each with a categorizing emoji
+
+I'll create these based on the content from the voice recording transcript.
+
+# Summary:
+
+🚗 I'm driving home in my truck, wearing a blue suit jacket, sweater with collar, blue jeans, and tan leather shoes, listening to No Agenda about economic changes while thinking about work I did on computers today.
+
+📧 I need to write an email to Matthew about monitors and Dell laptops, recommending one 27-inch IPS screen monitor with UHD resolution per workstation.
+
+💻 I'm considering using a desktop tower from 2015 with 16GB RAM to install Linux, specifically Cosmic Desktop Alpha 6, as a standalone system.
+
+🍎 I value the iCloud universe for sharing my rich text notes and email but need to figure out how to best integrate these services with Linux through iMap and CalDav.
+
+💰 My goal is to focus on development, design, and higher-end money production tasks, possibly using a Raspberry Pi for automation.
+
+🎸 I should set up a dedicated Logic Pro audio studio with my MacBook Pro for guitar recording in my bedroom, with a pedal board and audio effects.
+
+🏠 I need to build a tool shop in the basement and more effectively use my living space to inspire me to build my business.
+
+🧘 I need to prioritize physical health through weight lifting, yoga, stretches, cold plunge, hot therapy, and massage therapy.
+
+📓 I should implement a better note system with small batch collections organized into folders with tags for searching.
+
+📚 I need to draft my book multiple times, use LinkedIn for networking, and create searchable content that can become a book.
+
+# Action Items:
+
+1. 📝 Write email to Matthew thanking him for working today
+2. 📝 Include information about monitors and Dell laptops in email to Matthew
+3. 📝 List simple options for general business practice use in email
+4. 🖥️ Recommend IPS screens over VA screens in monitor selection
+5. 🖥️ Select UHD resolution monitors with HDR10 capability
+6. 🖥️ Recommend one 27-inch monitor per workstation
+7. 🖥️ Suggest utilizing old monitors as secondary displays if needed
+8. 💻 Install Linux on the 2015 desktop tower with 16GB RAM
+9. 💻 Make the Linux desktop a standalone system
+10. 💻 Consider spoofing Windows 10 registry to install Windows 11
+11. 💻 Consider making a lean Windows 10 Pro system with minor extensions
+12. 💻 Install Cosmic Desktop on a large section of the drive
+13. 💻 Set up primary desktop boot system for Linux Cosmic Alpha 6
+14. 💻 Experiment with Cosmic Desktop features and settings
+15. 🔄 Figure out how to share iCloud rich text notes with Linux system
+16. 🔄 Evaluate iMap and CalDav for service integration
+17. 🔄 Consider NextCloud server options
+18. 🔄 Access preferred web services while using Linux
+19. 💼 Focus on development and design for higher-end money production
+20. 🤖 Set up a system to perform agentic tasks
+21. 🤖 Purchase automation tools to run on Raspberry Pi
+22. 📷 Evaluate photo backup application options
+23. 🖧 Consider setting up Umbral 1.4 as a file server
+24. 📱 Evaluate whether to use iPhone Pro Max with laptop and desktop setup
+25. 🎵 Set up MacBook Pro for Logic Pro audio studio recording
+26. 🎵 Dedicate a table in bedroom for audio workstation
+27. 🎵 Set up audio interface for guitar pedal board and effects
+28. 🎵 Create a dedicated guitar station in a chair
+29. 🛠️ Build a tool shop in the basement
+30. 💰 Use money effectively to pay rent
+31. 💰 Make money with money
+32. 🏠 Create an effective working space in apartment/house
+33. 🏋️ Implement weight lifting routine
+34. 🧘 Do yoga and stretches regularly
+35. 🧊 Establish cold plunge therapy
+36. 🔥 Implement hot therapy sessions
+37. 💆 Schedule massage therapy
+38. 🎸 Practice guitar regularly
+39. 😴 Ensure adequate sleep
+40. ✍️ Practice writing consistently
+41. ✍️ Edit written work
+42. 📤 Publish written content
+43. 🎥 Publish video content
+44. 🎙️ Publish audio content
+45. 📒 Improve Zettlecast and note systems
+46. 🤖 Use AI to create Zettlecast and batch sections of notes
+47. 📂 Set up new folder to organize old notes into collected sets of ideas
+48. 🏷️ Add tags and clean up sentences for note categories
+49. 🔍 Create searchable personal information database
+50. 📚 Draft book multiple times
+51. 📚 Use drafted content to create a book
+52. 🔗 Utilize LinkedIn relationships for networking
+
+
+
+
+
+
+
+I understand the task. You want me to:
+1. Identify core ideas from the text
+2. Create thesis statements for each paragraph
+3. Add supporting details that develop each thesis
+4. Create a logical flow between paragraphs
+5. Improve clarity while preserving the original voice
+6. Add emojis to represent the core idea of each paragraph
+
+Here's the restructured outline based on the voice recording transcript:
+
+# Restructured Outline
+
+🚗 **Current Situation and Self-Awareness**: I'm documenting my current state while driving home, noting the time (5:02 PM on April 11th, 2025), my attire (blue suit jacket, sweater with collar, blue jeans, tan leather shoes), and my activity (listening to No Agenda podcast about economics) to maintain self-awareness and create a moment of mindful reflection during my commute.
+
+💻 **Professional Communication Plans**: I need to craft a thoughtful email to Matthew regarding our collaborative work on computer systems, specifically detailing monitor recommendations that focus on IPS screens with UHD resolution and HDR10 capability, suggesting one 27-inch monitor per workstation with the option to utilize existing monitors as secondary displays for expanded screen real estate.
+
+🛠️ **Tech Project Evaluation**: My 2015 desktop tower with 16GB RAM presents an opportunity for system repurposing, with primary consideration being a Linux installation (specifically Cosmic Desktop Alpha 6) to create a standalone workstation for experimentation, though alternative options include spoofing the registry for Windows 11 or creating a lean Windows 10 Pro environment.
+
+🔄 **Ecosystem Integration Challenges**: While I'm drawn to Linux for its capabilities, I value Apple's iCloud ecosystem for its trustworthy handling of my rich text notes and email, creating a need to determine how these systems can best integrate through protocols like iMap and CalDav or alternative solutions like NextCloud, without compromising the service quality I've come to rely on.
+
+💼 **Productivity and Development Focus**: My primary objective must be refocusing on high-value activities like development, design, and revenue-generating work, potentially leveraging automation through Raspberry Pi systems or evaluating file server options like Umbral 1.4, all while questioning whether simplifying my technology stack might actually enhance my productivity.
+
+🎸 **Creative Workspace Design**: To nurture creativity, I should establish dedicated spaces within my home for specific activities, particularly setting up my MacBook Pro with Logic Pro as a permanent audio workstation in my bedroom, complete with an audio interface for guitar recording, effects, and a comfortable practice area.
+
+🏠 **Strategic Use of Living Space**: My living environment should be intentionally organized to inspire business building and creative work, including a tool shop in the basement, effectively using my rental investment to create productive spaces that facilitate both my professional development and creative expression.
+
+🧘 **Holistic Self-Care Routine**: I must prioritize a comprehensive personal development regimen that includes physical health (weight lifting, yoga, stretching, cold plunge, hot therapy, massage), creative practice (guitar, writing), and content creation (publishing written work, video, and audio), while ensuring adequate sleep and effective time management.
+
+📓 **Knowledge Management System**: Implementing an improved note-taking and knowledge management approach through a Zettlekasten system with small batch collections, potentially leveraging AI for organization, will create a searchable personal information database that supports my creative and professional endeavors.
+
+📚 **Career Advancement and Publishing Goals**: To progress professionally, I need concrete actions including drafting and redrafting a book, leveraging LinkedIn connections for networking, and systematically publishing content that can eventually form the basis of a larger work, focusing consistently on producing tangible outputs rather than merely planning.
+
+
+
+# Personal Reflections and Planning: April 11, 2025
+
+This is recording ten. I am in my truck, driving home. I guess I'm trying to get a little bit of note-taking in. I'm listening to No Agenda in a headphone. I see that it is 5:02 in the afternoon on April 11th, 2025. I feel well. I'm in a blue suit jacket, a sweater with a collar, blue jeans, and tan leather same-no-hubber shoes. I'm wearing my sunglasses, listening to No Agenda hearing about the tariffs, the bond market, and the economic changes going on. I'm thinking about the work I did today on some computers.
+
+I'm thinking about an email I need to write to Matthew today: "Hi Matthew, good evening. Thanks a lot for working with me today. I hope you have a great time on your trip this weekend. Here's some information about the monitors and Dell laptops that you might be interested in reviewing. I have listed out a couple of simple options that are good for general business practice use. These aren't really premium 4K monitors, but are generally standard and selected to be high quality for long-term text viewing, reading, and document creation. I tried to set up a couple of monitors with IPS screens. I think these are superior to VA screens. I also selected for the UHD resolution. I understand that there is some difficulty seeing high resolution, but I know that it can be scaled well for Windows 11. I think these HDR10 monitors will do well with the new computers to be a well-integrated, updated system for the next several years. I recommend buying one 27-inch monitor per workstation and then perhaps utilizing one of the already purchased old monitors as a secondary monitor if more screen space is needed by the user."
+
+I am thinking about using this desktop tower from 2015. I see that it has 16 gigs of RAM on it. I am seeing that it is probably a good computer for me to install Linux on. I think I can make this a good Linux desktop and make it a total standalone Linux desktop that is set up all the time. I also perceive that it might be possible for me to spoof the registry of this Windows 10 computer and have it install a copy of Windows 11. This would provide me access to Windows 11 computers and allow me a workstation for some of that. But I really don't need that. I think it might be better used for me to make a lean Windows 10 Pro system with some minor extensions or edits. Perhaps Windows 11 might be a good choice.
+
+I will try to install Cosmic Desktop today on a large section of the drive to make it a primary desktop boot system for Linux Cosmic Alpha 6. I think that I will have the space on it to experiment with more of the features and settings and interoperability. This is interesting and something I would like to do. I see however that the iCloud universe of systems that are able to share my rich text notes are something that I like and that I find to be very trustworthy with Apple, as well as my email. I am trying to figure out how do I have these things share best? Perhaps iMap and CalDav is good enough. I wonder if I can use a NextCloud server or something. But I don't want to give it all that stuff. I just want to have my Cosmic Desktop and I want to log in to my services that provide me the best web service experiences while using an opportunity with Linux.
+
+I really need to be busy doing development and design and higher-end money production stuff. So that's really the goal of it. If I can get an operational system to do something for me, I would really like to get a system where I can have a program running to perform some kind of agentic task. Can I purchase something to do that? Is there an automation that I can run all the time with one of these old Raspberry Pi systems? There was that PD copy that I see - some kind of photos application for Mac copy systems so that I could take a photo with my phone and then copy it to photos, and then photos will back that up to a server location. If that one is working, it might be a better flat system than some of the other tools.
+
+I suppose I can also try to understand if it would be better for me to set up a server. Like I can just have the Umbral server run on this system now and maybe have Umbral 1.4 run a file server along with all this. I'm trying to proceed if I need to sell everything and move. So why? If it's just me trying to be effective, why don't I just get an iPhone Pro Max and focus on my laptop and desktop computer to have a great workstation round trip? Then I should have another computer set up to do Logic Pro audio studio recording for my guitars in my bedroom. Just have the MacBook Pro set up in the bedroom on a table next to some candles and have it plugged in all the time to an audio interface so that I can run a pedal board and do a set of audio effects and play guitar as an entertainment piece in a chair. Have that be my guitar station. That might be a fun way to do that type of practice and mental practice.
+
+Additionally, I want to build a tool shop in the basement. I need to use my money effectively to pay my rent and to make money with money. I paid my rent, I live somewhere, now I need to use that space to inspire me to build my business. I need my sleeping area, but I most importantly need an effective way to be in a working space. I want to be working more in my apartment, in my house with my time.
+
+I need to work out, lift weights, do my yoga and my stretches, do my cold plunge and my hot therapy, my massage therapy. I need to do my guitar practice, get my sleep, practice my writing, edit my writing, publish my writing, publish video, publish audio. I need to be better at performing my Zettlecast and note systems so I have small batch collections of notes with my things.
+
+I need to use AI to see if it can create Zettlecast and batch sections of notes for me to load into different folders. I should set up a new folder where I take out my old notes but break them into collected sets of ideas. And then I will add those with tags and with cleaned-up sentences to a notes category for me to search. Then when I search, I can find the tags and the options or the pieces about it. Hopefully that is a type of personal information database that I can search and find and use and make a book out of. I guess that's the idea. I really need to draft the book, make the book. If I drafted the book three times, it would be way better off for it. I should use these connections on LinkedIn and network.
+
+
+
+-
+
+
+# Current Status Snapshot
+Recording personal situation while driving home at 5:02 PM on April 11th, 2025. Wearing blue suit jacket, sweater with collar, blue jeans, and tan leather shoes. Listening to No Agenda podcast covering tariffs, bond market, and economic changes. Reflecting on computer work completed today.
+#personal #status #recording #driving #April2025 #podcast #economics #work
+
+# Professional Email Draft to Matthew
+Planning email to thank Matthew for collaboration and share monitor recommendations. Focus on IPS screens with UHD resolution and HDR10 capability for text viewing and document creation. Recommendation includes one 27-inch monitor per workstation with option to use existing monitors as secondary displays.
+#email #professional #communication #monitors #recommendations #hardware #IPS #UHD #HDR10
+
+# 2015 Desktop Repurposing Options
+Desktop tower from 2015 with 16GB RAM suitable for Linux installation. Could function as standalone Linux desktop. Alternatives include spoofing Windows 10 registry to install Windows 11 or creating lean Windows 10 Pro with extensions. Final option is Windows 11 direct installation.
+#computer #hardware #repurposing #Linux #Windows10 #Windows11 #desktopPC #2015computer
+
+# Linux Cosmic Desktop Installation Plan
+Plan to install Cosmic Desktop on large drive partition as primary boot system for Linux Cosmic Alpha 6. Will allow experimentation with features, settings, and interoperability. Presents opportunity to use Linux while accessing preferred web services.
+#Linux #CosmicDesktop #Alpha6 #installation #operating_system #experimentation #bootSystem
+
+# Apple Ecosystem Integration Challenge
+iCloud ecosystem valued for sharing rich text notes and email reliability. Need solution for integrating Apple services with Linux system. iMap and CalDav protocols possible solution. Considering NextCloud server implementation while maintaining access to preferred Apple services.
+#Apple #iCloud #ecosystem #integration #Linux #iMap #CalDav #NextCloud #services #notes #email
+
+# Development and Productivity Focus
+Need to prioritize development, design, and revenue-generating work. Seeking operational system for agentic tasks. Considering automation possibilities with Raspberry Pi systems. Evaluating photo backup applications that sync between phone, photos app, and server location.
+#productivity #development #design #income #automation #RaspberryPi #agentic #photoBackup
+
+# Server Infrastructure Considerations
+Evaluating Umbral 1.4 as potential file server solution. Questioning whether simpler tech stack would improve effectiveness. iPhone Pro Max with laptop and desktop might provide optimal workstation configuration without added complexity.
+#server #Umbral #fileServer #infrastructure #simplification #workstation #iPhone #efficiency
+
+# Home Audio Studio Configuration
+Plan for dedicated Logic Pro audio recording setup for guitars in bedroom. MacBook Pro stationed on table with candles, permanently connected to audio interface. Setup would include pedal board and audio effects, creating dedicated space for guitar practice and entertainment.
+#audioStudio #LogicPro #MacBookPro #guitar #recording #audioInterface #pedalBoard #practice
+
+# Space Utilization for Productivity
+Need to build tool shop in basement. Essential to use living space effectively for business development. Paid rent establishes base; next step is transforming space into productive environment. Working space takes priority alongside sleeping area.
+#workspace #toolShop #basement #productivity #spaceUtilization #businessDevelopment #environment
+
+# Comprehensive Self-Improvement Routine
+Physical health requirements include weight lifting, yoga, stretching, cold plunge, hot therapy, and massage. Creative practice involves guitar playing, writing, editing, and publishing written content, videos, and audio. Sleep management essential for overall effectiveness.
+#selfImprovement #health #fitness #yoga #coldPlunge #hotTherapy #massage #guitar #writing #content
+
+# Knowledge Management System Development
+Need improved Zettelkasten and note systems for small batch collections. AI could help create and organize note batches for different folders. Goal is breaking old notes into collected idea sets with tags and clean sentences for searchable database. Ultimately supports book creation.
+#Zettelkasten #notes #knowledgeManagement #AI #organization #database #tags #bookWriting #ideas
+
+# Book Development and Networking Strategy
+Book needs multiple drafts for quality improvement. LinkedIn connections should be leveraged for networking. Publishing system needed for content that can build toward book. Multiple drafting process will significantly improve final product.
+#book #drafting #writing #LinkedIn #networking #publishing #content #professionalDevelopment
+
+-
+
+
+
+
+
+
+
+
+(wind blowing) This is recording tan, I am in my truck, I am driving home. (air whooshing) I guess I'm trying to get a little bit of no-tun, I'm listening to no agenda and a headphone. I see that it is 5.02 in the afternoon, it is April 11th, 2025, I feel well. I'm in a blue suit jacket, I'm in a sweater, with a collar, I'm in blue jeans, and the tan leather same-no-hubber shoes, I'm wearing my sunglasses, I'm listening to no agenda hearing about the tariffs and the bond market, and the economic changes that are going on. I'm thinking about the work that I did today, working on some computers. (wind blowing) , (air whooshing) (wind blowing) (air whooshing) (air whooshing) (coughing) I, (coughing) I'm thinking about an email I need to write to Matthew today. Hi, Matthew, good evening. Thanks a lot for working with me today, Pete. I hope you have a great time on your trip this weekend, Pete, hear some information about the monitors and the Dell laptops that you might be interested in reviewing. I have listed out a couple of simple options that are good for general business practice use, period. These are really premium 4K monitors, but are generally standard and selected to be high quality for long-term text viewing and reading and document creation, period. I tried to set up a couple of monitors with IPS screens. I think these are superior to VA screens. I also selected for the UHD resolution. I understand that there is some difficulty seeing. (coughing) (laughing) High resolution, but I know that it can be scaled well for Windows 11. I think that these HDR10 monitors will do well with the new computers to be a well-integrated, updated system for the next few years. For the next several years. I recommend buying one 27-inch monitor per workstation and then perhaps utilizing one of the already purchased old monitors as a secondary monitor if more screen space is needed by the user. (car engine revving) (sighing) (car engine revving) I am thinking about using this computer over here, this desktop tower from 2015. I see that it has 16 gigs of RAM on it. I am seeing that it is probably a good computer for me to install Linux on. I think I can make this a good Linux desktop. And I could make it a total standalone Linux desktop that is set up all the time. I also perceive that it might be possible for me to spoof the registry of this Windows 10 computer and have it install a copy of Windows 11. This would provide me access to Windows 11 computers and it would allow me a workstation for some of that. But I really don't need that. I think that it might be better used for me to make a lean Windows 10 Pro system with some minor extensions or edits. Perhaps Windows 11 might be a good choice. I will try to install Cosmic Desktop today on a large section of the drive to make it a primary desktop boot system for Linux Cosmic Alpha 6. I think that I will have the space on it to experiment with more of the features and settings and interoperability. I think that this is interesting and something I would like to do. I see however that the iCloud universe of systems that are able to share my rich text notes are something that I like and that I find to be very trustworthy with Apple. As well as my email, I am trying to figure out how do I have these things share best? Perhaps iMap and Cal Dav is good enough. I wonder if I can use a next cloud server or something. But I don't want to. I want to give it all that stuff. I just want to have my Cosmic Desktop and I want to log in to my services that provide me the best web service experiences while using an opportunity with Linux. But I really need to be busy doing development and design and higher end money production stuff. So that's really the goal of it. If I can get an operational system to do something for me I would really like to get a system where I can have a program running to perform some kind of agentic task. Can I purchase something to do that? Is there an automation that I can run all the time with one of these old Raspberry Pi systems? There was that PD copy or that I see some kind of photos application for Mac copy systems so that I could take a photo with my phone and then I could account, copy it to photos and then photos will back that up to a server location. If that one is working it might be a better flat system than some of the other tools. That could be good. I suppose I can also try and understand that if it would be better for me to set up a server. Like I can just have the umbral server run on this system now and maybe have umbral 1.4 run a file server along with all this I'm trying to proceed if I need to sell everything and move. So why? If it's just me trying to be effective why don't I just get an iPhone Pro Max and focus on my laptop and desktop computer to have a great workstation round trip then I should have another computer set up to do a Logic Pro audio studio recording for my guitars and my bedroom. Just have the MacBook Pro set up in the bedroom on a table next to some candles and have it plugged in all the time to an audio interface so that you can run a pedal board and do a set of audio effects and play guitar as an entertainment piece in a chair. Have that be your guitar station. That might be a fun way to do that type of practice and mental practice. Then additionally I want to build a tool shop in the basement. I need to use my money effectively to pay my rent and to make money with money. I paid my rent, I live somewhere, now I need to use that space to inspire me to build my business. I need my sleeping area but I most importantly need an effective way to be in a working space. I want to be working more in my apartment, in my house with my time. I need to work out, I need to lift weights, I need to do my yoga and my stretches, I need to do my cold plunge and my hot therapy, my massage therapy, I need to do my guitar practice, I need to get my sleep, I need to practice my writing, I need to edit my writing, I need to publish my writing, I need to publish video, I need to publish audio, I need to be better at performing my Zettlecast and note systems so I have small batch collections of notes with my things. I need to use AI to see if it can create Zettlecast and batch sections of notes for me to load into different folders. I should set up a new folder where I take out my old notes but break them into collected sets of ideas. And then I will add those with tags and with cleaned up sentences to a notes category for me to search. Then when I search I can find the tags and the options or the pieces about it. Hopefully that is a type of personal information. Database that I can search and find and use and make a book out of. I guess that's the idea. I really need to draft the book, make the book. If I drafted the book three times it would be way better off for it. I should use these bullshit relationships on LinkedIn and network. (indistinct chatter) . . . . . . . .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼
+￼

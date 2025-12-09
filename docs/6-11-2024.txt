@@ -1,0 +1,269 @@
+Title: 6-11-2024Created: 2024-06-11 6:05:13 AMModified: 2024-06-13 8:46:10 AM--------------------------------------------------6-11-2024
+5-22/5-9/5
+
+Today is Tue, Jun 11
+
+🏖 The Weather Will Be
+🌤The weather is currently: 53.906°F
+🔥High: 72.446°F
+❄️Low:  52.988°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+CITI COSTCO CARD Payment Due Date
+
+￼
+￼
+￼
+/
+
+The loneliness 
+
+Outline
+1. Morning Routine and Jazz
+Key Idea: Starting the day with jazz music and routine.
+Summary:
+a. Listening to jazz on headphones.
+b. Early morning, 8:14 AM, June 11th.
+c. Just finished a shower.
+d. Started work on the computer.
+Details:
+Jazz playing on iPhone.
+Recording number 247.
+2. Technical Issues with Ubuntu
+Key Idea: Facing challenges with Ubuntu setup.
+Summary:
+a. Attempted to set up Ubuntu.
+b. Encountered failures due to slow/incompatible parts.
+c. Need for better hardware.
+Details:
+Failed Ubuntu setup.
+Importance of hardware compatibility.
+3. Backup Solutions
+Key Idea: Managing backups and storage.
+Summary:
+a. Created Time Machine backups.
+b. Used a 500GB hard drive.
+c. Need for more external drives.
+d. Plans for resizing partitions and creating snapshots.
+Details:
+Successful backups.
+Limited remaining storage.
+Tool for creating bootable ISO images.
+4. Gift Ideas for Parents
+Key Idea: Considering gifts for parents.
+Summary:
+a. Thought of buying Mac Pro for dad.
+b. Thought of buying MacBook Air for mom.
+c. Budget estimation: $400-$500.
+Details:
+Being sweet to parents.
+Balancing budget.
+5. Improving Communication
+Key Idea: Enhancing communication skills.
+Summary:
+a. Focusing on nonverbal kindness.
+b. Setting and respecting boundaries.
+c. Reframing responses.
+d. Avoiding unproductive podcasts.
+Details:
+Importance of nonverbal communication.
+Managing boundaries effectively.
+Selective listening.
+6. Podcasting Plans
+Key Idea: Exploring podcasting as a new project.
+Summary:
+a. Planning 15-minute podcast sessions.
+b. Possible topics: photography, outdoor adventures, media tech.
+c. Creating a routine for podcasting.
+Details:
+Short, engaging podcast episodes.
+Various podcast ideas.
+7. Technical Endeavors
+Key Idea: Tackling technical challenges.
+Summary:
+a. Setting up Icecast server.
+b. Managing front-end domains.
+c. Developing personal website and portfolio.
+Details:
+Learning server setup.
+Importance of domain management.
+Personal website goals.
+8. Daily Routine and Job Search
+Key Idea: Balancing job search and outdoor activities.
+Summary:
+a. Planning a long drive.
+b. Working by a river.
+c. Applying for jobs on LinkedIn.
+d. Considering AEM JavaScript trainer job.
+Details:
+Need for outdoor exposure.
+Job application efforts.
+9. Personal Connections
+Key Idea: Maintaining and improving personal connections.
+Summary:
+a. Sending morning messages.
+b. Planning to talk to Liz.
+c. Reaching out to Ren.
+Details:
+Importance of staying connected.
+Managing personal relationships.
+10. Living in the Moment
+Key Idea: Focusing on present moment awareness.
+Summary:
+a. Emphasizing mindfulness and gratitude.
+b. Understanding personal growth.
+c. Appreciating current state.
+Details:
+Mindfulness practice.
+Personal development.
+
+Morning Routine and Jazz
+🎧 Starting the Day with Jazz I started my day with jazz music, setting a reflective tone. It's 8:14 AM on June 11th. I just finished my shower and began working on my computer with jazz playing on my headphones. This is recording number 247.
+💻 Technical Issues with Ubuntu I attempted to set up Ubuntu on my laptop but faced challenges due to slow or incompatible parts. The project wasn't successful, highlighting the need for better hardware compatibility.
+💾 Backup Solutions I managed to create Time Machine backups on a 500GB hard drive, which was useful. However, more external drives are needed. I plan to resize partitions and create bootable ISO images for easier restores.
+
+🎁 Gift Ideas for Parents I'm considering buying a Mac Pro for my dad and a MacBook Air for my mom, with a budget of $400 to $500. This gesture would show my appreciation and be a sweet way to express my love.
+🗣️ Improving Communication I'm focusing on improving my communication skills, particularly nonverbal kindness and setting boundaries. Reframing responses and avoiding unproductive podcasts are part of this effort.
+🎙️ Podcasting Plans I'm excited to explore podcasting as a new project. I plan to start with 15-minute sessions on topics like photography, outdoor adventures, and media tech. Creating a routine for podcasting is a goal.
+🌐 Technical Endeavors I'm tackling technical challenges such as setting up an Icecast server and managing front-end domains. Developing my personal website and portfolio is also a priority.
+🚗 Daily Routine and Job Search Today, I'll balance my job search activities with a long drive and work by a river. I'm applying for jobs on LinkedIn, including an AEM JavaScript trainer position.
+📱 Personal Connections I'll send morning messages to connect with friends and family. I plan to talk to Liz and might reach out to Ren, despite recent lack of communication.
+🌞 Living in the Moment I'm focusing on mindfulness and gratitude, appreciating my current state and ongoing personal growth. Practicing present moment awareness is important to me.
+
+
+
+Summary
+📝 I started my day with jazz music, reflecting on my morning routine and tasks ahead. 💻 I faced challenges setting up Ubuntu on my laptop but managed useful Time Machine backups. 🎁 I'm considering buying thoughtful gifts for my parents to show appreciation. 🗣️ I'm working on improving my communication skills, particularly around setting boundaries. 🎙️ I'm excited to dive into podcasting as a new creative outlet and plan short, engaging sessions. 🌐 I'm tackling technical challenges related to personal website projects and server setups. 🚗 Today, I'll balance job search activities with outdoor exposure for a change of environment. 📱 I'll stay connected with friends and family through morning messages and calls. 🌞 I'm focusing on living in the moment, appreciating my current state and ongoing story. 📅 I have a list of personal and professional tasks to stay grounded and productive.
+Action Items
+📅 Finish setting up a polished version of Ubuntu on my laptop.
+🔍 Assess the compatibility and performance of laptop parts.
+💾 Make additional Time Machine backups with remaining hard drive space.
+🔧 Resize hard drive partitions to create more storage space.
+📂 Create bootable ISO images for quick system restores.
+💻 Buy more external hard drives for increased storage capacity.
+🎁 Research and purchase a Mac Pro for my dad.
+🎁 Research and purchase a MacBook Air for my mom.
+💵 Budget around $400 to $500 for the gifts.
+🗣️ Improve nonverbal communication skills to enhance personal interactions.
+🧠 Reframe responses to better handle feedback and boundaries.
+🎙️ Plan and record a 15-minute podcast session.
+🎙️ Focus podcast topics on photography or outdoor adventures.
+🌐 Set up an Icecast server for streaming.
+🔧 Manage front-end domains for personal website projects.
+🌐 Develop personal website and portfolio.
+🚗 Plan a long drive to work outside by a river.
+💻 Apply for jobs on LinkedIn, including an AEM JavaScript trainer position.
+📝 Send morning messages to connect with friends and family.
+📞 Reach out to Liz for a conversation.
+📞 Consider reaching out to Ren despite recent lack of communication.
+🌞 Focus on present moment awareness and gratitude.
+🧘 Practice mindfulness to appreciate the current state and ongoing story.
+📂 Sort and organize existing backups.
+📝 Research tools for creating drive snapshots on Mac.
+🔧 Learn to use the snapshot tool effectively.
+💻 Consider new IT backup tools for better data management.
+🎧 Select productive and valuable podcast content to listen to.
+📝 Create a routine for recording morning podcast episodes.
+📝 Develop content ideas for a "Morning with Billy Newman" podcast segment.
+🎙️ Plan a media tech discussion podcast series.
+🌐 Work on portfolio website design and content.
+🔧 Troubleshoot Icecast server setup issues.
+🛠️ Set up domain forwarding for personal website.
+📂 Organize and manage digital assets for personal projects.
+🔧 Test front-end domain configurations.
+💼 Explore job opportunities related to training and development.
+📝 Draft training materials for potential job roles.
+📞 Stay in touch with professional contacts.
+📚 Read up on communication training techniques.
+🗂️ Organize project management tools for better workflow.
+📅 Schedule regular outdoor activities for mental well-being.
+🎧 Create a playlist of productive and inspiring music for work.
+📅 Set deadlines for personal website project milestones.
+🔧 Optimize website for better performance and user experience.
+🎥 Plan and record outdoor photography content for podcasts.
+📞 Follow up with job applications on LinkedIn.
+💻 Update LinkedIn profile with recent projects and skills.
+📂 Backup all important digital files to multiple locations.
+📧 Email friends and family to maintain personal connections.
+
+
+
+
+Morning Reflections Outline
+🎧 Starting the Day with Jazz
+Thesis: The morning begins with jazz music, setting a reflective and peaceful tone.
+Supporting Details: It's 8:14 AM on June 11th, and this is recording number 247. The morning routine includes a shower and some work on the computer, with jazz playing through headphones.
+💻 Tech Troubles and Solutions
+Thesis: Challenges and solutions in setting up a more efficient Ubuntu system.
+Supporting Details: Struggles with incompatible parts slow down the setup. Successfully made Time Machine backups to a 500GB hard drive, but more external storage is needed. Plans to resize partitions and create bootable ISO images for easier restores.
+🎁 Thoughts on Family Gifts
+Thesis: Contemplating thoughtful gifts for parents as an expression of love.
+Supporting Details: Considering buying a Mac Pro for dad and a MacBook Air for mom, estimating the cost around $400 to $500. It's a gesture to show appreciation, easier than navigating verbal boundaries.
+🗣️ Improving Communication Skills
+Thesis: Working on better communication, especially regarding boundaries and feedback.
+Supporting Details: Focusing on nonverbal kindness and reframing responses. Realizing the need to be selective with podcast content to avoid unproductive information.
+🎙️ Podcasting and Creative Projects
+Thesis: Embracing podcasting as a new creative outlet and routine.
+Supporting Details: Plans to start with short 15-minute podcasts, possibly on photography or outdoor adventures. Ideas for different podcast series like "Morning with Billy Newman" and media tech discussions.
+🌐 Technical Endeavors and Projects
+Thesis: Addressing technical challenges and personal website projects.
+Supporting Details: Learning to set up an Icecast server and managing front-end domains. Prioritizing personal website and portfolio development.
+🚗 Daily Routine and Job Search
+Thesis: Balancing job search activities with the need for outdoor exposure.
+Supporting Details: Planning a long drive to work outside by a river. Applying to jobs on LinkedIn, including an AEM JavaScript trainer position. Confidence in current path despite challenges.
+📱 Personal Connections
+Thesis: Maintaining and improving personal connections through communication.
+Supporting Details: Sending morning messages to stay connected. Plans to talk to Liz and possibly reach out to Ren, despite recent lack of communication.
+🌞 Living in the Moment
+Thesis: Emphasizing the importance of present moment awareness and gratitude.
+Supporting Details: Focusing on being happy and healthy in the present. Appreciating the sun and the continuation of personal growth.
+
+Morning Reflections
+🎧 Starting the Day with Jazz The morning begins with the soothing sounds of jazz, setting a reflective and peaceful tone. It's 8:14 AM on June 11th, and this is recording number 247. I've just finished my shower and have started working on my computer, with jazz music playing through my headphones.
+💻 Tech Troubles and Solutions I've been struggling with setting up a more efficient version of Ubuntu on my laptop. The parts I'm using seem incompatible and slow, which has made the process difficult. However, I did manage to make Time Machine backups to a 500GB hard drive yesterday. This was quite useful, though I now need more external storage. My plan is to resize the partitions and create bootable ISO images for easier restores in the future.
+🎁 Thoughts on Family Gifts I'm contemplating thoughtful gifts for my parents as a way to show my appreciation. I'm considering buying a Mac Pro for my dad and a MacBook Air for my mom. The cost would be around $400 to $500, depending on how much I stretch my budget. It's a sweet gesture that seems easier than navigating verbal boundaries.
+🗣️ Improving Communication Skills I've realized I need to work on my communication skills, especially regarding boundaries and feedback. Focusing on nonverbal kindness and reframing my responses could make a significant difference. Additionally, I've noticed that some podcasts I listen to are unproductive, so I need to be more selective and focus on valuable sources.
+🎙️ Podcasting and Creative Projects I'm excited about diving into podcasting as a new creative outlet. I plan to start with short 15-minute sessions, possibly focusing on photography or outdoor adventures. Recording a few episodes in the morning could become a routine, like a "Morning with Billy Newman" segment. There's also potential for an outdoor travel podcast or a media tech series, given my experience and interests.
+🌐 Technical Endeavors and Projects I'm tackling technical challenges and working on personal website projects. I'm learning to set up an Icecast server and manage front-end domains. These personal website and portfolio projects are on my to-do list, and I aim to make significant progress soon.
+🚗 Daily Routine and Job Search Today, I'll go for a long drive, probably ending up by a river to get some work done outside the house. Being in nature helps me feel grounded and exposed, something I need more of this summer. I've been applying to jobs on LinkedIn, including a potential role as an AEM JavaScript trainer. The idea of training others or creating training materials feels daunting, but I'm confident in my abilities and the path I'm on.
+📱 Personal Connections I'll send out some morning messages to connect with others, which helps me feel outward and engaged. I'll probably talk to Liz today and might reach out to Ren, though it seems she hasn't been interested in talking lately. It's okay; maybe I should have tried harder, but I have to focus on my own progress.
+🌞 Living in the Moment I need to clean up my life and secure a job, but I remind myself that all I have is this moment. Can I be happy here and now? Can I feel gratitude for the sun and the continuation of my story? Yes, I can, and I'm doing fine.
+
+
+
+Morning Reflections
+It's early in the morning, around 8:14 AM on June 11th, and I'm starting my day with some jazz playing through my headphones. This is recording number 247. I've just finished my shower and have begun working on my computer.
+Tech Troubles and Solutions
+I've been trying to set up a more polished version of Ubuntu on my laptop, but the process hasn't been very successful. The parts I'm using seem too slow or incompatible, so I'll need to reassess my approach. Yesterday, I managed to make some Time Machine backups to a 500GB hard drive, which was quite useful. However, with only a couple of hundred gigabytes left, I might need more external drives. I'll see if I can resize the partitions and create a bootable ISO image for quick restores if necessary.
+Thoughts on Family
+As I think about my parents, I'm considering buying a Mac Pro for my dad and a MacBook Air for my mom. It would cost around $400 to $500, depending on how much I decide to stretch my budget. It's a sweet idea to show my love and appreciation for them with a thoughtful gift, especially since it's sometimes easier than navigating verbal boundaries.
+Communication and Personal Growth
+I realize I need to work on my communication skills, particularly in how I handle boundaries and feedback. Improving my nonverbal kindness and reframing my responses could make a significant difference. I've noticed that some podcasts and other content I consume are not productive, so I should be more selective and focus on valuable sources.
+Podcasting and Creative Projects
+I feel ready to dive into podcasting today. Maybe I'll start with a short 15-minute session, perhaps focusing on photography or outdoor adventures. Recording a few episodes in the morning could become a routine, like a "Morning with Billy Newman" segment. There's also potential for an outdoor travel podcast or a media tech series, given my experience and interests.
+Technical Endeavors
+I'm still figuring out the technical aspects of setting up an Icecast server and managing front-end domains. These personal website and portfolio projects are on my to-do list, and I aim to make significant progress soon.
+Daily Routine and Job Search
+Today, I'll go for a long drive, probably ending up by a river to get some work done outside the house. Being in nature helps me feel exposed and grounded, something I need more of this summer. Miles Davis is now playing in my headphones, setting a good tone for the day.
+I've been applying to jobs on LinkedIn, including a potential role as an AEM JavaScript trainer. The idea of training others or creating training materials feels daunting, but I'm confident in my abilities and the path I'm on.
+Personal Connections
+I'll send out some morning messages to connect with others, which helps me feel outward and engaged. I'll probably talk to Liz today and might reach out to Ren, though it seems she hasn't been interested in talking lately. It's okay; maybe I should have tried harder, but I have to focus on my own progress.
+Living in the Moment
+I need to clean up my life and secure a job, but I remind myself that all I have is this moment. Can I be happy here and now? Can I feel gratitude for the sun and the continuation of my story? Yes, I can, and I'm doing fine.
+
+
+
+—————————
+
+Well, I wonder in here, I guess about which device we'll be working for this audio recording.  And it doesn't seem clear to me at this time.  But I suppose as it is then, I'll just try and do it this way.  I have jazz playing in the headphone as it was on the other iPhone.  This is recording 247.  It's 814 in the morning.  It's June 11th, I think.  I finished my shower.  I started doing some stuff.  Here on my computer, I got my laptop up.  The Ubuntu stuff kind of failed.  I was going to try and set up some nicer looking version of Ubuntu.  But mostly that wasn't a useful project.  I think I'm using parts that are too slow or parts that aren't really going to work in a  great way together.  So I could probably pay more attention to that.  I need to get a couple more external hard drives floating around.  I was able to make those time machine backups yesterday, which is really actually quite useful.  I made those time machine backups to that 500GB hard drive.  And now I think I'm looking at a couple hundred gigabytes left on that one.  So I might try and store a couple of the backups there.  I was going to try and see if I can resize it with the space that's left on it.  And then if I can get an open partition, then I'll try and put some snapshots on there too.  I was hoping to try and find a tool to make some drive snapshots on the Mac so that I can  have like a bootable ISO image to restore back to if I need to.  But I really need to have that tool in place and I need to understand how to use it right  away.  That's probably the best IT backup tool that I could get in place.  Otherwise I was trying to think of stuff for like my dad and my mom coming up.  I was thinking about Macs.  I thought it'd be fun to just drop in and get my dad a Mac Pro and get my mom a MacBook  Air.  I think I'd be looking at 400 bucks for something like that.  If I even went with like the lower base end stuff, maybe up to 500 if I kind of try to  stretch a little bit.  And maybe more if I stretched more.  But hey, you know?  I don't know yet.  So.  It's a cute idea to try and be sweet to your mom and dad.  Maybe I should just do that.  Nonverbal.  You know, if I can be more kind as a person, nonverbal.  Maybe there's something I can do there.  If I can send my mom a gift, maybe that's easier than trying to tell her what she can't say  to me because she's wounded.  The boundaries thing, you know, it's like the boundaries is just like, oh, that bounces off  me because it's my boundary.  Not you need to do something.  It's just I don't do anything there.  I should do better with that.  Of like kind of the receiving and reframing.  You know, like, oh, it's a.  I should go through more communication training and I should get off a lot of podcasts that  I've heard, you know, like most stuff is a bad or inefficient waste of time.  That's difficult to deal with.  Like it doesn't produce good things for me.  And it sort of seems like riffraff or like bad knowledge.  And for that.  It seems like a problem.  I need to try podcast today.  I think I'm in a good enough spirit to do it.  I could do 15 minutes or something of a podcast.  I don't know, have a bit for a bit.  You know, like a little photo podcast thing.  I should try and do that for like, you know, three or so podcasts of, you know, some five  minute bit really almost recorded almost just like this in the morning of, hey, it's the  morning you would Billy, you listen to the Billy Newman photo podcast.  Just finished doing a night sky podcast.  Talk about this outdoor thing to a media tech one.  The Jillian's hours of bogus stuff for the media tech podcast.  So that'd be pretty easy to do.  The outdoor photo one, the outdoor or sorry, the outdoor travel building with photo.  Maybe there's another photo brand kind of thing I can do.  All of those seem possible.  I'm still trying to figure out how to do the ice cast server.  How to get like a, I don't know if it's, I don't know what I need to do to even have  that stream running, but I need to try and figure something out for that.  Um, and I need to try and figure out the forwarding stuff and the front end domain stuff.  I think I need to do a lot of like personal website portfolio stuff here very soon.  Today I need to go on a long drive and then do whatever by a river somewhere, but I need  to go out and, uh, uh, do my work out of the house and be exposed.  I think that's like what I need all summer.  So what miles Davis just came on and the headphones I'm sitting in the bedroom.  I've got the laptop or what?  I am MacBook Air here and I got my other computer in there working away on applying to LinkedIn  jobs got me talking to somebody about like an AEM JavaScript trainer job.  I don't know if it was like making training material or if it was trying to make, trying  to train up people making training material.  All of that seems concerning to me like what to do, how to show people stuff.  But also it's like, Hey, everything's the way that it is and I'm fine.  So doing what I'm doing is fine.  And that kind of confidence is sort of a good thing in me.  I should send some little morning messages as sort of my personal health of how I get  to talk and be outward with people.  But yeah, I don't know.  I'll talk to Liz today.  I'll probably reach out to Ren too, but it seems like she doesn't want to talk to me.  It's been a couple of days.  It's okay.  Maybe I should have tried harder.  Maybe I should have been like, Hey, like you should show up for me.  the next day.  So you know, I got a lot of work to do.  I don't know.  Do I, you know, I gotta, I need to get a job.  I need to get my life cleaner, but really all I can do is just like what I can arrive at  today.  Cause this is all I am and have is this moment.  It's just that pass of like, can I be happy?  Can I stand here in my body and my clothes feeling healthy and have gratitude for the  sun?  Have an understanding of my story continuing.  I'm doing fine.

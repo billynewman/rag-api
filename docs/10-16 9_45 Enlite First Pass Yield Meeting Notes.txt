@@ -1,0 +1,565 @@
+Title: 10-16 9:45 Enlite First Pass Yield Meeting NotesCreated: 2024-10-16 10:31:30 AMModified: 2024-10-16 10:31:30 AM--------------------------------------------------10-16 9:45 Enlite First Pass Yield Meeting Notes
+
+
+
+Meeting Notes Outline: Automating Push to Production for Upholstery
+Meeting Objective: Discuss First Pass Yield (FPY) for West Elm and Pottery Barn Main upholstery to determine if automation is feasible.
+a. Goal: Achieve 90% FPY to enable automation for both brands. b. Benefit: Reduce manual QC and overhead for a large volume of SKUs.
+West Elm Upholstery Issues:
+a. Current FPY: 60-80%. b. Major issue: Incorrect bed rotation in renders. Requires manual fix by modeling team using a script. c. Solution: Compile list of all beds, run script to correct rotations, conduct final render test. d. Minor issue: Some pillows render with draft textures. Open ticket with Jing Jing to resolve. e. Low priority issue: Aliasing present but acceptable for automation goal.
+Pottery Barn Main Upholstery Issues:
+a. Current FPY: 96% (after resolving wrinkle update issue). b. Issue: Wrinkle update applied prematurely, causing geometry errors in renders. c. Solution: Implemented a fix and re-rendered affected items. d. Issue: Similar bed rotation problems as West Elm, fixable via manual correction. e. Issue: Outdated burnishing process causing issues, mainly in SKU gap work orders.
+Automation Timeline and Roadblocks:
+a. Target: Automate upholstery push to production for West Elm and Pottery Barn Main by Q1. b. Contingent on: Resolving open engineering tickets and further testing. c. Roadblock 1: Major rendering workflow update for case goods compatibility may impact upholstery layers (legs, nail heads, etc.). d. Solution: Awaiting completion of update by Jing Jing, followed by testing. ETA needed.
+Additional Engineering Issues and Ticket Status:
+a. Roadblock 2: Request for a testing tool to enable texture checks and workflow adjustments before SKU issuance. b. Purpose: To preemptively address issues like aliasing and blowouts seen by Louise and another individual. c. Ticket status: Open, assigned to Brian and Jonathan. d. Roadblock 3: Some SKUs stuck in component creation despite assets and textures being ready. e. Solution: Gather examples to submit ticket to Jing Jing. Jonathan to provide. f. Roadblock 4: SKU mapping issue. Needs attention from Fee to link SKUs to WSI database for automation. g. Ticket status: No dedicated ticket yet, related to Fee’s WCM auto-upload project.
+Case Goods Specific Issues:
+a. Initial Test: West Elm dining set (simple assets) showed 95-98% FPY. b. Issue: Feedback indicated assets were rendering too dark. c. Ticket status: Open ticket with Jing Jing to enable brightness adjustments similar to upholstery (affects both case goods and upholstery). d. Issue: Data inconsistencies causing problems. e. Solution: New Oxygen system being implemented to gradually improve data quality. Cleanup efforts ongoing. f. Next steps: Extensive case goods testing to be done with spring work orders after Jing Jing's brightness adjustment ticket is resolved.
+Next Steps and Meeting Summary:
+a. Action: All participants to send relevant tickets to an individual for organization. b. Action: An individual to work with Casey to prioritize engineering tickets, specifically Jing Jing’s and Fee's. c. Priority 1: Case goods rendering adjustment (affects upholstery as well). Bed rotation issue is less urgent as the modeling team is available. d. Priority 2: Tool for texture checks. Timeline unpredictable. e. Follow up: Meeting next Wednesday to review ticket prioritization and status of bed rotation fixes. f. Goal: Determine Q1 automation feasibility based on engineering resource allocation and ticket resolution progress. g. Additional Notes: Work on Pottery Barn Kids and Teen anticipated to be smoother due to prior AR efforts and data cleanup.
+
+
+
+
+
+
+
+Summary: 📝 We are aiming for a 90th percentile First Pass Yield at minimum for West Elm and PB Main upholstery to automate push to production. 💡 The biggest issues preventing automation are bed rotation and data ingestion errors. 🌟 The key to moving forward with automation is prioritizing the engineering tickets with Jing Jing and Fee.
+Action Items:
+침 Get a full list of all West Elm beds and run the script to rotate them.
+🛏️ Do another bed rendering test for West Elm after rotations are complete.
+🎫 Send open ticket for draft pillow textures to the meeting organizer.
+🎫 Gather a list of Pottery Barn Main beds and send to modeling for rotation correction.
+🎫 Get ETA for Jing Jing's ticket for rendering workflow updates to accommodate case goods.
+🎫 Get ETA for the beds rotation completion.
+🎫 Send all relevant tickets to the meeting organizer.
+📅 Schedule follow-up meeting for next Wednesday to discuss ticket prioritization.
+👔 Work with Casey to prioritize engineering tickets, particularly Jing Jing's and Fee's.
+🐛 Gather examples of SKUs stuck in component creation and open a ticket with Jing Jing.
+🎫 Check with Fee about SKU mapping ticket status and its connection to the WCM auto-upload project.
+🪑 Do more extensive testing with spring case good work orders once Jing Jing completes the brightness adjustment.
+🛋️ Do more extensive testing with spring upholstery work orders.
+❓ Determine if Monica or Ronaldo will handle Pottery Barn Main bed rotations.
+✅ Verify if the data ingestion issue is the same for Render Tech and ensembles.
+🧪 Conduct further testing on current work orders to see if data ingestion issues persist.
+🔄 Provide collected examples of data ingestion errors to the meeting organizer.
+🎫 Get the open ticket from Jonathan regarding brightness levels for case goods.
+🎫 Send tickets for errors found while uploading work orders into Oxygen to Fee.
+🛋️ Test case good work orders that have a wide variety of asset types.
+📑 Confirm with engineering if customer-approved assets in the Assets Library are automatically going into rendering.
+📑 Confirm if the same AR workflow applies to ensembles as it does to individual assets.
+🔎 Investigate if the texture check tool can be created for upholstery and case goods.
+❓ Determine how long it will take to create the texture check tool.
+❓ Ask Casey about the engineering team's Q4 capacity and resource allocation.
+🐛 Investigate why some Pottery Barn Main upholstery assets are not rendering despite data ingestion.
+📝 Determine if the data ingestion issue is a work order problem.
+🔎 Investigate why there is a delay in rendering for other deliverable types.
+🗃️ Continue cleaning up data as edits are made to existing work orders.
+🗃️ Continue cleaning up data when re-uploading work orders after updates.
+🐛 Be aware of potential data conflicts when rendering new colorways on old assets with older pass index setups.
+🗣️ Communicate any issues with new work orders to the team.
+🤔 Consider the impact of rendering new colorways on old assets with older pass index setups.
+🤔 Consider the potential data conflicts that may arise from these rendering processes.
+🤔 Think about how to address these potential data conflicts.
+🤔 Consider the implications of the new Oxygen system for data cleanup.
+🤔 Consider the long-term implications of using the Oxygen system for data management.
+🤔 Think about the resources and time needed for data cleanup in the Oxygen system.
+🤔 Consider the impact of Brian and an individual's limited bandwidth on data cleanup efforts.
+🗓️ Establish a timeline for data cleanup in the Oxygen system.
+🤔 Evaluate the effectiveness of cleaning data as edits are made.
+♻️ Develop a process for ensuring consistent data cleanup when re-uploading work orders.
+🚀 Determine if a Q1 push to production date is feasible for all upholstery.
+🚀 Plan the automation rollout for each brand after West Elm and Pottery Barn Main upholstery are automated.
+🚀 Determine which brand to focus on after West Elm and Pottery Barn Main upholstery.
+🚀 Consider prioritizing brands with existing AR work and data cleanup, such as Pottery Barn Kids and Teen.
+🚀 Evaluate the feasibility of automating Pottery Barn Kids and Pottery Barn Teen in the spring.
+🚀 Develop a plan for automating the remaining brands, considering factors such as work order availability and potential issues.
+📑 Gather notes from the meeting and send them to Casey to facilitate engineering resource allocation.
+📅 Determine when Casey will provide feedback on engineering resource allocation.
+
+
+
+
+
+🪑 The primary goal of this meeting is to analyze the First Pass Yield (FPY) percentages for West Elm and Pottery Barn Main upholstery to determine if automatic push to production can be implemented. The target FPY for both brands is at least 90%, which would enable automation and subsequently minimize manual quality control efforts and overhead for numerous SKUs.
+🛏️ The biggest hurdle for West Elm upholstery is the high volume of beds that have incorrect rotations in the renders. The current FPY for West Elm upholstery fluctuates between 60% and 80%. To address this, the modeling team will use a script to correct the bed rotations. A complete list of all West Elm beds needs to be compiled and provided to the modeling team. Once the script has been run, another rendering test should be conducted to confirm the accuracy of the rotations.
+🛋️ Pottery Barn Main is experiencing similar bed rotation issues as West Elm, and the same solution of running a script to fix the rotations will be used. The team will gather a list of Pottery Barn Main beds to provide to the modeling team. Aside from the bed rotations, Pottery Barn Main is currently achieving a 96% FPY for upholstery. This high percentage is a result of addressing the wrinkle update issue that caused geometry errors in renders.
+⚙️ There are several key engineering tickets that need to be resolved before automation can be implemented. The most significant of these involves adjustments to the rendering workflow to ensure compatibility with case goods. This update, being handled by Jing Jing, may impact upholstery layers such as legs and nail heads. Obtaining an ETA for the completion of this ticket is crucial. Additionally, the team needs a tool that allows for texture checks and workflow adjustments to be made before SKUs are issued. This tool will help prevent issues like aliasing and blowouts that have been observed. Jonathan and Brian are working on this, and their progress needs to be monitored.
+🗃️ Data ingestion errors are also creating a barrier to automation. There are instances where SKUs get stuck in the component creation phase, even though the assets and textures are ready. Jonathan is gathering examples of this to submit a ticket to Jing Jing. Another issue is the mapping of SKUs, which needs to be addressed by Fee. He will link the SKUs to the WSI database to facilitate automation. Currently, there is no dedicated ticket for this, as it is connected to Fee's WCM auto-upload project.
+🗓️ The aim is to have automated push to production ready for West Elm and Pottery Barn Main upholstery by Q1. To achieve this, all relevant tickets need to be compiled and sent to a designated individual for organization. Then, Casey will be consulted to prioritize the tickets with the engineering team, particularly focusing on those assigned to Jing Jing and Fee. A follow-up meeting is scheduled for next Wednesday to review the prioritization and progress of these tickets.
+🚀 Following the automation of West Elm and Pottery Barn Main upholstery, the next steps would be to plan the rollout for other brands. It's anticipated that Pottery Barn Kids and Pottery Barn Teen will require less effort due to the extensive AR work and data cleanup that has already been done on those brands. The team will determine the feasibility of automating these brands in the spring.
+
+
+
+
+
+We're aiming to hit a 90th percentile first pass yield at minimum for both West Elm and Pottery Barn Main upholstery so we can automate the push to production process. Automating this process would significantly reduce overhead, as it currently requires a lot of manual quality control for a huge amount of SKUs.
+Right now, the first pass yield for West Elm upholstery is between 60% and 80%. A lot of the issues we're seeing are due to bed rotations being wrong in the renders. To fix this, we're going to get a full list of all the beds to the modeling team so they can run a script to rotate them. They already have a script that can fix everything, so once that's done we should be good to go. We should probably run one more bed test afterward just to confirm everything is fixed. The other issue we're seeing with West Elm is that a lot of pillows are coming out with draft textures. We have a ticket open with Jing Jing to fix this. It's possible that some aliasing issues will remain, but those are one-offs and we'll take the aliasing hit for the last 10%.
+For Pottery Barn Main upholstery, we're seeing a 96% approval rate. This is after fixing a widespread issue with a recent wrinkle update. The wrinkle update was applied before we were able to properly test it, which caused some weird geometry in the renders. We were able to correct the issue for how we render the wrinkles and reissue renders for everything that was affected. The wrinkle update will be applied to all brands starting in the spring, but everything going forward should be fine. We are seeing the same bed rotation issue with Pottery Barn Main as we are with West Elm, so we'll need to pull a list of all beds and have the modeling team run the script on those as well.
+There are several engineering tasks that need to be addressed before we can turn on automated push to production. The biggest one involves adjusting the rendering workflow to work with case goods, which may affect certain layers on upholstered assets like legs and nail heads. Jing Jing is working on this and has a ticket open, but it's important that we get an ETA for when this will be completed. We also need a testing apparatus that will allow us to perform texture checks and workflow tests. This would allow us to catch any issues with the renders before they're pushed to production. Jonathan and Brian have tickets open for this already, but it's another thing that we'll need to prioritize.
+We're also running into a lot of data ingestion issues. We have SKUs that are getting stuck in component creation even though all the assets and textures are ready. Jonathan is going to gather some examples of this happening and submit a ticket to Jing Jing. The other data issue we're facing is mapping SKUs. We need to connect the SKUs to the WSI database to automate the push to production process. Fee is working on this, but he needs to create a ticket for it.
+Our goal is to have automated push to production for both West Elm and Pottery Barn Main upholstery ready by Q1. To accomplish this, we need to compile all of the relevant tickets and send them to someone to organize. From there, we can have Casey prioritize them with the engineering team. The case good rendering ticket and the texture check tool ticket should be the top priorities, since the bed rotation issue should be fairly quick to resolve. The modeling team should only need 2–3 days to run the script and make sure everything worked correctly. Once all of these tickets are resolved, we'll need to do further testing with spring case goods and upholstery work orders. After West Elm and Pottery Barn Main are automated, we can start planning the rollout for other brands, starting with Pottery Barn Kids and Pottery Barn Teen. Hopefully automating those brands will be relatively straightforward, since they're already pretty clean thanks to the AR work we've been doing.
+
+
+
+
+
+
+
+
+
+I know case have a lot more issues, but we kind of know that you're doing testing for West Elm and PB Main for upholstery and wanted to go over where we're at with the first pass yield um like percentage wise per brand, what if we need to do further testing and I think that was it. Yeah. And we probably need to do the same test on all the other brands, but if we can turn on Westm and Py Main to be automated, pushed apart for upholstery. That's just it's a lot of SKS that gets the overhead off of all of us. So, that one's kind of the big push. Um I don't know if you want to start with West Elm or Maine first.
+
+West.
+
+Okay. Like what the current issues and what the current first pass yield percentage is right now.
+
+So, usually the percentage around 60 to 80% on all four quarters.
+
+Okay.
+
+Um the biggest issue are beds. A lot of beds have the wrong rotation.
+
+So then we have to manually go in there, give it to modeling, and they'll fix it. They have a script so they could fix everything. So if you want, we could check all beds and then we could just give it all to Tamus and he'll fix it.
+
+Okay. Are there issues outside of beds?
+
+Uh there's some a usually come back other than that,
+
+but are those more like oneoffs? It's really not a lot. Okay. So that's a smaller I think we're not I don't think we can get to 100%. Right.
+
+So, we'll take the aliasing hit as the last 10%. That's just not going to be able to get done. We're trying to hit in the 90th percentile at minimum.
+
+So, if we think the beds are the only thing that needs to get fixed for West at least,
+
+um yeah, we should get the full list of all beds and just do run the script and rotate those now
+
+and then probably do another one last bed test.
+
+Like we could probably make like our own test work order if we needed to just to confirm all the test.
+
+Yeah.
+
+And the last thing I would say is um a lot of the pillows are coming out as draft textures.
+
+So I have talked to Jing Jing about it and she said she fixed it but there are still some that come out as um draft textures.
+
+Um are those like cushions or they pillows on top of the cushions?
+
+Uh just the pillows. The cushions are fine. The pillows have a passingness of three.
+
+So usually that doesn't swap for and have to figure out if it's a node or if it's like the script. So,
+
+okay. Is there an open ticket for any of these for changing?
+
+Uh, yes. Do you want me to send it to you?
+
+Send it to me. Add it to these. Send it out to
+
+Okay. Other than I That's pretty good. If is only rotation, it sounds like we'll be able to turn on West Elm.
+
+Okay. Anything else for West Street?
+
+Okay. And then the big one's PV main that one if we can get out of that's a lot of SKs that we can just get out of um doing QC and just like having to do everything manual. Um Jonathan I think you've been working on main probably Jonathan and Aubrey like what are the major issues for PB main upholstery right now?
+
+So the major issue that we've been having for the past few months were issues with the wrinkle update. It was uh updated and kind of applied before we were able to test it properly and a bunch of things got auto rendered that had weird uh geo stuff happening in the renders. We found the issue. We corrected the issue for how we render it and I've reissued renders for all of the things that I could surmise were having it. So that issue should be solved. That was causing most of the problems. Even with that though, we were seeing what I have is about 96% approval through the first round.
+
+Um I think we would obviously be higher without those wrinkle issues and then uh also just for the skew gap work order there was a lot of burnishing issues because we haven't updated how burnishing works yet and just like West Elm we were having issues with the beds being rotated oddly on some work orders but uh that can largely be fixed uh the same way or we just fix them through like whenever we get the work orders and find them.
+
+Um we probably just need to do one adjustment then for PB main. Is there anything like for new beds moving forward for both Westm and Maine? Is there anything different that Model A needs to do to make sure they're rotated properly?
+
+It's the scene. They have old seams all the
+
+Okay. And then for the wrinkle update, so the wrinkles are getting added to all the brands started in spring. Um, moving forward for new Omans. Um, cuz right now you probably have a very small percentage of which ones are rendering uh for what is it called that have the wrinkle update because we only started in fall for PV main and West. You haven't seen that issue yet because it hasn't started yet. Is there anything there that we need to meet with modeling to kind of confirm if there's any changes that need to be made or is just like further testing on our side of how that can work moving forward because literally everything will have that wrinkle update except for old assets moving forward.
+
+Yeah. No, it was a it was something that had to do with how the blend file was imported when we put it through render tech or when it was issued to render tech. That's been So everything going forward should be fine. It's just anything that really got rendered between I think May and like June.
+
+Mhm.
+
+Anything that was rendered or created through render tech during that time that had the wrinkle update probably needs to be checked or just rerendered.
+
+Okay. And 96 percentile for main It sounds like both brands cuz I think what Aubrey mentioned because you did all the fixes on Westm, you've been spending almost a year I think doing online testing for Westm. It just applied to PB Main.
+
+So majority so they have a really high like first pass yield. I mean it sounds as if it sounds as if for both brands if the beds are fixed
+
+we can turn on. Am I hearing that right?
+
+Which I wasn't expecting. I thought we needed another work order to test.
+
+Well there is One caveat to turning it on. Um, in order to get case goods and other things, other asset types running through render type, we're going to be making some pretty, uh, substantial changes to the render workflow, uh, which might affect certain layers on upholstered assets.
+
+When it might like legs, nail heads, things like that.
+
+When does that update go through?
+
+It hasn't gone through. yet. We're still we have a ticket for Jing Jing to make those updates so that we can start testing it. Uh she's still working on that and as soon as it's ready, we'll test and make sure, but it could I anticipate it possibly causing some problems for those layers. So, I would still hesitate turning on auto push to prod for now, but I would say probably by at least by the end of the quarter, we should be able to.
+
+Okay. So, we're thinking In Q1, we could probably start automating push to quad.
+
+I think so. That's what I'm anticipating right now.
+
+Okay.
+
+And this is this is because um the trying to get this to work for case goods. There are some adjustments.
+
+Yeah. Adjustments to the rendering needs to be done for case goods that might affect upholstery.
+
+Okay.
+
+For um the layers for nail heads like finish. I thought it was just nail heads. I be like, "Oh, let's not push a broad nail head. months, but legs are on everything
+
+um that Jingi needs to make. So, we need to get the open ticket from Jonathan for that. That's the one that we need ETA for that and we need an ETA for the beds. If all of that can be done in Q1 or Q4,
+
+then we're looking at a Q1 push to prodate like automatic push prod.
+
+There is one other thing that I think would really ensure that we're hitting above that 95%. And uh we have open tickets for this as well, but it's a kind of testing apparatus so that we can do things like texture checks, workflow uh tests whenever we change workflows. Um I think that's a pretty important thing to have before we uh start the push to prod only because one of the reasons why we getting such a high yield in our first round is because we're able to make like adjustments and set parameters through texture checks before things are pushed. Right now, we're actually seeing things being pushed to uh auto issue before we're able to set those parameters,
+
+which is probably contributing to why like Louise is seeing some aliasing and I'm seeing some some blowouts and some aliasing as well. So, that would be probably the other thing that I would want to see done during Q4 before we start the auto push to prod.
+
+Okay. And then we have these tickets too. One of them's complete, but he needs to figure out the skew mapping is issue. We don't get SKS for everything when universal rendering is going. So, he has to connect the SKS to um WSI like database to be able to map those SKs to automate the push to prod process. It just kind of flows through as a skew is available, the render is available, it pushes to prod. There's no open ticket yet for that fee. I think it's connected to his other project that he's working on for WCM auto upload.
+
+Okay.
+
+So, he's been thinking about it, but he needs to kind of write down what that epic looks like or story. It's got one, two, sounds like it's like four tickets needs to get completed.
+
+Yeah. There's also a Don't mean to add on but uh it's not related to the exact first round yield uh because the way we're calculating that is just what gets checked. But there's also especially with PBM a large percentage of things that just don't get rendered right now because the data gets ingested. I think maybe it's just a work order problem or something like that. I'm not sure. But a lot of things just don't get issued because they're not customer approved. when the data is ingested. It's kind of a separate issue, but it does hold back renders from being created.
+
+I think that's the same issue for render tech.
+
+It's because we receive the work orders before all the models are done.
+
+So, we upload those right away because it affects rendering and it should pick up like it stays in component creation, but it's supposed to automatically go into rendering right after It is in in work order automation it says like in assets library it says it's customer approved
+
+if we're saying that because there were instances where we noticed that it was approved textures ready it's not rendering.
+
+So those are the instances that we need to check if that is working or not. If we're saying like that's a blocker then that that's I think I don't know because it's not render tech specifically. Um that's jing jing
+
+because it should automate through the same as because it's the same AR workflow
+
+to so it should work the same way for an ensemble.
+
+Do you have examples of it Jonathan at all for that or you think that I don't know if we need to do further testing on any other current work orders to see if that's still happening.
+
+Um well I I don't have any collected examples. I know it's still happening because it just happened last week but um I can collect that and try and send something to do for you.
+
+Yeah, because we would need her to do that. We've had the same issues across the other deliverable types,
+
+right?
+
+There's a delay.
+
+All right. So then that's it. Anything else for upholstery?
+
+Encased goods.
+
+I don't know. Uh West Py made first. matter or is it all the same?
+
+It doesn't really matter. It's all the same. We've been doing it. We haven't even really
+
+the only one I have tested a West work order uh case good work order.
+
+It was a dining set and I'd say the the first pass yield was really good on it. It was like like 95 or 98%.
+
+Um but it was all very simple assets. It was mostly like case good chairs that can't run through. Um and the only feedback we got was the too dark
+
+which Jonathan and I are trying to get Jing Jing. That's the changes that are that may end up affecting upholstery is trying to get us so we can adjust the lightness levels like the brightness of a case good asset uh in the same method that we kind of do upholstery.
+
+Um but aside from that, the other big issue is data issues, but those are starting to hopefully slowly get resolved with the the new oxygen system.
+
+It's working.
+
+It's it's pretty intense. Yeah. And I think it's it's going through
+
+it's going to be a lot of growing pains until that's all sorted out. And um
+
+Brian and I did want to go through and and like help the cleanup efforts and try to hopefully get some old data and like blend files aligned. We just haven't uh really had the bandwidth to do it.
+
+We've been cleaning it up as we get edits,
+
+which is great. That's good.
+
+But it's not we're definitely not hitting up everything. It's just a small amount of stuff to clean up or when
+
+there's an update that needs to be done on any of the current work orders when you have to re-upload again. We're also again cleaning up any of that data. So, it's fully working. It's just it's an overhaul to make the updates. Yep.
+
+But moving forward for new work orders, those should be clean.
+
+Yes, that's the that's the hope. Um, and if you guys start notice anything that's not working out, you know, definitely let us know.
+
+We've been putting tickets in for fee if we notice it's just not going through. Like one issue we've been having is as we upload the work orders into Oxygen, we get one set of report of errors.
+
+We upload it again, we fix the errors, upload it again, a whole other set comes out of this of a different old one.
+
+Gotcha.
+
+So that's one thing we're trying to catch to get those examples to feed. So we're not getting everything in the first.
+
+Okay. Yeah, that's important.
+
+Okay. But yeah, if if that
+
+if that all gets sorted, you know, if we get the data up and it's there is going to be a little bit of confliction whenever we render a new color way on an old asset that might have an older um like pass index setup, but the longer we go, the these older things should get fixed. I don't know how soon it'll get to that 95%. But um
+
+so it sounds like Jing Jing's ticket first. First step is to do that. Yep. Get some case good work orders in to start testing those. But we need to give you case good work orders that have a wide variety of asset types.
+
+Yeah.
+
+Which
+
+we need Jing ETA because we have spring coming in. So we're going to have a lot of more case. They're not very big.
+
+Okay.
+
+But their case good work orders in general will come in across all the brands. So cuz if we wait we have to wait till going season cuz we just don't get those work orders often.
+
+Yeah.
+
+Um like upholstery is just ongoing.
+
+Case goods is not.
+
+Y
+
+um
+
+so if we can get ETA from like Jing
+
+probably. It sounds like a lot of the open tickets are on engineering to confirm when those can be done
+
+for us to and we'll need to do further testing for case goods but
+
+so there's no ETA yet for that when we think we can switch over. We have to make the changes first for rendering and then Okay.
+
+Is there anything else?
+
+This was better than I thought. I thought it was going to be way worse for some reason. I don't know why. Like at least for that we were going to say no. Q1 seems like a doable turn on. That's a lot of skews that we could focus on case goods.
+
+Y
+
+and then you probably want to plan each brand after that, right? So after we turn on Maine and Westm for upholstery,
+
+we work on the next what snow home PB kids and work down. online, right? Okay.
+
+Um, which we'll have work orders again summer will come up.
+
+Yeah. And I'm hoping that like PBK, PBT won't be a terrible stretch considering we've been doing so much work on them for AR. I have been cleaning up lots and lots of files as they go, making sure they're up to standards, and the data has been getting updated. So, hopefully that'll be a breeze once we get there.
+
+Yeah. It'll probably be cleaner for spring. Mhm. Yeah.
+
+Okay. Okay. All right. I guess to recap so far. All right. So, starting with West Hol Street, um most of the issues we're seeing are that beds have the wrong rotation. Um they're going to get the full list of beds. That's not even fixed and then to modeling. Um they have a script that can fix all of them and then we can do one more like rendering test for all the beds afterwards. Um uh we're seeing that pillows are coming out draft. textures changing fix but you're still seeing some um you have a ticket
+
+right um and basically we're trying to aim I guess at least focus on 90% at least everything else including the aliasing issue seems like that's kind of part of the last like 10%
+
+that one if we don't get to we need to let that one go probably for now
+
+and those seem like oneoff
+
+all right and if P mainry um Um, we were seeing some weird um geo issues with the wrinkle updates, but that uh seems to have been um resolved for now. Um wrinkles will be added to all brands starting the spring for all new Omans, but we're not anticipating any new issues due to those wrinkle updates moving forward. Um at this time, we're seeing 96% for pasting in holster. Um um and then like West for the beds, uh we'll also u We also grab a list of the PDA beds, right?
+
+Um, also send us some fix. Um, and the list of all the beds. Well,
+
+it has bed and
+
+so for across West Elm and PVA, they could just literally pull all the for the beds
+
+and run the script on all of those.
+
+Yeah, that sounds like that's um Lis and Jonathan to work to pull us first for them. Okay. Uh right. And then um and then overall there are some adjustments that need to be made uh for to to plan for case goods rendering. Um there is a ticket that we need help with. Um and the hope is that once those suggestions are good that we could um aims to automate push history at least in Q1. Um Um, what else? Um, oh, we're still seeing some SKs that are getting stuck in component creation even though assets and textures are ready. Um, that one, uh, there's a ticket for that for ging already or we still
+
+we need to open a ticket for that one.
+
+Still gathering examples for that. Okay.
+
+Um, and then Oh, sorry. I think this one I kind of missed. Um, Jonathan, you had mentioned something about I think doing like or adjusting I guess the workflow to do texture checks before a skew is actually um ready for issue.
+
+Yeah.
+
+Yeah. We want to be able to do uh texture checks and set parameters.
+
+Um before things are issued.
+
+Okay.
+
+Yeah.
+
+Okay.
+
+Um All right. And is that that's that's something that um you'll be working on or is that something that are changing?
+
+We need a they sounds like they need a tool in order to do that. Okay.
+
+So it's an further requests for changing.
+
+Okay. So, is there any requests for
+
+Yeah, there's there's already some tickets in. Both me and Brian are working on this. It's just part of the larger uh testing workflow.
+
+Okay, cool. You don't mind sending those um over to me, Jonathan?
+
+Yeah, no problem.
+
+Thank you. Right.
+
+And then skew mapping
+
+skew mapping on fees end. Um yeah, I'll grab the
+
+there isn't he doesn't have its own ticket for this specifically, but it's really to something.
+
+He has a question mark.
+
+I saw a of how to do it. So, I don't know. He's been It's something we've talked to briefly that he knows he needs to work on that.
+
+Okay. I can check in with that then,
+
+right? Um Okay. And then separately, uh case goods on PD main. Uh so, Taylor did do a a test on some dining assets. It was a very high first pass yield, but um
+
+simplistic assets.
+
+Simple. Yeah.
+
+Yeah. Like two textures. with Max,
+
+right? And then um the only like kind of feedback you got was that um there was something that was too dark, right? Um and then this one is also working with Jing to it's fixed, right?
+
+Or
+
+Yes, that's the ticket Jonathan has opened, right, Jonathan?
+
+Okay,
+
+that same ticket is going to affect case goods and street.
+
+Okay. All right. Um and then data issues like it sounds like I mean we're working towards um a day with
+
+that one's already in place. It's a longterm
+
+longterm thing to clean up the data.
+
+Yeah. So I guess we know that the the validation is in place working. Yeah.
+
+Um so I guess for case good specifically once um that yeah that that ticket um working on it is um is actually completed then then we can do more extensive testing with the spring uh case goods work orders
+
+and probably the spring upholstery.
+
+Yeah, cuz all that come in.
+
+Okay. Okay. Everything. And then the later goal is then to figure out the other man.
+
+Yeah, that's after Q1.
+
+Q1 sounds like the end goal for upholstery for West Pain to turn on.
+
+Okay.
+
+I think all the follow-ups are with engineering.
+
+Yep.
+
+Uh so we need to know I don't know if we want to do a separate meeting for that because it sounds like on the content side we're ready everything is in.
+
+So we just need to do further finish up the testing and then say turn on.
+
+Yeah
+
+it's a lot of engineering.
+
+It's a lot of engineering and then if
+
+so I think it's if you can gather the notes between the two of you and ask because engineering resourcing I'm not allowed to do so and
+
+like we can't do so and they're how stocked up are they for Q4?
+
+Yeah. We were just told to like if there's anything that we want to prioritize to just bring it up with KC once we have all those tickets.
+
+I think it's that case good ticket.
+
+Yeah.
+
+If the case good one is the one that can get prioritized the beds is on production
+
+so that we can prioritize because that doesn't seem like it's a long pull to do that.
+
+If the case goods one is fixed
+
+is the major one.
+
+The only one I can't predict is probably the one Jonathan needs to be able to do the texture check. That one I don't know how long that will take to do.
+
+So that that would be the priority two tickets.
+
+Besides fee technically they're all one badged group.
+
+Cannot turn on.
+
+Yeah. Like I mean we need all this. We need all of these tech.
+
+I think that's where we work with Brenda. Ask her for engineering resourcing
+
+because it needs fee and it needs it needs mainly jing.
+
+Yeah.
+
+If not jing then she can ask to hear if there's someone else. that can help assist with it or else it's going to keep growing into um yeah everyone just send me all all the tickets that are related to this first. Uh yeah, yeah, we re we organize them and then um yeah, I mean we were just told to yeah check with Casey, ask him to prioritize and then uh he's the one who then is I guess supposed to then figure out what how to priorize with engineering team with that.
+
+Yeah. If you can let us know when he can get back to us in terms of when and
+
+because that tells us what work orders we'll have ready and lined up.
+
+We wait too long, spring's going to go, it's going to go too far about.
+
+Then we'd have to wait till summer.
+
+Yeah.
+
+All right. Uh do you want you want to do a following meeting next week? And then by then by then we'll hopefully have a sense of like like the prioritization of these tickets. Um and then the I guess the beds rotation's good. Does that go pretty quickly?
+
+So we have to check everything
+
+through RVs
+
+just like one image. Well just a couple three four images but um we just check one make sure everything's lined up if it's lined up and it's fine.
+
+That's fine. I give it to him. Usually it takes like two to three days for him to run it. Make sure everything ran.
+
+Okay.
+
+And then we just double check again.
+
+And he just runs a script.
+
+Yeah.
+
+Okay. Yeah. Cuz then that won't get in the way of cuz they modeling is back.
+
+Is it for for main? Um because who does that go to? Is that also
+
+is that Ronaldo or Monica that would do it for me?
+
+That's Jonathan. Do you know? for PB mains. Okay.
+
+All right. Okay. So, we can aim for maybe we'll try to schedule a followup next Wednesday hopefully depending on everyone's schedule. Um and then we can aim to like Yeah. Um by then to Yeah. Hopefully I will get a sense of prioritization for all those tickets and then that that engineering um and then we can see if we can finish the yet the bed rotation um fixes by then for West Ping. Um, yeah.
+
+Yeah. By next Wednesday, if we can know like what the plan's going to be, what is everyone working on? So,
+
+yeah,
+
+at least for this quarter or next quarter if it needs to get pushed out.
+
+Yeah.
+
+Yeah.
+
+Okay.
+
+Okay.
+
+All right. Okay. I can I can start on meeting then. I'll see your schedule is I'll find I'll find something. Uh, okay. Besides that, yeah. Uh, just send me all all the tickets. Um, and then yeah, I'll I'll talk to Casey.
+
+If you can send off the notes and see the
+
+art. Okay.
+
+Thanks everyone.
+
+Thank you. I think that's

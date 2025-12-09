@@ -1,0 +1,2 @@
+Title: New Laptop Setup StrategyCreated: 2025-04-18 9:33:59 PMModified: 2025-04-18 9:33:59 PM--------------------------------------------------New Laptop Setup Strategy
+Planning clean install approach for new machine, evaluating which legacy applications are necessary vs starting fresh. **Date:** 2025-02-04 **Priority:** Medium #technology #software #setup 

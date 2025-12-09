@@ -1,0 +1,142 @@
+Title: 4-6-25Created: 2025-04-06 2:43:38 PMModified: 2025-04-08 1:27:01 PM--------------------------------------------------4-6-25
+
+
+
+
+
+Today is Sun, Apr 06
+
+🏖 The Weather Will Be
+🌤The weather is currently: 54.158°F
+🔥High: 59.954°F
+❄️Low:  52.808°F
+
+📅 Today's Calendar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+📅 Calendar
+📝 Todo
+🧠 AI Summary Notes
+🏃‍♀️ Health
+📝 Transcript
+🎙️ Voice Note 
+📸 Photos 
+💡State Story Strategy
+☀️Weather
+🌱 Today
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+
+# Key WCAG 2.1 Level AA HTML and ARIA Elements for Accessibility
+
+Here are the 10 most important HTML elements and attributes for meeting WCAG 2.1 Level AA standards:
+
+1. **Semantic HTML5 Elements**
+   - Elements like `<header>`, `<nav>`, `<main>`, `<article>`, and `<footer>` establish the page structure
+   - Example: `<main>` identifies the primary content of the page
+
+2. **Alternative Text**
+   - The `alt` attribute provides descriptions for images
+   - Example: `<img src="chart.png" alt="Bar chart showing sales growth by quarter">`
+
+3. **ARIA Landmarks**
+   - Role attributes identify page regions for screen readers
+   - Example: `<div role="navigation" aria-label="Main Menu">`
+
+4. **Form Labels**
+   - The `<label>` element connects form fields with their descriptions
+   - Example: `<label for="email">Email Address:</label><input id="email" type="email">`
+
+5. **Skip Navigation Links**
+   - Links that allow keyboard users to bypass navigation menus
+   - Example: `<a href="#main-content" class="skip-link">Skip to main content</a>`
+
+6. **Focus Management**
+   - The `tabindex` attribute controls keyboard navigation order
+   - Example: `<button tabindex="0">Submit</button>`
+
+7. **Heading Structure**
+   - Proper heading hierarchy with `<h1>` through `<h6>` 
+   - Example: `<h1>Page Title</h1>` followed by `<h2>Section Title</h2>`
+
+8. **ARIA States and Properties**
+   - Attributes that describe element states to assistive technologies
+   - Example: `<button aria-expanded="false" aria-controls="submenu">`
+
+9. **Color Contrast**
+   - Ensuring text has sufficient contrast (CSS related)
+   - Example: Using dark text on light backgrounds or vice versa
+
+10. **Language Attributes**
+    - The `lang` attribute identifies the language of content
+    - Example: `<html lang="en">` or `<span lang="es">Hola</span>`
+
+Would you like me to expand on any specific element with more detailed code examples? 
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+￼
+￼
+
+
+
+￼
+￼
+￼
+￼
+￼

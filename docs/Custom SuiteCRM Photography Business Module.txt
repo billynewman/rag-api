@@ -1,0 +1,1491 @@
+Title: Custom SuiteCRM Photography Business ModuleCreated: 2025-11-23 12:12:35 AMModified: 2025-11-23 12:13:12 AM--------------------------------------------------Custom SuiteCRM Photography Business Module
+Project Plan for William Newman | wphoto.co
+
+Executive Overview
+This project delivers a photography-focused CRM module for SuiteCRM that transforms client management from inquiry through delivery and payment. The system is designed around the natural lifecycle of photography clients and optimized specifically for William Newman's diverse photography business at wphoto.co.
+About William Newman: William is a commercial photographer and storyteller with over a decade of experience creating visual narratives for global brands like Travel Oregon, Airbnb, and Chevrolet, specializing in dramatic landscape photography that captures the essence of natural environments. Based in the Pacific Northwest (Hillsboro, Oregon), William operates under multiple brands:
+billynewmanphoto.com - Main commercial portfolio featuring wedding photography, outdoor landscapes, and stock imagery
+wphoto.co - Innovative photography education and digital storytelling platform
+GoldenHourWedding.com - Wedding and family portrait services
+GoldenHourExperience.com - Oregon outdoor travel guide services
+William's professional background includes roles as a Photographer and Image Style Editor at Airbnb (supervising media teams and coordinating photo sessions), technical project management at companies like William Sonoma and Nike, and web development management. He's also a podcast host (Billy Newman Photo Podcast, Night Sky Podcast), author of several photography books, and scholarship organizer.
+Business Characteristics:
+Diverse photography services: commercial/advertising, landscapes, weddings, portraits, travel/outdoor guides, stock photography
+Major commercial clients: Travel Oregon, Airbnb, Chevrolet, Guaranty RV, and corporate technical projects
+Strong emphasis on outdoor, landscape, and natural light photography
+Digital content creation and multimedia production expertise
+Educational content through podcasts and books
+Multiple payment methods accepted (PayPal, Cash App, Bitcoin Lightning, Apple Pay)
+Timeline: 8 Sprints (16 weeks) Target User: Solo photographer/small studio managing multiple service lines Scale: 20,000+ contacts with room for growth across commercial, wedding, portrait, and stock photo clients
+
+Phase 1: Foundation & Discovery
+Sprint 1-2 (Weeks 1-4)
+Objective: Map William Newman's specific photography business lifecycle and define technical requirements for his multi-faceted operation.
+Photography Business Workflow Mapping for William Newman
+William's Business Model Context: William operates across several photography verticals simultaneously:
+Commercial/Advertising Work (Travel Oregon, corporate brands)
+Wedding & Portrait Photography (Golden Hour Wedding)
+Landscape/Stock Photography (billynewmanphoto.com portfolio)
+Travel Guide Services (Golden Hour Experience - outdoor adventures)
+Educational Content (workshops, podcast, books)
+Corporate Technical Projects (project management for display/media clients)
+Client Journey Stages by Service Type:
+Commercial/Advertising Client Flow:
+Discovery: Brand/agency finds portfolio or referral
+Inquiry: RFP, brief, or project consultation
+Proposal: Creative treatment, usage rights, licensing terms
+Booking: Contract with usage rights, creative brief
+Pre-Production: Location scouting, shot list, talent/permits
+Production Day: Shoot execution with art director
+Post-Production: Editing, retouching, color grading
+Delivery: High-res files with usage terms
+Licensing: Track usage rights, renewals, additional licensing
+Follow-up: Case study, portfolio piece, repeat work
+Wedding/Portrait Client Flow:
+Discovery: Client finds Golden Hour Wedding site or referral
+Inquiry: Initial contact via web form, email, phone
+Consultation: Discuss needs, availability, package options
+Proposal: Package presentation (full-day, elopement, portrait session)
+Booking: Contract signed, deposit received
+Pre-Shoot: Planning, location details, shot list, timeline
+Shoot Day: Session execution
+Post-Production: Culling, editing, retouching
+Delivery: Gallery delivery via web platform
+Payment: Final payment collection
+Follow-up: Reviews, referrals, anniversary reminders
+Stock Photography/Licensing Flow:
+Content Creation: Ongoing portfolio building
+Library Management: Keywording, categorization, IPTC metadata
+Inquiry: Client requests specific images or usage
+Licensing: Rights negotiation (editorial vs. commercial)
+Delivery: File delivery with license terms
+Follow-up: Track usage, enforce licensing
+Travel Guide/Workshop Flow:
+Promotion: Seasonal offerings (Golden Hour Experience)
+Inquiry: Potential participants reach out
+Booking: Workshop or guided experience reservation
+Pre-Event: Logistics, gear lists, weather planning
+Event Day: Guide experience, photograph participants
+Follow-up: Participant photos, testimonials, repeat bookings
+Contact Categories for William's Business:
+Commercial/Corporate:
+Active agency/brand clients
+Past commercial clients
+Creative directors/art buyers
+Production companies
+Corporate project managers (Bose, Samsung, Nike, etc.)
+Wedding/Portrait:
+Hot leads (inquired within 7 days)
+Quoted prospects
+Booked weddings/sessions
+Past wedding clients (anniversary remarketing)
+Engaged couples (long lead time)
+Family portrait clients
+Licensing/Stock:
+Stock photo buyers
+Editorial clients
+Commercial licensors
+Agency representatives
+Travel/Workshop:
+Workshop participants (past and prospective)
+Travel guide clients
+Outdoor enthusiasts
+Industry/Network:
+Referral partners (venues, planners, vendors)
+Fellow photographers
+Podcast guests and collaborators
+Media outlets (for features/interviews)
+Required Data Points by Service Type:
+Core Contact Data:
+Name, email, phone, preferred contact method
+Organization/company (for commercial)
+Referral source tracking
+Client category/service type
+Communication history and preferences
+Social media handles (Instagram especially)
+Commercial Project Data:
+Client/Agency name and contacts
+Project name and creative brief
+Usage rights and licensing terms
+Budget and payment terms
+Delivery specifications (resolution, format, color space)
+Art director/stakeholder contacts
+Production requirements (talent, permits, travel)
+Deadline and milestone dates
+File delivery links and archival
+Wedding/Portrait Data:
+Event date, time, location
+Event type (wedding, engagement, family, etc.)
+Package selected and pricing
+Guest count (for weddings)
+Special requests and shot lists
+Second shooter needed
+Travel requirements
+Gallery link and password
+Print orders
+Licensing Data:
+Image/collection requested
+Usage type (editorial, commercial, web, print, billboard)
+Geographic scope
+Duration of license
+Exclusivity terms
+Previous licensing history
+Workshop/Guide Data:
+Experience type (photo workshop, hiking guide, etc.)
+Date and location
+Participant count
+Skill level
+Special equipment needs
+Weather contingencies
+Sprint Deliverables:
+Complete workflow diagram for all service lines
+Field requirements document by project type
+User interface wireframes
+Database schema design
+Integration requirements (stock libraries, gallery platforms)
+
+Phase 2: Core Module Development
+Sprint 3-4 (Weeks 5-8)
+Objective: Build custom modules for William's diverse photography services with service-specific workflows.
+Module Architecture for Multi-Service Photography Business
+Primary Custom Module: WP Photo Projects This replaces generic "Opportunities" with photography-specific project management.
+Master Fields Structure:
+Project Identification:
+- Project Name (auto-generated or custom)
+- Project Type (dropdown: Commercial/Advertising, Wedding, Portrait, Landscape/Stock, Travel Guide, Workshop, Corporate Technical, Editorial, Other)
+- Status (Inquiry → Quoted → Booked → In Production → Post-Production → Delivered → Paid → Portfolio/Archive)
+- Priority (Hot, High, Medium, Low, Portfolio Piece)
+
+Client/Organization:
+- Primary Contact (link to Contacts)
+- Company/Agency (for commercial)
+- Decision Makers (additional contacts)
+- Creative Director/Art Buyer
+- Referral Source (how they found William)
+- Client Type (New, Repeat, Agency, Direct, Corporate)
+
+Timeline:
+- Inquiry Date
+- Quote/Proposal Due Date
+- Booking Date
+- Production/Shoot Date(s)
+- Delivery Date
+- Payment Due Date
+- License Expiration (for stock/commercial)
+
+Financial:
+- Quote Amount
+- Actual Project Value
+- Deposit Amount & Status
+- Balance Due
+- Expense Budget (travel, permits, talent, etc.)
+- Payment Terms (Net 30, 50% deposit, etc.)
+- Payment Method
+- Invoice Numbers & Links
+- Usage Rights Fee Structure
+
+Project Specifications (Commercial):
+- Creative Brief (text/file attachment)
+- Usage Rights (Web only, Print, Billboard, Duration, Geographic scope, Exclusive/Non-exclusive)
+- Deliverables (quantity, resolution, format, color space)
+- Art Direction Notes
+- Client Examples/Mood Board Links
+- Final Usage Documentation
+
+Logistics:
+- Location(s) - with address and map link
+- Weather Contingencies
+- Travel Required (Y/N + details)
+- Permits Required (Y/N + status)
+- Talent/Model Release Needed
+- Equipment List
+- Second Shooter/Assistant Needed
+- Production Timeline
+
+Delivery & Assets:
+- Gallery URL (for weddings/portraits)
+- File Delivery Link (Dropbox, WeTransfer, etc.)
+- Archive Location
+- Images Delivered (count)
+- Final File Specifications
+- Print Orders (Y/N)
+- Portfolio Use Permission (Y/N)
+
+Brand/Campaign Tracking (Commercial):
+- Campaign Name
+- Brand/Product Featured
+- Usage Examples (where images appeared)
+- Case Study Link
+- Social Media Posts
+- Portfolio Feature (Y/N)
+Service-Specific Quick Views:
+Create filtered dashboard views by project type to surface relevant fields:
+Commercial Dashboard:
+Active pitches and proposals
+Booked commercial shoots
+Usage rights expiring soon
+Outstanding invoices (Net 30 tracking)
+Portfolio-worthy projects
+Repeat brand clients
+Wedding/Portrait Pipeline:
+New wedding inquiries
+Quoted couples (follow-up reminders)
+Booked events by month
+Sessions this week
+Galleries pending delivery
+Outstanding payments
+Anniversary date reminders
+Licensing Management:
+Active licenses by duration
+License renewal opportunities
+Stock photo requests
+Usage tracking by image
+Workshop/Travel Guide Calendar:
+Upcoming experiences
+Participant lists
+Seasonal planning (fall colors, spring wildflowers)
+Equipment prep checklists
+Financial Overview:
+Revenue by service type
+Outstanding invoices (all categories)
+Expected revenue (booked but not completed)
+Year-to-date by category
+Tax preparation data
+Portfolio & Marketing:
+Portfolio-worthy projects
+Client permission for portfolio use
+Social media feature opportunities
+Case study candidates
+Testimonial requests
+Custom Module: Licensing Tracker Separate module for managing stock photo licensing and usage rights:
+Image/Collection Information:
+- Image Title/Collection Name
+- Image ID/File Name
+- Keywords/Tags
+- Subject/Location
+- Creation Date
+
+Licensing Terms:
+- License Type (Royalty-free, Rights-managed, Editorial)
+- Usage (Web, Print, Billboard, Packaging, etc.)
+- Geographic Rights (Local, Regional, National, Worldwide)
+- Duration (1 year, 3 years, perpetual)
+- Exclusivity (Exclusive, Non-exclusive)
+- Industry/Category Restrictions
+
+Client Information:
+- Licensee Name/Organization
+- Project/Campaign Name
+- License Fee
+- Contract Date
+- License Start/End Dates
+- Renewal Status
+
+Usage Monitoring:
+- Approved Usage Examples
+- Usage Verification Dates
+- Violation Reports
+- Renewal Reminders
+Sprint Deliverables:
+Functional WP Photo Projects module with all fields
+Licensing Tracker module
+Service-type filtered views
+Custom dashboards for each business vertical
+Module relationships configured
+Mobile-responsive layout
+
+Phase 3: Workflow Automation
+Sprint 5-6 (Weeks 9-12)
+Objective: Automate repetitive tasks specific to William's multi-service photography business.
+Automated Workflows by Service Type
+Commercial/Advertising Workflows:
+1. Commercial Inquiry Management
+Trigger: New commercial inquiry received
+Actions:
+Create Photo Project record (Type: Commercial)
+Set stage to "Inquiry"
+Assign to William
+Send professional "Thank you for your inquiry" email with portfolio link
+Create task: "Review creative brief and prepare proposal within 48 hours"
+Add to commercial inquiry tracking list
+2. Proposal Follow-up (Commercial)
+Trigger: Proposal sent, no response after 5 business days
+Actions:
+Send professional follow-up email
+Create task: "Check in with creative director"
+Update substatus to "Awaiting Decision"
+Escalation: After 10 days, send final follow-up with availability update
+3. Commercial Booking Confirmation
+Trigger: Contract signed OR deposit received
+Actions:
+Update stage to "Booked"
+Send booking confirmation with:
+Creative brief confirmation
+Production timeline
+Deliverables checklist
+Usage rights summary
+Create tasks: "Pre-production planning meeting" and "Location scouting"
+Block calendar for shoot date(s)
+Create production checklist
+4. Pre-Production Reminders
+Trigger: 7 days before production
+Actions:
+Send reminder email with:
+Shoot details and location
+Weather forecast and contingencies
+Equipment checklist
+Talent/permit status
+Create task: "Confirm final details with art director"
+Weather monitoring alerts
+5. Post-Production Workflow
+Trigger: Production date passes
+Actions:
+Update stage to "Post-Production"
+Create task: "Deliver selects/proofs by [date]"
+Send "Thank you" email
+Milestone: When selects approved
+Create task: "Deliver finals by [date]"
+6. Commercial Delivery & Invoice
+Trigger: Final files delivered
+Actions:
+Send delivery email with:
+Download links
+Usage rights documentation
+Invoice (Net 30 terms)
+Update stage to "Delivered"
+Create task: "Follow up for payment in 25 days"
+Set calendar reminder for Net 30
+7. Usage Rights Monitoring
+Trigger: License expiration approaching (60 days before)
+Actions:
+Send renewal opportunity email
+Create task: "Discuss license renewal with client"
+8. Portfolio Development
+Trigger: Project marked "Portfolio Piece"
+Actions:
+Create task: "Request client permission for portfolio use"
+Send case study request email
+Create task: "Draft project write-up for billynewmanphoto.com"
+Wedding/Portrait Workflows:
+9. Wedding Inquiry Management
+Trigger: New wedding inquiry via Golden Hour Wedding
+Actions:
+Create Photo Project record (Type: Wedding)
+Send warm inquiry response with:
+Package overview link
+Availability check
+Portfolio examples
+Create task: "Follow up within 24 hours if no response"
+Add to wedding inquiry list
+10. Wedding Proposal Follow-up
+Trigger: Package information sent, no response after 3 days
+Actions:
+Send friendly check-in email
+Offer phone/video consultation
+Create task: "Personal follow-up"
+11. Wedding Booking
+Trigger: Contract signed OR deposit received
+Actions:
+Update stage to "Booked"
+Send booking confirmation with:
+Event timeline template
+Shot list questionnaire
+Engagement session offer (if applicable)
+Create tasks: "Engagement session planning" and "Send detailed questionnaire 60 days before"
+Block calendar (whole day + travel)
+12. Pre-Wedding Timeline
+Trigger: 60 days before wedding
+Actions:
+Send detailed questionnaire about:
+Timeline of day
+Family photo list
+Special moments to capture
+Venue details and restrictions
+Create task: "Review questionnaire responses"
+Trigger: 14 days before
+Actions:
+Send reminder with:
+Final timeline confirmation
+Weather contingencies
+Emergency contact info
+Create task: "Confirm second shooter (if applicable)"
+Trigger: 3 days before
+Actions:
+Send final confirmation
+Check weather forecast
+Equipment prep reminder (personal task)
+13. Post-Wedding Workflow
+Trigger: Wedding date passes
+Actions:
+Send "Thank you" email
+Update stage to "Post-Production"
+Create task: "Deliver sneak peek within 48 hours"
+Create task: "Deliver full gallery within [contracted timeframe]"
+14. Gallery Delivery (Wedding/Portrait)
+Trigger: Gallery URL added
+Actions:
+Send gallery delivery email with:
+Gallery link and password
+Download instructions
+Print ordering link
+Copyright information
+Update stage to "Delivered"
+Create task: "Follow up for final payment in 3 days"
+Request review/testimonial
+15. Anniversary Remarketing
+Trigger: 11 months after wedding
+Actions:
+Send anniversary remembrance email with:
+Favorite image from their wedding
+Offer for anniversary session or gift prints
+Update status for remarketing tracking
+Stock/Licensing Workflows:
+16. Stock Photo Inquiry
+Trigger: New licensing inquiry
+Actions:
+Create Licensing Tracker record
+Send licensing terms and pricing
+Create task: "Follow up on licensing decision in 3 days"
+17. License Delivery
+Trigger: License agreement signed
+Actions:
+Send files with usage documentation
+Create calendar reminder for license expiration
+Update financial records
+18. License Renewal Reminder
+Trigger: 60 days before license expires
+Actions:
+Send renewal opportunity email
+Offer updated licensing terms
+Create task: "Discuss renewal"
+Travel/Workshop Workflows:
+19. Workshop Registration
+Trigger: New workshop registration
+Actions:
+Send registration confirmation
+Send gear list and preparation details
+Add to participant list
+Create task: "Send pre-workshop info 7 days before"
+20. Pre-Workshop Communication
+Trigger: 7 days before workshop
+Actions:
+Send detailed logistics email:
+Meeting location and time
+Weather forecast
+Gear checklist
+Skill-building resources
+Create task: "Confirm attendance 2 days before"
+21. Post-Workshop Follow-up
+Trigger: Workshop date passes
+Actions:
+Send thank you email with:
+Group photo gallery
+Educational resource links
+Feedback survey
+Request testimonial
+Offer future workshop discount
+Universal Payment Workflows:
+22. Payment Reminders
+Trigger: Payment due date approaching (3 days before)
+Actions:
+Send friendly payment reminder
+Include multiple payment options (PayPal, Cash App, Bitcoin Lightning, Apple Pay)
+Update substatus
+Escalation: 7 days overdue
+Send second reminder (more direct)
+Create task: "Personal follow-up if needed"
+Escalation: 14 days overdue
+Send final notice
+Create task: "Determine next steps"
+23. Payment Received
+Trigger: Payment marked as received
+Actions:
+Send receipt and thank you
+Update financial records
+If final payment, archive project appropriately
+Email Templates Library for William's Business
+Commercial Templates:
+Commercial inquiry response (professional, portfolio-focused)
+Proposal delivery cover letter
+Creative brief confirmation
+Production day reminder
+Selects/proofs delivery
+Final delivery with usage rights
+Invoice (Net 30)
+License renewal offer
+Portfolio permission request
+Wedding/Portrait Templates:
+Wedding inquiry response (warm, personal)
+Package overview
+Booking confirmation
+Engagement session invitation
+Detailed questionnaire (60 days)
+Pre-wedding reminders (14 days, 3 days)
+Sneak peek delivery
+Full gallery delivery
+Final payment reminder
+Review/testimonial request
+Anniversary remembrance
+Stock/Licensing Templates:
+Licensing inquiry response
+Usage rights documentation
+License delivery
+License renewal offer
+Usage verification request
+Workshop/Travel Templates:
+Workshop registration confirmation
+Pre-workshop logistics
+Post-workshop thank you and resources
+Future workshop announcement
+Universal Templates:
+Payment reminder (friendly)
+Payment reminder (firm)
+Receipt and thank you
+Referral request
+Holiday/seasonal greeting
+Re-engagement (past clients)
+Sprint Deliverables:
+23 core workflows configured
+35+ email templates created
+Automated task generation system
+Service-specific notification preferences
+Calendar blocking automation
+Multi-payment method integration
+
+Phase 4: Communication & Collaboration Hub
+Sprint 7 (Weeks 13-14)
+Objective: Centralize communication across all of William's service lines and brands.
+Features
+1. Unified Communication Timeline
+All emails, calls, texts logged to project record
+Automatic email threading
+Quick notes entry with tags (creative, technical, contractual)
+Meeting scheduler integration
+Communication across all William's brands (billynewmanphoto, wphoto, Golden Hour Wedding)
+2. Multi-Brand Email Management
+From Address Options:
+billy@billynewmanphoto.com (commercial/general)
+Golden Hour Wedding booking email (weddings)
+wphoto.co contact (education/workshops)
+Unified inbox with brand filtering
+Signature templates by brand
+3. Segmented Communication Lists
+Commercial Segments:
+Active agency clients
+Past commercial clients (remarketing)
+Creative directors (industry networking)
+New commercial inquiries this quarter
+Wedding/Portrait Segments:
+Wedding inquiries this month
+Booked weddings (next 90 days)
+Past wedding clients (anniversary timing)
+Engaged couples (long lead)
+Portrait session clients
+Stock/Licensing Segments:
+Active licensees
+License renewals due
+Editorial vs. commercial clients
+Workshop/Travel Segments:
+Workshop participants (past)
+Workshop waitlist
+Outdoor enthusiast newsletter
+Seasonal experience promotions
+Industry/Network Segments:
+Photographer collaborators
+Referral partners (venues, planners)
+Podcast guests and potential guests
+Media contacts
+4. Service-Specific Quick Actions
+Commercial Project Quick Actions:
+📋 Send Proposal
+📝 Send Creative Brief Confirmation
+📅 Schedule Pre-Production Meeting
+🎬 Send Production Day Reminder
+🖼️ Deliver Selects/Proofs
+📦 Deliver Finals with Usage Docs
+💰 Send Invoice (Net 30)
+🔄 Request License Renewal
+📸 Request Portfolio Permission
+Wedding/Portrait Quick Actions:
+💍 Send Package Information
+📝 Send Contract
+💰 Request Deposit
+📋 Send Detailed Questionnaire
+📅 Send Wedding Day Reminder
+🖼️ Deliver Sneak Peek
+🎨 Deliver Full Gallery
+💵 Request Final Payment
+⭐ Request Review/Testimonial
+🎁 Anniversary Greeting
+Stock/Licensing Quick Actions:
+📄 Send Licensing Terms
+📦 Deliver Licensed Images
+🔄 Send License Renewal
+✅ Request Usage Verification
+Workshop Quick Actions:
+✅ Send Registration Confirmation
+📋 Send Pre-Workshop Details
+🖼️ Deliver Participant Photos
+📝 Request Feedback
+🎟️ Offer Future Workshop Discount
+5. Context-Aware Smart Suggestions Based on project type and stage, suggest next actions:
+Commercial - Inquiry: "Send proposal"
+Commercial - Quoted: "Follow up with creative director"
+Wedding - Booked, 60 days out: "Send detailed questionnaire"
+Portrait - Completed: "Deliver gallery"
+Stock - License expiring: "Send renewal offer"
+Workshop - 7 days before: "Send pre-workshop logistics"
+6. Collaboration Features
+Share projects with collaborators (second shooters, assistants)
+Client portal access for reviewing proofs/selects (commercial clients)
+Vendor coordination (wedding planners, venues)
+Team notes for productions
+Sprint Deliverables:
+Unified communication logging system
+Multi-brand email management
+Service-specific quick action buttons
+Smart suggestion engine
+Bulk segmented email interface
+Collaboration portal setup
+
+Phase 5: Financial Integration & Business Intelligence
+Sprint 8 (Weeks 15-16)
+Objective: Comprehensive financial tracking across all of William's revenue streams with business intelligence reporting.
+Features
+1. Multi-Service Invoice Management
+Invoice Templates by Service Type:
+Commercial Invoice:
+Project name and creative brief reference
+Usage rights clearly defined
+License duration and scope
+Delivery specifications
+Net 30 payment terms
+Multiple payment options
+Wedding/Portrait Invoice:
+Package details
+Shoot date and location
+Deliverables (gallery, prints, etc.)
+Deposit and balance breakdown
+Payment schedule
+Licensing Invoice:
+Image/collection details
+Usage rights granted
+Geographic and temporal scope
+Renewal terms
+Workshop/Travel Invoice:
+Experience details
+Date and location
+Participant information
+Deposit and balance
+Invoice Features:
+Automatic invoice numbering by service type
+PDF generation with William's branding
+Email directly to client
+Payment tracking by method (PayPal, Cash App, Bitcoin Lightning, Apple Pay)
+Late fee calculation (optional, configurable)
+Multi-currency support (for international commercial work)
+2. Payment Tracking
+Payment Dashboard:
+Payment status by project (Unpaid, Partial, Paid, Overdue)
+Payment method breakdown
+Outstanding payments by age (0-30, 30-60, 60+ days)
+Expected payments this month
+Payment trends by service type
+Payment Gateway Integration:
+Link to PayPal for online invoicing
+Cash App payment tracking
+Bitcoin Lightning integration
+Apple Pay notification
+Manual payment entry for checks/wire transfers
+3. Financial Dashboards by Service Type
+Commercial/Corporate Revenue Dashboard:
+Revenue by client/agency
+Revenue by project type (advertising, editorial, corporate)
+Average project value
+Net 30 payment tracking
+Outstanding invoices by client
+License renewal revenue opportunities
+Year-over-year growth
+Wedding/Portrait Revenue Dashboard:
+Wedding bookings by month/season
+Average wedding package value
+Portrait session revenue
+Upsell tracking (prints, albums, additional hours)
+Deposit collection rates
+Final payment collection timing
+Seasonal trends
+Stock/Licensing Revenue Dashboard:
+Licensing revenue by image/collection
+Revenue by usage type (editorial vs. commercial)
+Renewal revenue
+Most licensed images
+Geographic distribution of licenses
+Average license value
+Workshop/Travel Revenue Dashboard:
+Workshop attendance and revenue
+Revenue by experience type
+Participant repeat rate
+Seasonal booking patterns
+Equipment/expense tracking
+Unified Financial Overview:
+Total revenue by service category
+Revenue trends over time
+Service mix percentage
+Outstanding receivables by service
+Cash flow projection
+Expense tracking by category
+Profit margin by service type
+Tax preparation reports
+4. Business Intelligence Reporting
+Client Acquisition Analysis:
+New clients by referral source
+Conversion rates by service type
+Marketing channel effectiveness
+Client lifetime value by service
+Repeat client percentage
+Project Performance Metrics:
+Average project value by type
+Project profitability (after expenses)
+Time-to-payment by client type
+Proposal-to-booking conversion rate
+Most profitable service categories
+Seasonal Planning Reports:
+Busiest months by service type
+Revenue forecasting by season
+Equipment utilization
+Capacity planning
+Opportunity identification (slow periods)
+Portfolio & Marketing Insights:
+Projects with portfolio permission
+Portfolio piece performance (inquiries generated)
+Social media engagement from projects
+Case study effectiveness
+Client testimonial tracking
+5. Expense Tracking
+Expense Categories:
+Equipment purchases and rentals
+Travel expenses (mileage, lodging, flights)
+Permits and location fees
+Talent/model fees
+Assistant/second shooter payments
+Editing/retouching outsourcing
+Marketing and advertising
+Software subscriptions
+Insurance
+Professional development (workshops, education)
+Expense Features:
+Link expenses to specific projects
+Receipt attachment and storage
+Mileage tracking
+Per-project profitability calculation
+Tax deduction categorization
+Vendor payment tracking
+6. Tax & Accounting Integration
+Schedule C preparation reports
+Quarterly estimated tax calculations
+Expense categorization for tax purposes
+1099 contractor tracking
+Annual revenue summary by category
+Export to QuickBooks/accounting software
+Sales tax tracking (if applicable for workshops/prints)
+Sprint Deliverables:
+Multi-service invoice system
+Payment tracking dashboard
+Service-specific financial dashboards
+Business intelligence reports
+Expense tracking system
+Tax preparation tools
+Export functionality for accountant
+
+Phase 6: Advanced Features & Portfolio Integration
+Sprint 9-10 (Weeks 17-20) - Optional Enhancement Phase
+Objective: Advanced business management and portfolio integration features.
+Advanced Features
+1. Calendar & Production Management
+Integrated Calendar System:
+Two-way sync with Google Calendar
+Color-coded by service type
+Booking conflict prevention
+Travel time blocking
+Equipment prep reminders
+Weather integration
+Shoot day details at a glance
+Multi-day production scheduling
+Seasonal availability management
+Production Checklists by Type:
+Commercial shoot checklist (equipment, lighting, talent coordination)
+Wedding day timeline and checklist
+Portrait session checklist
+Landscape/outdoor shoot prep (golden hour timing, weather)
+Workshop logistics checklist
+2. Portfolio & Gallery Management Integration
+Link Gallery Platforms:
+Integration with gallery delivery platforms (Pixieset, ShootProof, CloudSpot, etc.)
+Track gallery views and downloads
+Monitor client selections
+Print order notifications
+Gallery expiration reminders
+Portfolio Management:
+Mark projects as portfolio pieces
+Track portfolio permission status
+Link to billynewmanphoto.com portfolio pages
+Tag images by category for portfolio organization
+Portfolio refresh reminders (keep content current)
+Case Study Development:
+Template for creating project case studies
+Client interview/testimonial collection
+Before/after process documentation
+Behind-the-scenes content organization
+Link to blog posts/podcast episodes
+3. Advanced Marketing Automation
+Seasonal Campaign Planning: William's business is highly seasonal - automate outreach:
+Spring (March-May):
+Engagement session promotions
+Landscape workshop announcements (wildflowers, spring colors)
+Wedding season reminders
+Travel Oregon summer project preparation
+Summer (June-August):
+Peak wedding season management
+Outdoor adventure guide promotion (Golden Hour Experience)
+Commercial outdoor shoot opportunities
+Stock photography expeditions
+Fall (September-November):
+Fall color landscape workshops
+Family portrait sessions (holiday cards)
+Wedding off-season promotions
+Year-end commercial projects
+Winter (December-February):
+Holiday mini sessions
+Winter landscape workshops
+Wedding planning season marketing
+Next year booking incentives
+Drip Campaign Templates:
+Wedding inquiry nurture sequence (7-email series)
+Commercial prospect education series
+Past client reactivation (by service type)
+Workshop participant follow-up sequence
+Referral partner engagement
+4. Advanced Client & Partner Management
+Client Lifetime Value Tracking:
+Total revenue per client (all services)
+Repeat booking patterns
+Service mix per client
+Referral generation tracking
+VIP/priority client identification
+Referral Partner Network: Custom module for managing relationships with:
+Wedding venues (venue coordinators)
+Event planners and coordinators
+Corporate event planners
+Travel Oregon contacts
+Other brand representatives
+Tourism boards and visitor bureaus
+Outdoor recreation organizations
+Photography industry contacts
+Partner Tracking:
+Referrals given and received
+Commission/referral
+
+
+fee tracking
+Preferred vendor status
+Co-marketing opportunities
+Event/trade show coordination
+Collaborative project history
+5. Content & Media Management
+Podcast Integration: Track guests and episodes for:
+Billy Newman Photo Podcast
+Night Sky Podcast
+Features:
+Guest contact management
+Episode planning and scheduling
+Show notes and resource links
+Guest photo management
+Cross-promotion opportunities
+Listener inquiry tracking
+Book & Educational Content:
+Track book sales and inquiries
+Workshop/course enrollment
+Educational content delivery
+Student/participant progress
+Course material updates
+Social Media Integration:
+Schedule social posts from projects
+Track engagement by project type
+Instagram/platform-specific content planning
+User-generated content tracking (tagged posts)
+Influencer/collaboration coordination
+6. Equipment & Asset Management
+Equipment Tracking: William has significant equipment investment - track:
+Camera bodies and lenses (inventory)
+Lighting equipment
+Support gear (tripods, bags, etc.)
+Maintenance schedules
+Insurance documentation
+Equipment loans/rentals to second shooters
+Equipment needs by project type
+Digital Asset Management:
+Project file archival system
+Storage location tracking (drives, cloud)
+Backup verification
+File naming conventions
+Retrieval system for past work
+Storage capacity monitoring
+7. Travel & Location Management
+For William's extensive travel work (Travel Oregon, outdoor shoots, destination weddings):
+Location Database:
+Scouted location library
+Seasonal best times
+Permit requirements
+Access restrictions
+Golden hour timing by location
+Weather considerations
+Accommodation recommendations
+Travel time and mileage
+Travel Planning:
+Multi-location shoot routing
+Travel expense budgeting
+Per diem tracking
+Travel insurance documentation
+Emergency contacts by region
+8. Competitive Intelligence & Market Positioning
+Market Research Tools:
+Competitor pricing tracking
+Industry rate trends
+Seasonal demand patterns
+Service expansion opportunities
+New market identification
+Brand Performance:
+billynewmanphoto.com analytics integration
+Golden Hour Wedding conversion tracking
+wphoto.co education platform engagement
+Cross-brand client movement
+9. Risk Management & Business Continuity
+Contract Management:
+Contract templates by service type
+Contract status tracking
+Renewal reminders
+Legal document storage
+Insurance certificate management
+Backup & Contingency:
+Second shooter/backup photographer database
+Equipment backup plans
+Weather contingency tracking
+Client communication in emergencies
+Business interruption planning
+
+Technical Implementation Guide for William's Business
+Custom Module Structure
+custom/modules/WP_PhotoProjects/
+├── vardefs.php (comprehensive field definitions)
+├── Menu.php (navigation by service type)
+├── language/
+│   └── en_us.lang.php
+├── metadata/
+│   ├── detailviewdefs.php (by project type)
+│   ├── editviewdefs.php (conditional fields)
+│   ├── listviewdefs.php (service-filtered views)
+│   ├── searchdefs.php (advanced search by service)
+│   └── subpanels/ (relationships)
+├── views/
+│   ├── view.detail.php (service-specific layouts)
+│   ├── view.edit.php (smart forms)
+│   ├── view.list.php (filtered dashboards)
+│   └── view.dashboard.php (custom widgets)
+├── workflows/
+│   ├── commercial_workflows.php
+│   ├── wedding_workflows.php
+│   ├── licensing_workflows.php
+│   └── workshop_workflows.php
+└── integrations/
+    ├── calendar_sync.php
+    ├── payment_gateways.php
+    ├── gallery_platforms.php
+    └── email_platforms.php
+
+custom/modules/WP_LicenseTracker/
+├── (similar structure for licensing)
+
+custom/modules/WP_PartnerNetwork/
+├── (structure for referral partners)
+
+custom/modules/WP_AssetLibrary/
+├── (structure for equipment and digital assets)
+Service-Type Conditional Logic
+Smart Forms: When "Project Type" is selected, dynamically show/hide relevant fields:
+Commercial: Show usage rights, creative brief, art director, Net 30 terms
+Wedding: Show ceremony/reception times, guest count, shot list, package details
+Stock/Licensing: Show image IDs, usage terms, license duration
+Workshop: Show participant count, skill level, gear requirements
+Integration Requirements
+Calendar Integration:
+Google Calendar API for William's scheduling
+iCal export for client sharing
+Color coding by service type
+Automated booking conflict alerts
+Payment Gateway APIs:
+PayPal API for invoicing
+Cash App merchant integration
+Bitcoin Lightning Network (BTCPay or similar)
+Apple Pay merchant integration
+Gallery Platform Integration:
+Pixieset API (if used)
+ShootProof API (if used)
+Custom gallery platform webhooks
+Automated gallery creation
+Email Marketing:
+Mailchimp or similar for bulk campaigns
+Transactional email service (SendGrid, Postmark)
+Email tracking and analytics
+File Storage:
+Dropbox API for file delivery
+Google Drive for internal storage
+WeTransfer API for large file delivery
+AWS S3 for archival
+Analytics:
+Google Analytics integration for wphoto.co
+Portfolio website analytics
+Social media analytics connectors
+
+Data Migration Strategy for William's Business
+Pre-Migration Data Audit
+Existing Contact Sources:
+Email client contact lists (Outlook, Gmail)
+Previous CRM or spreadsheet data
+Wedding inquiry forms
+Commercial client database
+Workshop participant lists
+Social media connections
+Invoice/accounting software contacts
+Data Cleaning:
+Remove duplicates across sources
+Standardize contact information
+Categorize by service type
+Identify VIP/priority contacts
+Note data quality issues
+Migration Process
+Phase 1: Core Contacts (Week 1)
+Import primary contact database
+Assign contact categories
+Link social media profiles
+Set up contact relationships
+Phase 2: Historical Projects (Week 2)
+Import past commercial projects
+Import wedding records with dates
+Link projects to contacts
+Categorize by service type
+Phase 3: Financial History (Week 3)
+Import invoice history
+Link payments to projects
+Set up outstanding receivables
+Historical revenue categorization
+Phase 4: Communication History (Week 4)
+Import email history (if feasible)
+Add major communication notes
+Document client preferences
+Phase 5: Verification (Week 5)
+Spot-check data accuracy
+Test relationships and links
+Verify automated workflows trigger correctly
+User acceptance testing with William
+Post-Migration Data Hygiene
+Ongoing Maintenance:
+Weekly duplicate detection
+Monthly data quality review
+Quarterly contact status updates
+Annual archival of old projects
+
+Training Plan for William Newman
+Week 1: Foundation & Navigation
+Goals: Get comfortable with the interface and basic workflows
+Day 1-2: System Overview
+Dashboard tour by service type
+Understanding the Photo Projects module
+Basic contact management
+Creating your first project record
+Day 3-4: Service-Specific Workflows
+Commercial project creation walkthrough
+Wedding inquiry to booking process
+Stock licensing workflow
+Workshop management basics
+Day 5: Communication Tools
+Email templates usage
+Quick action buttons
+Logging communications
+Task management
+Week 2: Automation & Efficiency
+Goals: Leverage automated workflows and save time
+Day 1-2: Understanding Automation
+How automated workflows trigger
+Email automation by service type
+Task automation and reminders
+Calendar integration
+Day 3-4: Bulk Operations
+Bulk email campaigns
+Segmented contact lists
+Mass updates and actions
+Seasonal campaign setup
+Day 5: Advanced Communication
+Multi-brand email management
+Client portal features
+Collaboration tools
+Mobile app usage
+Week 3: Financial Management
+Goals: Master invoicing, payment tracking, and financial reporting
+Day 1-2: Invoicing Mastery
+Creating invoices by service type
+Payment method setup
+Payment tracking
+Overdue payment management
+Day 3-4: Financial Dashboards
+Revenue dashboards by service
+Cash flow monitoring
+Expense tracking
+Tax preparation tools
+Day 5: Reporting & Analytics
+Custom report creation
+Business intelligence dashboards
+Exporting data for accountant
+Year-end financial review
+Week 4: Advanced Features & Optimization
+Goals: Customize system to William's specific needs
+Day 1-2: Portfolio & Marketing
+Portfolio project tracking
+Case study development
+Marketing campaign management
+Social media integration
+Day 3-4: Partner & Network Management
+Referral partner tracking
+Vendor coordination
+Collaboration features
+Industry relationship management
+Day 5: System Customization
+Creating custom views
+Personalizing dashboards
+Setting up alerts and notifications
+Workflow adjustment
+Ongoing Learning
+Monthly "power tip" sessions
+Quarterly feature updates
+Annual strategy review
+On-demand video library access
+
+Success Metrics for William's Photography Business
+Efficiency Gains
+Time Savings:
+Reduce inquiry response time to <12 hours (commercial) and <6 hours (wedding)
+Automate 85% of routine client emails
+Eliminate missed follow-ups and booking opportunities
+Cut administrative time by 60%
+Reduce time spent searching for client information by 80%
+Workflow Improvements:
+Single source of truth for all client data
+Eliminate double data entry
+Streamline quote-to-invoice process
+Faster project handoff to assistants/second shooters
+Financial Improvements
+Revenue Growth:
+Increase quote-to-booking conversion by 20% (faster follow-up)
+Reduce overdue invoices by 80% (automated reminders)
+Increase repeat client bookings by 30%
+Grow workshop/education revenue through better remarketing
+Identify and pursue license renewal opportunities
+Cash Flow:
+Reduce average payment collection time by 40%
+Better cash flow forecasting (60-90 days out)
+Identify most profitable service types
+Optimize service mix based on profitability data
+Business Intelligence:
+Track referral source ROI
+Identify seasonal capacity opportunities
+Calculate true project profitability (including expenses)
+Make data-driven pricing decisions
+Client Experience
+Responsiveness:
+Faster inquiry responses = higher booking rates
+Proactive communication (automated reminders)
+Consistent professional presentation across all brands
+No forgotten follow-ups or missed opportunities
+Quality & Consistency:
+Standardized processes for each service type
+Reliable delivery timelines
+Professional documentation and contracts
+Clear communication of expectations
+Client Retention:
+Systematic anniversary/follow-up outreach
+Better tracking of past client relationships
+Personalized remarketing based on service history
+Higher lifetime value per client
+Brand & Market Position
+Portfolio Development:
+Track and showcase best work systematically
+Document case studies for major projects
+Maintain current, relevant portfolio
+Leverage portfolio to attract ideal clients
+Market Intelligence:
+Understand which marketing channels work best
+Identify underserved markets or opportunities
+Track competitive positioning
+Adapt pricing based on market data
+Multi-Brand Management:
+Clear distinction between billynewmanphoto.com (commercial/portfolio)
+Golden Hour Wedding (wedding/portrait brand)
+wphoto.co (education/workshop brand)
+Track cross-brand client movement and opportunities
+Specific KPIs to Track
+Monthly Metrics:
+New inquiries by service type
+Quote-to-booking conversion rate
+Average project value by service
+Revenue by service category
+Outstanding receivables aging
+Number of completed projects
+Client satisfaction scores
+Quarterly Metrics:
+Revenue growth by service line
+Profit margin by service type
+Marketing ROI by channel
+Repeat client percentage
+Referral partner effectiveness
+Portfolio refresh rate
+Annual Metrics:
+Total revenue and growth rate
+Service mix optimization
+Client lifetime value trends
+Equipment ROI and utilization
+Geographic market penetration
+Year-over-year business growth
+
+Risk Management & Business Continuity
+Data Security
+Backup Strategy:
+Daily automated backups of CRM database
+Weekly backup verification
+Monthly off-site backup archive
+Quarterly disaster recovery test
+Access Control:
+Role-based permissions (William, assistants, accountant)
+Two-factor authentication
+Password policy enforcement
+Activity logging
+Data Privacy:
+Client data protection (GDPR compliance if applicable)
+Secure file storage
+Encrypted communications
+Contract and NDA management
+Business Continuity Planning
+Equipment Redundancy:
+Backup camera bodies tracked in system
+Second shooter/assistant database
+Equipment rental vendor relationships
+Insurance documentation accessible
+Client Communication in Emergencies:
+Emergency contact protocols
+Weather contingency communication templates
+Illness/injury backup photographer activation
+Client rebooking procedures
+System Failover:
+Cloud-based CRM (accessible anywhere)
+Mobile access for field use
+Offline capability for essential functions
+Alternative communication methods documented
+
+Budget & Resource Planning
+Development Investment Breakdown
+Phase 1-2 (Core System): Critical Priority
+Essential for daily operations
+Immediate ROI through time savings
+Foundation for all other features
+Recommended: Complete first
+Phase 3-4 (Automation & Communication): High Priority
+Significant efficiency gains
+Revenue protection (no missed follow-ups)
+Professional client experience
+Recommended: Complete within 3 months of launch
+Phase 5 (Financial Management): High Priority
+Critical for business health
+Tax compliance and planning
+Cash flow optimization
+Recommended: Complete within 3 months of launch
+Phase 6 (Advanced Features): Medium Priority
+Enhances business intelligence
+Supports growth and scaling
+Nice-to-have features
+Recommended: Add features selectively based on need
+Recommended Launch Strategy
+Minimum Viable Product (Weeks 1-16):
+Complete Phases 1-5
+Core functionality for all service types
+Essential automation and financial tracking
+Professional client communication
+Phase 1 Enhancements (Months 4-6):
+User feedback incorporation
+Workflow refinements
+Additional automation based on patterns
+Dashboard customization
+Phase 2 Enhancements (Months 7-12):
+Selected Phase 6 features based on business needs
+Advanced integrations
+Marketing automation expansion
+Portfolio and brand management tools
+Ongoing Costs
+System Maintenance:
+Hosting (SuiteCRM on cloud server)
+SSL certificates and security
+Regular updates and patches
+Backup storage
+Third-Party Integrations:
+Payment gateway fees
+Email marketing platform
+Gallery hosting platform
+Calendar sync services
+File storage/transfer services
+Support & Development:
+Minor customizations and adjustments
+Feature enhancements
+Bug fixes and troubleshooting
+Training and documentation updates
+
+Next Steps for William Newman
+Immediate Actions (This Week)
+Review and Prioritize Features
+Which service types need CRM support most urgently?
+Which workflows cause the most friction currently?
+What data migration is most critical?
+Gather Existing Data
+Export current contact lists
+Compile project history (especially active/recent)
+Collect email templates currently in use
+Document current workflow pain points
+Technical Preparation
+Choose hosting provider for SuiteCRM
+Set up development environment
+Determine integration requirements (payment, calendar, etc.)
+Identify which gallery platform you prefer
+Define Success Criteria
+What metrics matter most to you?
+What would make this project successful in 6 months?
+What time savings would be valuable?
+Month 1: Foundation (Sprint 1-2)
+Week 1-2:
+Kickoff meeting and discovery
+Document detailed workflows for each service type
+Map out email templates needed
+Create field requirements document
+Week 3-4:
+Install and configure SuiteCRM
+Begin custom module development
+Set up base dashboards
+Initial data migration planning
+Month 2: Development (Sprint 3-4)
+Week 5-6:
+Complete Photo Projects module
+Build service-specific views
+Configure relationships and data structure
+Test core functionality
+Week 7-8:
+Develop Licensing Tracker module
+Create initial dashboards
+Set up mobile access
+Begin user acceptance testing with William
+Month 3: Automation (Sprint 5-6)
+Week 9-10:
+Build automated workflows by service type
+Create all email templates
+Set up task automation
+Configure notification preferences
+Week 11-12:
+Test automation thoroughly
+Refine triggers and timing
+Add bulk communication tools
+Integration with calendar and email
+Month 4: Financial & Launch (Sprint 7-8)
+Week 13-14:
+Complete communication hub features
+Set up quick action buttons
+Configure bulk email segmentation
+Test collaboration features
+Week 15-16:
+Build financial dashboards
+Set up invoicing and payment tracking
+Create reporting suite
+Final data migration
+Training week with William
+Go live!
+Post-Launch Plan
+Month 5-6:
+Daily use and feedback collection
+Workflow refinements
+Additional template creation
+Performance optimization
+Month 7-12:
+Add selected Phase 6 features
+Expand automation based on patterns
+Advanced reporting customization
+System maturity and optimization
+
+Why This CRM System Transforms William's Business
+Current State Challenges
+Multiple Disconnected Systems:
+Contacts in email client
+Projects tracked in spreadsheets or head
+Financial data in separate accounting software
+Gallery platforms disconnected from client records
+Communication history scattered
+Manual, Time-Intensive Processes:
+Manually following up on inquiries
+Remembering to send reminders
+Tracking payment status across systems
+Searching for client information
+Recreating emails and documents
+Missed Opportunities:
+Inquiries fall through cracks
+Late follow-ups = lost bookings
+Missed upsell opportunities
+No systematic remarketing
+Difficult to track referral sources
+Limited Business Intelligence:
+Hard to analyze profitability by service type
+Can't easily track seasonal patterns
+Difficult to forecast revenue
+No clear picture of client lifetime value
+Can't identify best marketing channels
+Future State Vision
+Unified Business Command Center:
+Single source of truth for all client data
+Complete project history at fingertips
+Integrated financial tracking
+Automated routine tasks
+Professional, consistent client experience
+Intelligent Automation:
+System handles routine follow-ups
+Automatic reminders and notifications
+Workflow-driven processes
+No more missed opportunities
+More time for creative work
+Data-Driven Decision Making:
+Clear visibility into business performance
+Understand what's working and what's not
+Optimize service mix for profitability
+Make informed pricing decisions
+Plan for seasonal fluctuations
+Scalable Foundation:
+System grows with business
+Add assistants/team members easily
+Professional presentation for premium clients
+Support for business expansion
+Protect and grow William's reputation
+The Bottom Line
+This CRM system isn't just about organization—it's about transforming William's photography business from reactive to proactive, from scattered to strategic, from good to exceptional.
+By tailoring every feature to the specific workflows of commercial photography, wedding photography, stock licensing, and educational workshops, this system becomes an indispensable tool that pays for itself through:
+Increased bookings (faster follow-up, fewer missed opportunities)
+Higher revenue (better payment collection, license renewals, repeat clients)
+Time savings (60% reduction in administrative work)
+Better client experience (professional, consistent communication)
+Business intelligence (make smarter decisions based on real data)
+This is the professional photography business management system William Newman needs to take wphoto.co, billynewmanphoto.com, and Golden Hour Wedding to the next level.
+
+Contact & Project Initiation
+Ready to get started? Let's build the photography CRM that transforms your business operations and frees you up to focus on what you do best—creating stunning images and serving clients exceptionally.
+Next Step: Schedule a kickoff call to review this plan, prioritize features, and begin Sprint 1 discovery.
+
+This comprehensive plan is specifically designed for William Newman's multi-faceted photography business, incorporating his commercial work with major brands, wedding and portrait photography through Golden Hour Wedding, stock licensing, educational content through wphoto.co, and his extensive background in technical project management. Every feature is tailored to support the natural workflows of a professional photographer juggling multiple service lines while maintaining the highest quality client experience.

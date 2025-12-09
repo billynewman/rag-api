@@ -1,0 +1,2 @@
+Title: Software Migration AssessmentCreated: 2025-04-18 9:33:59 PMModified: 2025-04-18 9:33:59 PM--------------------------------------------------Software Migration Assessment
+Need to evaluate Adobe suite and Final Cut Pro requirements against free alternatives for text editing and photo management. **Date:** 2025-02-04 **Priority:** Medium #software #tools #migration 

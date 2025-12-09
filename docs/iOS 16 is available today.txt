@@ -1,0 +1,63 @@
+Title: iOS 16 is available todayCreated: 2022-10-07 9:44:58 AMModified: 2022-10-07 11:42:33 PM--------------------------------------------------iOS 16 is available today
+Author: 
+Source: https://www.apple.com/newsroom/2022/09/ios-16-is-available-today/
+Saved on: 10/7/22, 9:44 AM
+
+UPDATE September 12, 2022 
+
+iOS 16 delivers the biggest update ever to the Lock Screen with new features that make it more beautiful, personal, and helpful. 
+iOS 16 brings the biggest update ever to the Lock Screen, the ability to edit and collaborate in Messages, new tools in Mail, and more ways to interact with photos and video with Live Text and Visual Look Up. iOS 16 is available today as a free software update. 
+A More Personal, Beautiful, and Helpful Lock Screen 
+The Lock Screen gets reimagined, offering deeper personalization. Now users can add a depth effect to their Lock Screen photo, artfully displaying the photo subject in front of the time, and they can even customize the font and type style. New widgets on the Lock Screen make it easy to get helpful information at a glance like upcoming calendar events, battery levels, alarms, time zones, Activity ring progress, and more. 
+
+The reimagined Lock Screen features a new depth effect that artfully displays subjects in front of the time, expressive type styles and color choices that can change the look of the date and time, and widgets that offer information at a glance.
+The new Lock Screen gallery features a range of options. Users can choose an intelligently suggested photo from their personal library that will look great on the Lock Screen, or a dynamic set of photos that shuffle throughout the day. Apple collections include iconic imagery from Apple; Pride and Unity wallpapers; a Weather wallpaper to see live weather conditions as they change throughout the day; and an Astronomy wallpaper for views of the Earth, moon, and solar system. Users can also create unique designs with their favorite emoji and color combinations, and with multiple Lock Screens, users can switch between their favorites with just a swipe. 
+Redesigned notifications now roll in from the bottom to offer a clear view of the Lock Screen, and users can choose to view notifications in an expanded list, stacked, or as a count view. 
+Stay in the Moment With Focus 
+With iOS 16, Focus is easier to set up and gets even more powerful by connecting to the Lock Screen, giving users a way to simply swipe to a designated Lock Screen to activate the corresponding Focus. With Focus filters, apps like Calendar, Mail, Messages, and Safari can display only the content that is relevant to a user’s Focus, helping them to find better balance. 
+
+Users can now connect Focus to their Lock Screen, giving them a way to simply swipe to a designated Lock Screen to activate the corresponding Focus. 
+New Ways to Interact in Messages 
+Updates to Messages make it possible to edit, undo send, and mark conversations as unread, making it even easier to stay connected.1 With iOS 16, users can now invite friends and family to SharePlay via Messages, offering another way to enjoy synced content like movies or songs and shared playback controls. In addition, new collaboration features in Messages make working with others quick and seamless. When users choose to share files for collaboration through Messages, everyone in a thread will be automatically added, and when someone makes an edit to the shared document, activity updates appear at the top of the thread. 
+Increase Productivity With New Tools in Mail 
+Now users can schedule delivery of an email ahead of time or cancel delivery of a message before it reaches a recipient’s inbox.2 Users can also set reminders to come back to a message at a later date with Remind me, receive automatic suggestions to follow up on an email if they haven’t received a response, and get automatic alerts when they’ve forgotten to include a recipient or attachment in an email. With the biggest update to search in years, Mail features state-of-the-art techniques to deliver more relevant, accurate, and complete search results. 
+
+Mail receives its biggest overhaul to search, delivering more relevant, accurate, and complete results. 
+Visual Look Up and Live Text Enhancements 
+Users can now tap and hold on the subject of an image to lift it from the background and place it in apps like Messages. Visual Look Up also expands to recognize birds, insects, spiders, and statues, helping users quickly get information about objects and scenes in photos.  
+
+Users can now press and hold on the subject of an image to lift it from the background and place it in apps like Messages. 
+Using on-device intelligence, Live Text can now recognize text in videos across the system. Users can pause a video on any frame to interact with text and take quick action, such as copy and paste, translate, convert currency, and more. 
+
+With Live Text, users can quickly translate text, convert currency, and more. 
+More Secure Browsing in Safari With Passkeys 
+Browsing in Safari is even safer with passkeys, a next-generation credential that can’t be phished or leaked, making it more secure and easy to use. Designed to replace passwords, passkeys use Touch ID or Face ID for biometric verification, and iCloud Keychain to sync across iPhone, iPad, Mac, and Apple TV with end-to-end encryption. Created as a joint effort in collaboration with the FIDO Alliance, Google, and Microsoft, passkeys will work across apps and the web, and users can sign in to websites or an app on non-Apple devices using just their iPhone. 
+Safari also adds shared Tab Groups to share a collection of websites with friends and family, making it seamless to add tabs and see what others are viewing. 
+
+Shared Tab Groups allow users to share a collection of websites with friends and family. 
+New Accessibility Features to Navigate, Stay Connected, and More 
+Accessibility updates include Door Detection, which helps users who are blind or low vision use their iPhone to navigate the last few feet to their destination; and Apple Watch Mirroring for users with physical and motor disabilities to mirror their Apple Watch display to iPhone, and control Apple Watch with Voice Control and Switch Control.3 Additionally, Live Captions make it easier for Deaf and hard of hearing users to follow along with any audio content — whether they are on a phone or FaceTime call, using a videoconference or social media app, streaming media content, or having a conversation with someone next to them.4 
+
+Door Detection is a powerful feature for users who are blind or low vision to navigate the last few feet to their destination. 
+Additional Features 
+	•	The Health app adds Medications, allowing users to conveniently build and manage a medications list, create schedules and reminders, and track their medications, vitamins, or supplements. In the US, users can simply point their iPhone camera at a label to add a medication, read about the medications they’re taking, and receive an alert if there are potential critical interactions with their medications.5 Users can also now send loved ones an invitation to share their Health data, and easily create a PDF of available health records from connected health institutions, right from the Health app.6
+
+With multistop routing in Apple Maps, users can plan up to 15 stops in advance.
+Availability 
+	•	iOS 16 is a free software update that is available starting today for iPhone 8 and later.
+	•	In an update later this year, Apple will introduce iCloud Shared Photo Library to give families a new way to share photos seamlessly with a separate iCloud library that up to six users can collaborate on, contribute to, and enjoy.7 Live Activities will make it even easier to stay on top of things happening in real time, right from the Lock Screen, such as a sports game, ride-share, or food delivery order, and Clean Energy Charging aims to decrease the carbon footprint of the iPhone by optimizing charging times for when the grid is using cleaner energy sources.8 The update will also bring support for the Matter smart home connectivity standard once it becomes available later this fall.
+	•	For more information, visit apple.com/ios/ios-16. Some features may not be available in all regions, languages, or on all iPhone models.
+Share article
+	•	   Text of this article  
+	•	   Images in this article  
+	1.	Users can edit a message for up to 15 minutes after sending it and can unsend a message for up to 2 minutes after sending it. Users can make up to five edits to a given message, and recipients will be able to see a record of edits made to the message.
+	2.	Users can cancel delivery of a message within 10 seconds of hitting send, or they have the option to change the duration that the message is in the outbox. In addition, Undo Send can be turned off. 
+	3.	Door Detection and People Detection features in Magnifier require the LiDAR Scanner on iPhone 14 Pro, iPhone 14 Pro Max, iPhone 13 Pro, iPhone 13 Pro Max, iPhone 12 Pro, iPhone 12 Pro Max, iPad Pro 11-inch (2nd and 3rd generation), and iPad Pro 12.9-inch (4th and 5th generation). Apple Watch Mirroring is available on Apple Watch Series 6 and later. Door Detection should not be relied upon in circumstances where a user may be harmed or injured, or in high-risk or emergency situations.
+	4.	Live Captions will be available in beta with iOS 16 on iPhone 11 and later, iPadOS 16 on iPad models with A12 Bionic and later, and macOS Ventura on Macs with Apple silicon. Accuracy of Live Captions may vary and should not be relied upon in high-risk situations.
+	5.	Medication and interaction information is evidence-based content licensed from Elsevier, a leading publisher of health and science information. The Medications feature should not be used as a substitute for professional medical judgment. Additional information is available on the labels of medications, but users should consult their healthcare provider prior to making any decisions related to their health.
+	6.	Health Records on iPhone is available at participating institutions in the US, the UK, and Canada.
+	7.	Users who are under 13 (or equivalent minimum age in the relevant jurisdiction) with an Apple ID established by a parent or guardian can only participate in a Shared Photo Library with other family members.
+	8.	Clean Energy Charging is available to users in the US.
+
+
+￼

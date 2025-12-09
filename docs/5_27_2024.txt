@@ -1,0 +1,372 @@
+Title: 5/27/2024Created: 2024-05-27 9:22:07 AMModified: 2024-05-29 1:12:01 PM--------------------------------------------------5/27/2024
+
+
+
+
+
+Today is Mon, May 27
+
+🏖 The Weather Will Be
+🌤The weather is currently: 62.672°F
+🔥High: 72.032°F
+❄️Low:  47.822°F
+
+📅 Today's Calendar
+
+
+
+☑️ Today's Tasks
+📈Due Today:
+
+
+📉Overdue:
+Resume and apply to 100 real jobs this week.
+Complete taxes
+Change car insurance
+Envoy SSD enclosure
+focus work
+organize and reduce
+CITI COSTCO CARD Payment Due Date
+
+
+-
+
+
+Structured and Clear Outline of the Provided Text
+1. Introduction
+Recording Details
+Voice note recorded at 9:22 AM on Monday, May 27th, 2024.
+Intended for daily morning journal.
+2. Reflection on Year Progress
+Year Overview
+Almost six months into the year.
+Feeling behind on tasks and documentation.
+3. Analysis of Productivity
+Self-reflection
+Struggling with over-configuration and simplification.
+Considering a reset and a break from existing systems.
+Questioning the effort spent on building systems only to rethink them later.
+4. Interest in Linux
+Linux Exploration
+Experimenting with different Linux distributions.
+Often ends up unused due to preference for other systems.
+Considering trying new desktop environments like MX Linux, Plasma, or GNOME.
+5. Evaluating Hardware Options
+Hardware Considerations
+Interest in used Apple products for various setups.
+Example: Maxed out MacBook Air 2014 for $160.
+Example: Mac Pro with six cores for $300.
+Example: 4K iMac 21 inch for $129.
+Potential uses:
+Home server.
+Kitchen computer.
+Cloud storage system with Umbral server setup.
+6. Connectivity Solutions
+Internet Options
+Exploring 5G and 4G hotspots.
+Considering using Android phones with custom ROMs like GrapheneOS or LineageOS.
+Potentially using ThinkPad for various configurations.
+7. Mobile Device Utilization
+iPhone as a Tool
+Considering iPhone 10, 11, or 12 mini as high-quality camcorders.
+Aim to use for multi-cam video editing.
+Exploring possibilities with AI and ffmpeg for multi-cam edits.
+8. Software and Scripting Interests
+Editing and Scripting
+Interest in Final Cut Pro and XML scripting.
+Looking at automation and scripting capabilities for better workflow management.
+9. MacOS Versions Research
+OS Compatibility
+Researching the best MacOS versions.
+Considering Mojave for its 32-bit compatibility.
+10. Managing Multiple Devices
+Device Management
+Finding value in having multiple laptops.
+Helps in managing tasks and data.
+Aim to improve efficiency with basic edits and imports on MacBook Air.
+Expanded Details for Each Summary
+Introduction:
+Recorded for personal daily journal entry.
+Reflects on the progress and current state of tasks.
+Reflection on Year Progress:
+Nearly half the year has passed.
+Feeling overwhelmed by incomplete tasks and documents.
+Analysis of Productivity:
+Observing personal slow progress.
+Considering abandoning complex systems for simpler, minimalistic ones.
+Reflects on the paradox of building systems only to reconsider them.
+Interest in Linux:
+Exploring various Linux distributions without committing.
+Prefers other operating systems for daily use.
+Considering switching desktop environments to find a better fit.
+Evaluating Hardware Options:
+Interest in affordable, used Apple hardware for multiple uses.
+Example setups include home servers, kitchen computers, and cloud systems.
+Cost-effective solutions with versatile applications.
+Connectivity Solutions:
+Investigating 5G and 4G hotspots for better internet connectivity.
+Considering custom ROMs for Android phones for advanced functionalities.
+Exploring options for rooting and customizing devices.
+Mobile Device Utilization:
+Using iPhones as compact, high-quality video recording devices.
+Plans to integrate with editing workflows for multi-cam setups.
+Interested in leveraging AI and scripting tools for editing.
+Software and Scripting Interests:
+Delving into Final Cut Pro’s scripting capabilities.
+Exploring automation to enhance editing efficiency.
+MacOS Versions Research:
+Evaluating different versions of MacOS for compatibility and performance.
+Mojave considered for its compatibility with older 32-bit applications.
+Managing Multiple Devices:
+Benefits of having multiple laptops for various tasks.
+Aims to improve workflow by efficiently using available devices.
+Focus on basic editing and data management on lightweight laptops.
+Rewritten Paragraphs for Clarity and Engagement
+Introduction
+📅 Recorded on May 27th, 2024, at 9:22 AM for my daily journal. Reflecting on the year so far.
+Reflection on Year Progress
+🗓 Almost halfway through the year. Feeling behind on necessary documentation and tasks.
+Analysis of Productivity
+🔄 Struggling with over-configuration and simplification. Considering a major reset to start fresh with minimal systems.
+Interest in Linux
+💻 Experimenting with various Linux distributions but often reverting to other systems. Thinking about trying new desktop environments like MX Linux or GNOME.
+Evaluating Hardware Options
+💡 Exploring affordable used Apple products for different setups. Potential uses include home servers and kitchen computers.
+Connectivity Solutions
+📡 Looking into 5G and 4G hotspots for better connectivity. Considering custom ROMs for Android phones to enhance functionality.
+Mobile Device Utilization
+📱 Considering iPhones as high-quality camcorders for multi-cam video editing. Exploring AI and scripting tools for advanced editing.
+Software and Scripting Interests
+🖥 Interested in Final Cut Pro and XML scripting for improved workflow automation and efficiency.
+MacOS Versions Research
+🔍 Researching the best MacOS versions for compatibility. Mojave is appealing due to its support for 32-bit applications.
+Managing Multiple Devices
+🖥 Finding value in having multiple laptops for task management. Aiming to use MacBook Air for basic edits and data imports efficiently.
+
+
+
+-
+
+Summary:
+📅 Almost six months into the year, feeling behind on tasks and documentation.
+📝 Reflecting on the slow progress with over-configuration and simplification.
+🔄 Considering a major reset to break away from existing systems and start fresh.
+💻 Exploring different Linux distributions but often not committing to them.
+💡 Thinking about trying new desktop environments like MX Linux or GNOME.
+💡 Evaluating affordable used Apple products for various setups and purposes.
+🌐 Exploring options for 5G and 4G hotspots to improve internet connectivity.
+📱 Considering using iPhones as high-quality camcorders for multi-cam editing.
+🖥 Interested in automation and scripting with Final Cut Pro for better workflows.
+🔍 Researching the best MacOS versions for compatibility and performance.
+Action Items:
+📅 Review and plan the remaining tasks for the year.
+📝 List all necessary documents to make, edit, prep, or reconfigure.
+🔄 Decide on which existing systems to abandon.
+🔄 Outline a new minimalistic system to adopt.
+💻 Experiment with MX Linux and GNOME desktop environments.
+🛠 Set up a new desktop environment on a trial basis.
+💡 Evaluate the feasibility of using a maxed-out MacBook Air 2014.
+💡 Consider purchasing a six-core Mac Pro for $300.
+💡 Investigate the use of a 4K iMac 21 inch as a kitchen computer.
+🖥 Set up a home server using one of the evaluated Apple products.
+🌐 Research 5G hotspot options for better connectivity.
+🌐 Explore 4G hotspot alternatives.
+📱 Look into custom ROMs like GrapheneOS for Android phones.
+📱 Consider rooting an Android phone for additional functionality.
+📱 Evaluate the use of iPhone 10, 11, or 12 mini for video recording.
+🎥 Plan a multi-cam video editing setup.
+🎥 Research AI tools for multi-cam editing.
+🔄 Look into ffmpeg scripting options for video editing.
+🖥 Study the XML scripting capabilities of Final Cut Pro.
+📊 Investigate automation tools compatible with Final Cut Pro.
+🔍 Research the best versions of MacOS for compatibility.
+🖥 Compare the benefits of MacOS Mojave for 32-bit support.
+📝 Plan to manage multiple laptops for different tasks.
+💻 Set up basic editing capabilities on MacBook Air.
+📅 Schedule regular reviews of hardware and software configurations.
+🌐 Research and test different internet traffic management solutions.
+🌐 Explore using a 5G hotspot for primary internet access.
+📱 Look into buying a used ThinkPad for experimentation.
+🛠 Evaluate the possibility of setting up a home cloud server.
+💡 Consider setting up an Umbral server for home use.
+📦 Plan the storage needs for the home server setup.
+📱 Investigate options for high-quality video transfer from iPhone to computer.
+🎥 Explore multi-cam editing software and tools.
+📊 Research XML export and import capabilities in Final Cut Pro.
+🔍 Look into scripting options for repetitive tasks in video editing.
+📝 Make a list of required scripts for Final Cut Pro projects.
+🔄 Test different MacOS versions on available hardware.
+🛠 Set up a trial environment for MacOS Mojave.
+📅 Plan regular backups and system resets to maintain minimalism.
+📝 Create a documentation process for new systems and configurations.
+🔄 Develop a workflow for switching between different desktop environments.
+🛠 Set up a multi-cam editing trial project.
+🎥 Plan and shoot a test multi-cam video.
+📱 Evaluate iPhone video quality for professional use.
+📝 Document the pros and cons of different hardware setups.
+🛠 Explore additional uses for spare laptops and devices.
+📦 Plan and set up a home server storage solution.
+🌐 Look into potential upgrades for internet connectivity.
+📱 Research and test different Android ROMs for compatibility.
+🔄 Plan and implement a system reset to adopt minimalism effectively.
+
+-
+
+
+
+Restructured Outline
+🌅 Introduction
+Thesis: Starting the day with reflections on productivity and plans.
+Recording voice note on May 27th, 2024, for the daily journal.
+Nearly halfway through the year and assessing progress.
+📝 Reflection on Year Progress
+Thesis: Evaluating the accomplishments and shortcomings of the year so far.
+Feeling behind on documentation and task completion.
+Contemplating the reasons for slow progress.
+🔄 Consideration of System Reset
+Thesis: Debating the need to abandon current systems and adopt minimalism.
+Questioning the effectiveness of over-configuration and simplification.
+Pondering the idea of starting fresh with new systems.
+💻 Linux Exploration
+Thesis: Exploring different Linux distributions and desktop environments.
+Often experimenting with Linux but not committing to it.
+Considering trying MX Linux, Plasma, or GNOME for a new experience.
+💡 Affordable Apple Hardware Options
+Thesis: Evaluating used Apple products for various setups.
+Interested in a maxed-out MacBook Air 2014 and a six-core Mac Pro.
+Considering an iMac for a kitchen computer and a home server setup.
+🌐 Connectivity and Internet Solutions
+Thesis: Researching better internet connectivity options.
+Exploring 5G and 4G hotspots for improved internet access.
+Considering Android phones with custom ROMs for enhanced functionality.
+📱 Mobile Devices for Video Production
+Thesis: Utilizing iPhones for high-quality video recording and editing.
+Thinking about using iPhone 10, 11, or 12 mini as camcorders.
+Planning multi-cam video editing setups with AI and scripting tools.
+🖥 Final Cut Pro and Scripting
+Thesis: Delving into automation and scripting for efficient workflows.
+Interested in the XML scripting capabilities of Final Cut Pro.
+Exploring automation tools for repetitive tasks in video editing.
+🔍 Researching MacOS Versions
+Thesis: Finding the best MacOS version for compatibility and performance.
+Considering MacOS Mojave for its 32-bit application support.
+Evaluating different versions for optimal use.
+🛠 Managing Multiple Devices
+Thesis: Efficiently using multiple laptops and devices for various tasks.
+Finding value in having extra laptops for different uses.
+Aiming to improve workflow with basic editing and data management on lightweight devices.
+Enhanced and Engaging Paragraphs
+🌅 Introduction
+Starting the day with reflections on productivity and plans, I recorded a voice note on May 27th, 2024, for my daily journal. With nearly half the year behind me, it's time to assess my progress and chart the course ahead.
+📝 Reflection on Year Progress
+Evaluating the accomplishments and shortcomings of the year so far, I feel behind on documentation and task completion. I am contemplating the reasons for this slow progress and seeking ways to improve.
+🔄 Consideration of System Reset
+Debating the need to abandon current systems and adopt minimalism, I question the effectiveness of my over-configuration and simplification efforts. It's time to ponder the idea of starting fresh with new, more efficient systems.
+💻 Linux Exploration
+Exploring different Linux distributions and desktop environments has been intriguing. Though often experimenting with Linux, I rarely commit to it. I am now considering trying MX Linux, Plasma, or GNOME for a new experience.
+💡 Affordable Apple Hardware Options
+Evaluating used Apple products for various setups, I am interested in a maxed-out MacBook Air 2014 and a six-core Mac Pro. Additionally, an iMac could serve as a kitchen computer and a home server setup, making my tech investments more versatile.
+🌐 Connectivity and Internet Solutions
+Researching better internet connectivity options, I am exploring 5G and 4G hotspots to improve access. Custom ROMs on Android phones might offer the enhanced functionality I seek for my tech setup.
+📱 Mobile Devices for Video Production
+Utilizing iPhones for high-quality video recording and editing is an exciting prospect. I am considering using iPhone 10, 11, or 12 mini as camcorders and planning multi-cam video editing setups with AI and scripting tools to enhance my workflow.
+🖥 Final Cut Pro and Scripting
+Delving into automation and scripting for efficient workflows, I am interested in the XML scripting capabilities of Final Cut Pro. Exploring automation tools can help manage repetitive tasks in video editing, making the process smoother.
+🔍 Researching MacOS Versions
+Finding the best MacOS version for compatibility and performance is crucial. MacOS Mojave, known for its 32-bit application support, is a strong contender. I will evaluate different versions to determine the optimal choice for my needs.
+🛠 Managing Multiple Devices
+Efficiently using multiple laptops and devices for various tasks has its benefits. Having extra laptops for different uses helps manage my workflow better. I aim to improve my productivity with basic editing and data management on lightweight devices.
+-
+
+
+
+
+Morning Reflections: A Journal Entry
+Recording voice note 231 at 9:22 in the morning on Monday, May 27th, 2024. This will go into my daily morning journal piece. Almost six months into the year and reflecting on my progress. I have a lot to do, but I haven't completed many of the documents I need to make, edit, or reconfigure. I wonder why I haven't done it and why I've been so slow in my process of over-configuration or simplification. I really need to reset, back up, and consider breaking away from the systems I've spent so long building, to create a whole new approach. It's a weird feeling—why bother building systems if I'm going to re-approach minimalism two years later? It's worth thinking about, given how confused I seem with my decisions.
+I've been exploring different Linux distributions like MX Linux and desktop environments such as Plasma and GNOME. Often, I end up spinning around with Linux and not using it because I don't need a Linux desktop daily. Maybe I could try another desktop environment and see if it fits better.
+I'm also considering used Apple products. A maxed-out MacBook Air from 2014 costs $160, and a six-core Mac Pro from that era is about $300. If I got those, along with an iPad, it could be a good setup. I've seen older 4K iMacs, like the 21-inch models, for as little as $129. These could be mounted as kitchen computers or used as servers. One idea is to set up one of these systems as an Umbral server with attached storage, serving as my main cloud and home server. Everything else would connect to it, creating a self-sovereign system. However, I’d need to consider internet traffic management.
+I'm also thinking about getting a 5G hotspot. A 4G hotspot like Sonim could be a good option too. Additionally, I'd like to explore Android phones to root and run custom ROMs like Graphene or LineageOS. This idea leans more towards a fun, experimental side, like buying a ThinkPad, rather than practical work purposes.
+When it comes to video production, I’m thinking about using an iPhone 10 or 11, maybe even a 12 mini, as a high-quality camcorder. This small, high-quality camera could be set up for recording and then transferring material to a computer for multi-cam editing. I wonder when AI will allow us to do multi-cam editing easily—maybe using tools like ffmpeg already allows some of this. I'm curious about the scripting options available and how powerful they are. Even the XML around Final Cut Pro has been on my mind. I’ve been trying to understand how it can be exported and re-imported for different projects.
+Finally, I want to research the best version of MacOS. Some people talk about the later version of MacOS Mojave being good due to its compatibility with 32-bit systems. I do like having a couple of extra laptops around; it helps with managing tasks, even though I can’t use them all quickly. Using a MacBook Air for basic edits and imports might be an efficient way to manage my data.
+
+
+
+
+
+
+
+
+
+-
+
+Transform a provided text into a structured and clear outline. Follow these steps to refine the content:
+1. Key Idea Identification: Extract the main ideas from each paragraph, which are essential for understanding the text.
+2. Paragraph Summaries: Develop concise summaries for each paragraph to encapsulate its central message.  with more sub points, and more details with less filler words and much shorter sentences. Like notes. label sub points a, b , c ... 
+3. Expand Details: Enhance each summary with key details and examples from the text, building a supportive narrative.
+4. Logical Arrangement: Reorder the paragraphs to ensure a smooth, logical flow of ideas.
+5. Clarity and Engagement: Rewrite each paragraph to improve clarity and readability, while maintaining the author’s original tone and style.
+6. Optional Visual Elements: If suitable, add simple visual symbols or bullet points at the beginning of each paragraph to highlight key points and enhance readability.
+Objective: Create a 10-paragraph outline that simplifies, organizes, and enhances the original text, making it more engaging and accessible while preserving its essence.     OK?  Do you understand what to do? Do you have questions?
+
+
+-
+Carefully read the text provided and accomplish two main tasks:
+* 		Summarization: Distill quotes of the text into a brief, 1st person 10 sentence summary. Each sentence should encapsulate a major point or theme, with an accompanying emoji to visually represent the essence of each idea. This summary should give a quick, intuitive understanding of the text's key content.
+* 		Action Items Identification: From the text, make a numbered list to identify and list at least 50 actionable tasks, to-dos, or important considerations. Use distinct emojis as bullet points to categorize and highlight these actions, making them stand out and easy to follow.
+Ensure your summary and list of action items capture the most crucial information and steps outlined in the text. Present your findings in the following format:
+Summary:
+📝 [Concise statement of the first key point, with relevant details.]
+💡 [Brief insight into a central theme or idea, summarized effectively.]
+🌟 [Encapsulation of a significant takeaway or reflection from the text.]
+Action Items:
+1 📅 [Specific task, including any deadlines or time-sensitive aspects.]
+2 🔍 [Detailed action or consideration, clearly defined for easy execution.]
+3 ...
+Aim for a clear quotes and direct language of the tasks and steps outlined. don't provide general to-do list items.  succinct overview in the summary, and a comprehensive  , actionable list in the action items section.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+
+
+-
+Thoroughly review the provided text and restructure it into a well-organized outline with the following steps:
+* 		Identify Core Ideas: Sift through the text to pinpoint the main concepts that will form the backbone of each new paragraph.
+* 		Formulate Theses: Craft a concise thesis statement for each paragraph, capturing its central idea succinctly.
+* 		Supporting Details: Expand each paragraph with pertinent details and examples that bolster the thesis, ensuring the narrative progresses logically and cohesively.
+* 		New Structure: Rearrange the text into a logical sequence, where each paragraph seamlessly transitions to the next, maintaining a smooth flow of ideas.
+* 		Clarity and Engagement: Rewrite each paragraph to be clear and engaging, enhancing the text's accessibility and appeal to readers.
+* 		Preserve Original Voice: As you reorganize, take care to retain the original writer's unique voice and style, keeping the text's authenticity intact.
+Your goal is to transform the text into a more readable and engaging document, with each paragraph centered on a robust thesis and supported by relevant details. The revised structure should improve the text's overall clarity and impact.
+Include emojis at the beginning of each paragraph to visually represent the core idea or mood, adding an element of visual engagement.
+Example of New Structure:
+* 🌱 [Thesis statement of the first paragraph, followed by supporting details.]
+* 🔍 [Thesis statement of the second paragraph, with its supporting information.]
+* ...
+Focus on creating a coherent and compelling narrative that enhances the reader's understanding and engagement.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+
+Do you understand what to do? Do you have questions?
+
+-
+Refine and organize the provided text with the following objectives in mind:
+		Preserve Word Count: Keep the length of the text as close to the original as possible, making only necessary modifications.
+		Correct Errors: Identify and amend any spelling, grammatical, or contextual inaccuracies to ensure the text's integrity.
+		Reorganize Content: Strategically rearrange sentences and ideas to improve logical flow and coherence. Introduce new paragraphs to clearly distinguish between different topics or concepts.
+		Enhance Clarity: Refine sentence structures to bolster clarity, ensuring the revised text is straightforward and easy to comprehend.
+		Format for Readability: Adjust the formatting to be suitable for a book chapter or blog post, prioritizing ease of reading and engagement.
+		Conversational Tone: Maintain a conversational and inviting tone throughout the text, making it engaging and relatable to the reader.
+		Preserve Voice and Vocabulary: Retain the original voice and choice of words of the writer, reflecting the same style and linguistic nuances in the revisions.
+The text originates from a spoken word transcript. Your mission is to transform it into a coherent, engaging, and reader-friendly draft, ready for publication as a book chapter or a blog post.
+Do not include ’stage notes’ or ‘gpt statement chats, just output the content.
+Do you understand what to do? Do you have questions?
+
+-
+
+
+
+
+
+
+
+Recording voice note 231 at 9 22 in the morning.  On Monday, May 27th, 2024. This will go into my daily morning journal piece. Almost six months  into the year coming up to it. I have a lot to do but I haven't done a lot of documents that I  need to make or edit or prep or reconfigure. I wonder why I haven't done it. I wonder why I've  been so slow at my process of over configuration or of simplification. I really need to  reset, back up, and I have a thinking that I want to break away from most of the systems I've taken  a long time to build you know and then just kind of build a whole new one. Sort of a weird feeling  you know it's like why even bother to build all the systems then if you're just gonna like  re-approach minimalism two years later. So it's worth it to think about I guess given just kind  of how confused I seem to be with things that I decide but interesting to kind of think about  looking at different like Linux little bits and stuff like that. A lot of time with Linux it's  like I kind of spin around and then I have nothing to do with it or you know I don't have to use  a Linux desktop so I don't really end up  setting that up to be something that I'm interested in doing. But I think that I have plenty of  opportunity with some of the other tools I have around and maybe I could try it with like another  desktop environment something like that you know like use MX Linux and shift over to  Plasma or GNOME and see if I can get something that I want there. Little parts of me are thinking about  like a used maxed out MacBook Air from 2014 is 160 dollars and I think a  six core sort of maxed out  Mac Pro from that era is like 300 dollars. Yeah if I got that  and an iPad  it's like who's better than you you know I was looking at IMAX too there's like old IMAX like  older like 4k IMAX the 21 inch and the other models are really inexpensive in a lot of ways right like  it's uh  it's like oh  that IMAX is  um  it's like 129 dollars for a 4k 21 inch iMac I was like oh man I'm just like  put that on a mount and make it a kitchen computer you know  if it's as much as an Intel NUC and it's an i5 or i7 processor it's like well we could make that a  a server  that was one of the ideas was to set up um set up one of the systems to be even maybe one of the Mac  Minis I don't know but like set up a system to be a an Umbral server attached with storage and then  just have that be like the main cloud that I have so it's like a home server system for the cloud  and then everything else I have is just kind of attached back into it so I know that was kind of  interesting idea everything's kind of like self-sovereign I guess that way part of it is  I don't know it seems like uh I'd have to do more for like the internet traffic side of it you know  but I'm thinking about like a couple ideas around that I was thinking about trying to get like a 5g  hotspot  maybe even that sonin was a good option for a 4g hotspot I could look up like  what sort of hotspot stuff's out there also maybe I could look at like  android phones I'd like to look at an android phone  that I could do some kind of like root thing with like maybe graphene lineage OS  but that's sort of more on the fun buy a think pad side of it and not as much on the like uh do work  or like uh I don't know what like edit video and final cut or something like that you know  that was kind of one of the ideas was to get like a iPhone 10 or maybe like another iPhone 11 or  something I guess maybe the 12 now I think I saw that 12 mini out there and uh just get that as a  as a as a high quality Apple camcorder that's small you know and then just have one of those set up  so you can record and then transfer your material  to a computer  for like a multi-cam edit  I wonder when we're going to be able to do multi-cam edit with the AI stuff maybe  ffmpeg and kind of do something like that already um it might be interesting to kind of see like  what kind of scripting options are around that if it's more powerful or something but uh or really  like even the XML around final cut I've been trying to understand that you know how the the XML can be  exported and then re-imported for different projects so kind of curious about that but um  I don't know and I also want to do some research on like what the better Mac OS 10 version was I  hear some people talking about the latest later version of Mac OS Mojave  um I guess like being good because it provides uh total compatibility with  the 32-bit systems  um  so  so  interesting how it works you know  um  yes I do like having a couple extra laptops around it just seems to help have  the individual extra computer around even though it seems like I'm you know not able to use them  all quickly um but I'm trying to go a little better at that sort of thing  so yeah maybe it's a good way of managing data for a little bit you know use a MacBook Air  do some basic edits or some basic imports  a lot of good stuff for the new computers though  so  so

@@ -1,0 +1,133 @@
+Title: Preparing for your interview for the Technical Web Specialist – Accessibility…Created: 2025-04-03 8:52:52 AMModified: 2025-04-03 1:59:10 PM--------------------------------------------------Preparing for your interview for the Technical Web Specialist – Accessibility Focus position at TriMet involves several key steps:
+Develop STAR Method Responses: The STAR (Situation, Task, Action, Result) method helps structure your answers to behavioral interview questions. Based on your resume, here are tailored STAR responses highlighting your suitability for the role: a. Ensuring ADA Compliance in Web Content:
+Situation: At Health & Human Services, Oregon, the existing website needed a rebuild to meet modern accessibility standards. 
+Task: Lead the 2024 site rebuild, focusing on incorporating modern UI and graphic design elements to enhance accessibility. 
+Action: Utilized Figma for design, VS Code for development, and Adobe InDesign for graphic elements. Migrated content to new SharePoint websites with mobile responsiveness, ensuring ADA-compliant design adhering to state accessibility standards. 
+Result: Successfully launched new SharePoint HHS program websites that were fully accessible, improving user experience for all audiences. 
+b. Maintaining and Updating HTML/CSS-Based Content:
+Situation: At 15Five, the company’s WordPress site required consistent updates and alignment with brand strategy. 
+Task: Supervise the web content projects team to proactively maintain the 15five.com site and subdomains. 
+Action: Managed digital assets in WordPress, handled front-end web content projects in cPanel, and ensured alignment with brand strategy. 
+Result: Maintained a dynamic and up-to-date website that reflected the company's brand and met user needs. 
+c. Collaborating on Accessibility Improvements:
+Situation: At Health & Human Services, Oregon, there was a need to enhance user experience and public program communications. 
+Task: Spearhead the integration of a UI redesign to improve accessibility and user experience. 
+Action: Coordinated with cross-functional teams to streamline written content production and graphic content management, ensuring ADA-compliant design. 
+Result: Enhanced public program communications and user engagement through improved website accessibility. 
+d. Working Within Structured Web Environments:
+Situation: At Nike, the Kids apparel design team required efficient management of digital product assets. 
+Task: Drive digital product assets management and coordinate updates between product design partners and studio image artists. 
+Action: Assigned, tracked, and managed daily content management tasks using Wrike, Excel, and Miro. 
+Result: Streamlined workflows and improved efficiency in digital product asset management within a structured environment. 
+Research Dave Whipple: Reviewing Dave Whipple's LinkedIn profile provides insights into his professional background and role at TriMet. Understanding his experience and current position can help you tailor your conversation and demonstrate genuine interest. 
+Understand TriMet's Current Initiatives: Familiarize yourself with TriMet's ongoing projects and organizational focus:
+Accessibility Enhancements: TriMet is committed to making its services accessible to all riders. They have implemented features such as audio, raised letter, and Braille instructions on ticket machines, as well as textured tiles at stations to aid those with visual impairments. citeturn0search8 
+Community Engagement: TriMet actively participates in community events, such as celebrating the Lunar New Year with themed buses and participating in parades, showcasing their dedication to cultural inclusivity. citeturn0search25 
+Safety Initiatives: The agency has launched programs like the Safety Response Team, deploying unarmed workers trained in de-escalation to enhance safety on public transit. citeturn0search3 
+Prepare Thoughtful Questions: Develop questions that reflect your knowledge of TriMet and the role:
+"How does TriMet prioritize and implement accessibility features across its digital platforms?" 
+"Can you share insights into the collaborative process between the Technical Web Specialist and other departments to ensure ADA compliance?" 
+"What upcoming projects or initiatives is the web team focusing on to enhance user experience and accessibility?" 
+Review Your Resume and Job Description: Ensure you can articulate how your experience aligns with the job responsibilities. Highlight your proficiency in HTML and CSS, understanding of web accessibility standards, and experience in maintaining structured web environments. 
+By following these steps, you'll be well-prepared to demonstrate your qualifications and enthusiasm for the Technical Web Specialist position at TriMet.
+
+
+
+
+
+
+Your experience aligns well with the responsibilities of ensuring ADA and WCAG Level AA compliance, maintaining HTML and CSS-based content, and collaborating on accessibility efforts. Here's how your past work directly connects to these responsibilities:
+Ensuring ADA and WCAG Level AA Compliance Across Websites
+ADA (Americans with Disabilities Act) compliance for websites ensures digital content is accessible to individuals with disabilities. WCAG Level AA is a widely accepted standard that mandates improvements such as color contrast ratios, keyboard navigability, alt text for images, and clear navigation structures.
+Your Work Experience Related to This:
+Health & Human Services, Oregon (HHS) – Web Content Designer (Jul 2023 to Feb 2024)
+Led the 2024 site rebuild with a focus on accessibility compliance, ensuring that the public-facing HHS websites met ADA and WCAG Level AA standards. 
+Ensured all content migration to SharePoint followed accessibility guidelines, including proper semantic HTML structure (correct heading order, descriptive link text, and ARIA roles where necessary). 
+Implemented a UI redesign that improved accessibility by adjusting font sizes, contrast ratios, and interactive elements for better usability across assistive technologies. 
+Tested mobile responsiveness to ensure users with disabilities could access content across various devices, improving compliance with WCAG 2.1 Level AA mobile accessibility guidelines. 
+Worked with state accessibility requirements to guarantee that digital public service content was inclusive and navigable for screen readers. 
+15Five – WordPress Development Team Manager (Oct 2021 to Apr 2022)
+Strengthened ADA-compliant website content by supervising content project management for page creation using Asana. 
+Maintained structured HTML content within WordPress, ensuring proper header hierarchy, alt text for images, and keyboard navigation support. 
+Audited web pages for color contrast issues and text readability to ensure compliance with WCAG Level AA. 
+Integrated keyboard navigability fixes, ensuring that all interactive elements could be accessed without a mouse. 
+Nike – Digital Creation Lead (Mar 2022 to Aug 2022)
+Managed digital product assets with an emphasis on web accessibility for Nike Kids apparel, ensuring imagery met ADA compliance with appropriate descriptive metadata and alternative text. 
+Advocated for accessible design workflows by tracking content requirements in Wrike and Smartsheets to improve usability for internal teams. 
+
+Maintaining and Updating HTML and CSS-Based Content to Improve Structure and Accessibility
+Your technical expertise in HTML and CSS has played a major role in improving accessibility and structure for multiple projects:
+HHS – Web Content Designer
+Used clean, semantic HTML for structured, accessible content. 
+Ensured ARIA attributes were correctly used where needed for assistive technologies. 
+Verified skip navigation links were implemented for screen reader users. 
+Maintained CSS stylesheets to ensure high-contrast text and scalable fonts for low-vision users. 
+15Five – WordPress Development
+Managed content updates in WordPress and cPanel with accessibility in mind. 
+Applied proper table markup for structured data presentation. 
+Used CSS techniques (rem units, high contrast mode support) to improve readability and mobile accessibility. 
+Outform – Technical Project Manager
+Worked with teams to create multimedia experiences with accessibility in mind, ensuring video content included captions and alternative viewing options. 
+
+Collaborating on Accessibility Improvements
+At HHS, you worked closely with teams to ensure accessibility compliance, much like how you would collaborate with Rachel at TriMet in this role. 
+You have experience documenting accessibility improvements and updating structured content to maintain site integrity. 
+Your past work in cross-functional teams (Nike, Outform, 15Five) shows you can communicate accessibility needs to developers, designers, and content managers. 
+
+Final Thoughts on WCAG Level AA and Your Expertise
+WCAG Level AA compliance means ensuring:
+Text and visuals have sufficient contrast. 
+Keyboard navigability works for all interactive elements. 
+Alt text is provided for all meaningful images. 
+Forms are accessible, with clear labels and error identification. 
+Captions are included for multimedia content. 
+Responsive design ensures usability across various devices. 
+Your background in HHS, 15Five, Nike, and Outform has given you direct experience with these standards. You have updated content for accessibility, implemented ADA-compliant HTML structures, and managed teams ensuring compliance—all of which make you an excellent candidate for the Technical Web Specialist role at TriMet.
+
+
+
+
+
+Hi Billy,   
+ 
+You are confirmed for an interview with Dave Whipple, Digital Communications Manager at TriMet, on Thursday April 3 at 2pm PST. You should have received an invite from my colleague Kellen.  Can you confirm you have received the invite and this message?
+ 
+I also wanted to add a couple notes that Dave sent along as the role has been updated as they’ve gone through the process of approving the position. They are less interested in a web designer, and more in need of a technical web specialist or content producer — someone who can help with production aspects of web content and is very comfortable working directly in HTML and CSS. This person won't do a lot of creative design work per se nor will they be coding from scratch. But they'll be part of a team keeping their content in various forms up-to-date, usable and accessible.
+ 
+https://www.linkedin.com/in/davewhipple/ 
+ 
+Prior to the interview, please look him up on LinkedIn to get an idea on his background. It’s also helpful to get a refresh on the TriMet organization as a whole and be in the know on what they’re currently up to, so make sure to spend some time looking through their site, social channels and recent news articles to understand their current campaigns and show your knowledge and passion for the company. Please also have some questions prepared for the interview; however, direct any pay/benefits/HR questions to me. And of course, have your resume handy and read through the job description/notes (below) again to make sure you’re prepared to talk about your experience in relation to the role. To prep for your video interview, please test the link and your camera beforehand, make sure you’re in a quiet space with a clean background, and wear appropriate interview attire.
+ 
+After your interview, please give me a quick call to let me know how it went – your gut reaction, interest in the role after learning more, questions, etc. If you’d like to send a thank you note as well, I recommend 3-4 sentences and I can pass that along (sometimes it makes all the difference!).
+ 
+Looking forward to hearing how it goes! Good luck and let me know if you have any questions in the meantime.
+ 
+Thank you,
+Rianne
+ 
+Notes on role:
+ 
+Technical Web Specialist – Accessibility Focus
+We are seeking a Technical Web Specialist / Content Producer to support the accessibility and usability of Trimet.org, ensuring it meets ADA compliance standards. This role will focus on the production aspects of web content, working directly within HTML and CSS to maintain, update, and improve the site’s accessibility and structure. While not a design-heavy role, this position requires a solid understanding of UX principles and accessibility best practices to keep content functional, up-to-date, and compliant.
+ 
+Key Responsibilities:
+Ensure ADA and Level AA compliance across the website.
+Maintain and update HTML and CSS-based content, working within existing code to improve structure and accessibility.
+Collaborate with internal teams, including Rachel, who is leading accessibility efforts.
+Assist in implementing accessibility improvements, ensuring content is usable for all audiences.
+Work within a structured web environment, making necessary content updates while preserving site integrity.
+Support the broader team in keeping website content clear, accessible, and up to date.
+ 
+Qualifications:
+Strong experience working directly in HTML and CSS (not as a developer but with a hands-on approach to web production).
+Understanding of web accessibility standards (ADA, WCAG Level AA) and ability to apply them.
+Familiarity with UX principles and how they intersect with accessibility.
+Ability to review and refine existing code rather than develop from scratch.
+Experience working within large-scale content management systems or structured web environments.
+Strong attention to detail and ability to work efficiently in a collaborative team setting.
+ 
+Position Details:
+Contract through June 2026
+30–40 hours per week
+Hybrid role – Ideally, in-office a few days per week for team collaboration
+$40/hr, W2, and eligible for benefits (medical, dental, vision, sick time, holiday pay, 401k)

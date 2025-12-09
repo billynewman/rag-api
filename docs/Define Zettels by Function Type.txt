@@ -1,0 +1,2 @@
+Title: Define Zettels by Function TypeCreated: 2025-04-17 3:57:53 PMModified: 2025-04-17 3:57:53 PM--------------------------------------------------Define Zettels by Function Type
+Classify notes not just by subject, but by function: insight, quote, task, argument, story, reference. **Date:** 2025-04-17 

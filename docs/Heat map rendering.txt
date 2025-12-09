@@ -1,0 +1,32 @@
+Title: Heat map renderingCreated: 2024-01-30 9:38:47 AMModified: 2024-01-30 9:39:05 AM--------------------------------------------------
+
+Heat map rendering 
+
+
+
+```dataviewjs
+dv.span("** Workout Tracker **")
+const calendarData = {
+    year: 2024,
+    colors: {
+        green: ["#7bc96f"],
+        red: ["#ff7b55"],
+    },
+    showCurrentDayBorder: true,
+    entries: [],
+}
+
+for (let page of dv.pages('"daily notes"')) {
+    if (page.workout !== undefined) {
+        let color = page.workout === 1 ? "green" : "red";
+        calendarData.entries.push({
+            date: page.file.name,
+            color: color,
+        });
+    }
+}
+
+renderHeatmapCalendar(this.container, calendarData)
+
+
+```

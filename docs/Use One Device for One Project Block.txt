@@ -1,0 +1,2 @@
+Title: Use One Device for One Project BlockCreated: 2025-04-17 3:57:53 PMModified: 2025-04-17 3:57:53 PM--------------------------------------------------Use One Device for One Project Block
+Assign each device a unique purpose (e.g. Mac Pro for editing, laptop for communication) to reduce cognitive load. **Date:** 2025-04-17 

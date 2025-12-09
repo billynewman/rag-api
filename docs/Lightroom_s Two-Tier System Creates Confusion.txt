@@ -1,0 +1,2 @@
+Title: Lightroom's Two-Tier System Creates ConfusionCreated: 2025-04-24 1:10:34 PMModified: 2025-04-24 1:10:34 PM--------------------------------------------------Lightroom's Two-Tier System Creates Confusion  
+The transition to Lightroom Cloud vs. Lightroom Classic causes confusion for users. The split offers different experiences—one lightweight and mobile, the other disk-heavy and traditional—making it hard for photographers to navigate options. #Date: 2025-04-24 #Priority: Medium #lightroom #userexperience #softwaredesign 

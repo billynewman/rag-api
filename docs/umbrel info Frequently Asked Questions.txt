@@ -1,0 +1,6 @@
+Title: umbrel info Frequently Asked QuestionsCreated: 2024-01-16 12:51:34 PMModified: 2024-01-16 12:51:34 PM--------------------------------------------------umbrel info Frequently Asked Questions
+General questions and further learnings regarding the technology used in Umbrel.
+
+Issues concerning the primary operations of your Umbrel node can be found in the separate Troubleshooting guide.
+
+￼

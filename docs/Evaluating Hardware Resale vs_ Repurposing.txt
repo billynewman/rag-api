@@ -1,0 +1,2 @@
+Title: Evaluating Hardware Resale vs. RepurposingCreated: 2025-04-26 12:32:20 PMModified: 2025-04-26 12:32:20 PM--------------------------------------------------Evaluating Hardware Resale vs. Repurposing  
+I weighed selling a 2016 gaming PC (Haswell CPU + GTX 1080) for \$150–\$300 against repurposing it as an AI/LLM server. Conducting a cost-benefit analysis guides informed decisions about used hardware. Balancing resale value and computational utility ensures resource efficiency. #Date: 2025-05-25 #Priority: Medium #hardware #AI #resale 

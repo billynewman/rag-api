@@ -1,0 +1,2 @@
+Title: Reducing Content Atomization to Meaningful NotesCreated: 2025-04-19 3:57:07 PMModified: 2025-04-19 3:57:07 PM--------------------------------------------------Reducing Content Atomization to Meaningful Notes  
+Not all short blurbs deserve to be atomic notes. Ideas like “Photos are important” require framing to express value. Useful notes should encode context, intent, and a real point of view—not just fragments without function. #Date: 2025-04-19 #Priority: High #zettelkasten #notequality #metacognition 
